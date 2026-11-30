@@ -1,6 +1,376 @@
 {
   "issues": [
     {
+      "id": "2026-W49",
+      "date": "2026-11-30",
+      "games": [
+        {
+          "id": "steam-1030300",
+          "title": "Hollow Knight: Silksong",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 75 名，较上周上升 77 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「掌握不断进化的武器、陷阱与机关，横扫敌人，探索新高处」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/1030300/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.jpg?t=1776125736",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "类银河战士恶魔城",
+            "低容错",
+            "独立"
+          ],
+          "genres": [
+            "平台跳跃",
+            "动作",
+            "叙事冒险"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "FRUBV38Re54",
+            "title": "Hollow Knight: Silksong - Gameplay",
+            "creator": "Game Mojo",
+            "url": "https://www.youtube.com/watch?v=FRUBV38Re54",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/1030300/970174968/f2c514c96548048dd1dca6ef500877916b75fe5a/1755841475/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 7,
+                "cue": "Steam 实机短片「Release Trailer English」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/1030300/"
+            }
+          },
+          "year": 2025,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/1030300/",
+          "review": {
+            "core": "但跳跳乐过程中往往有各种机关以及敌人出现，玩家需要在跳跃的同时，灵活运用攻击和闪避技巧，试试就试试才是本作的主旨~",
+            "appeal": "流畅的操作、精彩的 Boss 战、精妙的地图设计，都让我沉浸其中。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198981612004/recommended/1030300/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199682960166/recommended/1030300/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198981612004/recommended/1030300/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199682960166/recommended/1030300/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "瓷器传送带",
+              "keep": "留下读懂前摇、在正确瞬间出手的判断。",
+              "change": "把敌人的起手换成传送带抖动。按早了会让盘子撞到挡板，按晚了会漏接；连续看准才会出现不同节奏的下一批。",
+              "build": "画一条带子、一个盘子和一块挡板。实现三种预警动画、一键接盘、成功和碎裂反馈，十个盘子结算。",
+              "playtest": "试一次正常预警、一次遮住预警；看接盘率和试玩者说出的视觉线索是否对应。",
+              "days": 1
+            }
+          ]
+        },
+        {
+          "id": "steam-960090",
+          "title": "Bloons TD 6",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 78 名，较上周上升 32 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「17位不同英雄，每位都有20项标志性升级和2种特殊技能，以及可解锁的皮肤和配音」（摘自商店介绍）",
+          "prompt": "如果每回合只能做一件事，哪两种选择会形成取舍？",
+          "url": "https://store.steampowered.com/app/960090/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/ss_a20e85177d96408281e0672927f8e9137c1f423a.jpg?t=1782123772",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "塔防",
+            "策略",
+            "多人"
+          ],
+          "genres": [
+            "策略",
+            "社交协作",
+            "休闲"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "ltjAbaLWSOI",
+            "title": "Bloons TD 6 (Steam) || Gameplay",
+            "creator": "Loot Island",
+            "url": "https://www.youtube.com/watch?v=ltjAbaLWSOI",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/960090/1670312461/10857a52f756c7a1f3d6be85f088beeb7873e3ec/1782122781/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 6,
+                "cue": "Steam 实机短片「Bloons TD 6 Preview 2026」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/960090/"
+            }
+          },
+          "year": 2018,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/960090/",
+          "review": {
+            "core": "上头 ，又复杂又有趣，各种功能的猴子配合能组合出许多输出爆炸的选择。",
+            "appeal": "这样有趣的地图设计可以说比比皆是",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198126052971/recommended/960090/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198971128732/recommended/960090/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198126052971/recommended/960090/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198971128732/recommended/960090/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《Bloons TD 6》的下一步",
+              "keep": "先做观察练习。从《Bloons TD 6》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ]
+        },
+        {
+          "id": "steam-1086940",
+          "title": "博德之门3",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 38 名，较上周上升 6 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「“被遗忘的国度”是一个宏大、细节繁多、充满丰富多样性的世界，到处都有等待被你发现的秘密——你可以潜行、通过蘸取借力、推击敌人、攀爬高地、极限跳跃」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/1086940/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.jpg?t=1777363040",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "角色扮演",
+            "角色自定义",
+            "选择取向"
+          ],
+          "genres": [
+            "角色扮演",
+            "叙事冒险",
+            "社交协作"
+          ],
+          "video": {
+            "provider": "bilibili",
+            "id": "BV1xt421H761",
+            "cid": 1608400925,
+            "url": "https://www.bilibili.com/video/BV1xt421H761/",
+            "title": "博德之门3新手向攻略7--投骰子机制",
+            "creator": "喲呼",
+            "segment": {
+              "start": 294,
+              "end": 321,
+              "cue": "目标是 15。玩家加上「优势」，屏幕上的一颗金骰变成两颗。看它们停在哪两个数上，再看最后的判定。这次多掷了一颗，仍然失败了。",
+              "method": "editor"
+            }
+          },
+          "year": 2023,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/1086940/",
+          "review": {
+            "core": "跳跃、投掷、搬运、推人、攀爬……这些动作并没有被严格划分成战斗技能和探索技能。",
+            "appeal": "剧情演出体验也非常好，最喜欢刚到一个地图四处探索的感觉，遇到各种各样的人和事的感觉最好玩。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198864661469/recommended/1086940/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199040010524/recommended/1086940/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198864661469/recommended/1086940/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199040010524/recommended/1086940/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《博德之门3》的下一步",
+              "keep": "先做观察练习。从《博德之门3》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ]
+        },
+        {
+          "id": "steam-438100",
+          "title": "VRChat",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 29 名，较上周上升 5 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「Join our growing community as you explore, play, and help craft the future of social VR.」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/438100/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438100/ss_1577335ddadd96c338c16a747758290b4214eb85.jpg?t=1795528802",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "虚拟现实",
+            "免费开玩",
+            "多人"
+          ],
+          "genres": [
+            "社交协作",
+            "休闲",
+            "叙事冒险"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "tNF7mMdriWE",
+            "title": "Random VRchat Fun  | Gameplay {1}",
+            "creator": "TeamA99E - ドリフト☆ウォリアズ",
+            "url": "https://www.youtube.com/watch?v=tNF7mMdriWE",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/438100/857316145/968c80671784eef5aa58a1e0185982130f77d230/1753399782/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 8,
+                "cue": "Steam 实机短片「VRChat: Create, Share, Play」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/438100/"
+            }
+          },
+          "year": 2017,
+          "yearNote": "Steam 标注的原版发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/438100/",
+          "review": {
+            "core": "见仁见智，你把他当个普通的社交游戏完全可以，比如闲着没事上线找人聊聊天，或者去有些图里找找有没有什么同好，也可以找些外国人聊天什么的。",
+            "appeal": "我很喜欢我曾经的小团体，就像家人一样，差不多的点上线，加入房间，然后凑在一起聊天，一起逛地图。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199775446558/recommended/438100/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198819574606/recommended/438100/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199775446558/recommended/438100/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198819574606/recommended/438100/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "末班茶车",
+              "keep": "留下走进一个房间、靠话题找到同伴的过程。",
+              "change": "把社交房间缩成三节茶车厢。每位乘客只透露一个兴趣，带着上一位提过的话题换车厢才能引出新对话。",
+              "build": "画三节车厢、四张乘客卡和六张话题卡。点击乘客后选一张话题卡，用预写对话反馈，车到终点结算认识了几个人。",
+              "playtest": "让试玩者重新坐一次车，观察他会不会特地回去找先前搭不上话的乘客。",
+              "days": 1
+            }
+          ]
+        },
+        {
+          "id": "steam-1426210",
+          "title": "双人成行",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 48 名，较上周上升 5 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「在每个新关卡中，掌握角色独特且与对方息息相关的能力」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/1426210/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_3e59753eefaba9a7704a18e902b48e8d38e95e0b.jpg?t=1777395376",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "合作",
+            "多人",
+            "分屏"
+          ],
+          "genres": [
+            "社交协作",
+            "解谜",
+            "叙事冒险"
+          ],
+          "video": {
+            "provider": "bilibili",
+            "id": "BV1Uw411y7oV",
+            "cid": 1294023285,
+            "title": "【02榔头/锤子钉子+工具箱Boss】双人成行浓缩干货精剪向新手攻略",
+            "creator": "听宇Teandy",
+            "url": "https://www.bilibili.com/video/BV1Uw411y7oV/",
+            "segment": {
+              "start": 186,
+              "end": 209,
+              "cue": "先看右屏的科迪把钉子打进墙上的黄靶，再看左屏的梅。踏板横过来，梅便能踩上去。科迪换一处打钉，她就能再上一层。",
+              "method": "editor"
+            },
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/1426210/356092/0165ad2494097e40af29c015e8948175c3fb97a8/1750688156/microtrailer.mp4",
+              "title": "Official Trailer",
+              "creator": "Steam 商店官方短片",
+              "url": "https://store.steampowered.com/app/1426210/",
+              "segment": {
+                "start": 0,
+                "end": 8.041,
+                "cue": "同一个障碍在两个角色的分屏中有不同的位置和角度。",
+                "method": "official"
+              }
+            }
+          },
+          "year": 2021,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/1426210/",
+          "review": {
+            "core": "玩法种类多到离谱，平台跳跃、射击、赛车、音游、解谜、格斗小游戏全都有，十几个小时玩下来完全不会觉得重复。",
+            "appeal": "话说回来 这游戏确实很适合和周边朋友/情侣一起玩，不用追求操作多厉害，重点是两个人互相配合、沟通闯关，一边玩一边互动，欢乐感拉满，过程开心又治愈！",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199843420337/recommended/1426210/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198748666054/recommended/1426210/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199843420337/recommended/1426210/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198748666054/recommended/1426210/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《双人成行》的下一步",
+              "keep": "先做观察练习。从《双人成行》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-W48",
       "date": "2026-11-25",
       "games": [
@@ -9,7 +379,10 @@
           "title": "PEAK",
           "year": 2025,
           "yearSourceUrl": "https://store.steampowered.com/app/3527290/PEAK/",
-          "genres": ["社交协作", "动作"],
+          "genres": [
+            "社交协作",
+            "动作"
+          ],
           "source": "Steam",
           "signal": "11 月 25 日入选 Steam 在线人数前 100。值得看的是，先爬上去的人还能回头改变队友的路线。",
           "mechanic": "爬到岩沿后，你可以继续赶路，也可以回身拉队友一把。受伤会压缩体力上限，同一段峭壁，落在后面的人可能爬不上来。",
@@ -69,7 +442,11 @@
           "year": 2026,
           "yearNote": "抢先体验版",
           "yearSourceUrl": "https://megacrit.com/faq/",
-          "genres": ["卡牌", "Roguelike", "策略"],
+          "genres": [
+            "卡牌",
+            "Roguelike",
+            "策略"
+          ],
           "titleEn": "Slay the Spire 2",
           "source": "Steam",
           "signal": "11 月 25 日进入 Steam 在线人数前十。合作模式给同一套构筑玩法多出一个选择对象。",
@@ -137,7 +514,10 @@
           "year": 2021,
           "yearNote": "My First Game Jam 冬季版",
           "yearSourceUrl": "https://jbodah.itch.io/admin-play",
-          "genres": ["解谜", "叙事冒险"],
+          "genres": [
+            "解谜",
+            "叙事冒险"
+          ],
           "source": "itch.io",
           "signal": "入选 itch.io 的 Game Jam 高评分榜。作者把「上锁」这个命题放进了人人熟悉的办公室。",
           "mechanic": "同事们过完年都忘了电脑密码。你得在办公室找线索、猜答案。卡住时每分钟会多一条提示，什么时候求助由你决定。",
@@ -204,7 +584,9 @@
           "year": 2025,
           "yearNote": "Steam 桌面游戏版",
           "yearSourceUrl": "https://store.steampowered.com/app/3419430/Bongo_Cat/",
-          "genres": ["休闲"],
+          "genres": [
+            "休闲"
+          ],
           "source": "Steam",
           "signal": "11 月 25 日进入 Steam 在线人数前十。一只待在任务栏上的猫，把日常打字变成了游戏输入。",
           "mechanic": "每按一次键或点一下鼠标，猫就拍一下桌子。继续正常工作也能累积点数、收集帽子，你决定什么时候停下来看看它。",
@@ -263,7 +645,10 @@
           "year": 2021,
           "yearNote": "Global Game Jam 参赛版",
           "yearSourceUrl": "https://nbmachine.itch.io/riba",
-          "genres": ["叙事冒险", "休闲"],
+          "genres": [
+            "叙事冒险",
+            "休闲"
+          ],
           "source": "itch.io",
           "signal": "入选 itch.io 的 Game Jam 高评分榜。创作者用一次只需几分钟的垂钓，讲了一场告别。",
           "mechanic": "来到河边，抛下鱼钩、等待、收线。你要寻回的是祖母的遗骨；重复同一个钓鱼动作时，每次等候也有了不同的意味。",

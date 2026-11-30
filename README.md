@@ -43,7 +43,8 @@
 
 <!-- weekly-index:start -->
 
-- [阅读本期 · 2026-W48](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W48)　PEAK、杀戮尖塔 2、Admin、Bongo Cat、Riba
+- [阅读本期 · 2026-W49](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W49)　Hollow Knight: Silksong、Bloons TD 6、博德之门3、VRChat、双人成行
+- [阅读 · 2026-W48](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W48)　PEAK、杀戮尖塔 2、Admin、Bongo Cat、Riba
 
 <!-- weekly-index:end -->
 
