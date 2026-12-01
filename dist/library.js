@@ -2,6 +2,7 @@
 
 const feelTag = "动作手感";
 const fpsTag = "FPS 手感";
+const mobaGenre = "多人在线战术竞技";
 const csCompareHash = "#compare/cs";
 const studyTopics = new Map([
   [feelTag, {
@@ -13,8 +14,8 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", "棋牌", "角色扮演", "动作角色扮演", "卡牌", "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
-const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"]]);
+const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
+const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const releasePeriods = ["2007-2016", "2017-2026"];
 const referenceFiles = [
@@ -667,7 +668,10 @@ function refreshLibraryResults() {
   const genreTitle = genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const heading = filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
-  document.getElementById("library-intro").textContent = topic?.intro || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
+  const intro = filters.genre === mobaGenre
+    ? "这三款的经典模式都是五人一队，每人操控一名英雄，摧毁对方的基地核心就赢。看《Dota 2》时盯住小兵在哪里拐弯，看《英雄联盟》时留意谁能进入龙坑，看《王者荣耀》时找找钟馗出钩前队友站在哪里。"
+    : "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
+  document.getElementById("library-intro").textContent = topic?.intro || intro;
   document.getElementById("library-cs-compare").hidden = filters.genre !== fpsTag;
   const options = document.getElementById("library-options");
   if (options.dataset.view !== (studyView ? "study" : "library")) {

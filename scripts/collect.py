@@ -56,6 +56,7 @@ LIBRARY_GENRES = {
     "平台跳跃": ("平台跳跃", "平台游戏", "平台解谜", "2D 平台", "3D 平台", "精确平台", "类银河战士恶魔城"),
     "解谜": ("解谜", "益智", "平台解谜", "逻辑", "推理", "隐藏物体", "密室逃脱"),
     "策略": ("策略", "即时战略", "大战略", "回合战略", "回合制战术", "自走棋", "塔防", "4X"),
+    "多人在线战术竞技": ("多人在线战术竞技",),
     "棋牌": ("棋牌",),
     "角色扮演": ("角色扮演", "日系角色扮演", "动作角色扮演", "团队角色扮演", "CRPG", "JRPG"),
     "卡牌": ("卡牌", "卡牌游戏", "卡牌战斗", "牌组构建", "卡组构筑", "牌组构建式类 Rogue"),
@@ -72,6 +73,8 @@ LIBRARY_GENRES = {
 
 def canonical_subgenre(label):
     key = re.sub(r"[\s-]+", "", label).casefold()
+    if key in ("moba", "multiplayeronlinebattlearena", "多人在线战术竞技", "多人在线战斗竞技场", "多人線上戰術競技"):
+        return "多人在线战术竞技"
     if key in ("棋牌", "棋类", "麻将", "麻將", "国际象棋", "围棋", "mahjong", "chess"):
         return "棋牌"
     if key in ("stealth", "潜行", "潛行"):
@@ -99,8 +102,7 @@ def library_genres(tags, description=""):
     if has_action_rpg:
         # Keep the leading categories and make the explicit subgenre and both parents discoverable.
         selected.extend(("动作", "角色扮演", "动作角色扮演"))
-    if "潜行" in result:
-        selected.append("潜行")
+    selected.extend(genre for genre in ("潜行", "多人在线战术竞技") if genre in result)
     return list(dict.fromkeys(selected)) or ["其他"]
 
 

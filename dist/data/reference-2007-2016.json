@@ -428,6 +428,100 @@
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40700/header.jpg?t=1791501193"
   },
   {
+    "id": "ref-league-of-legends",
+    "title": "英雄联盟",
+    "titleEn": "League of Legends",
+    "year": 2009,
+    "yearNote": "Riot Games 的首款游戏《英雄联盟》于 2009 年 10 月推出。片段来自后来的 PC 版召唤师峡谷对局。",
+    "yearSourceUrl": "https://www.riotgames.com/en/faq",
+    "genres": [
+      "多人在线战术竞技",
+      "策略",
+      "社交协作"
+    ],
+    "tags": [
+      "LOL",
+      "英雄聯盟",
+      "撸啊撸",
+      "召唤师峡谷",
+      "召喚峽谷",
+      "纳什男爵",
+      "大龙",
+      "控龙",
+      "视野",
+      "多人在线战术竞技",
+      "5v5"
+    ],
+    "mechanics": [
+      "三路兵线与防御塔",
+      "龙坑视野",
+      "争夺中立目标"
+    ],
+    "core": "召唤师峡谷里，两队各有五名玩家，每人操控一个英雄。小兵沿三条路前进，队友可以跟着兵线拆塔，也可以先去河道争纳什男爵（俗称大龙）。拿到男爵增益的英雄能强化身边的小兵，再带着这波兵去推塔。最终要摧毁的是敌方基地里的水晶枢纽。",
+    "lesson": "大龙还剩一点血时，注意力很容易全落在血条上。这时暂停，数数蓝方有几人在坑里打、有几人能看住右墙。少一个人打龙会慢一点。所有人都打龙，又可能让对手赶上最后一击。一个大家都想要的目标，自然给队友分出了不同的活。",
+    "sourceLabel": "Riot Games · 召唤师峡谷、兵线和巴龙纳什",
+    "sourceUrl": "https://www.leagueoflegends.com/zh-tw/how-to-play/",
+    "criticNote": {
+      "label": "GameSpot · Tyler Hicks",
+      "url": "https://www.gamespot.com/reviews/league-of-legends-review/1900-6415183/",
+      "text": "Tyler Hicks 在 2013 年的实玩评测里写到，争龙往往从双方争夺龙坑视野就开始了。打男爵的队伍会想先确认敌人赶不过来，因为自己把男爵打到残血，也给了埋伏在旁边的对手一次机会。"
+    },
+    "designNote": {
+      "title": "打到残血的大龙归谁？",
+      "sections": [
+        {
+          "heading": "看见龙，还要看见对手",
+          "text": "守卫能照亮一小片原本被战争迷雾遮住的区域。放在坑里能观察男爵的状态，放在河道入口则更早看见接近的对手。这个片段用观战回放同时展示红蓝两边。重看时试着只跟一队走，想想少了墙外的消息，自己愿不愿意继续打。",
+          "sources": [
+            {
+              "label": "GameSpot 实玩 · 龙坑的视野争夺",
+              "url": "https://www.gamespot.com/reviews/league-of-legends-review/1900-6415183/"
+            }
+          ]
+        },
+        {
+          "heading": "把河道里的收获带回线上",
+          "text": "击杀男爵给队伍带来增益。带着增益的英雄靠近己方小兵，就能强化它们。可以接着问，队伍为什么愿意暂时离开兵线？拿到男爵以后，下一步可以把哪条线推到塔前？",
+          "sources": [
+            {
+              "label": "官方玩法指南 · 挑战野区",
+              "url": "https://www.leagueoflegends.com/zh-tw/how-to-play/"
+            }
+          ]
+        }
+      ]
+    },
+    "url": "https://lol.qq.com/",
+    "action": "英雄联盟国服官网",
+    "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/bdc123b2cae1ff76fea465b287240cab8f3208a7-1200x630.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "少一个人打龙，值吗？",
+        "keep": "保留两个同时发生的任务。队友在坑里减少目标血量，墙外的对手在赶路，想拿最后一下。",
+        "change": "把地图缩成一个龙坑和两条入口。只操控一名队员，可以在坑内帮打，也可以去入口拦住来抢龙的对手。",
+        "build": "用圆点、血条和固定路线搭出一局。两名队友自动攻击，敌方从其中一个入口出现。A 版只能看清坑口，B 版在一个岔路多放一枚提供视野的守卫，两版沿用相同的出发时刻和路线。",
+        "playtest": "让试玩者两版各玩三局，记下他在哪一刻停手去守入口。问他是哪条消息让他提前走，还是看见对手时已经赶不上。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1qf4y1K7H1",
+      "cid": 449681311,
+      "page": 1,
+      "title": "猪妹抢大龙 · 先看坑里，再看右墙",
+      "creator": "hust创口贴",
+      "url": "https://www.bilibili.com/video/BV1qf4y1K7H1/",
+      "segment": {
+        "method": "editor",
+        "start": 3,
+        "end": 32,
+        "cue": "00:03 看两种颜色的血条，蓝方围着大龙，红方几人隔着右墙。到 00:15，蓝方几人已聚在左下入口，男爵身边却多了一条红色血条。约 00:26，大龙倒下，墙外几名红方队员同时跳出金色的 +400。这是带战略点悬赏的对局回放。"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-bioshock-2",
     "title": "生化奇兵 2",
     "titleEn": "BioShock 2",
@@ -1032,6 +1126,99 @@
     }
   },
   {
+    "id": "ref-dota-2",
+    "title": "刀塔2",
+    "titleEn": "Dota 2",
+    "year": 2013,
+    "yearNote": "Valve 的《Dota 2》于 2013 年 7 月在 Steam 正式发行。实机是较早版本的练习演示，观察的是小兵如何改道。",
+    "yearSourceUrl": "https://store.steampowered.com/app/570/Dota_2/",
+    "genres": [
+      "多人在线战术竞技",
+      "策略",
+      "社交协作"
+    ],
+    "tags": [
+      "DOTA2",
+      "Dota",
+      "刀塔",
+      "刀塔 2",
+      "刀塔二",
+      "多人在线战术竞技",
+      "拉野",
+      "兵线",
+      "对线",
+      "补刀",
+      "反补"
+    ],
+    "mechanics": [
+      "拉野控线",
+      "小兵自动选敌",
+      "补刀分配经济"
+    ],
+    "core": "五名玩家各控一名英雄，沿三路兵线和队友推进，拆掉对方基地里的远古遗迹。小兵自己往前走，英雄可以通过「拉野」让它们半路转弯。玩家要决定这波兵是留在路上推进，还是引去营地，让下一次交锋靠近己方。",
+    "lesson": "把镜头留给小兵。英雄把野怪引到路口，野怪回营时，原本沿路前进的小兵跟着拐入树林。只是在岔口遇到了另一个目标，一波兵就换了战场。想让队友把线推到敌方塔下时，这一拉反而可能让队友少一波兵可用。",
+    "sourceLabel": "Valve · 野怪营地与线上小兵的仇恨规则",
+    "sourceUrl": "https://www.dota2.com/duelingfates",
+    "criticNote": {
+      "label": "PC Gamer · Chris Thursten",
+      "url": "https://www.pcgamer.com/dota-2-review-2013/",
+      "text": "Chris Thursten 回忆，自己用巨牙海民和队友的钢背兽同走一路。两个近战英雄都得走进对手的攻击范围才能补到残血兵，还要分配谁拿这一下的钱。小兵在哪里掉到残血，直接决定了两人要冒多大风险。"
+    },
+    "designNote": {
+      "title": "拉走一波兵，线上会发生什么？",
+      "sections": [
+        {
+          "heading": "补刀为什么值得改一条路线？",
+          "text": "英雄给敌方小兵最后一击可以赚到金币。给己方濒死的小兵最后一击叫反补，能让对手拿不到这笔补刀钱。拉野又提供了一种选择。若一部分己方小兵在营地里阵亡，路上的对手就少了可补的小兵，敌方兵也更容易向己方塔前推进。",
+          "sources": [
+            {
+              "label": "PC Gamer · 两名近战英雄的对线经历",
+              "url": "https://www.pcgamer.com/dota-2-review-2013/"
+            }
+          ]
+        },
+        {
+          "heading": "怎样看出拉野已经成功？",
+          "text": "野怪追着英雄跑，只说明英雄引到了它。还要盯着路口经过的己方小兵，看它们是否转身、穿进树林、开始攻击野怪。观察这三个动作，就能区分「我让野怪动了」和「我让这波小兵改道了」。",
+          "sources": [
+            {
+              "label": "人间Universe · 天辉拉野控线实机（第 2 P）",
+              "url": "https://www.bilibili.com/video/BV144411J7tn/?p=2&t=77"
+            }
+          ]
+        }
+      ]
+    },
+    "url": "https://store.steampowered.com/app/570/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "让一队小兵拐弯",
+        "keep": "保留英雄引怪、小兵自己选目标的间接控制。",
+        "change": "把地图缩成一条直路和一个岔口。给玩家一项任务，把这队小兵中的最后两个引进岔口，让前面的继续走。",
+        "build": "画一列等间距前进的圆点，岔路里放一只野怪。玩家按键把野怪引到路上，它稍后自己折返。A、B 两版只改小兵发现野怪的距离，其余速度、队形和路口位置都相同。",
+        "playtest": "每版试三次。让试玩者先指出打算在哪个小兵经过时引怪，再看实际拐走几个。留意第二次能不能有意把拐走的数量加一或减一。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV144411J7tn",
+      "cid": 92076982,
+      "page": 2,
+      "title": "天辉拉野控线 · 小兵在路口拐进树林（第 2 P）",
+      "creator": "人间Universe",
+      "url": "https://www.bilibili.com/video/BV144411J7tn/?p=2",
+      "segment": {
+        "method": "editor",
+        "start": 77,
+        "end": 103,
+        "cue": "先找林中的红色野怪和路上的绿血条小兵。约 01:28，红、蓝两只野怪追到路边，与从左边赶来的小兵相遇。到 01:34，小兵已排成一列拐进林间，接着围着野怪交手。回放时盯住队尾，它到什么时候才离开大路？"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-papers-please",
     "awards": [
       {
@@ -1388,6 +1575,112 @@
         "start": 838,
         "end": 864,
         "cue": "约 14:08，羊身旁出现气球图标和 100%。约 14:11，羊的四蹄离地，玩家已经转身向前走。再看 14:17 左右的右上角，「SIDE OPS COMPLETE」这时才出现。"
+      },
+      "silent": false
+    }
+  },
+  {
+    "id": "ref-honor-of-kings",
+    "title": "王者荣耀",
+    "titleEn": "Honor of Kings",
+    "year": 2015,
+    "yearNote": "2015 年《王者荣耀》在中国推出。本卡实机取自国服手机对局。",
+    "yearSourceUrl": "https://www.levelinfinite.com/news/honor-of-kings-global-launch/",
+    "genres": [
+      "多人在线战术竞技",
+      "策略",
+      "社交协作"
+    ],
+    "tags": [
+      "王者榮耀",
+      "HOK",
+      "移动端 MOBA",
+      "手机 MOBA",
+      "5v5",
+      "王者峡谷",
+      "钟馗",
+      "公孙离",
+      "虞姬",
+      "游走",
+      "辅助",
+      "开团",
+      "双轮盘"
+    ],
+    "mechanics": [
+      "双轮盘走位与施法",
+      "草丛埋伏",
+      "控制后队友跟进"
+    ],
+    "core": "王者峡谷的五名队友分路发育，护送兵线拆塔，最终摧毁敌方水晶。看钟馗这种游走英雄，先看队友够不够得着对手。他的二技能把第一个碰到的敌人拉到自己身边。站在哪里出钩，也就决定了交战会挪到哪里。",
+    "lesson": "先看左边的虞姬和草里的钟馗。虞姬往前，钟馗才走出来，右下技能轮盘展开时，蓝箭头把出钩方向画在战场上。这个瞬间有两个问题。敌人会不会经过箭头，队友能不能在钩中后接上。",
+    "sourceLabel": "腾讯游戏 · 钟馗技能与队友配合",
+    "sourceUrl": "https://pvp.qq.com/web201605/herodetail/175.shtml",
+    "criticNote": {
+      "label": "Pocket Tactics · Daz Skubich（国际版实玩）",
+      "url": "https://www.pockettactics.com/honor-of-kings/review",
+      "text": "Daz Skubich 在国际版实玩里提到，系统会建议分路，金币够了，预选装备也能在战场上点一下买好。作者玩 PC 上的《英雄联盟》时，曾需要在另一个标签页查出装。看这段钟馗实机时，也可以留意哪些操作能让视线一直留在队友身上。"
+    },
+    "designNote": {
+      "title": "短短一钩，要看屏幕上的哪三处？",
+      "sections": [
+        {
+          "heading": "先看队友能不能接",
+          "text": "钟馗的钩锁会把沿途第一个命中的敌人拉来。同一钩如果落在队友射程里，队友就有跟进的机会。如果钟馗孤身一人，拉过来也可能给自己添麻烦。重看时，用虞姬与钟馗之间的距离判断这一钩值不值得出。",
+          "sources": [
+            {
+              "label": "国服官网 · 钟馗与队友如何配合",
+              "url": "https://pvp.qq.com/web201605/herodetail/175.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "再看右手还能改什么",
+          "text": "天美制作人 Dean Huang 在采访中谈到，团队把移动和施法交给双轮盘，让玩家可以边走边调方向。片中约 00:33，右下的轮盘和战场上的蓝箭头同时出现。把视线放在英雄脚边，仍然能判断这次打算往哪儿放。",
+          "sources": [
+            {
+              "label": "天美制作人 Dean Huang · 双轮盘设计访谈",
+              "url": "https://store.epicgames.com/news/how-timi-makes-honor-of-kings-the-world-s-most-played-mobile-moba?lang=en-US"
+            }
+          ]
+        },
+        {
+          "heading": "对手放下的伞意味着什么？",
+          "text": "公孙离把纸伞留在场上后，可以再次释放相应技能回到伞的位置。玩家在解说里一直提这把伞，因为它给公孙离多留了一个可能的去处。看到伞只能推测她会怎么走，选择哪一边出钩仍有风险。",
+          "sources": [
+            {
+              "label": "国服官网 · 公孙离的纸伞和位移",
+              "url": "https://pvp.qq.com/web201605/herodetail/199.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    "url": "https://pvp.qq.com/",
+    "action": "查看王者荣耀国服官网",
+    "image": "https://game.gtimg.cn/images/yxzj/img201606/skin/hero-info/175/175-bigskin-1.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "把星星拉到搭档够得着的地方",
+        "keep": "保留左手走位、右手拖方向、松手把目标拉到身边的过程。",
+        "change": "把对手换成横向飘过的星星。只有星星被拉进搭档脚下的小圈才得分，单靠碰到它还不够。",
+        "build": "用一块俯视场地、三个圆点和一条牵引线搭出来。搭档沿固定路线移动。A 版只在右手轮盘显示方向，B 版还在角色脚边画预览线。",
+        "playtest": "交替试玩两版，保持星星和搭档的路线相同。分别数出碰到星星的次数、成功送进圈的次数，看看预览线帮到了瞄方向，还是也让人更愿意先走到搭档旁边。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1cY411V7XC",
+      "cid": 542055812,
+      "page": 1,
+      "title": "钟馗与虞姬 · 草边等人和出钩方向",
+      "creator": "小闻解说游戏",
+      "url": "https://www.bilibili.com/video/BV1cY411V7XC/",
+      "segment": {
+        "method": "editor",
+        "start": 10,
+        "end": 39,
+        "cue": "先盯右侧草丛。剪到第二次交手时，约 00:26 钟馗还在草里，左边的虞姬正往前走。约 00:33，右下技能轮盘放大，钟馗身前亮出朝右上的蓝箭头。箭头消失，技能按钮进入冷却，虞姬从左边接上攻击。"
       },
       "silent": false
     }
