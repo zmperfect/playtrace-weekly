@@ -854,6 +854,112 @@
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/f21426ac9ad51338fa33becce88984758e07c38b/header.jpg?t=1748969356"
   },
   {
+    "id": "ref-warframe",
+    "title": "星际战甲",
+    "titleEn": "Warframe",
+    "year": 2013,
+    "yearNote": "2013 年是 PC 版推出的年份。如今常用的子弹跳和空中瞄准滑翔在 2015 年的「跑酷 2.0」更新中加入。",
+    "yearSourceUrl": "https://store.steampowered.com/app/230410/Warframe/",
+    "genres": [
+      "动作",
+      "射击",
+      "社交协作"
+    ],
+    "tags": [
+      "星際戰甲",
+      "戰甲神兵",
+      "战甲神兵",
+      "第三人称射击",
+      "TPS",
+      "合作",
+      "跑酷",
+      "子弹跳",
+      "旋身飞跃",
+      "飞身瞄准",
+      "空中瞄准滑翔",
+      "Mod",
+      "配装",
+      "刷宝"
+    ],
+    "mechanics": [
+      "滑行接子弹跳",
+      "空中瞄准时减缓下落",
+      "战甲技能与 Mod 配装"
+    ],
+    "core": "你操控一套战甲，独自或和队友进入任务。地面滑行可以接子弹跳，瞄向高处就能斜向上跃起；空中举枪瞄准会让下落变慢。玩家可以借这段时间改变落点，也可以移动着开火。",
+    "lesson": "看到高台时，试着先猜玩家会从哪儿起跳，再看镜头什么时候抬起来。跳跃方向跟着视线走，同一个跳跃动作既能用来赶路，也能用来上楼。做关卡时，把上层入口放在低处就能看见的位置，玩家才有机会自己发现这条路。",
+    "sourceLabel": "Digital Extremes · 官方跑酷与操作指南",
+    "sourceUrl": "https://www.warframe.com/zh-hans/game/quickstart",
+    "criticNote": {
+      "label": "PC Gamer · Steven Messner",
+      "url": "https://www.pcgamer.com/warframe-review/",
+      "text": "Steven Messner 把滑行、飞跃、翻滚再接滑行的过程比作串滑板招式。他也记下了一个细节。明明跳得够高，战甲却卡在平台往外凸的一小截边沿。设计这种移动时，平台底面也值得拿来反复试跳。"
+    },
+    "designNote": {
+      "title": "一次任务怎样连起跑酷、合作和配装",
+      "sections": [
+        {
+          "heading": "为什么跳到半空还有事可做？",
+          "text": "旋身飞跃（Bullet Jump，俗称子弹跳）决定起跳方向。腾空后按住瞄准进入飞身瞄准（Aim Glide），减缓下落，还能微调方向。想赶路可以直接落地接下一跳；想落在侧面的窄台上，可以多留一点时间对准它。",
+          "sources": [
+            {
+              "label": "官方更新 17 · 跑酷 2.0",
+              "url": "https://www.warframe.com/en/patch-notes/pc/17-0-0"
+            }
+          ]
+        },
+        {
+          "heading": "换一套战甲，队友会感觉到什么？",
+          "text": "以初始战甲之一 Volt 为例。队伍穿越走廊时，他可以让附近队友加速；遇到需要停下来防守的目标，他可以架起电盾，让队友从盾后射击。同一组技能随着任务节奏，先帮大家赶路，再给大家一个愿意停下的位置。",
+          "sources": [
+            {
+              "label": "Volt 官方技能说明",
+              "url": "https://www.warframe.com/zh-hans/game/warframes/volt"
+            }
+          ]
+        },
+        {
+          "heading": "回到飞船后，为什么还想再跑一趟？",
+          "text": "玩家可以按蓝图寻找材料，回船后在铸造厂制作装备。任务里找到的 Mod 可以装进战甲或武器，每件装备都有容量上限。比如一张消耗 8 点的普通 Mod，放进极性相同的插槽只占 4 点，省出来的容量又能给别的卡。下一次出任务，就有机会试试刚凑出的组合。",
+          "sources": [
+            {
+              "label": "官方快速入门 · 铸造厂与 Mod",
+              "url": "https://www.warframe.com/zh-hans/game/quickstart"
+            }
+          ]
+        }
+      ]
+    },
+    "url": "https://store.steampowered.com/app/230410/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "跳出去以后，还能改主意吗？",
+        "keep": "保留朝视线方向起跳、在空中修正落点的手感。",
+        "change": "把任务换成穿过一间房。玩家起跳后，左右两个平台才有一个亮起来，落在亮起的平台就算成功。",
+        "build": "用一个胶囊角色、一个起跳台和两个落点搭白盒。A 版正常下落，B 版按住瞄准键可以减缓下落。两版的起跳速度、空中转向和平台位置相同。",
+        "playtest": "让同一个人按相同的亮灯顺序各跳五次。记下两版各有几次能改落到亮台，再问他哪一跳感觉自己救回来了。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1JB4y1N7cs",
+      "cid": 368727458,
+      "page": 2,
+      "title": "阿耶檀识宝物狩猎 · 从蓝色通道跃上高台（第 2 P）",
+      "creator": "MarsElephant",
+      "url": "https://www.bilibili.com/video/BV1JB4y1N7cs/?p=2",
+      "segment": {
+        "method": "editor",
+        "start": 24,
+        "end": 52,
+        "cue": "先盯着蓝色门洞。00:25 战甲翻身穿过门，贴近蓝色地面。00:29 玩家把镜头抬向圆灯，接着就能看见上层的开口。到 00:39，白色树丛和栏杆已在身旁。回放时留意，角色还在空中，你最早在哪一刻就能看出它想去哪儿？"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-bioshock-infinite",
     "title": "生化奇兵：无限",
     "titleEn": "BioShock Infinite",
