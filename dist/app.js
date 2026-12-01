@@ -172,7 +172,7 @@ function watchLink(url, text, accessibleName) {
   return link;
 }
 
-function videoSection(game, article, mediaBox) {
+function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
   const video = game.video;
   const original = playableSource(video);
   const originalPart = selectedSegment(video);
@@ -286,7 +286,7 @@ function videoSection(game, article, mediaBox) {
     toggle.querySelector("use").setAttribute("href", "#close");
     stage.hidden = false;
     play();
-    if (stage.getBoundingClientRect().top < 0 || stage.getBoundingClientRect().bottom > window.innerHeight) {
+    if (scrollOnPlay && (stage.getBoundingClientRect().top < 0 || stage.getBoundingClientRect().bottom > window.innerHeight)) {
       stage.scrollIntoView({ block: "nearest" });
     }
   });
@@ -669,8 +669,12 @@ function inNotebook() {
   return location.hash === "#notebook";
 }
 
+function inCsComparison() {
+  return typeof csCompareHash !== "undefined" && location.hash === csCompareHash;
+}
+
 function updateNavigation() {
-  const activeId = inLibrary() || location.hash === "#genres" ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || location.hash === "#genres" || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -681,8 +685,13 @@ function updateNavigation() {
 }
 
 function render() {
-  stopVideo();
   updateNavigation();
+  if (inCsComparison()) {
+    loadReferences();
+    renderCsComparison();
+    return;
+  }
+  stopVideo();
   if (location.hash === "#genres") {
     if (!main.firstElementChild?.classList.contains("genre-guide")) main.replaceChildren(genreGuide());
     document.title = "游戏分类速查 · 游感周刊";

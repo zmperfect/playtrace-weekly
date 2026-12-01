@@ -2,13 +2,14 @@
 
 const feelTag = "动作手感";
 const fpsTag = "FPS 手感";
+const csCompareHash = "#compare/cs";
 const studyTopics = new Map([
   [feelTag, {
     intro: "先看实机里的一个动作，再亲手比较 A、B 两版。快慢刀改出手前的等待，弹反改火花，近战命中改停顿。试玩数值由周刊设定。",
     order: ["cadence", "deflect", "impact", "rebound", "jump", "sword", "beat"]
   }],
   [fpsTag, {
-    intro: "每款看 30 秒射击实机。开火时留意枪声和枪口的动作，停火时看画面怎样回稳，打中时再看目标给了什么回应。",
+    intro: "每段射击实机都在半分钟以内。开火时留意枪声和枪口的动作，停火时看画面怎样回稳，打中时再看目标给了什么回应。",
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
@@ -193,7 +194,8 @@ function loadReferences(retry = false) {
       const game = libraryById.get(slot.dataset.game);
       if (game) fillAwardRecords(slot, game.awards);
     }
-    if (inLibrary() && !detail.open) refreshLibraryResults();
+    if (location.hash === csCompareHash) renderCsComparison();
+    else if (inLibrary() && !detail.open) refreshLibraryResults();
     else if (inNotebook() && !detail.open) render();
     else {
       const weekly = document.getElementById("weekly-genres");
@@ -381,17 +383,14 @@ function referenceDigest(game) {
   return box;
 }
 
-function feelContent(game, article) {
+function studyPlayer(game, article, media, { segment, scrollOnPlay = true } = {}) {
   const study = game.feelStudy;
-  const grid = element("div", "study-grid");
-  const footage = element("section", "study-footage");
-  footage.append(element("h4", "study-title", study.focus));
-  const media = element("div", "library-media");
   const recording = study.video || game.reference?.video || game.video;
   // The study uses this recording's timecode and cue together, including on later weekly appearances.
   const video = { ...recording, preview: undefined };
-  if (study.cue && video.segment) video.segment = { ...video.segment, cue: study.cue };
-  const watch = videoSection({ ...game, video }, article, media);
+  if (segment) video.segment = segment;
+  else if (study.cue && video.segment) video.segment = { ...video.segment, cue: study.cue };
+  const watch = videoSection({ ...game, video }, article, media, { scrollOnPlay });
   const posterUrl = safeUrl(game.image, true);
   const play = watch.querySelector(".watch-toggle");
   if (posterUrl && play) {
@@ -402,13 +401,91 @@ function feelContent(game, article) {
     poster.addEventListener("error", () => poster.remove(), { once: true });
     play.prepend(poster);
   }
-  footage.append(media, watch);
+  return watch;
+}
+
+function csCompareLink() {
+  const link = element("a", "cs-compare-link", "CS:GO 与 CS2 同枪对照");
+  link.href = csCompareHash;
+  link.append(icon("arrow"));
+  return link;
+}
+
+function renderCsComparison() {
+  const archive = referenceFiles.find(file => file.name === "fps-studies");
+  const previous = document.getElementById("cs-comparison");
+  if (previous && previous.dataset.state === archive.state) return;
+  stopVideo();
+  const page = element("section", "cs-comparison");
+  page.id = "cs-comparison";
+  page.dataset.state = archive.state;
+  const head = element("header", "library-head");
+  const back = element("a", "guide-back", "返回 FPS 手感");
+  back.href = libraryUrl({ genre: fpsTag });
+  const title = "CS:GO 与 CS2 同枪对照";
+  document.title = title + " · 游感周刊";
+  head.append(back, element("h1", "", title));
+  page.append(head);
+  main.replaceChildren(page);
+  if (archive.state !== "ready") {
+    const loading = archive.state !== "failed";
+    const status = element("p", "library-status", loading ? "正在载入两段实机…" : "实机资料暂时未能载入。");
+    status.setAttribute("role", "status");
+    if (!loading) status.append(button("outline-btn", "重新加载", () => { loadReferences(true); renderCsComparison(); }));
+    page.append(status);
+    return;
+  }
+  const games = ["csgo", "cs2"].map(kind => archive.games.find(game => game.feelStudy?.kind === kind));
+  const gun = games[0]?.feelStudy.comparison?.weapon;
+  if (!gun || !games.every(game => game?.feelStudy.comparison?.weapon === gun && playableSource(game.video) && selectedSegment({ segment: game.feelStudy.comparison }))) {
+    page.append(element("p", "library-status", "这版资料尚未收齐同款枪的两段选段，请从 FPS 手感查看单款实机。"));
+    return;
+  }
+  head.append(element("p", "", "两段都用 " + gun + "，点版本就从连射前开始，再点一次可以重听。先听枪声怎样连成一串，再盯住背景的一条固定边线，看停火后画面何时回稳。"));
+  const controls = element("div", "cs-compare-controls");
+  controls.setAttribute("role", "group");
+  controls.setAttribute("aria-label", "从选段起点播放或重播");
+  const panels = element("div", "cs-compare-panels");
+  for (const game of games) {
+    const edition = game.feelStudy.kind === "csgo" ? "CS:GO" : "CS2";
+    const panel = element("article", "study-footage cs-compare-panel");
+    panel.id = "cs-panel-" + game.feelStudy.kind;
+    const media = element("div", "library-media");
+    const comparison = game.feelStudy.comparison;
+    const watch = studyPlayer(game, panel, media, { segment: comparison, scrollOnPlay: false });
+    const toggle = watch.querySelector(".watch-toggle");
+    const listen = button("cs-compare-listen", "听 " + edition, () => { stopVideo(); toggle.click(); });
+    listen.setAttribute("aria-controls", panel.id);
+    const selected = String(game === games[0]);
+    panel.dataset.selected = selected;
+    listen.setAttribute("aria-pressed", selected);
+    function select() {
+      for (const item of panels.children) item.dataset.selected = String(item === panel);
+      for (const control of controls.children) control.setAttribute("aria-pressed", String(control === listen));
+    }
+    toggle.addEventListener("click", select, { capture: true });
+    panel.append(element("h2", "", edition + " · " + gun), element("p", "cs-compare-edition", comparison.recordingLabel), media, watch);
+    const sourceUrl = safeUrl(game.feelStudy.sourceUrl);
+    if (sourceUrl && game.feelStudy.sourceLabel) panel.append(watchLink(sourceUrl, game.feelStudy.sourceLabel, game.feelStudy.sourceLabel));
+    panels.append(panel);
+    controls.append(listen);
+  }
+  page.append(controls, panels, element("p", "cs-compare-note", "两段来自不同录像，录制音量和玩家的视角输入都可能不同。"));
+}
+
+function feelContent(game, article) {
+  const study = game.feelStudy;
+  const grid = element("div", "study-grid");
+  const footage = element("section", "study-footage");
+  footage.append(element("h4", "study-title", study.focus));
+  const media = element("div", "library-media");
+  footage.append(media, studyPlayer(game, article, media));
   const source = safeUrl(study.sourceUrl || game.reference?.sourceUrl || game.sourceUrl);
   const label = study.sourceLabel || game.reference?.sourceLabel || game.sourceLabel;
   if (source && label) footage.append(watchLink(source, label, "阅读《" + game.title + "》的动作设计来源"));
 
   const experiment = element("section", "study-experiment");
-  const title = study.exercise ? "小原型 · " + study.exercise : "回看这 30 秒";
+  const title = study.exercise ? "小原型 · " + study.exercise : study.comparison ? "回看这段实机" : "回看这 30 秒";
   experiment.append(element("h4", "study-title", title), element("p", "study-build", study.build));
   if (study.a && study.b) {
     const versions = element("dl", "study-versions");
@@ -418,6 +495,7 @@ function feelContent(game, article) {
     experiment.append(versions);
   }
   experiment.append(element("p", "study-question", study.test));
+  if (study.comparison) experiment.append(csCompareLink());
   const lab = study.kind === "fps-camera" ? window.fpsLab?.() : window.feelLab?.(study.kind);
   if (lab) {
     lab.addEventListener("click", stopVideo);
@@ -527,6 +605,7 @@ function refreshLibraryResults() {
   const heading = filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   document.getElementById("library-intro").textContent = topic?.intro || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
+  document.getElementById("library-cs-compare").hidden = filters.genre !== fpsTag;
   const options = document.getElementById("library-options");
   if (options.dataset.view !== (studyView ? "study" : "library")) {
     options.dataset.view = studyView ? "study" : "library";
@@ -589,7 +668,10 @@ function libraryView() {
   heading.id = "library-heading";
   const intro = element("p");
   intro.id = "library-intro";
-  head.append(heading, intro);
+  const compare = csCompareLink();
+  compare.id = "library-cs-compare";
+  compare.hidden = true;
+  head.append(heading, intro, compare);
   const categories = genreNavigation(false);
   categories.addEventListener("click", event => {
     const link = event.target.closest("a.genre-option");
