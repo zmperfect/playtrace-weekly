@@ -304,6 +304,114 @@
     }
   },
   {
+    "id": "ref-mahjong-soul",
+    "title": "雀魂",
+    "titleEn": "Mahjong Soul",
+    "year": 2018,
+    "yearNote": "猫粮工作室的《雀魂》于 2018 年在中国推出，2019 年推出海外版。",
+    "yearSourceUrl": "https://www.bakerinstitute.org/research/chinese-anime-and-japanese-mahjong-clandestine-battle-between-digital-content-economies",
+    "genres": [
+      "棋牌",
+      "策略"
+    ],
+    "tags": [
+      "雀魂麻将",
+      "雀魂麻將",
+      "日本麻将",
+      "日麻",
+      "立直麻将",
+      "牌河",
+      "牌谱",
+      "振听",
+      "じゃんたま",
+      "Jantama",
+      "Majsoul",
+      "MahjongSoul"
+    ],
+    "mechanics": [
+      "门前立直",
+      "读牌河决定攻守",
+      "牌谱复盘"
+    ],
+    "core": "《雀魂》把日本立直麻将搬到线上。以四人桌为例，每巡通常摸一张、打一张，常见的和牌要凑齐四组牌和一对将，还得有至少一个符合规则的得分条件，叫作「役」。你要算自己还差什么，也要看打出去的那张会不会让别人和牌。",
+    "lesson": "片中玩家在南四局排第四。他在原视频简介里解释，前面别人打出红中时，自己有一对却没有碰。碰了就能凑成三张红中，拿到一个役；放过它，就保留了门前立直的机会。先在他摸到第三张红中之前暂停，想想如果一直摸不到，你是否还会做同样的选择。",
+    "sourceLabel": "香港01 · 猫粮工作室谈《雀魂》与竞技麻将",
+    "sourceUrl": "https://www.hk01.com/article/323119",
+    "criticNote": {
+      "label": "Fami通 · ウワーマン",
+      "url": "https://www.famitsu.com/news/201904/26175224.html",
+      "text": "ウワーマン在限时出牌时很喜欢选牌高亮。选中手牌，各家弃牌区里的同种牌就会亮起来。听牌时还能比较不同打法各自在等哪些牌。界面把原本要逐张找的信息放到眼前，省下的几秒正好用来做决定。"
+    },
+    "designNote": {
+      "title": "看一张横放的牌，读懂另外三家的选择",
+      "sections": [
+        {
+          "heading": "听牌之后，为什么要公开说出来？",
+          "text": "「听牌」是再来一张合适的牌就能凑齐牌形。保持门前（没吃、碰或明杠）时，可以在满足条件后拿出 1000 点，横放一张弃牌宣告立直。立直本身就是一个役，代价是通常只能把之后摸到的牌原样打出。对手知道你已听牌，但还得自己判断你等的是哪张。",
+          "sources": [
+            {
+              "label": "世界立直麻将锦标赛 · 立直规则",
+              "url": "https://www.worldriichi.org/wrc-rules"
+            }
+          ]
+        },
+        {
+          "heading": "轮到你防守，先看谁的弃牌？",
+          "text": "每家面前的弃牌区叫「牌河」。比如对家已经立直，他自己先前打过五筒。按日麻的振听规则，你现在打另一张五筒，他不能用它和牌；另两家仍然可能和它。如果你原本留着四筒、五筒等三筒或六筒，打掉五筒就得拆开这个好搭子。这里才有进攻和防守的取舍。",
+          "sources": [
+            {
+              "label": "世界立直麻将锦标赛 · 振听规则",
+              "url": "https://www.worldriichi.org/wrc-rules"
+            }
+          ]
+        },
+        {
+          "heading": "怎样用牌谱学会读牌？",
+          "text": "先只看自己当时的手牌和桌上公开的牌，暂停，说出你会打哪张、最担心谁。再用牌谱回放查看各家的手牌，核对自己的推断。把「这张牌后来碰巧安全」和「出牌时已有理由相信它安全」分开，下次遇到陌生牌局也用得上。",
+          "sources": [
+            {
+              "label": "香港01 · 《雀魂》实玩与牌谱回放",
+              "url": "https://www.hk01.com/article/323084"
+            },
+            {
+              "label": "雀魂中文官网",
+              "url": "https://www.maj-soul.com/"
+            }
+          ]
+        }
+      ]
+    },
+    "url": "https://store.steampowered.com/app/1329410/?cc=tw&l=schinese",
+    "action": "查看中文 Steam 版",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1329410/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "这一张对谁安全？",
+        "keep": "保留对手立直后那一瞬间的犹豫。要拆开自己的好搭子，还是打出生牌，继续做自己的牌？",
+        "change": "把一整场对局缩成六道弃牌题。每题只选一次，先指出哪一家不能用这张牌和牌，再翻开对手的手牌。",
+        "build": "画四块牌河和两个可选弃牌，用六组预设牌面。A 版要自己找同种牌，B 版点手牌会高亮桌上的同种牌。两版都让玩家自己决定打哪张。",
+        "playtest": "让试玩者各做三道难度相近的题，下一人交换两版顺序。记下找到安全牌要几秒，再问「它对谁安全？另外两家呢？」看高亮有没有帮人读懂规则。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1nV411h7az",
+      "cid": 267683343,
+      "page": 1,
+      "title": "南四局的一对红中 · 第五巡立直，第六巡自摸",
+      "creator": "反手就是两刀",
+      "url": "https://www.bilibili.com/video/BV1nV411h7az/",
+      "segment": {
+        "method": "editor",
+        "start": 20,
+        "end": 50,
+        "cue": "盯住画面底部的两张「中」。约 00:38 玩家宣告立直，随后牌河里有一张牌横着摆，桌上多了一根点棒。到 00:46，手牌最右侧摸来第三张「中」，屏幕弹出「自摸」。这是玩家的牌谱回放，所以能同时看见其他三家的手牌。"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-gujian-3",
     "title": "古剑奇谭三",
     "titleEn": "Gujian 3",

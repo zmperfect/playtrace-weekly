@@ -13,7 +13,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", "角色扮演", "动作角色扮演", "卡牌", "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
+const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", "棋牌", "角色扮演", "动作角色扮演", "卡牌", "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const releasePeriods = ["2007-2016", "2017-2026"];
