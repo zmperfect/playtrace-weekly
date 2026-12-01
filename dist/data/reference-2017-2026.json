@@ -543,6 +543,22 @@
   },
   {
     "id": "ref-it-takes-two",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Multiplayer",
+        "status": "winner",
+        "url": "https://www.bafta.org/media-centre/press-releases/bafta-games-awards-2022-winners-announced/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Original Property",
+        "status": "winner",
+        "url": "https://www.bafta.org/media-centre/press-releases/bafta-games-awards-2022-winners-announced/"
+      }
+    ],
     "title": "双人成行",
     "titleEn": "It Takes Two",
     "year": 2021,
@@ -794,6 +810,22 @@
   },
   {
     "id": "ref-baldurs-gate-3",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "Best Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/media-centre/press-releases/20th-bafta-games-awards-winners/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "Narrative",
+        "status": "winner",
+        "url": "https://www.bafta.org/media-centre/press-releases/20th-bafta-games-awards-winners/"
+      }
+    ],
     "title": "博德之门 3",
     "titleEn": "Baldur’s Gate 3",
     "year": 2023,

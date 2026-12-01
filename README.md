@@ -45,7 +45,7 @@
 
 <!-- weekly-index:start -->
 
-- [阅读本期 · 2026-W49](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W49)　Hollow Knight: Silksong、Bloons TD 6、博德之门3、VRChat、双人成行
+- [阅读本期 · 2026-W49](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W49)　空洞骑士：丝之歌、Bloons TD 6、博德之门 3、VRChat、双人成行
 - [阅读 · 2026-W48](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W48)　PEAK、杀戮尖塔 2、Admin、Bongo Cat、Riba
 
 <!-- weekly-index:end -->
@@ -56,7 +56,7 @@
 
 首期经过人工选编。之后 GitHub Actions 计划在每周一北京时间 09:07 采集。Steam 按官方热玩榜周排名变化选择，并读取商店简介。itch.io 选择热门网页 Game Jam 作品，保留作者原文。采集程序从玩法资料和评论中识别具体动作，匹配预先写好的原型点子。线索不足时，会给出一个用实机画面做预测小游戏的观察练习。每期优先收录三款 Steam 游戏和两款 itch.io 作品，避开最近四期的重复游戏。单一来源不足时用另一来源补足，凑不齐五款会保留已有期刊并报告失败。
 
-Steam 榜上的游戏若能按商店编号与游戏库的人工选段匹配，周刊会沿用已核对的录像、起止时间和观看提示。其他作品优先选用作者标注的玩法章节，每段最多 30 秒。缺少章节时，采集程序会寻找标为玩法演示的官方短片。只有完整实况时，页面会标明「暂无精选时间点」。自动收集的玩家评论以简短原文摘录展示，每段可追溯到具体评论。
+Steam 榜上的游戏若能按商店编号与游戏库的人工选段匹配，周刊会沿用已核对的录像、起止时间和观看提示。有配套原型点子时也一并沿用。其他作品优先选用作者标注的玩法章节，每段最多 30 秒。缺少章节时，采集程序会寻找标为玩法演示的官方短片。只有完整实况时，页面会标明「暂无精选时间点」。自动收集的玩家评论以简短原文摘录展示，每段可追溯到具体评论。
 
 每次采集成功后，GitHub Actions 会把更新后的网页发布到同一个 GitHub Pages 地址。可以在 [GitHub Actions](https://github.com/zmperfect/playtrace-weekly/actions/workflows/collect.yml) 手动运行。勾选 `preview` 只查看候选作品。同一周再次正常运行会保留已经发布的选编。
 

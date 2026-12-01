@@ -185,7 +185,7 @@ def add_chapter(video):
 def steam_references():
     references = {}
     for path in sorted(ARCHIVE.parent.glob("*.json")):
-        if not (path.stem.startswith("reference-") or path.stem in ("award-selections", "fps-studies")):
+        if not (path.stem.startswith("reference-") or path.stem in ("award-selections", "action-studies", "fps-studies")):
             continue
         try:
             games = json.loads(path.read_text(encoding="utf-8-sig"))
@@ -280,7 +280,7 @@ def steam_games(seen):
         path = shots[0]["filename"] if shots else assets.get("asset_url_format", "").replace(
             "${FILENAME}", assets.get("header", ""))
         artwork = "https://shared.fastly.steamstatic.com/store_item_assets/" + path if path else None
-        yield {
+        game = {
             "id": game_key(url), "title": item["name"], "source": "Steam",
             "signal": signal + "。", "signalUrl": STEAM_CHART,
             "mechanic": "「" + description + "」（摘自商店介绍）",
@@ -289,6 +289,11 @@ def steam_games(seen):
             "action": "查看 Steam 商店", "tags": tags, "genres": library_genres(all_tags, description), "video": video,
             **release_fields(item, url, reference),
         }
+        if reference:
+            ideas = valid_ideas(reference.get("prototypeIdeas"))
+            if ideas:
+                game["prototypeIdeas"] = ideas
+        yield game
 
 
 def itch_games(seen):

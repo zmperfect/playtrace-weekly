@@ -40,6 +40,7 @@ const awardCategories = new Map([
   ["Best Audio Design", "最佳音效设计"], ["Games for Impact", "最具影响力游戏"],
   ["Game Beyond Entertainment", "超越娱乐游戏奖"], ["Social Impact Award", "社会影响力奖"],
   ["New Intellectual Property", "最佳原创 IP"], ["Narrative", "叙事奖"],
+  ["Multiplayer", "多人游戏奖"], ["Original Property", "原创作品奖"],
   ["Audience Award", "观众奖"], ["Best Narrative", "最佳叙事"]
 ]);
 let libraryRows = [];

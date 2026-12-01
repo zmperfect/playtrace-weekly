@@ -777,5 +777,78 @@
       "label": "《卫报》",
       "url": "https://www.theguardian.com/games/2025/may/14/despelote-review-football-fans-world-cup-panic-pc-ps4-5-xbox"
     }
+  },
+  {
+    "id": "ref-titanium-court",
+    "title": "Titanium Court",
+    "titleEn": "Titanium Court",
+    "year": 2026,
+    "genres": [
+      "策略",
+      "解谜",
+      "Roguelike"
+    ],
+    "tags": [
+      "钛宫王庭",
+      "三消",
+      "塔防"
+    ],
+    "mechanics": [
+      "消除地形收集资源",
+      "保留消除后的地形进行自动战斗"
+    ],
+    "core": "涨潮时，玩家在城堡周围交换地块，把相同地形连成一排。消掉水格会攒下水，同时也搬走了战场上的河。退潮后，玩家花资源布置单位，随后看它们在刚刚改过的地图上自动行动。",
+    "lesson": "同一次消除会留下两个结果。左栏记下赚了什么，棋盘留下消掉哪一块的痕迹。玩家有理由放弃眼前的连消，给下一阶段保留一条河。",
+    "sourceLabel": "发行商 Fellow Traveller · 涨潮、退潮与自动战斗",
+    "sourceUrl": "https://www.fellowtraveller.games/blog/titanium-court-is-real",
+    "url": "https://store.steampowered.com/app/2364580/",
+    "yearSourceUrl": "https://www.fellowtraveller.games/blog/titanium-court-has-left-the-building",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364580/e7bc5cb46a5594994b821d92b475ca6327ee11d6/header.jpg",
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2026,
+        "category": "Seumas McNally Grand Prize",
+        "status": "winner",
+        "url": "https://gdconf.com/article/titanium-court-receives-grand-prize-at-the-2026-igf-awards/"
+      },
+      {
+        "event": "IGF",
+        "year": 2026,
+        "category": "Excellence in Design",
+        "status": "winner",
+        "url": "https://gdconf.com/article/titanium-court-receives-grand-prize-at-the-2026-igf-awards/"
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1Be9rBUEzD",
+      "page": 1,
+      "cid": 37904319685,
+      "url": "https://www.bilibili.com/video/BV1Be9rBUEzD/",
+      "creator": "谜之声",
+      "title": "钛宫王庭 · 谜之声实况",
+      "segment": {
+        "start": 3348,
+        "end": 3378,
+        "cue": "盯住左栏的水滴计数和棋盘中间偏右的波纹格。约 56:10，一列水格闪亮消失，水从 17 涨到 19。原来有水的地方换了地形，接着上方又横向消了一排。",
+        "method": "editor"
+      }
+    },
+    "criticNote": {
+      "text": "Shaun Prescott 举了敌方有船的例子。他会想办法消去河流，让船到不了自己的城堡。但棋盘随机生成，即使看懂了局面，也未必凑得出想要的一步。",
+      "label": "PC Gamer · Shaun Prescott",
+      "url": "https://www.pcgamer.com/games/roguelike/titanium-court-review/"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "给纸船留一条河",
+        "keep": "三消拿资源，消完留下的棋盘还要再用一次。",
+        "change": "把自动战斗换成放纸船。玩家交换三次后，纸船只能沿剩下的水格漂向终点。",
+        "build": "手排一张 5×5 棋盘，放水、草、石三种地块，固定补格顺序。做相邻交换、消除和水滴计分，第三次交换后检查航线，连通就让纸船漂到终点。",
+        "playtest": "水格眼看可以消掉时，玩家会先看纸船离岸还有多远吗？用同一张局面重试，看第二次是否愿意少拿一点水来保住河道。",
+        "days": 2
+      }
+    ]
   }
 ]

@@ -171,6 +171,7 @@ dialog h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.055em;line-height:1.13
 .feature .watch-cue:not([hidden])~.watch-title{color:#c1c9b2}
 .review-digest{margin:12px 0 4px;min-width:0;font-size:13px;line-height:1.65;color:#41493b}
 .review-line{overflow-wrap:anywhere}
+.issue-update{margin:10px 0;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
 .review-line+.review-line{margin-top:7px}
 .review-label{display:inline-block;letter-spacing:.025em;font-size:11px;margin-right:7px;font-weight:750;color:#4a5d36}
 .review-sources{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 9px;margin-top:7px;color:#627055;font-size:11px}
