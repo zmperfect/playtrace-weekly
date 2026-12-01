@@ -266,5 +266,89 @@
         "cue": "原片约 1:14–1:16，无名王者横扫后很快又挥了一下。到 1:22，他把剑枪举过头顶，玩家仍留在脚边。枪尖停住，约 1:24 才砸地亮起雷光。再看一次，只盯玩家，看看他在举枪还是落枪时翻滚。"
       }
     }
+  },
+  {
+    "id": "ref-street-fighter-6",
+    "title": "街头霸王 6",
+    "titleEn": "Street Fighter 6",
+    "year": 2023,
+    "genres": [
+      "格斗",
+      "动作",
+      "动作手感"
+    ],
+    "tags": [
+      "街霸",
+      "街霸6",
+      "街头霸王6",
+      "快打旋风6",
+      "快打旋風6",
+      "SF6",
+      "Drive Impact",
+      "DI"
+    ],
+    "mechanics": [
+      "斗气迸放",
+      "起手提示",
+      "反制反馈"
+    ],
+    "core": "两人都能发动斗气迸放。它可以扛住对方的攻击，但起手时鲜明的笔刷也给对方报了信。训练场里，卢克先动，蛛俐读到这个提示，用自己的迸放反过来打中他。",
+    "lesson": "把「招要来了」和「这一下算谁赢」分开画。第一笔出现在两人接触前，留给对方做决定。镜头推近和反击字样出现在结果揭晓时，让观众也能看明白。",
+    "sourceLabel": "Capcom · 斗气系统设计说明",
+    "sourceUrl": "https://blog.playstation.com/2022/06/02/street-fighter-6-aims-to-redefine-the-fighting-genre-in-2023/",
+    "criticNote": {
+      "label": "GamesRadar+ · Andi Hamilton",
+      "url": "https://www.gamesradar.com/street-fighter-6-review/",
+      "text": "Andi Hamilton 在评测里提到，用迸放的时机一旦变得好猜，对手就能用自己的迸放回应。醒目的起手给了双方猜测和反应的机会。"
+    },
+    "url": "https://store.steampowered.com/app/1364780/",
+    "yearSourceUrl": "https://www.capcom.co.jp/ir/english/news/html/e221209.html",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2023,
+        "category": "Best Fighting",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2023"
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1bt421a78m",
+      "cid": 1437729083,
+      "page": 1,
+      "creator": "Gorou（讲解）／二次元猫（投稿）",
+      "url": "https://www.bilibili.com/video/BV1bt421a78m/",
+      "title": "街霸 6 训练场 · 卢克与蛛俐的斗气迸放",
+      "segment": {
+        "method": "editor",
+        "start": 276,
+        "end": 287,
+        "cue": "这是 2024 年的训练场慢放。约 4:39.5，右侧卢克先拉出橙色笔刷。约 4:40.3，左侧蛛俐身后也出现墨迹。到 4:42 左右镜头推近，左边亮起 PUNISH COUNTER。等镜头拉回，看谁还站着。"
+      },
+      "silent": false
+    },
+    "feelStudy": {
+      "kind": "drive-impact",
+      "focus": "斗气迸放 · 先看谁起手，再看谁反制",
+      "sourceLabel": "Capcom · 斗气系统设计说明",
+      "sourceUrl": "https://blog.playstation.com/2022/06/02/street-fighter-6-aims-to-redefine-the-fighting-genre-in-2023/",
+      "exercise": "看见起手就按",
+      "build": "盯住右边的圆块，刚看出它动了就按「看见了」。开始前会随机等一小会儿。两版都用 450 毫秒碰到左边的方块，这是周刊实验的设定。",
+      "a": "圆块开始移动，只有它的位置变化提示起手。",
+      "b": "圆块同速移动，起动后的前 220 毫秒多一道带亮纹的深色笔刷。",
+      "test": "两版各试几次。看你按下时离接触还剩多久，再回看实机，你最先认出的是角色动了，还是墨迹出现了？"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "让起手留下笔迹",
+        "keep": "物体一开始移动，就给人一个能在接触前认出来的信号。",
+        "change": "两版圆块的速度、路程和输入判定都相同，B 版只在起动时加一笔短暂的拖迹。",
+        "build": "画一个圆块和一个方块。每轮随机等待后移动，记录第一次按键在接触前还是接触后，加一个开关控制笔刷。",
+        "playtest": "让两个人按不同的先后顺序试玩 A 和 B。比较他们在接触前还剩多少时间就按下，以及有没有在圆块没动时抢按。",
+        "days": 1
+      }
+    ]
   }
 ]

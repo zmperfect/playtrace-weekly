@@ -6,14 +6,14 @@ const csCompareHash = "#compare/cs";
 const studyTopics = new Map([
   [feelTag, {
     intro: "先看实机里的一个动作，再亲手比较 A、B 两版。快慢刀改出手前的等待，弹反改火花，近战命中改停顿。试玩数值由周刊设定。",
-    order: ["cadence", "deflect", "impact", "rebound", "jump", "sword", "beat"]
+    order: ["drive-impact", "cadence", "deflect", "impact", "rebound", "jump", "sword", "beat"]
   }],
   [fpsTag, {
     intro: "每段射击实机都在半分钟以内。开火时留意枪声和枪口的动作，停火时看画面怎样回稳，打中时再看目标给了什么回应。",
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = ["动作", feelTag, "射击", fpsTag, "平台跳跃", "解谜", "策略", "角色扮演", "卡牌", "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
+const libraryGenres = ["动作", feelTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", "角色扮演", "卡牌", "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
 const releasePeriods = ["2007-2016", "2017-2026"];
 const referenceFiles = [
   ...releasePeriods.map(period => ({ name: "reference-" + period, label: period.replace("-", "–") + " 年参考库" })),
@@ -37,7 +37,7 @@ const awardCategories = new Map([
   ["Best Independent Game", "最佳独立游戏"], ["Best Student Game", "最佳学生游戏"], ["Best Visual Art", "最佳视觉艺术"],
   ["Excellence in Design", "卓越设计"], ["Excellence in Visual Art", "卓越视觉艺术"],
   ["Excellence in Audio", "卓越音效"], ["Excellence in Narrative", "卓越叙事"],
-  ["Best Audio Design", "最佳音效设计"], ["Games for Impact", "最具影响力游戏"],
+  ["Best Audio Design", "最佳音效设计"], ["Best Fighting", "最佳格斗游戏"], ["Games for Impact", "最具影响力游戏"],
   ["Game Beyond Entertainment", "超越娱乐游戏奖"], ["Social Impact Award", "社会影响力奖"],
   ["New Intellectual Property", "最佳原创 IP"], ["Narrative", "叙事奖"],
   ["Multiplayer", "多人游戏奖"], ["Original Property", "原创作品奖"],
@@ -545,6 +545,12 @@ function libraryCard(game, inNotes = false, studyView = false) {
     const media = element("div", "library-media");
     const watch = videoSection(game, article, media);
     article.append(media, watch, prototypeIdeas(game, "h4"));
+    const topic = genresOf(game).find(genre => studyTopics.has(genre));
+    if (topic && game.feelStudy?.exercise) {
+      const play = element("a", "guide-back", "试玩 A/B · " + game.feelStudy.exercise);
+      play.href = libraryUrl({ genre: topic, q: game.title });
+      article.append(play);
+    }
   }
   const note = entries.get(entryKey(game))?.note;
   if (inNotes && note) article.append(element("p", "note-snippet", note));

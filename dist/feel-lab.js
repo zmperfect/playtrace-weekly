@@ -417,6 +417,46 @@
     };
   }
 
+  function driveImpactTrial({ ctx, variant, say, finish }) {
+    const start = 0.8 + Math.random(), travel = 0.45, contact = start + travel;
+    const blockRight = 120, radius = 12, rest = 277, y = 63;
+    let pressedAt = null;
+    return {
+      press(t) {
+        if (pressedAt !== null) return;
+        pressedAt = t;
+        say("已记录这一次按键。");
+      },
+      draw(t, running) {
+        const elapsed = t - start;
+        const progress = Math.min(1, Math.max(0, elapsed / travel));
+        const x = rest + (blockRight + radius - rest) * progress;
+        rect(ctx, 47, y + 20, 321, 2, "#a2ada0");
+        rect(ctx, blockRight - 24, y - 15, 24, 30, ink);
+        if (variant === "B" && elapsed >= 0 && elapsed < 0.22) {
+          ctx.beginPath();
+          ctx.moveTo(x + 3, y - 9);
+          ctx.lineTo(x + 63, y - 25);
+          ctx.lineTo(x + 41, y - 8);
+          ctx.lineTo(x + 75, y - 12);
+          ctx.lineTo(x + 13, y + 8);
+          ctx.closePath();
+          ctx.fillStyle = ink;
+          ctx.fill();
+          rect(ctx, x + 15, y - 5, 23, 3, green);
+        }
+        disc(ctx, x, y, radius, coral);
+        if (!running || t < contact + 0.45) return;
+        let result;
+        if (pressedAt === null) result = "本轮没有按键。";
+        else if (pressedAt < start) result = "按早了，圆块还没有动。";
+        else if (pressedAt >= contact) result = "按下时两个图形已经接触。";
+        else result = "在接触前 " + Math.round((contact - pressedAt) * 1000) + " 毫秒按下。";
+        finish(variant + " 版 · " + result);
+      }
+    };
+  }
+
   const recipes = {
     jump: { make: jumpTrial, instruction: "方块会向右跑。试着刚跑出台沿再按跳跃。", action: "跳跃", variants: ["离台即失效", "宽限 100 毫秒"] },
     sword: { make: swordTrial, instruction: "按住蓄力、松开挥击。挥空后按住移动，留意第一步何时迈出。", action: "按住蓄力", variants: ["收招 0.2 秒", "收招 0.55 秒"] },
@@ -424,7 +464,8 @@
     deflect: { make: deflectTrial, instruction: "三颗光点会依次飞向竖线。试一次提前按住，再试一次贴线时轻点。", action: "格挡", variants: ["小火花", "亮环与火星"] },
     impact: { make: impactTrial, instruction: "圆靶左右滑动。等它进入深色地标再挥击，也试一下挥空。", action: "挥击", variants: ["命中不停顿", "命中停顿 65 毫秒"] },
     rebound: { make: reboundTrial, instruction: "方块下落时按「下敲」，碰到弹台会回弹。看脚底能否超过虚线。", action: "下敲", variants: ["回弹 34 像素", "回弹 68 像素"] },
-    cadence: { make: cadenceTrial, instruction: "看红菱形先抬起、再向左冲。每招只能闪一次。先在 A 找到节拍，再试着看准 B 的出手动作。", action: "闪避", variants: ["四招同拍", "快慢交替"] }
+    cadence: { make: cadenceTrial, instruction: "看红菱形先抬起、再向左冲。每招只能闪一次。先在 A 找到节拍，再试着看准 B 的出手动作。", action: "闪避", variants: ["四招同拍", "快慢交替"] },
+    "drive-impact": { make: driveImpactTrial, instruction: "圆块一动就按「看见了」，每轮只记第一次。两版都用 450 毫秒碰到方块，时间由周刊设定。", action: "看见了", variants: ["只看圆块", "起动时加笔刷"] }
   };
 
   function stopActive() { active?.stop(); }
@@ -447,7 +488,8 @@
     canvas.setAttribute("aria-label", {
       jump: "方块越过平台缺口", sword: "挥击往返移动的圆靶", beat: "八拍位置与挥击节奏",
       deflect: "在竖线处弹回飞来的光点", impact: "挥击进入地标范围的移动圆靶", rebound: "方块下敲弹台并对照虚线高度",
-      cadence: "红菱形抬起后冲向左侧方块，在来招到达前闪避"
+      cadence: "红菱形抬起后冲向左侧方块，在来招到达前闪避",
+      "drive-impact": "右侧圆块滑向左侧方块，B 版在开始移动时拖出一笔带亮纹的深色笔刷"
     }[kind]);
     canvas.setAttribute("role", "img");
     const status = node("p", "选好版本后点开始。", "feel-lab-status");

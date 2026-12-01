@@ -14,7 +14,7 @@
 
 周刊首页的「按分类找游戏」列出各分类及收录数量。点一个标签即可浏览该类游戏，还可以按发行年份、中英文游戏名或具体机制缩小范围。复制地址即可分享当前筛选。历史条目采用原版首发或注明的正式版年份，跨平台移植、抢先体验等区别写在年份旁。周刊自动条目使用平台能核实的年份，缺少资料时会标为未知。
 
-在[游戏分类速查](https://zmperfect.github.io/playtrace-weekly/#genres)可以用熟悉的作品回想 16 种分类标签。每类都有一句记法和一个游戏例子，点分类即可浏览同类作品。
+在[游戏分类速查](https://zmperfect.github.io/playtrace-weekly/#genres)可以用熟悉的作品回想各类玩法。比如点「格斗」，就能找到《街头霸王 6》和《尼德霍格》。
 
 ### 从游戏奖项找创意
 
@@ -24,8 +24,9 @@
 
 ### 动作手感
 
-[打开「动作手感」](https://zmperfect.github.io/playtrace-weekly/index.html#library?genre=%E5%8A%A8%E4%BD%9C%E6%89%8B%E6%84%9F)。近战选段各 30 秒，可以在看完实机后直接试玩两种手感。
+[打开「动作手感」](https://zmperfect.github.io/playtrace-weekly/index.html#library?genre=%E5%8A%A8%E4%BD%9C%E6%89%8B%E6%84%9F)。选段都在半分钟以内，看完实机可以直接试玩两种手感。
 
+- [《街头霸王 6》](https://zmperfect.github.io/playtrace-weekly/index.html#library?genre=%E5%8A%A8%E4%BD%9C%E6%89%8B%E6%84%9F&q=SF6)看斗气迸放的笔刷何时出现，再用同一个移动圆块试试，给起手加一笔能让你提前多久看出来。
 - 《黑暗之魂 III》看无名王者抬手后什么时候真正出招，再试同一组四下攻击，有两下多等 0.4 秒会怎样。
 - 《只狼：影逝二度》对照普通格挡和弹反时的火花，再用同一组来招试两种成功反馈。
 - 《空洞骑士》看骨钉扫中时假骑士的盔甲闪白，再试移动靶在命中时停顿 0 或 65 毫秒的差别。

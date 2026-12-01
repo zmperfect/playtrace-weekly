@@ -29,7 +29,7 @@ ARCHIVE = Path(__file__).resolve().parents[1] / "dist/data/issues.json"
 STEAM_CHART = "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/"
 ITCH_LIST = "https://itch.io/games/platform-web/tag-game-jam"
 GENRES = {
-    "Action": "动作", "Adventure": "冒险", "Card Game": "卡牌",
+    "Action": "动作", "Adventure": "冒险", "Card Game": "卡牌", "Fighting": "格斗",
     "Interactive Fiction": "互动小说", "Platformer": "平台跳跃", "Puzzle": "解谜",
     "Racing": "竞速", "Role Playing": "角色扮演", "Rhythm": "节奏",
     "Shooter": "射击", "Simulation": "模拟", "Sports": "体育",
@@ -50,6 +50,7 @@ PROMPTS = {
 # pixel art in the original tags array, where they remain searchable.
 LIBRARY_GENRES = {
     "动作": ("动作", "动作冒险", "格斗", "清版动作", "砍杀", "动作类 Rogue", "类魂系列", "动作角色扮演"),
+    "格斗": ("格斗", "2D 格斗", "3D 格斗"),
     "射击": ("射击", "第一人称射击", "第三人称射击", "英雄射击", "双摇杆射击", "俯视射击", "战术射击", "弹幕射击"),
     "平台跳跃": ("平台跳跃", "平台游戏", "平台解谜", "2D 平台", "3D 平台", "精确平台", "类银河战士恶魔城"),
     "解谜": ("解谜", "益智", "平台解谜", "逻辑", "推理", "隐藏物体", "密室逃脱"),
