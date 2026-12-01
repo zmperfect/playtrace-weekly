@@ -90,6 +90,14 @@
       "射击",
       "动作"
     ],
+    "tags": [
+      "生化奇兵系列",
+      "生化奇兵初代",
+      "生化奇兵1",
+      "BioShock 1",
+      "第一人称射击",
+      "FPS"
+    ],
     "mechanics": [
       "环境交互",
       "设备接管"
@@ -98,6 +106,11 @@
     "lesson": "同一台装置换个归属，就能把麻烦变成解法。先让玩家看懂它平时对谁反应，再交给他改变归属的机会。",
     "sourceLabel": "2K · 原版系统说明",
     "sourceUrl": "https://store.steampowered.com/app/7670/BioShock/",
+    "criticNote": {
+      "label": "Ars Technica · Ben Kuchera",
+      "url": "https://arstechnica.com/gaming/2007/08/a-different-kind-of-rapture-a-review-of-bioshock/",
+      "text": "Ben Kuchera 在评测里举了个例子，路上遇到的警卫机可以变成随行护卫。他还提到，碰到保险箱时，玩家要决定值不值得花掉最后一件自动破解工具。同是一次接管，机器能带来什么回报，也会影响眼前的选择。"
+    },
     "url": "https://store.steampowered.com/app/7670/BioShock/",
     "yearSourceUrl": "https://store.steampowered.com/app/7670/BioShock/",
     "prototypeIdeas": [
@@ -110,7 +123,7 @@
         "days": 1
       }
     ],
-    "yearNote": "此处为 2007 年原版。",
+    "yearNote": "2007 年是初代原作的发行年。所选实机的 B 站投稿标签标为重制版。",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1730172622",
     "video": {
       "provider": "bilibili",
@@ -349,6 +362,75 @@
       }
     },
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40700/header.jpg?t=1791501193"
+  },
+  {
+    "id": "ref-bioshock-2",
+    "title": "生化奇兵 2",
+    "titleEn": "BioShock 2",
+    "year": 2010,
+    "yearNote": "此处按 2010 年原版收录。卡片里的实机来自重制版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/8850/BioShock_2/",
+    "genres": [
+      "射击",
+      "动作"
+    ],
+    "tags": [
+      "生化奇兵2",
+      "生化奇兵二",
+      "生化奇兵系列",
+      "生化奇兵二代",
+      "BioShock2",
+      "生化奇兵",
+      "生化奇兵 2 重制版",
+      "生化奇兵 2 重製版",
+      "生化震撼2",
+      "生化震撼 2",
+      "生化震撼",
+      "第一人称射击",
+      "FPS"
+    ],
+    "mechanics": [
+      "收养小妹妹",
+      "采集 ADAM",
+      "守护同伴"
+    ],
+    "core": "这次你穿上了大老爹的潜水服。把小妹妹放到采集点，她会蹲下提取能用来强化角色的资源 ADAM。她工作时周围会有敌人赶来。等她采完、抬起头，你就能抱起她继续走。",
+    "lesson": "先看小妹妹头像旁的进度条，再看玩家的视线。他一度转身应付动静，又回头找她。让同伴亲手完成一件需要时间的事，玩家就得反复惦记她做到哪一步了。",
+    "sourceLabel": "2K · 原版游戏手册「Little Sisters」与采集进度条",
+    "sourceUrl": "https://cdn.akamai.steamstatic.com/steam/apps/8850/manuals/BIOSHOCK%202%20G4W%20MANUAL%20ENG.pdf#page=8",
+    "criticNote": {
+      "label": "The Guardian · Serge Pennings",
+      "text": "Serge Pennings 在首发评测里把救下小妹妹还是夺取她的力量，看作二代一直留给玩家的难题。回看这次守护会多一层意味：你刚花了一段时间等她忙完，还亲手把她抱了起来。",
+      "url": "https://www.theguardian.com/technology/2010/feb/08/bioshock-2-game-review"
+    },
+    "url": "https://store.steampowered.com/app/8850/BioShock_2/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "替它挡一阵风",
+        "keep": "让同伴专心完成一件事，玩家要决定何时开始、怎样让它顺利做完。",
+        "change": "同伴是一台录鸟鸣的小机器。你能打开遮风板，但风会从两个方向轮流吹来。吹进话筒的杂音会暂停录音。",
+        "build": "做一块左右可切换的挡板、两串飘动的叶子和一条十秒录音进度条。由玩家按下录音键，攒满进度后把机器收回。",
+        "playtest": "让同一人用同一阵风录两次，一次显示进度条，一次只让机器用灯光和声音提示。看他在哪一版更愿意回头关心机器，又在哪一版能在起风前转好挡板。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1Qb4y1n7yb",
+      "url": "https://www.bilibili.com/video/BV1Qb4y1n7yb/?p=3",
+      "title": "莱恩娱乐中心 · 守到小妹妹完成采集（重制版，第 3 P）",
+      "creator": "关尘将军",
+      "page": 3,
+      "cid": 479494742,
+      "segment": {
+        "method": "editor",
+        "start": 1121,
+        "end": 1147,
+        "cue": "约 18:55，镜头转回小妹妹。她蹲在地上，左侧头像旁的橙色进度条接近填满。玩家转身后再回头，到 19:02 她已经站起来，画面出现「拾取」。把她抱起后，右侧跳出 +40 的资源奖励。"
+      },
+      "silent": false
+    }
   },
   {
     "id": "ref-gujian",
@@ -706,6 +788,78 @@
       }
     },
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/f21426ac9ad51338fa33becce88984758e07c38b/header.jpg?t=1748969356"
+  },
+  {
+    "id": "ref-bioshock-infinite",
+    "title": "生化奇兵：无限",
+    "titleEn": "BioShock Infinite",
+    "year": 2013,
+    "yearNote": "2013 年发行的《无限》本篇，故事发生在空中城市哥伦比亚。",
+    "yearSourceUrl": "https://store.steampowered.com/app/8870/BioShock_Infinite/",
+    "genres": [
+      "射击",
+      "动作"
+    ],
+    "tags": [
+      "生化奇兵无限",
+      "生化奇兵3",
+      "生化奇兵系列",
+      "生化奇兵：無限",
+      "生化奇兵無限",
+      "生化奇兵 無限",
+      "生化奇兵：無限之城",
+      "生化奇兵无限之城",
+      "生化奇兵3：无限",
+      "BioShock 3",
+      "BioShockInfinite",
+      "哥伦比亚",
+      "天轨",
+      "天钩",
+      "第一人称射击",
+      "FPS"
+    ],
+    "mechanics": [
+      "天轨滑行",
+      "沿途选择落点",
+      "第一人称空间观察"
+    ],
+    "core": "布克用天钩挂上哥伦比亚的高架货运轨道。身体沿着弯轨走，视线还能转向两旁的建筑。看中平台时，把视线对准能落脚的位置，等绿色标记出现，就可以跳下去。",
+    "lesson": "留意轨道下方的木平台。绿色圆圈先出现，但玩家还在高处，能再看看旁边的落脚处才决定。把「看见落点」和「决定落地」分开，高速移动的途中也能留出一段挑路线的时间。",
+    "sourceLabel": "Irrational Games · 哥伦比亚的货运天轨与天钩",
+    "sourceUrl": "https://bioshockinfinite.ghoststorygames.com/news/the-game/ten-things-you-should-know-about-bioshock-infinite/",
+    "criticNote": {
+      "label": "PC Gamer · Tom Francis",
+      "url": "https://www.pcgamer.com/bioshock-infinite-review/",
+      "text": "Tom Francis 写到，人在天轨上还可以换轨，甚至能跳上正在航行的飞艇，再等它接近另一条轨道时离开。有了会动的落脚点，同一个街区里能走的路线也随之变化。"
+    },
+    "url": "https://store.steampowered.com/app/8870/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8870/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "云上投递员",
+        "keep": "行进中就能预览几个落点，把跳下去的时机留给玩家。",
+        "change": "把空中街区缩成一条循环邮轨。三座收件阳台轮流靠近轨道，寄错要再绕一圈。",
+        "build": "画一条椭圆、三座带门牌的阳台和一封信。邮差沿轨自动移动，指向够得着的阳台就亮圈，点击即可落地投递。",
+        "playtest": "让同一人先试接近才显门牌，再试提前半圈看见门牌。观察他在哪个阳台前会主动等一等，又在哪一版更容易投错。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1X54y167Ct",
+      "cid": 249066491,
+      "page": 2,
+      "title": "纪念碑岛前 · 沿天轨挑选落点（第 2 P）",
+      "creator": "Inn449",
+      "url": "https://www.bilibili.com/video/BV1X54y167Ct/?p=2",
+      "segment": {
+        "method": "editor",
+        "start": 561,
+        "end": 591,
+        "cue": "先看天轨怎样从云层里绕向建筑。约 09:31，视线落到木平台时地面亮起绿色圆圈。玩家又转头看了另一处落点。约 09:47，布克伸手跃下，到 09:50 已站在人群旁，与刚才俯视的木平台平齐。"
+      },
+      "silent": false
+    }
   },
   {
     "id": "ref-papers-please",
