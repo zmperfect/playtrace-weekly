@@ -360,16 +360,46 @@ function fillAwardRecords(box, awards) {
   }
 }
 
-function designNoteSection(game) {
+function designNoteSection(game, expanded = false) {
   const note = game.designNote || game.reference?.designNote;
   if (!note) return document.createDocumentFragment();
-  const section = element("section", "game-design-note");
-  section.append(element("h4", "study-title", note.title));
-  for (const paragraph of note.paragraphs) section.append(element("p", "", paragraph));
+  const chapters = note.sections || [];
+  const section = element(chapters.length ? "details" : "section", "game-design-note");
+  const title = element("h4", "study-title", note.title);
+  if (chapters.length) {
+    const summary = element("summary");
+    summary.append(title);
+    section.append(summary);
+    section.open = expanded;
+  } else {
+    section.append(title);
+  }
+  for (const paragraph of note.paragraphs || []) section.append(element("p", "", paragraph));
+  for (const chapter of chapters) {
+    const block = element("section", "design-chapter");
+    block.append(element("h5", "", chapter.heading), element("p", "", chapter.text));
+    const src = safeUrl(chapter.image?.src);
+    if (src) {
+      const figure = element("figure");
+      const image = element("img");
+      image.alt = chapter.image.alt;
+      image.loading = "lazy";
+      image.decoding = "async";
+      image.addEventListener("error", () => image.remove(), { once: true });
+      image.src = src;
+      figure.append(image, element("figcaption", "", chapter.image.caption));
+      block.append(figure);
+    }
+    for (const source of chapter.sources || []) {
+      const url = safeUrl(source.url);
+      if (url) block.append(watchLink(url, source.label, source.label));
+    }
+    section.append(block);
+  }
   return section;
 }
 
-function referenceDigest(game) {
+function referenceDigest(game, expanded = false) {
   const reference = game.reference || (game.id.startsWith("ref-") ? game : null);
   if (!reference) return null;
   const box = element("section", "reference-digest");
@@ -395,7 +425,7 @@ function referenceDigest(game) {
       watchLink(criticUrl, critic.label, `阅读《${game.title}》的测评原文 · ${critic.label}`));
     box.append(line);
   }
-  box.append(designNoteSection(game));
+  box.append(designNoteSection(game, expanded));
   return box;
 }
 

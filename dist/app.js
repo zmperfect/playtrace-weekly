@@ -540,7 +540,7 @@ function openDetail(game, opener, target = "") {
   const digest = reviewDigest(game);
   if (digest) wrap.append(digest);
   else if (game.review) wrap.append(element("p", "review-empty", "这款游戏暂未收录可核实的测评。"));
-  const reference = referenceDigest(game);
+  const reference = referenceDigest(game, true);
   if (reference) wrap.append(reference);
   wrap.append(prototypeIdeas(game));
   for (const [heading, text] of [["为什么入选", game.signal], ["玩家在做什么选择", game.mechanic]]) {
