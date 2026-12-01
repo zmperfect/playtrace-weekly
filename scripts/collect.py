@@ -68,14 +68,30 @@ LIBRARY_GENRES = {
 }
 
 
+def rpg_genre(label):
+    key = re.sub(r"[\s-]+", "", label).casefold()
+    if key in ("arpg", "actionrpg", "actionroleplaying", "actionroleplayinggame", "动作角色扮演"):
+        return "动作角色扮演"
+    if key in ("rpg", "roleplaying", "roleplayinggame", "角色扮演"):
+        return "角色扮演"
+    return None
+
+
 def library_genres(tags, description=""):
     result = []
     if re.search(r"\bsocial (?:VR|world|platform)\b|社交(?:平台|游戏|空间|世界)", description, re.I):
         result.append("社交协作")
+    has_action_rpg = False
     for tag in tags:
+        tag = rpg_genre(tag) or tag
+        if tag == "动作角色扮演":
+            has_action_rpg = True
         for genre, labels in LIBRARY_GENRES.items():
             if tag in labels and genre not in result:
                 result.append(genre)
+    if has_action_rpg:
+        # Keep the leading categories and make the explicit subgenre and both parents discoverable.
+        return list(dict.fromkeys([*result[:3], "动作", "角色扮演", "动作角色扮演"]))
     return result[:3] or ["其他"]
 
 
@@ -331,7 +347,12 @@ def itch_games(seen):
             continue
         add_chapter(video)
         labels = re.findall(r"\[([^\]]+)\]", entry.findtext("title", ""))
-        tags = [GENRES[label] for label in labels if label in GENRES] + ["Game Jam"]
+        # The feed lists the main genre. The game page lists creator-selected subgenres in its Tags row.
+        tag_cell = re.search(r"<td\b[^>]*>\s*Tags\s*</td>\s*<td\b[^>]*>(.*?)</td>", page, re.I | re.S)
+        tags = [GENRES.get(label) or rpg_genre(label) for label in labels]
+        if tag_cell:
+            tags.extend(rpg_genre(clean(label)) for label in re.findall(r"<a\b[^>]*>(.*?)</a>", tag_cell[1], re.I | re.S))
+        tags = list(dict.fromkeys(tag for tag in tags if tag)) + ["Game Jam"]
         parsed = urlsplit(game_key(url))
         game_id = parsed.hostname.removesuffix(".itch.io") + parsed.path.replace("/", "-")
         yield {

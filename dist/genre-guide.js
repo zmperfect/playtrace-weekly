@@ -23,7 +23,8 @@ const genreGuideGroups = [
   {
     title: "角色与故事",
     entries: [
-      ["角色扮演", "用角色的身份和能力做选择", "在角色扮演游戏（RPG）《博德之门 3》里，同一场交涉，角色擅长什么会影响你能怎么开口。"],
+      ["角色扮演", "用角色的身份和能力做选择", "《博德之门 3》里，同一场交涉，角色擅长什么会影响你能怎么开口。《女神异闻录 5 皇家版》里，带谁出战会改变队伍能打中哪些弱点。"],
+      ["动作角色扮演", "把配装的选择带进实时战斗", "《怪物猎人：世界》里，换上大剑后，再看同一头怪物倒地，你要估算它多久会起身，决定这一刀能蓄多久。"],
       ["叙事冒险", "追踪线索，发现接下来会发生什么", "《星际拓荒》里，一段留言会让你改变下一站。不同星球上的发现，逐渐拼出同一个故事。"]
     ]
   },
@@ -64,11 +65,12 @@ function genreGuide() {
     const link = element("a", "guide-row");
     link.href = libraryUrl({ genre: name });
     const note = element("span", "guide-example", example);
+    const genreLabel = genreLabels.get(name) || name;
     note.id = "guide-note-" + name.replaceAll(" ", "-");
-    link.setAttribute("aria-label", name + "，" + cue + "。查看同类游戏");
+    link.setAttribute("aria-label", genreLabel + "，" + cue + "。查看同类游戏");
     link.setAttribute("aria-describedby", note.id);
     const label = element("span", "guide-label");
-    label.append(element("strong", "", name), element("span", "guide-cue", cue), icon("arrow"));
+    label.append(element("strong", "", genreLabel), element("span", "guide-cue", cue), icon("arrow"));
     link.append(label, note);
     item.append(link);
     return item;
@@ -87,7 +89,7 @@ function genreGuide() {
   overlap.append(element("h2", "", "容易混的几组"));
   for (const [pair, explanation] of [
     ["解谜和策略", "《传送门》问的是「怎样才能到出口？」。《植物大战僵尸》里好几种安排都能挡住这一波，你要权衡哪种更利于下一波。"],
-    ["动作和角色扮演", "《黑暗之魂 III》两者都有。眼前这一刀何时翻滚，是动作。打完这场准备升级哪项能力，是角色成长。"],
+    ["RPG 和 ARPG", "ARPG 是 RPG 的一个分支。在《女神异闻录 5 皇家版》里，轮到你时可以慢慢选克制敌人的技能。《黑暗之魂 III》也让你培养角色，但对手出刀时，你得当场决定举盾还是翻滚。"],
     ["卡牌和 Roguelike", "《小丑牌》里，留下哪张、换掉哪张，是卡牌。开新局后，围绕这次遇到的小丑牌重新搭配，是这款游戏的局内变化。"]
   ]) {
     const item = element("p");

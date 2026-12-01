@@ -13,7 +13,9 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = ["动作", feelTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", "角色扮演", "卡牌", "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
+const libraryGenres = ["动作", feelTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", "角色扮演", "动作角色扮演", "卡牌", "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
+const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"]]);
+const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const releasePeriods = ["2007-2016", "2017-2026"];
 const referenceFiles = [
   ...releasePeriods.map(period => ({ name: "reference-" + period, label: period.replace("-", "–") + " 年参考库" })),
@@ -209,8 +211,9 @@ function loadReferences(retry = false) {
 function libraryFilters() {
   const params = new URLSearchParams(inLibrary() ? location.hash.split("?")[1] : "");
   const status = params.get("awardStatus");
+  const genre = params.get("genre") || "";
   return {
-    genre: params.get("genre") || "",
+    genre: genreByCode.get(genre.toUpperCase()) || genre,
     year: params.get("year") || "",
     period: params.get("period") || "",
     q: params.get("q") || "",
@@ -276,7 +279,7 @@ function showGenreOptions(section, filters, games) {
   status.hidden = !status.childNodes.length;
 
   function chip(genre, count) {
-    const label = genre || "全部分类";
+    const label = genreLabels.get(genre) || genre || "全部分类";
     const link = element("a", "genre-option", label);
     link.href = libraryUrl({ ...filters, genre });
     link.dataset.genre = genre;
@@ -297,9 +300,10 @@ function showGenreOptions(section, filters, games) {
 function genreLinks(game) {
   const box = element("span", "genre-links");
   for (const genre of genresOf(game)) {
-    const link = element("a", "genre-link", genre);
+    const label = genreLabels.get(genre) || genre;
+    const link = element("a", "genre-link", label);
     link.href = libraryUrl({ ...(inLibrary() && !studyTopics.has(genre) ? libraryFilters() : {}), genre });
-    link.setAttribute("aria-label", `在游戏库查看${genre}游戏`);
+    link.setAttribute("aria-label", `在游戏库查看${label}游戏`);
     link.addEventListener("click", () => { if (detail.open) detail.close(); });
     box.append(link);
   }
@@ -599,7 +603,10 @@ function filteredLibrary(filters) {
     const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
       reference.core, reference.lesson, game.feelStudy?.focus, game.feelStudy?.exercise, ...(reference.mechanics || []), ...genres, ...tagsOf(game), ...tagsOf(reference),
       ...game.awards.flatMap(record => [record.event, awardEvents.get(record.event), record.category, awardCategories.get(record.category)])].filter(Boolean).join(" ").normalize("NFKC").toLocaleLowerCase();
-    return terms.every(term => text.includes(term));
+    return terms.every(term => {
+      const genre = genreByCode.get(term.toUpperCase());
+      return genre ? genres.includes(genre) : text.includes(term);
+    });
   });
 }
 
@@ -627,7 +634,7 @@ function refreshLibraryResults() {
   const filters = libraryFilters();
   const topic = studyTopics.get(filters.genre);
   const studyView = Boolean(topic);
-  const genreTitle = studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "";
+  const genreTitle = genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const heading = filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   document.getElementById("library-intro").textContent = topic?.intro || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
