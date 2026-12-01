@@ -626,7 +626,20 @@ function weekly() {
   mast.append(heading, picker);
   const categories = genreNavigation(true);
   showGenreOptions(categories, {}, libraryRows);
-  const nodes = [mast, categories, feature(issue.games[0])];
+  const nodes = [mast];
+  const note = issue.designNote;
+  if (note) {
+    const section = element("section", "weekly-design-note");
+    section.append(element("span", "review-label", "本期设计手记"));
+    const title = element("h2");
+    const link = element("a", "", note.title);
+    link.href = libraryUrl({ genre: note.genre, q: note.query });
+    link.append(icon("arrow"));
+    title.append(link);
+    section.append(title, element("p", "", note.intro));
+    nodes.push(section);
+  }
+  nodes.push(categories, feature(issue.games[0]));
   const rest = issue.games.slice(1);
   if (rest.length) {
     const section = element("section");

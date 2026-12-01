@@ -27,6 +27,7 @@
 [打开「动作手感」](https://zmperfect.github.io/playtrace-weekly/index.html#library?genre=%E5%8A%A8%E4%BD%9C%E6%89%8B%E6%84%9F)。选段都在半分钟以内，看完实机可以直接试玩两种手感。
 
 - [《街头霸王 6》](https://zmperfect.github.io/playtrace-weekly/index.html#library?genre=%E5%8A%A8%E4%BD%9C%E6%89%8B%E6%84%9F&q=SF6)看斗气迸放的笔刷何时出现，再用同一个移动圆块试试，给起手加一笔能让你提前多久看出来。
+- [第 49 期设计手记](https://zmperfect.github.io/playtrace-weekly/index.html#issue/2026-W49)用街霸的立回举例。前两次在相同距离出拳后，第三次退半步会怎样？两个人可以在同一屏幕上用两个方块试五局。
 - 《黑暗之魂 III》看无名王者抬手后什么时候真正出招，再试同一组四下攻击，有两下多等 0.4 秒会怎样。
 - 《只狼：影逝二度》对照普通格挡和弹反时的火花，再用同一组来招试两种成功反馈。
 - 《空洞骑士》看骨钉扫中时假骑士的盔甲闪白，再试移动靶在命中时停顿 0 或 65 毫秒的差别。

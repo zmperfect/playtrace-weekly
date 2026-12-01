@@ -141,6 +141,7 @@ function rebuildLibrary() {
       if (releaseYear(row) === releaseYear(game) && !row.yearSourceUrl) row.yearSourceUrl = game.yearSourceUrl;
       if (!row.video && game.video) row.video = game.video;
       if (!row.feelStudy && game.feelStudy) row.feelStudy = game.feelStudy;
+      if (!row.designNote && game.designNote) row.designNote = game.designNote;
       if (!row.criticNote && game.criticNote) row.criticNote = game.criticNote;
       if (!row.prototypeIdeas?.length && game.prototypeIdeas?.length) row.prototypeIdeas = game.prototypeIdeas;
     }
@@ -355,6 +356,15 @@ function fillAwardRecords(box, awards) {
   }
 }
 
+function designNoteSection(game) {
+  const note = game.designNote || game.reference?.designNote;
+  if (!note) return document.createDocumentFragment();
+  const section = element("section", "game-design-note");
+  section.append(element("h4", "study-title", note.title));
+  for (const paragraph of note.paragraphs) section.append(element("p", "", paragraph));
+  return section;
+}
+
 function referenceDigest(game) {
   const reference = game.reference || (game.id.startsWith("ref-") ? game : null);
   if (!reference) return null;
@@ -381,6 +391,7 @@ function referenceDigest(game) {
       watchLink(criticUrl, critic.label, `阅读《${game.title}》的测评原文 · ${critic.label}`));
     box.append(line);
   }
+  box.append(designNoteSection(game));
   return box;
 }
 
@@ -503,7 +514,15 @@ function feelContent(game, article) {
     experiment.append(lab);
   }
   grid.append(footage, experiment);
-  return grid;
+  const content = document.createDocumentFragment();
+  const note = designNoteSection(game);
+  if (study.kind === "drive-impact" && window.spacingLab) {
+    const duel = window.spacingLab();
+    duel.addEventListener("click", stopVideo);
+    note.append(duel);
+  }
+  content.append(note, grid);
+  return content;
 }
 
 function libraryCard(game, inNotes = false, studyView = false) {
@@ -547,7 +566,7 @@ function libraryCard(game, inNotes = false, studyView = false) {
     article.append(media, watch, prototypeIdeas(game, "h4"));
     const topic = genresOf(game).find(genre => studyTopics.has(genre));
     if (topic && game.feelStudy?.exercise) {
-      const play = element("a", "guide-back", "试玩 A/B · " + game.feelStudy.exercise);
+      const play = element("a", "guide-back", game.feelStudy.kind === "drive-impact" ? "试玩双人立回和起手提示 A/B" : "试玩 A/B · " + game.feelStudy.exercise);
       play.href = libraryUrl({ genre: topic, q: game.title });
       article.append(play);
     }
