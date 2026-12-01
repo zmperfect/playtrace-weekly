@@ -87,13 +87,18 @@ function genreGuide() {
 
   const overlap = element("section", "guide-overlap");
   overlap.append(element("h2", "", "容易混的几组"));
-  for (const [pair, explanation] of [
+  for (const [pair, explanation, series] of [
     ["解谜和策略", "《传送门》问的是「怎样才能到出口？」。《植物大战僵尸》里好几种安排都能挡住这一波，你要权衡哪种更利于下一波。"],
-    ["RPG 和 ARPG", "ARPG 是 RPG 的一个分支。在《女神异闻录 5 皇家版》里，轮到你时可以慢慢选克制敌人的技能。《黑暗之魂 III》也让你培养角色，但对手出刀时，你得当场决定举盾还是翻滚。"],
+    ["RPG 和 ARPG", "ARPG 是 RPG 的一个分支。初代《古剑奇谭》轮到你出手时，可以先在菜单里排好剑技和法术，再按提示打出组合技。《古剑奇谭三》里，北洛刚打到八连，红色预警就亮了。多接一剑还是马上撤开，得在那一刻决定。", "古剑奇谭"],
     ["卡牌和 Roguelike", "《小丑牌》里，留下哪张、换掉哪张，是卡牌。开新局后，围绕这次遇到的小丑牌重新搭配，是这款游戏的局内变化。"]
   ]) {
     const item = element("p");
     item.append(element("strong", "", pair), document.createTextNode(explanation));
+    if (series) {
+      const link = element("a", "guide-back", "对照看《" + series + "》两作的实机");
+      link.href = libraryUrl({ q: series });
+      item.append(" ", link);
+    }
     overlap.append(item);
   }
 

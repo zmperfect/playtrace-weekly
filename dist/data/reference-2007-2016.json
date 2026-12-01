@@ -351,6 +351,73 @@
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40700/header.jpg?t=1791501193"
   },
   {
+    "id": "ref-gujian",
+    "title": "古剑奇谭：琴心剑魄今何在",
+    "titleEn": "GuJian",
+    "year": 2010,
+    "yearNote": "初代于 2010 年 7 月 10 日在中国大陆发行。",
+    "yearSourceUrl": "https://store.steampowered.com/app/570780/?l=schinese",
+    "genres": [
+      "角色扮演",
+      "叙事冒险"
+    ],
+    "tags": [
+      "古剑",
+      "古剑一",
+      "古剑奇谭1",
+      "古剑奇谭一",
+      "古劍奇譚",
+      "古劍奇譚一",
+      "GuJian 1",
+      "GuJian1",
+      "国产仙侠",
+      "回合制"
+    ],
+    "mechanics": [
+      "半即时回合制",
+      "行动点",
+      "组合技",
+      "时机判定"
+    ],
+    "core": "轮到百里屠苏，玩家可以用这一轮的行动点依次安排几招。先选玄真剑，再接炽炎术，屏幕上会出现判定条。抓准时机，两招就合成一招「玄天炽炎」。",
+    "lesson": "留意两次出招的第一步，都是玄真剑。第一次接火系法术，第二次换成血戾，同一个熟悉的起手便通向两种结果。玩家学会第一套组合后，很自然会想试试还能怎么接。",
+    "sourceLabel": "上海烛龙 · 战斗系统说明（游民星空刊载）",
+    "sourceUrl": "https://www.gamersky.com/news/201005/159692.shtml",
+    "criticNote": {
+      "label": "笑汗苍天 · 《古剑奇谭》详细评测",
+      "url": "https://www.gamersky.com/handbook/201008/163333_3.shtml",
+      "text": "笑汗苍天谈到，初期的两点行动力很难让人感受到编排的趣味，到能用四点时才有了发挥空间。他也指出，多次攻击只能指向同一目标，限制了这套机制的用途。"
+    },
+    "url": "https://store.steampowered.com/app/570780/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570780/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "两步影戏",
+        "keep": "保留同一个起手可以接出不同结果的乐趣，让玩家在确认前看见自己排好的动作。",
+        "change": "把战斗换成给影戏配天气。先把云影推上幕布，再摇沙筒是阵雨，接闪灯则是雷光。观众每场会点一种天气。",
+        "build": "画一张幕布、三张动作卡和两个空槽。玩家按顺序放卡，点开演就播对应的光影和声音。做两张天气订单，一天内能试玩。",
+        "playtest": "第一场只教怎样演出阵雨。第二场让观众点雷光，观察玩家会保留云影换第二张牌，还是把两张牌都换掉。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1k64y147YU",
+      "cid": 369837603,
+      "page": 1,
+      "title": "百里屠苏的两种组合技 · 相同的第一招",
+      "creator": "风逍逍Ace",
+      "url": "https://www.bilibili.com/video/BV1k64y147YU/",
+      "segment": {
+        "method": "editor",
+        "start": 22,
+        "end": 48,
+        "cue": "从右侧菜单看起。玩家选玄真剑，再切到法术页加上炽炎术，圆盘里的彩点依次亮起。约 00:27，画面出现横向判定条，随后屠苏使出玄天炽炎。约 00:39，录像切到另一场战斗，同样的剑法这次接上了血戾。"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-super-meat-boy",
     "title": "超级食肉男孩",
     "titleEn": "Super Meat Boy",

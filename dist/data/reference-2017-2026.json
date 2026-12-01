@@ -304,6 +304,73 @@
     }
   },
   {
+    "id": "ref-gujian-3",
+    "title": "古剑奇谭三",
+    "titleEn": "Gujian 3",
+    "year": 2018,
+    "yearNote": "单机版于 2018 年 11 月 23 日在中国大陆发售，同年 12 月登陆 Steam。",
+    "yearSourceUrl": "https://gjqt3.wangyuan.com/2018/11/23/001036.shtml",
+    "genres": [
+      "角色扮演",
+      "动作角色扮演",
+      "动作"
+    ],
+    "tags": [
+      "古剑三",
+      "古剑3",
+      "古剑奇谭3",
+      "古劍奇譚三",
+      "古劍奇譚3",
+      "Gujian3",
+      "Gu Jian Qi Tan 3",
+      "梦付千秋星垂野",
+      "国产单机"
+    ],
+    "mechanics": [
+      "全即时战斗",
+      "攻击方向预警",
+      "耐力管理",
+      "连击"
+    ],
+    "core": "雾刃魔近身时，北洛能连续挥剑。但敌人的下一招也在酝酿，红色弧线一亮，玩家就得决定还要不要补一刀。防御、闪避和疾跑都会用掉耐力，收手早一点，就能给下一次应对留出余地。",
+    "lesson": "盯着右下角的连击数看一遍，再盯着北洛身旁的红色弧线看一遍。数字涨到八时，再打一刀很诱人，预警恰在这时亮起。玩家要在连击最顺的时候决定收手。",
+    "sourceLabel": "上海烛龙 · 即时战斗的连击、防御与耐力",
+    "sourceUrl": "https://gjqt3.wangyuan.com/2018/07/24/000010.shtml",
+    "criticNote": {
+      "label": "游民星空 · 北方凛",
+      "url": "https://www.gamersky.com/review/201811/1127080.shtml",
+      "text": "北方凛留意到，早期敌人出手前已有画面提示。到了第一场首领战，他即使看见范围攻击，也可能被周围小怪挡住去路。预警给了反应时间，玩家先前的站位决定还能往哪儿走。"
+    },
+    "url": "https://store.steampowered.com/app/994280/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994280/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "要不要再补一刀？",
+        "keep": "连击数字鼓励追击，下一次预警催玩家收手。",
+        "change": "在三格擂台上，提前一步走出危险格可以省耐力。如果留下来补刀，就得在最后一刻花一格耐力冲出去。",
+        "build": "画三格、一个棋子和两格耐力。地面闪烁后判定命中。左右键换格，空格补刀得分并锁住移动片刻，冲刺键消耗一格耐力取消硬直。漏过一次补刀可回一格耐力。",
+        "playtest": "固定十次预警的位置和间隔，先隐藏连击数，再把它显示出来。记录玩家在哪一次愿意花掉最后一格耐力多打一刀。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1dt411Q7w1",
+      "cid": 65025106,
+      "page": 1,
+      "title": "沙地战雾刃魔 · 八连击之后何时收手",
+      "creator": "影驰机友会",
+      "url": "https://www.bilibili.com/video/BV1dt411Q7w1/",
+      "segment": {
+        "method": "editor",
+        "start": 39,
+        "end": 64,
+        "cue": "约 00:50，北洛贴着雾刃魔连续出剑，右下角从五连数到八连。约 00:53，红色弧线亮起，北洛向画面左侧拉开距离。到 00:56，他已经转身迎上敌人，新的连击从头计数。"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-outer-wilds",
     "awards": [
       {
