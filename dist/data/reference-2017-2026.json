@@ -416,6 +416,70 @@
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406"
   },
   {
+    "id": "ref-persona-5-royal",
+    "title": "女神异闻录 5 皇家版",
+    "titleEn": "Persona 5 Royal",
+    "year": 2019,
+    "yearNote": "皇家版于 2019 年在日本 PS4 首发，Steam 版于 2022 年推出。",
+    "yearSourceUrl": "https://p-ch.jp/titles/p5r/",
+    "genres": [
+      "角色扮演",
+      "叙事冒险"
+    ],
+    "tags": [
+      "P5R",
+      "女神异闻录5",
+      "女神異聞錄5",
+      "女神異聞錄",
+      "女神异闻录系列",
+      "ペルソナ5",
+      "JRPG"
+    ],
+    "mechanics": [
+      "弱点击倒",
+      "1 MORE",
+      "换手",
+      "回合制战斗"
+    ],
+    "core": "龙司打中一名敌人的弱点，击倒它，画面跳出 1 MORE。玩家可以让龙司再行动一次，也可以把这次机会交给队友。片中他和杏击掌，下一步便由杏来选技能。",
+    "lesson": "多出来的一步可以交给同伴，玩家就会去看下一个目标适合谁。重看时留意杏菜单里的亚基：轮到她接最后一棒，这次技能显示消耗 0 SP。",
+    "sourceLabel": "ATLUS · 皇家版的弱点与换手系统",
+    "sourceUrl": "https://p5r.jp/phantom_life/",
+    "criticNote": {
+      "label": "RPG Site · Cullen Black",
+      "url": "https://www.rpgsite.net/review/9556-persona-5-royal-review",
+      "text": "Cullen Black 提到，皇家版较早就让玩家使用换手，连续交棒还能逐步增强攻击。队伍变大后，要让接棒的人选环环相扣更费心，成功时也更痛快。"
+    },
+    "url": "https://store.steampowered.com/app/1687950/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "修理班的最后一棒",
+        "keep": "解决眼前的问题能多一次行动，还能把这次机会交给更合适的同伴。",
+        "change": "把战斗换成修钟。三位师傅各认一种故障，每位一轮只能上场一次。最后一棒可以连修两处同类故障，要把谁留到最后？",
+        "build": "画三张师傅卡和四块齿轮，其中两块有相同的故障图标。点师傅、点要修的齿轮，再选谁接手。修完或无人可接就结算，支持重来。",
+        "playtest": "先盖住最后一块齿轮，再让玩家看到全部故障重玩。留意他会不会从第一棒就换人，以及能不能解释想把谁留到最后。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1YdsheAEAW",
+      "cid": 26047743593,
+      "page": 17,
+      "title": "鸭志田殿堂 · 龙司把追加行动交给杏（第 17 P）",
+      "creator": "卫星-shin",
+      "url": "https://www.bilibili.com/video/BV1YdsheAEAW/?p=17",
+      "segment": {
+        "method": "editor",
+        "start": 2901,
+        "end": 2927,
+        "cue": "看龙司选中带「WEAK」标记的皮克希。约 48:31，敌人倒地，画面跳出「1 MORE」。到 48:35，龙司和杏击掌换手。杏接过第四棒，她选中的火焰技能显示 0 SP。最后一名敌人倒地后，画面切入「HOLD UP」。"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-hades",
     "awards": [
       {
@@ -1072,6 +1136,71 @@
       }
     },
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813230/header.jpg?t=1788379439"
+  },
+  {
+    "id": "ref-persona-3-reload",
+    "title": "女神异闻录 3 Reload",
+    "titleEn": "Persona 3 Reload",
+    "year": 2024,
+    "yearNote": "此条收录 2024 年推出的重制版 Reload。原版《女神异闻录 3》于 2006 年在日本发行。",
+    "yearSourceUrl": "https://asia.sega.com/p3r/cn/switch2/",
+    "genres": [
+      "角色扮演",
+      "叙事冒险"
+    ],
+    "tags": [
+      "P3R",
+      "P3RE",
+      "女神异闻录3",
+      "女神異聞錄3",
+      "女神異聞錄",
+      "女神异闻录系列",
+      "ペルソナ3",
+      "JRPG"
+    ],
+    "mechanics": [
+      "日历",
+      "有限时段",
+      "宿舍学习会",
+      "学力"
+    ],
+    "core": "5 月 16 日夜里，顺平邀请主角一起复习。玩家可以继续在宿舍自由行动，也可以答应邀约，把这个晚上交给同伴。镜头从能走动的大厅切到三个人摊开的课本，时间花在了哪里一眼就能看出来。",
+    "lesson": "如果菜单上只写「提高学力」，玩家想的是下一场考试。让顺平在餐桌旁开口邀请，玩家还会想到，今晚有谁在等自己。两种动机都能把人带到同一张桌子前。",
+    "sourceLabel": "ATLUS / SEGA · Reload 的校园生活与人格指数",
+    "sourceUrl": "https://asia.sega.com/p3r/cn/",
+    "criticNote": {
+      "label": "RPGamer · Luis Mauricio",
+      "url": "https://rpgamer.com/review/persona-3-reload-review/",
+      "text": "Luis Mauricio 留意到，可在下午见到的社群人物比晚上多。即使两段时间一样长，玩家决定如何花掉它们时，能选的人和事也不同。"
+    },
+    "url": "https://store.steampowered.com/app/2161700/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "闭馆前的三晚",
+        "keep": "一天只剩一个空档，你得决定留给谁，日历翻过去就失去这次机会。",
+        "change": "把舞台搬进社区图书馆。三晚后举行朗读会，每晚只能赴一个约：有人帮你排练，有人只想把一本书当面还给你。",
+        "build": "用三页日历、两张人物卡和六段短对话。每选一次就翻页，最后一页呈现你排练了几次、听到了谁的故事。",
+        "playtest": "再玩一轮，把某人最后一次来图书馆的日期提前标出。玩家会不会为见他改掉第一晚的安排？",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1MZ421r7Gc",
+      "cid": 1427481582,
+      "page": 18,
+      "title": "5 月 16 日宿舍学习会 · 顺平与由加莉（第 18 P）",
+      "creator": "X小心翼翼Y",
+      "url": "https://www.bilibili.com/video/BV1MZ421r7Gc/?p=18",
+      "segment": {
+        "method": "editor",
+        "start": 184,
+        "end": 208,
+        "cue": "看右上角的「5/16 夜晚」。主角走到宿舍餐桌旁，约 3:14 出现「一起学习」和「还是算了」。玩家选了前者。到 3:23，主角已和顺平、由加莉围坐在桌边，三人面前都摊开了课本。"
+      },
+      "silent": false
+    }
   },
   {
     "id": "ref-blue-prince",

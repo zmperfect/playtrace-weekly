@@ -627,18 +627,23 @@ function weekly() {
   const categories = genreNavigation(true);
   showGenreOptions(categories, {}, libraryRows);
   const nodes = [mast];
-  const note = issue.designNote;
-  if (note) {
-    const section = element("section", "weekly-design-note");
-    section.append(element("span", "review-label", "本期设计手记"));
+  const readings = element("div", "weekly-readings");
+  for (const [note, label, className] of [
+    [issue.designNote, "本期设计手记", "weekly-design-note"],
+    [issue.seriesSelection, "系列选读", "weekly-series-selection"]
+  ]) {
+    if (!note) continue;
+    const section = element("section", className);
+    section.append(element("span", "review-label", label));
     const title = element("h2");
     const link = element("a", "", note.title);
     link.href = libraryUrl({ genre: note.genre, q: note.query });
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));
-    nodes.push(section);
+    readings.append(section);
   }
+  if (readings.childElementCount) nodes.push(readings);
   nodes.push(categories, feature(issue.games[0]));
   const rest = issue.games.slice(1);
   if (rest.length) {

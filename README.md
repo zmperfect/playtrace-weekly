@@ -16,6 +16,8 @@
 
 在[游戏分类速查](https://zmperfect.github.io/playtrace-weekly/#genres)可以用熟悉的作品回想各类玩法。比如点「格斗」，就能找到《街头霸王 6》和《尼德霍格》。
 
+[第 49 期的《女神异闻录》系列选读](https://zmperfect.github.io/playtrace-weekly/index.html#library?genre=%E8%A7%92%E8%89%B2%E6%89%AE%E6%BC%94&q=%E5%A5%B3%E7%A5%9E%E5%BC%82%E9%97%BB%E5%BD%95)把两种选择放在一起看。《5 皇家版》在击倒敌人后决定由谁接手行动，《3 Reload》在考试前决定是否把一个晚上留给同伴。
+
 ### 从游戏奖项找创意
 
 [打开「奖项选游」](https://zmperfect.github.io/playtrace-weekly/#library?award=all) 可以按奖项、获奖或提名状态挑作品，再叠加玩法分类。比如先找解谜游戏，看《Baba Is You》怎样把通关规则变成可以推动的字块，再打开「原型点子」看看怎样把这个机制缩成一关。
