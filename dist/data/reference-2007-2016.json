@@ -142,6 +142,70 @@
     }
   },
   {
+    "id": "ref-metal-gear-solid-4",
+    "awards": [],
+    "title": "合金装备4：爱国者之枪",
+    "titleEn": "Metal Gear Solid 4: Guns of the Patriots",
+    "year": 2008,
+    "genres": [
+      "潜行",
+      "动作"
+    ],
+    "tags": [
+      "合金装备系列",
+      "潜龙谍影",
+      "潛龍諜影",
+      "MGS4",
+      "章鱼迷彩",
+      "OctoCamo",
+      "MGS",
+      "合金装备4",
+      "潛龍諜影4"
+    ],
+    "mechanics": [
+      "自动复制表面花纹",
+      "伪装指数反馈"
+    ],
+    "core": "斯内克的章鱼迷彩服能复制场景表面的花纹。视频里，斯内克靠上海报旁的墙，深色的衣袖慢慢变成墙面的砂灰色。右上角的 CAMO 百分比也跟着变。",
+    "lesson": "可以遮住右上角再看一次。只看袖口，能猜出迷彩服刚刚取了哪里的花纹吗？再露出指数，观察数值是在变色前跳动，还是等纹理显出来才变化。",
+    "sourceLabel": "KONAMI · 大师合集版手册中的章鱼迷彩与 CAMO 指数",
+    "sourceUrl": "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/page09.html",
+    "criticNote": {
+      "label": "WIRED · Chris Kohler 的东京电玩展试玩",
+      "url": "https://www.wired.com/2007/09/hands-on-metal/",
+      "text": "Chris Kohler 在展会试玩时注意到，四代可以自动选取纹理，角色接触的表面决定了服装的新样子。看这段时可以留意，玩家从接触墙面到看到袖口变色，中间需要等多久？"
+    },
+    "url": "https://www.konami.com/games/eu/en/products/mgs4/",
+    "yearSourceUrl": "https://www.konami.com/games/eu/en/products/mgs4/",
+    "prototypeIdeas": [
+      {
+        "title": "给壁画补一块",
+        "keep": "让角色身上的图案逐渐变成它刚接触过的表面。",
+        "change": "借到的花纹只能带走一份。把它印进壁画上形状相同的缺口，就能补好一块画。",
+        "build": "一屏做三块花砖、三个缺口和一枚可拖动的印章。让印章按住一块砖一秒后拓下纹路，再拖到缺口盖印。",
+        "playtest": "第一次盖错时，试玩的人能看出是提前松手，还是取错了花纹吗？分别试用瞬间换图和逐渐显纹，看哪种能让人自己纠正。",
+        "days": 1
+      }
+    ],
+    "yearNote": "2008 年对应 PS3 原作。所选片段来自 2019 年上传的初章实况。",
+    "image": "https://www.konami.com/products_master/eu_publish/mgs4/eu/en/images/65_mgs4_gamemain.jpg",
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1MJ411e77J",
+      "url": "https://www.bilibili.com/video/BV1MJ411e77J/?p=1",
+      "title": "【实况/解说/中字】合金装备4 ：爱国者之枪 - 完结",
+      "creator": "laolulululu",
+      "page": 1,
+      "cid": 138506096,
+      "segment": {
+        "start": 1734,
+        "end": 1762,
+        "cue": "OctoCamo 提示收起后，盯住海报右侧那截深色衣袖。斯内克贴近浅墙，肩膀和胳膊逐渐染上墙面的砂灰色。再看右上角 CAMO 的百分比。",
+        "method": "editor"
+      }
+    }
+  },
+  {
     "id": "ref-world-of-goo",
     "title": "粘粘世界",
     "titleEn": "World of Goo",
@@ -1147,6 +1211,79 @@
         "cue": "开球后比分几乎立刻变了。回放从上方切到球门边，留意球的来路，以及门前那辆车来不及补住的角度。",
         "method": "editor"
       }
+    }
+  },
+  {
+    "id": "ref-metal-gear-solid-v-the-phantom-pain",
+    "title": "合金装备V：幻痛",
+    "titleEn": "Metal Gear Solid V: The Phantom Pain",
+    "year": 2015,
+    "yearNote": "《幻痛》本篇于 2015 年 9 月开始发行。这段实机取自游戏的第 47 号支线。",
+    "yearSourceUrl": "https://www.konami.com/games/us/en/topics/34/",
+    "genres": [
+      "潜行",
+      "动作"
+    ],
+    "tags": [
+      "合金装备系列",
+      "合金装备5",
+      "合金装备5幻痛",
+      "合金装备V幻痛",
+      "合金裝備",
+      "潜龙谍影",
+      "潛龍諜影",
+      "潜龙谍影5",
+      "潛龍諜影V 幻痛",
+      "MGS5",
+      "MGSV",
+      "MGSV TPP",
+      "富尔顿回收",
+      "动物收集",
+      "母基地",
+      "MGS",
+      "合金装备V"
+    ],
+    "mechanics": [
+      "支线探索",
+      "回收反馈",
+      "基地动物收集"
+    ],
+    "core": "在「拯救迷途羔羊」这项支线里，羊本身就是任务目标。走到它身边，画面会显示气球图标和回收成功率。按下回收后，羊真的在眼前升起来。羊离地几秒后，画面才弹出支线完成的提示。",
+    "lesson": "回看羊离地到任务完成提示出现之间的几秒。玩家已经转身，仍能从接连弹出的通知知道它到了哪里。收集还留下一个以后能去看的地方，基地的动物保护平台会收容从各地送回的动物。",
+    "sourceLabel": "Piggyback ·《幻痛》官方指南「Wild Animals」（PDF 第 34 页）",
+    "sourceUrl": "https://www.piggyback.com/us/wp-content/uploads/sites/6/2020/04/MGSV_UE_003-055_150903_ML.pdf#page=34",
+    "criticNote": {
+      "label": "The Guardian · Simon Parkin",
+      "url": "https://www.theguardian.com/technology/2015/sep/03/metal-gear-solid-v-the-phantom-pain-review-greatest-stealth-game-ever",
+      "text": "Simon Parkin 特别写到基地里可以亲自走访的鸟舍和兽栏。一次外出时顺手送走的动物，回家后还有位置可找。他认为这些逐渐积起来的痕迹让基地有了家的感觉。"
+    },
+    "url": "https://store.steampowered.com/app/287700/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "回家的发条动物",
+        "keep": "在外面发现的小东西，会在回家后成为房间里看得见的变化。",
+        "change": "把基地换成玩具修理铺。每趟带两只空纸盒，街上有三只走丢的发条动物，要决定先送哪两只回去。",
+        "build": "画一条街和一张工作台。点动物就让它钻进纸盒，片刻后工作台响铃。回到铺里，青蛙会蹦，鸭子会摇摆，第三只留到下趟。",
+        "playtest": "第一轮回家只看送达清单，第二轮让玩具出现在工作台上。观察玩家下一趟是否主动去找留下的那只，以及他能否记得上一趟带回了谁。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1F4411T7dN",
+      "page": 1,
+      "cid": 96019028,
+      "creator": "惜缘欢颜",
+      "title": "支线 47 · 拯救迷途羔羊（第 1 P）",
+      "url": "https://www.bilibili.com/video/BV1F4411T7dN/?p=1",
+      "segment": {
+        "method": "editor",
+        "start": 838,
+        "end": 864,
+        "cue": "约 14:08，羊身旁出现气球图标和 100%。约 14:11，羊的四蹄离地，玩家已经转身向前走。再看 14:17 左右的右上角，「SIDE OPS COMPLETE」这时才出现。"
+      },
+      "silent": false
     }
   },
   {

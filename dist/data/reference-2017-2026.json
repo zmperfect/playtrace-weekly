@@ -1441,6 +1441,78 @@
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138720/header.jpg?t=1792763934"
   },
   {
+    "id": "ref-metal-gear-solid-delta",
+    "title": "合金装备 Δ：食蛇者",
+    "titleEn": "METAL GEAR SOLID Δ: SNAKE EATER",
+    "year": 2025,
+    "yearNote": "2025 年发行的重制版。原作《合金装备3：食蛇者》于 2004 年发行。",
+    "yearSourceUrl": "https://www.konami.com/games/eu/en/products/mgs3r/",
+    "genres": [
+      "潜行",
+      "动作"
+    ],
+    "tags": [
+      "合金装备系列",
+      "合金装备",
+      "合金装备3重制版",
+      "合金装备三角洲",
+      "合金装备Δ",
+      "潜龙谍影",
+      "潛龍諜影",
+      "潜龙谍影Δ：食蛇者",
+      "潛龍諜影Δ：食蛇者",
+      "MGS3",
+      "MGS3 Delta",
+      "MGS Delta",
+      "Metal Gear Solid Delta",
+      "食物图鉴",
+      "MGS",
+      "MGS3 重制版"
+    ],
+    "mechanics": [
+      "体力管理",
+      "食物菜单",
+      "食用记录"
+    ],
+    "core": "斯内克行动时会消耗体力，途中捡到的食物可以先存进背包，再挑时机吃掉。菜单里的果实有自己的模型，也记着吃过几次。玩家可以留着它补体力，也可以现在尝尝这颗刚捡到的果实。",
+    "lesson": "留意果实模型下方的「食用次数 0」。斯内克包里已经有两份俄罗斯仿芒果，却连一口也没尝过。菜单把「我有多少」和「我试过没有」同时摆了出来，让一份备用补给也有了让人想点开的理由。",
+    "sourceLabel": "PlayStation · 《食蛇者》重制版的体力与食物系统",
+    "sourceUrl": "https://www.playstation.com/en-us/games/metal-gear-solid-delta-snake-eater/",
+    "criticNote": {
+      "label": "Tom’s Guide · Tony Polanco",
+      "url": "https://www.tomsguide.com/gaming/metal-gear-solid-delta-snake-eater-review",
+      "text": "Tony Polanco 提到，移动会消耗体力，要吃东西还得专门打开菜单，从途中收集的食物里挑一样。他觉得这套操作说起来琐碎，做起来却意外地让人满足。"
+    },
+    "url": "https://store.steampowered.com/app/2417610/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "云端列车试吃簿",
+        "keep": "每份点心既能补充精神，也能让试吃簿多记一种新口味。",
+        "change": "把背包搬上只开三站的云端列车。第一站送你一份云糖，这时精神格还是满的。你可以当场尝鲜盖章，也可以收好，等下一站精神少一格时再吃。",
+        "build": "一个画面放三张虚构点心卡、两格精神和一本小册子。每站给一张卡，玩家点「尝一口」或「收好」后发车，途中扣一格精神。尝过的卡盖上乘客的表情印章。",
+        "playtest": "请玩家跑两次相同的三站，第二次才显示每种点心的试吃印章。记下第一次开吃的站点，再问他为什么在那里拆开点心。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1EHvPz7E5g",
+      "cid": 31949130920,
+      "page": 8,
+      "title": "俄罗斯仿芒果 · 从树梢到食物菜单（第 8 P）",
+      "creator": "lzlzmc",
+      "url": "https://www.bilibili.com/video/BV1EHvPz7E5g/?p=8",
+      "segment": {
+        "method": "editor",
+        "start": 9,
+        "end": 32,
+        "cue": "先看镜头从树梢移回地上的拾取物。约 00:25，玩家打开「食物」菜单。到 00:29，右侧列出两份俄罗斯仿芒果，左侧果实模型下方仍写着「食用次数 0」。"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-forza-horizon-6",
     "title": "极限竞速：地平线 6",
     "titleEn": "Forza Horizon 6",

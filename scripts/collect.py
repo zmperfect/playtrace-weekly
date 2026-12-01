@@ -50,6 +50,7 @@ PROMPTS = {
 # pixel art in the original tags array, where they remain searchable.
 LIBRARY_GENRES = {
     "动作": ("动作", "动作冒险", "格斗", "清版动作", "砍杀", "动作类 Rogue", "类魂系列", "动作角色扮演"),
+    "潜行": ("潜行",),
     "格斗": ("格斗", "2D 格斗", "3D 格斗"),
     "射击": ("射击", "第一人称射击", "第三人称射击", "英雄射击", "双摇杆射击", "俯视射击", "战术射击", "弹幕射击"),
     "平台跳跃": ("平台跳跃", "平台游戏", "平台解谜", "2D 平台", "3D 平台", "精确平台", "类银河战士恶魔城"),
@@ -68,8 +69,10 @@ LIBRARY_GENRES = {
 }
 
 
-def rpg_genre(label):
+def canonical_subgenre(label):
     key = re.sub(r"[\s-]+", "", label).casefold()
+    if key in ("stealth", "潜行", "潛行"):
+        return "潜行"
     if key in ("arpg", "actionrpg", "actionroleplaying", "actionroleplayinggame", "动作角色扮演"):
         return "动作角色扮演"
     if key in ("rpg", "roleplaying", "roleplayinggame", "角色扮演"):
@@ -83,16 +86,19 @@ def library_genres(tags, description=""):
         result.append("社交协作")
     has_action_rpg = False
     for tag in tags:
-        tag = rpg_genre(tag) or tag
+        tag = canonical_subgenre(tag) or tag
         if tag == "动作角色扮演":
             has_action_rpg = True
         for genre, labels in LIBRARY_GENRES.items():
             if tag in labels and genre not in result:
                 result.append(genre)
+    selected = result[:3]
     if has_action_rpg:
         # Keep the leading categories and make the explicit subgenre and both parents discoverable.
-        return list(dict.fromkeys([*result[:3], "动作", "角色扮演", "动作角色扮演"]))
-    return result[:3] or ["其他"]
+        selected.extend(("动作", "角色扮演", "动作角色扮演"))
+    if "潜行" in result:
+        selected.append("潜行")
+    return list(dict.fromkeys(selected)) or ["其他"]
 
 
 def release_fields(item, url, reference=None):
@@ -349,9 +355,9 @@ def itch_games(seen):
         labels = re.findall(r"\[([^\]]+)\]", entry.findtext("title", ""))
         # The feed lists the main genre. The game page lists creator-selected subgenres in its Tags row.
         tag_cell = re.search(r"<td\b[^>]*>\s*Tags\s*</td>\s*<td\b[^>]*>(.*?)</td>", page, re.I | re.S)
-        tags = [GENRES.get(label) or rpg_genre(label) for label in labels]
+        tags = [GENRES.get(label) or canonical_subgenre(label) for label in labels]
         if tag_cell:
-            tags.extend(rpg_genre(clean(label)) for label in re.findall(r"<a\b[^>]*>(.*?)</a>", tag_cell[1], re.I | re.S))
+            tags.extend(canonical_subgenre(clean(label)) for label in re.findall(r"<a\b[^>]*>(.*?)</a>", tag_cell[1], re.I | re.S))
         tags = list(dict.fromkeys(tag for tag in tags if tag)) + ["Game Jam"]
         parsed = urlsplit(game_key(url))
         game_id = parsed.hostname.removesuffix(".itch.io") + parsed.path.replace("/", "-")
