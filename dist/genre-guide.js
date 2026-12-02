@@ -107,15 +107,28 @@ function genreGuide() {
   }
 
   const terms = element("details", "guide-terms");
-  terms.append(element("summary", "", "常见缩写怎么记？ FPS、RPG、RTS、MOBA…"));
+  terms.open = true;
+  terms.append(element("summary", "", "常见游戏缩写 · 英文全称与中文类型"));
   const glossary = element("dl");
-  for (const [term, meaning] of [
-    ["FPS / TPS", "第一人称射击从角色眼睛的位置看出去。第三人称射击把镜头放在角色身外，通常能看见自己操纵的角色。"],
-    ["RPG / ARPG", "RPG 是角色扮演。ARPG 是动作角色扮演，《黑暗之魂》既让你培养角色，也考验每次动作的时机。"],
-    ["RTS / TBS", "都是策略游戏。RTS 是即时策略，对手会在你下令时继续行动。TBS 是回合制策略，按回合规划和结算行动。"],
-    ["MOBA", "多人在线战术竞技。常见玩法是两队各控英雄，在一张地图上争夺目标、推进到对方基地。"],
-    ["MMO / MMORPG", "MMO 表示大型多人在线。再加上 RPG，就表示许多玩家在共享世界中扮演和培养自己的角色。"]
-  ]) glossary.append(element("dt", "", term), element("dd", "", meaning));
+  for (const [abbr, fullName, meaning, hint] of [
+    ["FPS", "First-Person Shooter", "第一人称射击", "从角色的眼睛看出去"],
+    ["TPS", "Third-Person Shooter", "第三人称射击", "镜头在角色身外"],
+    ["RPG", "Role-Playing Game", "角色扮演游戏"],
+    ["ARPG", "Action Role-Playing Game", "动作角色扮演游戏", "在实时战斗中操控角色出招"],
+    ["RTS", "Real-Time Strategy", "即时策略", "下令时，战局仍在推进"],
+    ["TBS", "Turn-Based Strategy", "回合制策略", "按回合下令和结算"],
+    ["MOBA", "Multiplayer Online Battle Arena", "多人在线战术竞技", "如《英雄联盟》，两队各控英雄、推塔争胜"],
+    ["MMO", "Massively Multiplayer Online", "大型多人在线", "可以和 RPG 等玩法类型组合"],
+    ["MMORPG", "Massively Multiplayer Online Role-Playing Game", "大型多人在线角色扮演游戏"]
+  ]) {
+    const entry = element("div", "guide-term");
+    const english = element("dd", "", fullName);
+    english.lang = "en";
+    const chinese = element("dd", "guide-term-meaning", meaning);
+    if (hint) chinese.append(element("span", "guide-term-hint", hint));
+    entry.append(element("dt", "", abbr), english, chinese);
+    glossary.append(entry);
+  }
   terms.append(glossary);
 
   const studies = element("section", "guide-studies");

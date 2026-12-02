@@ -262,9 +262,13 @@ dialog h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.055em;line-height:1.13
 .guide-terms{margin:-5px 0 18px;padding:9px 14px;border-left:3px solid #829a4f;background:#edf0e5}
 .guide-terms summary{width:fit-content;max-width:100%;font-size:14px;font-weight:700;cursor:pointer}
 .guide-terms summary:focus-visible{outline:3px solid #718c00;outline-offset:3px}
-.guide-terms dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:12px 0 3px;font-size:13px}
+.guide-terms dl{margin:10px 0 3px;font-size:13px;line-height:1.5}
+.guide-term{display:grid;grid-template-columns:6em minmax(0,1fr) minmax(0,1.5fr);align-items:baseline;gap:2px 14px;padding:5px 0}
+.guide-term+.guide-term{border-top:1px solid var(--rule)}
 .guide-terms dt{font-weight:750}
 .guide-terms dd{margin:0}
+.guide-term-hint{display:inline-block;margin-inline-start:.8em;color:#53594d;font-size:12px}
+@media(max-width:740px){.guide-term{grid-template-columns:5em minmax(0,1fr);column-gap:8px}.guide-term-meaning{grid-column:2}.guide-term-hint{display:block;margin:1px 0 0}}
 .guide-back{display:inline-block;padding:4px 0;color:#4b5b3e;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .guide-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 .guide-group,.guide-studies{min-width:0;overflow:hidden;border:1px solid var(--rule);border-radius:8px;background:#fffefa}
