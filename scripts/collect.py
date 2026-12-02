@@ -59,7 +59,8 @@ LIBRARY_GENRES = {
     "多人在线战术竞技": ("多人在线战术竞技",),
     "棋牌": ("棋牌",),
     "角色扮演": ("角色扮演", "日系角色扮演", "动作角色扮演", "团队角色扮演", "CRPG", "JRPG"),
-    "卡牌": ("卡牌", "卡牌游戏", "卡牌战斗", "牌组构建", "卡组构筑", "牌组构建式类 Rogue"),
+    "卡牌": ("卡牌", "卡牌游戏", "卡牌战斗", "牌组构筑", "牌组构建式类 Rogue"),
+    "牌组构筑": ("牌组构筑", "牌组构建式类 Rogue"),
     "Roguelike": ("Roguelike", "Roguelite", "类 Rogue", "轻度 Rogue", "动作类 Rogue", "传统类 Rogue", "牌组构建式类 Rogue"),
     "模拟经营": ("模拟经营", "农场模拟", "生活模拟", "管理", "城市营造", "殖民模拟", "经济", "资源管理"),
     "生存建造": ("生存", "建造", "开放世界生存制作", "基地建设", "制作"),
@@ -73,6 +74,10 @@ LIBRARY_GENRES = {
 
 def canonical_subgenre(label):
     key = re.sub(r"[\s-]+", "", label).casefold()
+    if key in ("牌组构筑", "卡组构筑", "牌组构建", "卡组构建", "牌組構築", "deckbuilding", "deckbuilder"):
+        return "牌组构筑"
+    if key in ("牌组构建式类rogue", "roguelikedeckbuilder", "roguelikedeckbuilding"):
+        return "牌组构建式类 Rogue"
     if key in ("moba", "multiplayeronlinebattlearena", "多人在线战术竞技", "多人在线战斗竞技场", "多人線上戰術競技"):
         return "多人在线战术竞技"
     if key in ("棋牌", "棋类", "麻将", "麻將", "国际象棋", "围棋", "mahjong", "chess"):
@@ -102,6 +107,8 @@ def library_genres(tags, description=""):
     if has_action_rpg:
         # Keep the leading categories and make the explicit subgenre and both parents discoverable.
         selected.extend(("动作", "角色扮演", "动作角色扮演"))
+    if "牌组构筑" in result:
+        selected.extend(genre for genre in ("卡牌", "牌组构筑", "Roguelike") if genre in result)
     selected.extend(genre for genre in ("潜行", "多人在线战术竞技") if genre in result)
     return list(dict.fromkeys(selected)) or ["其他"]
 

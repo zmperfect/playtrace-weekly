@@ -500,6 +500,7 @@
           "yearSourceUrl": "https://megacrit.com/faq/",
           "genres": [
             "卡牌",
+            "牌组构筑",
             "Roguelike",
             "策略"
           ],
@@ -544,6 +545,8 @@
           },
           "tags": [
             "卡组构筑",
+            "杀戮尖塔2",
+            "殺戮尖塔2",
             "回合制"
           ],
           "sourceUrl": "https://store.steampowered.com/charts/mostplayed",

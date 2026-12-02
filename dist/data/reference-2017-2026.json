@@ -550,6 +550,99 @@
     }
   },
   {
+    "id": "ref-slay-the-spire",
+    "title": "杀戮尖塔",
+    "titleEn": "Slay the Spire",
+    "year": 2019,
+    "yearNote": "初代于 2017 年 11 月进入抢先体验，2019 年 1 月 23 日正式发行。 片中是初代的抢先体验版。",
+    "yearSourceUrl": "https://www.gdcvault.com/play/1026463/",
+    "genres": [
+      "卡牌",
+      "牌组构筑",
+      "Roguelike",
+      "策略"
+    ],
+    "tags": [
+      "杀戮尖塔初代",
+      "杀戮尖塔1",
+      "殺戮尖塔",
+      "尖塔1",
+      "Slay the Spire 1",
+      "爬塔",
+      "战后选牌",
+      "跳过奖励",
+      "敌人意图",
+      "卡组构筑"
+    ],
+    "mechanics": [
+      "回合内读敌人意图",
+      "共享能量的攻击与格挡",
+      "战后选牌或跳过"
+    ],
+    "core": "每回合先看敌人头顶预告的动作，再看自己抽到的手牌。进攻和格挡共用有限的能量，挡得住这一刀，也可能因此少打一下。战后又要决定是否把一张新牌带进下一场。这个回合怎么打，取决于先前为这副牌做过哪些取舍。",
+    "lesson": "玩家把守护者打倒后，三张金边奖励牌摆在面前。他两次翻开自己的 13 张牌，最后空手离开。重看时可以暂停，自己当一次选牌人。这副牌缺的是伤害、格挡，还是更快抽到已有的关键牌？即使新牌很强，也得说出什么时候愿意摸到它。",
+    "sourceLabel": "任天堂访谈 · Mega Crit 谈敌人意图与玩法设计",
+    "sourceUrl": "https://www.nintendo.com/jp/topics/article/1f6d2f1e-b7ea-11e9-b641-063b7ac45a6d",
+    "criticNote": {
+      "label": "PC Gamer · Tom Senior",
+      "url": "https://www.pcgamer.com/slay-the-spire-is-one-of-2018s-most-satisfying-games-and-it-isnt-even-finished/",
+      "text": "Tom Senior 玩铁甲战士时发现，起手每摸到一张普通「打击」，就少摸了一张更需要的牌。他举过一个例子，牌组已经能反复给敌人挂上易伤时，能借易伤继续抽牌的「飞身踢」就比再添一张群攻更有用。有些奖励，他索性整次跳过。"
+    },
+    "designNote": {
+      "title": "怎么让人愿意放弃一张免费的牌？",
+      "sections": [
+        {
+          "heading": "先给玩家一个要解决的问题",
+          "text": "制作人 Anthony Giovannetti 回忆，早期版本要点开每个敌人读文字才能知道它准备做什么。后来团队把行动图标放到敌人头顶。玩家一眼就能看见谁要进攻，接下来才有理由去算手里的能量、格挡和伤害。",
+          "sources": [
+            {
+              "label": "任天堂 · 制作人访谈",
+              "url": "https://www.nintendo.com/jp/topics/article/1f6d2f1e-b7ea-11e9-b641-063b7ac45a6d"
+            }
+          ]
+        },
+        {
+          "heading": "奖励的代价，要到下一手才感觉得到",
+          "text": "通常打出的牌会进弃牌堆。抽牌堆见底还要抽牌时，弃牌才会洗回来。想象一副洗匀的八张牌，只有一张是急需的格挡，起手抽四张，摸到它的机会是二分之一。白拿一张攻击牌以后就变成九分之四。这是一个简化例子，也说明了「跳过」为什么是一次有分量的选择。",
+          "sources": [
+            {
+              "label": "PC Gamer · Tom Senior 谈跳过战利品",
+              "url": "https://www.pcgamer.com/slay-the-spire-is-one-of-2018s-most-satisfying-games-and-it-isnt-even-finished/"
+            }
+          ]
+        }
+      ]
+    },
+    "url": "https://store.steampowered.com/app/646570/Slay_the_Spire/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg",
+    "prototypeIdeas": [
+      {
+        "title": "这张免费攻击牌，要不要？",
+        "keep": "保留「加牌改变下一手」和看得见的敌人意图。",
+        "change": "把一趟爬塔缩成连续两场战斗。第一场胜利只给一张高伤害攻击牌，第二场开始前，玩家可以拿走，也可以跳过。",
+        "build": "用八张纸牌做起始牌组，其中一张能挡住重击，每回合抽四张。让敌人第一回合重击，然后休息两回合，给攻击牌一个抢在下次重击前结束战斗的机会。把基础牌排成相同顺序玩两次，只在接牌版随机插入奖励牌。",
+        "playtest": "让试玩者在看第二场手牌之前决定。试过几种洗牌顺序后，问他「你怕少抽到哪张牌？什么情况下你又愿意收下奖励？」看他能否说出牌面伤害以外的理由。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1mW41117QA",
+      "cid": 57841512,
+      "page": 14,
+      "title": "铁甲战士 · 查看自己的牌组后跳过三张奖励牌（第 14 P）",
+      "creator": "破碎的星光brkstar",
+      "url": "https://www.bilibili.com/video/BV1mW41117QA/?p=14",
+      "segment": {
+        "method": "editor",
+        "start": 266,
+        "end": 295,
+        "cue": "战斗结束后，约 04:38 出现三张金边奖励牌。先别看中间那张，盯住右上角显示 13 的牌组。04:44 和 04:47，玩家两次翻看已有的牌。04:48 把光标移到下方的「跳过」。进入宝箱房后，牌组仍是 13 张。"
+      },
+      "silent": false
+    }
+  },
+  {
     "id": "ref-outer-wilds",
     "awards": [
       {
@@ -943,6 +1036,7 @@
     "year": 2021,
     "genres": [
       "卡牌",
+      "牌组构筑",
       "Roguelike",
       "解谜"
     ],
@@ -1271,6 +1365,7 @@
     "year": 2024,
     "genres": [
       "卡牌",
+      "牌组构筑",
       "Roguelike"
     ],
     "mechanics": [
