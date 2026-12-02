@@ -110,13 +110,16 @@ function genreGuide() {
   terms.open = true;
   terms.append(element("summary", "", "常见游戏缩写 · 英文全称与中文类型"));
   const glossary = element("dl");
-  for (const [abbr, fullName, meaning, hint] of [
+  for (const [abbr, fullName, meaning, hint, sourceLabel, sourceUrl] of [
     ["FPS", "First-Person Shooter", "第一人称射击", "从角色的眼睛看出去"],
     ["TPS", "Third-Person Shooter", "第三人称射击", "镜头在角色身外"],
     ["RPG", "Role-Playing Game", "角色扮演游戏"],
     ["ARPG", "Action Role-Playing Game", "动作角色扮演游戏", "在实时战斗中操控角色出招"],
     ["RTS", "Real-Time Strategy", "即时策略", "下令时，战局仍在推进"],
     ["TBS", "Turn-Based Strategy", "回合制策略", "按回合下令和结算"],
+    ["SLG", "Simulation Game", "模拟策略游戏", "如经营城池、调配资源", "行业报告第 83 页", "https://www.mct.gov.cn/whzx/bnsj/whscs/201305/W020130516550447658654.pdf#page=83"],
+    ["SSG", "Science-Simulation Game", "科幻飞行模拟游戏", "早期中文分类的用法，如《自由空间》", "2005 年分类表", "https://games.sina.com.cn/o/z/xyj2/2005-03-27/215775.shtml"],
+    ["SSG", "Sports Simulation Games", "体育模拟游戏", "电竞研究中的一种用法，如《FIFA》", "研究中的定义", "https://doi.org/10.1177/10468781231197175"],
     ["MOBA", "Multiplayer Online Battle Arena", "多人在线战术竞技", "如《英雄联盟》，两队各控英雄、推塔争胜"],
     ["MMO", "Massively Multiplayer Online", "大型多人在线", "可以和 RPG 等玩法类型组合"],
     ["MMORPG", "Massively Multiplayer Online Role-Playing Game", "大型多人在线角色扮演游戏"]
@@ -126,6 +129,7 @@ function genreGuide() {
     english.lang = "en";
     const chinese = element("dd", "guide-term-meaning", meaning);
     if (hint) chinese.append(element("span", "guide-term-hint", hint));
+    if (sourceUrl) chinese.append(" ", watchLink(sourceUrl, sourceLabel, `查看 ${abbr}（${meaning}）的出处`));
     entry.append(element("dt", "", abbr), english, chinese);
     glossary.append(entry);
   }
