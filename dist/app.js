@@ -488,6 +488,11 @@ function prototypeIdeas(game, headingTag = "h3") {
       }
     }
     details.append(summary, plan);
+    if (idea.lab === "popcorn") {
+      const play = element("dd");
+      play.append(popcornLink());
+      plan.append(element("dt", "", "原型试玩"), play);
+    }
     section.append(details);
   }
   return section;
@@ -736,7 +741,7 @@ function inCsComparison() {
 }
 
 function updateNavigation() {
-  const activeId = inLibrary() || location.hash === "#genres" || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || location.hash === "#genres" || location.hash === "#popcorn" || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -754,6 +759,11 @@ function render() {
     return;
   }
   stopVideo();
+  if (location.hash === "#popcorn") {
+    if (main.firstElementChild?.id !== "popcorn-lab") main.replaceChildren(popcornLab());
+    document.title = "左右爆米花 · 游感周刊";
+    return;
+  }
   if (location.hash === "#genres") {
     if (!main.firstElementChild?.classList.contains("genre-guide")) main.replaceChildren(genreGuide());
     document.title = "游戏分类速查 · 游感周刊";

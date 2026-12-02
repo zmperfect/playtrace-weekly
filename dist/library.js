@@ -5,6 +5,7 @@ const fpsTag = "FPS 手感";
 const mobaGenre = "多人在线战术竞技";
 const slgGenre = "模拟策略";
 const deckbuildingGenre = "牌组构筑";
+const quickGenre = "短平快";
 const csCompareHash = "#compare/cs";
 const studyTopics = new Map([
   [feelTag, {
@@ -16,11 +17,12 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
+const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
-const genreAliases = new Map([...genreByCode, ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
+const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
 const genreIntros = new Map([
+  [quickGenre, "《One Finger Death Punch 2》让你用左右两键打出一串动作，《瓦力欧制造》让你几秒换一个任务，《超级食肉男孩》让你失误后立刻再跳。挑一段实机，看看从按键到下一次决定，中间等了多久。"],
   [slgGenre, "《文明 V》里，看前排换防时有没有给伤兵留出退路。《陷阵之志》里，试着预判敌人被推开一格后会打中哪里。《超越光速》里，留意护盾掉线时，玩家从哪个系统调电、派谁去修。"],
   [mobaGenre, "这三款的经典模式都是五人一队，每人操控一名英雄，摧毁对方的基地核心就赢。看《Dota 2》时盯住小兵在哪里拐弯，看《英雄联盟》时留意谁能进入龙坑，看《王者荣耀》时找找钟馗出钩前队友站在哪里。"],
   [deckbuildingGenre, "一局之中，你会反复改变自己接下来能抽到的牌。《杀戮尖塔》战后可以跳过奖励。《小丑牌》能用塔罗牌改花色，让同花更容易凑到。玩《邪恶冥刻》时，拿一张需要献祭的大牌前，先数数牌组里有几只小生物能帮它上场。"]
@@ -237,6 +239,12 @@ function libraryUrl(filters = {}) {
   for (const key of ["genre", "year", "period", "q", "award", "awardStatus"]) if (filters[key]) params.set(key, filters[key]);
   const query = params.toString();
   return query ? "#library?" + query : "#library";
+}
+
+function popcornLink() {
+  const link = element("a", "guide-back", "试玩《左右爆米花》 · 20 秒");
+  link.href = "#popcorn";
+  return link;
 }
 
 function genreNavigation(weekly) {
@@ -643,6 +651,7 @@ function filteredLibrary(filters) {
     const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
       reference.core, reference.lesson, game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
       reference.designChallenge?.focus, reference.designChallenge?.impact, reference.designChallenge?.test,
+      ...(Array.isArray(game.prototypeIdeas) ? game.prototypeIdeas.map(idea => idea?.title) : []),
       game.feelStudy?.focus, game.feelStudy?.exercise, ...(reference.mechanics || []), ...genres, ...tagsOf(game), ...tagsOf(reference),
       ...game.awards.flatMap(record => [record.event, awardEvents.get(record.event), record.category, awardCategories.get(record.category)])].filter(Boolean).join(" ").normalize("NFKC").toLocaleLowerCase();
     return terms.every(term => {
@@ -681,6 +690,7 @@ function refreshLibraryResults() {
   document.getElementById("library-heading").textContent = heading;
   document.getElementById("library-intro").textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
   document.getElementById("library-cs-compare").hidden = filters.genre !== fpsTag;
+  document.getElementById("library-popcorn").hidden = filters.genre !== quickGenre;
   const options = document.getElementById("library-options");
   if (options.dataset.view !== (studyView ? "study" : "library")) {
     options.dataset.view = studyView ? "study" : "library";
@@ -746,7 +756,10 @@ function libraryView() {
   const compare = csCompareLink();
   compare.id = "library-cs-compare";
   compare.hidden = true;
-  head.append(heading, intro, compare);
+  const popcorn = popcornLink();
+  popcorn.id = "library-popcorn";
+  popcorn.hidden = true;
+  head.append(heading, intro, compare, popcorn);
   const categories = genreNavigation(false);
   categories.addEventListener("click", event => {
     const link = event.target.closest("a.genre-option");

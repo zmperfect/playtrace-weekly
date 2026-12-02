@@ -880,6 +880,70 @@
     }
   },
   {
+    "id": "ref-one-finger-death-punch-2",
+    "title": "一击必杀 2",
+    "titleEn": "One Finger Death Punch 2",
+    "year": 2019,
+    "genres": [
+      "动作",
+      "短平快"
+    ],
+    "mechanics": [
+      "左右双键",
+      "进入范围再出手",
+      "连续命中"
+    ],
+    "core": "火柴人从两侧靠近。看脚下范围条，哪边的敌人进了范围就按哪边。两边都有人时，你得在刚打完一下、下一人还差半步的空隙里忍住手。",
+    "lesson": "一次按键能换来一整套夸张招式。画面上拳脚和武器不断变化，决定下一次该按哪个键时，眼睛仍能回到脚下的左右两段范围。",
+    "sourceLabel": "Silver Dollar Games · 双键操作与短时游玩说明",
+    "sourceUrl": "https://store.steampowered.com/app/980300/",
+    "url": "https://store.steampowered.com/app/980300/",
+    "yearSourceUrl": "https://store.steampowered.com/app/980300/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/980300/header.jpg?t=1669226828",
+    "criticNote": {
+      "label": "mingkangch · 双键功夫实玩测评",
+      "url": "https://www.sohu.com/a/313710007_120099905",
+      "text": "mingkangch 注意到，普通敌人进范围时按对应方向就会出招，过早或过晚都有代价。精英敌人需要多次输入，两侧同时来人时，还得在上一串按完后及时换边。"
+    },
+    "designChallenge": {
+      "focus": "大动作能放大这一击的快感，也容易遮住另一侧已经进范围的目标。",
+      "impact": "玩家看着命中动画时错过下一人，接下来会开始乱按两边，越打越读不出节奏。",
+      "test": "固定一串八个来件，用方块表示左右目标。A 版让命中闪光盖住半屏，B 版只闪刚被击中的方块。记录命中上一件之后，下一件从另一侧到来时的失误次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "左右爆米花",
+        "keep": "只用左右两键判断来向，拍中的声音跟着连击逐级升高。",
+        "change": "把围上来的对手换成从锅沿弹起的玉米。连续拍回三颗，第三颗在锅里炸开。",
+        "build": "一口锅、两个方向、单颗和双连交替的节奏。每局 20 秒，结束后按键就能重新开锅。",
+        "playtest": "第三颗在另一侧弹起时最容易断连。请试玩者打完一锅，看他会不会主动再来一次，补上刚才断掉的那一串。",
+        "days": 1,
+        "lab": "popcorn"
+      },
+      {
+        "title": "双色连印",
+        "keep": "目标接近判定线时用两个键回应，连续按准能看见一串干净利落的反馈。",
+        "change": "把左右出拳换成红蓝两枚印章。同色纸张连续到来时可以按住连印，换色前得先收手。",
+        "build": "一条匀速纸带、两枚印章、十二张有颜色和形状标记的纸。用两张、三张的同色串穿插单张异色纸，漏印或混印时立刻标记。",
+        "playtest": "换色前最后一张出现时，玩家会提前松手还是贪一次连印？调一次纸距，看他能否改准。",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1u4411E7pK",
+      "title": "千人斩！One Finger Death Punch2最难关卡五星通过",
+      "creator": "Chpoy",
+      "url": "https://www.bilibili.com/video/BV1u4411E7pK/",
+      "segment": {
+        "method": "editor",
+        "start": 8,
+        "end": 31,
+        "cue": "盯住主角脚下的蓝、红两段范围。11 秒左右，两边都有队伍往里挤。大动作结束后，先看哪边又进了范围。约 30 秒，白色主角正向左迎击，右边的敌人还在靠近。"
+      }
+    }
+  },
+  {
     "id": "ref-hades",
     "awards": [
       {
@@ -1168,6 +1232,62 @@
       }
     },
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925"
+  },
+  {
+    "id": "ref-warioware-get-it-together",
+    "title": "分享同乐！瓦力欧制造",
+    "titleEn": "WarioWare: Get It Together!",
+    "year": 2021,
+    "genres": [
+      "休闲",
+      "动作",
+      "短平快"
+    ],
+    "mechanics": [
+      "几秒一题",
+      "短指令读图",
+      "角色能力轮换"
+    ],
+    "core": "一条指令闪出，倒计时已经开始。看到「取出全部金币！」，玩家先找到悬着的钱袋，再用当前角色的动作让金币掉出来。钱袋刚空，下一题就换了角色和目标。",
+    "lesson": "让人用几秒经历一次完整的发现。指令交代目的，画面留下解法，金币撒满屏幕时玩家自然知道这题做成了。接着换题，又有了一个值得马上试的动作。",
+    "sourceLabel": "任天堂 · 角色与瞬间小游戏",
+    "sourceUrl": "https://www.nintendo.com/hk/switch/aw7na/",
+    "url": "https://www.nintendo.com/hk/switch/aw7na/",
+    "yearSourceUrl": "https://www.nintendo.com/hk/switch/aw7na/",
+    "image": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_WarioWareGetItTogether_image1600w.jpg",
+    "criticNote": {
+      "label": "IGN · Tom Marks",
+      "url": "https://www.ign.com/articles/warioware-get-it-together-review",
+      "text": "Tom Marks 形容每题只给很短的指令和几秒钟行动时间。他喜欢这既考反应也考解题，而操作方式各异的角色，会让玩家临场琢磨这次该怎样动手。"
+    },
+    "designChallenge": {
+      "focus": "倒计时已经在走，目标物还要在第一眼就能认出来。尤其当场景里有观众、角色和好几个会动的物体时，玩家究竟先看哪里？",
+      "impact": "读懂「取出」却一直找错对象，时间会花在猜画面的意思上。等发现钱袋能碰时，可能已经来不及试第一次操作。",
+      "test": "画一个钱袋、四只小猪和角色，把同一张「取出金币」题面做两版，只改开场时钱袋是否轻轻晃一下。请两组初见玩家各玩一版，记下第一次操作落在哪里，以及超时前有没有拿到第一枚金币。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "早餐摊开门了",
+        "keep": "保留读一个短指令、做一下动作、立刻看到结果的节奏。",
+        "change": "三道题都只用拖动。把煎蛋拖进盘子，把卡住的吐司拉出来，再把汽水瓶塞按回去。",
+        "build": "每题只画一个可拖物和一个有效方向，三题各给三秒，成功就发出一声厨房响动并马上切到下一题。",
+        "playtest": "让初见玩家连做三题。哪一题第一次就朝对的方向拖？哪一题需要停下看第二眼？",
+        "days": 1
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV15h411s7MM",
+      "title": "Switch《分享同乐！瓦力欧制造》全剧情流程关卡 · 1-1 瓦力欧－牛刀小试",
+      "creator": "SaKaNaP",
+      "url": "https://www.bilibili.com/video/BV15h411s7MM/",
+      "segment": {
+        "method": "editor",
+        "start": 225,
+        "end": 244,
+        "cue": "先看「取出全部金币！」出现后，左下角色的瞄准线怎样转向钱袋。金币撒满黄底时，这题已经结束。回到舞台后换瓦力欧登场，下一次碰到的是另一枚大硬币。"
+      }
+    }
   },
   {
     "id": "ref-elden-ring",

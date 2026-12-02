@@ -1,0 +1,65 @@
+.popcorn-lab {
+  max-width: 740px;
+  margin: 0 auto;
+}
+.popcorn-lab h1 { margin: 12px 0 3px; font-size: clamp(32px, 6vw, 54px); line-height: 1.12; letter-spacing: -.04em; }
+.popcorn-help { color: var(--muted); }
+.popcorn-game { margin-top: 22px; overflow: hidden; border: 1px solid #adb5a1; border-radius: 12px; background: #fffefa; }
+.popcorn-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-bottom: 1px solid #444a36; background: #edf0e5; }
+.popcorn-stats div { display: flex; gap: 4px 12px; align-items: baseline; flex-wrap: wrap; padding: 8px 15px; }
+.popcorn-stats div + div { border-left: 1px solid var(--rule); }
+.popcorn-stats span { font-size: 12px; color: #4f5546; }
+.popcorn-stats strong { font: 700 18px/1.6 var(--mono), var(--sans); font-variant-numeric: tabular-nums; }
+.popcorn-stage {
+  position: relative;
+  display: grid;
+  place-items: start center;
+  isolation: isolate;
+  height: clamp(180px, 29vw, 250px);
+  overflow: hidden;
+  padding-top: 20px;
+  color: #fff9dd;
+  background: radial-gradient(ellipse at 50% 100%, #435037, #20281f 70%);
+}
+.popcorn-stage:focus-visible { outline: 2px solid var(--lime); outline-offset: -4px; }
+.popcorn-board { position: absolute; inset: 0; z-index: -1; background: radial-gradient(#a7b49b28 .9px, transparent 1px) 0 0/14px 14px; }
+.popcorn-cue { font-size: clamp(22px, 3vw, 32px); line-height: 1.35; }
+.popcorn-stage[data-side] .popcorn-cue { color: #e5fc8c; }
+.popcorn-pan { position: absolute; width: 32%; max-width: 210px; height: 24%; left: 50%; bottom: 8%; transform: translateX(-50%); }
+.popcorn-bowl,.popcorn-rim,.popcorn-handle { position: absolute; display: block; }
+.popcorn-bowl { inset: 8% 0 0; border: 2px solid #f5a657; border-top: 0; border-radius: 3% 3% 43% 43% / 6% 6% 90% 90%; background: linear-gradient(0deg,#8b4132,#d27546); }
+.popcorn-rim { inset: 0 -2% auto; height: 17%; border: 2px solid #ffd796; border-radius: 45%; background: #572f20; }
+.popcorn-handle { width: 26%; height: 18%; left: 91%; top: 10%; border-radius: 5px; background: #dcad70; transform: rotate(-10deg); }
+.popcorn-kernel {
+  position: absolute;
+  display: none;
+  top: 49%;
+  width: clamp(23px, 5vw, 35px);
+  aspect-ratio: .9;
+  border-radius: 48% 48% 68% 56%;
+  border: 2px solid #ffc856;
+  background: radial-gradient(ellipse at 30% 25%,#fff7c5 0 15%,#ffd761 38%,#e69831);
+  box-shadow: 0 0 0 8px #f6d45c20;
+}
+.popcorn-stage[data-side=left] .popcorn-kernel { display: block; left: 17%; }
+.popcorn-stage[data-side=right] .popcorn-kernel { display: block; right: 17%; }
+.popcorn-board .popcorn-kernel.popcorn-return { display: block; inset: auto auto 30% 47%; opacity: 0; box-shadow: none; }
+.popcorn-stage[data-state=paused] .popcorn-kernel { visibility: hidden; }
+.popcorn-sparks { position: absolute; left: 50%; bottom: 30%; }
+.popcorn-sparks i { position: absolute; width: 13px; height: 13px; border-radius: 50% 42% 48% 55%; background: #fff4c0; box-shadow: -3px 0 #ffd363, 2px -2px #ffe9a0; }
+.popcorn-pads { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 7px; padding: 10px 12px; background: #30372c; }
+.popcorn-pad { min-height: 54px; border: 1px solid #accb56; border-radius: 7px; color: #172114; background: #d6f779; font-size: 18px; font-weight: 800; touch-action: manipulation; user-select: none; }
+.popcorn-pad:active:enabled { background: #fff1ae; }
+.popcorn-pad:disabled { color: #d7ddc9; border-color: #738166; background: #46533e; cursor: default; }
+.popcorn-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 15px 0; }
+.popcorn-footer button { min-height: 42px; padding: 5px 15px; border-radius: 5px; font-weight: 700; }
+.popcorn-action { background: #272e22; color: #f8ffdf; }
+.popcorn-sound { border: 1px solid #a7b098; font-size: 13px; }
+.popcorn-sound[aria-pressed=true] { background: #dde7ca; }
+.popcorn-report { margin: 5px 15px 13px; min-height: 1.5em; color: #505749; font-size: 13px; }
+@media(max-width:480px) {
+  .popcorn-stats div { display: grid; gap: 0; padding: 6px 10px; }
+  .popcorn-pads { padding: 7px; }
+  .popcorn-footer { padding: 9px 10px 0; }
+  .popcorn-report { margin: 5px 10px 10px; }
+}
