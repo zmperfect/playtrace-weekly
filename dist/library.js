@@ -3,6 +3,7 @@
 const feelTag = "动作手感";
 const fpsTag = "FPS 手感";
 const mobaGenre = "多人在线战术竞技";
+const slgGenre = "模拟策略";
 const deckbuildingGenre = "牌组构筑";
 const csCompareHash = "#compare/cs";
 const studyTopics = new Map([
@@ -15,11 +16,12 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
-const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["MOBA", mobaGenre]]);
+const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", "社交协作", "其他"];
+const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
 const genreIntros = new Map([
+  [slgGenre, "《文明 V》里，看前排换防时有没有给伤兵留出退路。《陷阵之志》里，试着预判敌人被推开一格后会打中哪里。《超越光速》里，留意护盾掉线时，玩家从哪个系统调电、派谁去修。"],
   [mobaGenre, "这三款的经典模式都是五人一队，每人操控一名英雄，摧毁对方的基地核心就赢。看《Dota 2》时盯住小兵在哪里拐弯，看《英雄联盟》时留意谁能进入龙坑，看《王者荣耀》时找找钟馗出钩前队友站在哪里。"],
   [deckbuildingGenre, "一局之中，你会反复改变自己接下来能抽到的牌。《杀戮尖塔》战后可以跳过奖励。《小丑牌》能用塔罗牌改花色，让同花更容易凑到。玩《邪恶冥刻》时，拿一张需要献祭的大牌前，先数数牌组里有几只小生物能帮它上场。"]
 ]);

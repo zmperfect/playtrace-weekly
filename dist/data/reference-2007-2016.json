@@ -765,7 +765,8 @@
     "titleEn": "Sid Meier’s Civilization V",
     "year": 2010,
     "genres": [
-      "策略"
+      "策略",
+      "模拟策略"
     ],
     "mechanics": [
       "六角格站位",
@@ -975,7 +976,8 @@
     "year": 2012,
     "genres": [
       "策略",
-      "Roguelike"
+      "Roguelike",
+      "模拟策略"
     ],
     "mechanics": [
       "舰船配电",

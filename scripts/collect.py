@@ -57,7 +57,7 @@ LIBRARY_GENRES = {
     "射击": ("射击", "第一人称射击", "第三人称射击", "英雄射击", "双摇杆射击", "俯视射击", "战术射击", "弹幕射击"),
     "平台跳跃": ("平台跳跃", "平台游戏", "平台解谜", "2D 平台", "3D 平台", "精确平台", "类银河战士恶魔城"),
     "解谜": ("解谜", "益智", "平台解谜", "逻辑", "推理", "隐藏物体", "密室逃脱"),
-    "策略": ("策略", "即时战略", "大战略", "回合战略", "回合制战术", "自走棋", "塔防", "4X"),
+    "策略": ("策略", "模拟策略", "即时战略", "大战略", "回合战略", "回合制战术", "自走棋", "塔防", "4X"),
     "多人在线战术竞技": ("多人在线战术竞技",),
     "棋牌": ("棋牌",),
     "角色扮演": ("角色扮演", "日系角色扮演", "动作角色扮演", "团队角色扮演", "CRPG", "JRPG"),
@@ -76,6 +76,13 @@ LIBRARY_GENRES = {
 
 def canonical_subgenre(label):
     key = re.sub(r"[\s-]+", "", label).casefold()
+    if key in ("slg", "模拟策略", "策略模拟", "模擬策略", "策略模擬", "模拟策略游戏", "策略模拟游戏",
+               "strategysimulation", "strategysimulationgame", "simulationstrategy"):
+        return "模拟策略"
+    if key in ("4x", "4xstrategy", "4x策略"):
+        return "4X"
+    if key in ("grandstrategy", "grandstrategygame", "大战略", "大戰略"):
+        return "大战略"
     if key in ("牌组构筑", "卡组构筑", "牌组构建", "卡组构建", "牌組構築", "deckbuilding", "deckbuilder"):
         return "牌组构筑"
     if key in ("牌组构建式类rogue", "roguelikedeckbuilder", "roguelikedeckbuilding"):
@@ -97,18 +104,17 @@ def library_genres(tags, description=""):
     result = []
     if re.search(r"\bsocial (?:VR|world|platform)\b|社交(?:平台|游戏|空间|世界)", description, re.I):
         result.append("社交协作")
-    has_action_rpg = False
-    for tag in tags:
-        tag = canonical_subgenre(tag) or tag
-        if tag == "动作角色扮演":
-            has_action_rpg = True
+    canonical_tags = [canonical_subgenre(tag) or tag for tag in tags]
+    for tag in canonical_tags:
         for genre, labels in LIBRARY_GENRES.items():
             if tag in labels and genre not in result:
                 result.append(genre)
     selected = result[:3]
-    if has_action_rpg:
+    if "动作角色扮演" in canonical_tags:
         # Keep the leading categories and make the explicit subgenre and both parents discoverable.
         selected.extend(("动作", "角色扮演", "动作角色扮演"))
+    if any(tag in ("模拟策略", "4X", "大战略") for tag in canonical_tags):
+        selected.extend(("策略", "模拟策略"))
     if "牌组构筑" in result:
         selected.extend(genre for genre in ("卡牌", "牌组构筑", "Roguelike") if genre in result)
     selected.extend(genre for genre in ("潜行", "多人在线战术竞技") if genre in result)

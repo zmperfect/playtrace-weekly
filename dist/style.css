@@ -266,6 +266,7 @@ dialog h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.055em;line-height:1.13
 .guide-term{display:grid;grid-template-columns:6em minmax(0,1fr) minmax(0,1.5fr);align-items:baseline;gap:2px 14px;padding:5px 0}
 .guide-term+.guide-term{border-top:1px solid var(--rule)}
 .guide-terms dt{font-weight:750}
+.guide-terms dt a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .guide-terms dd{margin:0}
 .guide-term-hint{display:inline-block;margin-inline-start:.8em;color:#53594d;font-size:12px}
 @media(max-width:740px){.guide-term{grid-template-columns:5em minmax(0,1fr);column-gap:8px}.guide-term-meaning{grid-column:2}.guide-term-hint{display:block;margin:1px 0 0}}

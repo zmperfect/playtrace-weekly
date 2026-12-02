@@ -18,6 +18,7 @@ const genreGuideGroups = [
     entries: [
       ["解谜", "弄懂规则，找出解法", "《传送门》里，先想清楚从一扇门进去会从哪里出来，再决定把两扇门开在哪儿。"],
       ["策略", "预判局势，安排先后", "《植物大战僵尸》里，同一份阳光，种向日葵能让以后更宽裕，补防守能先撑过眼前这一波。"],
+      ["模拟策略", "调动单位、分配资源，看局势怎样变化", "《文明 V》里，山口的一格只能站一支战斗单位。前排受伤时，你上一回合把后排摆在哪里，决定了现在有没有路让它撤回来。"],
       ["多人在线战术竞技", "跟兵线推进，和队友争夺地图目标", "《Dota 2》《英雄联盟》《王者荣耀》都可以先看小地图。假如队友在河道交手，而一波己方小兵刚好走到对方塔下，你会去支援，还是留下推塔？"],
       ["棋牌", "读桌面上的局势，决定这一手怎么走", "《雀魂》里，对手喊了立直，再看他之前丢过哪些牌。原本想留着凑一组的牌，现在也可能值得先打出去防守。"],
       ["卡牌", "在手牌和牌组里做取舍", "《小丑牌》里，每次出牌前都要决定保留哪几张、换掉哪几张，才有机会凑出想要的牌型。"],
@@ -130,7 +131,15 @@ function genreGuide() {
     const chinese = element("dd", "guide-term-meaning", meaning);
     if (hint) chinese.append(element("span", "guide-term-hint", hint));
     if (sourceUrl) chinese.append(" ", watchLink(sourceUrl, sourceLabel, `查看 ${abbr}（${meaning}）的出处`));
-    entry.append(element("dt", "", abbr), english, chinese);
+    const term = element("dt", "", abbr);
+    const genre = genreByCode.get(abbr);
+    if (genre) {
+      const link = element("a", "", abbr);
+      link.href = libraryUrl({ genre });
+      link.setAttribute("aria-label", `查看${genreLabels.get(genre)}游戏`);
+      term.replaceChildren(link);
+    }
+    entry.append(term, english, chinese);
     glossary.append(entry);
   }
   terms.append(glossary);
