@@ -151,6 +151,7 @@ function rebuildLibrary() {
       if (!row.video && game.video) row.video = game.video;
       if (!row.feelStudy && game.feelStudy) row.feelStudy = game.feelStudy;
       if (!row.designNote && game.designNote) row.designNote = game.designNote;
+      if ((!row.designChallenge || row.designChallenge.automatic) && game.designChallenge) row.designChallenge = game.designChallenge;
       if (!row.criticNote && game.criticNote) row.criticNote = game.criticNote;
       if (!row.prototypeIdeas?.length && game.prototypeIdeas?.length) row.prototypeIdeas = game.prototypeIdeas;
     }
@@ -591,7 +592,7 @@ function libraryCard(game, inNotes = false, studyView = false) {
   if (studyView && game.feelStudy) {
     article.classList.add("study-card");
     article.dataset.study = game.feelStudy.kind;
-    article.append(feelContent(game, article));
+    article.append(feelContent(game, article), designChallenge(game, "h4"));
   } else {
     article.append(genreLinks(game));
     const evidence = yearEvidence(game);
@@ -604,7 +605,7 @@ function libraryCard(game, inNotes = false, studyView = false) {
     else if (game.mechanic) article.append(element("p", "library-mechanics", game.mechanic));
     const media = element("div", "library-media");
     const watch = videoSection(game, article, media);
-    article.append(media, watch, prototypeIdeas(game, "h4"));
+    article.append(media, watch, designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
     const topic = genresOf(game).find(genre => studyTopics.has(genre));
     if (topic && game.feelStudy?.exercise) {
       const play = element("a", "guide-back", game.feelStudy.kind === "drive-impact" ? "试玩双人立回和起手提示 A/B" : "试玩 A/B · " + game.feelStudy.exercise);
@@ -638,7 +639,9 @@ function filteredLibrary(filters) {
     }
     const reference = game.reference || {};
     const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
-      reference.core, reference.lesson, game.feelStudy?.focus, game.feelStudy?.exercise, ...(reference.mechanics || []), ...genres, ...tagsOf(game), ...tagsOf(reference),
+      reference.core, reference.lesson, game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
+      reference.designChallenge?.focus, reference.designChallenge?.impact, reference.designChallenge?.test,
+      game.feelStudy?.focus, game.feelStudy?.exercise, ...(reference.mechanics || []), ...genres, ...tagsOf(game), ...tagsOf(reference),
       ...game.awards.flatMap(record => [record.event, awardEvents.get(record.event), record.category, awardCategories.get(record.category)])].filter(Boolean).join(" ").normalize("NFKC").toLocaleLowerCase();
     return terms.every(term => {
       const genre = genreAliases.get(term.toUpperCase());

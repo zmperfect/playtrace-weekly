@@ -17,10 +17,12 @@ from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 if __package__:
+    from .challenges import automatic_challenge, editorial_challenge, reuse_challenge
     from .prototypes import add_prototype_ideas, valid_ideas
     from .reviews import itch_review, steam_review, summarize
     from .videos import itch_recording, steam_preview, steam_recording, youtube_segment
 else:
+    from challenges import automatic_challenge, editorial_challenge, reuse_challenge
     from prototypes import add_prototype_ideas, valid_ideas
     from reviews import itch_review, steam_review, summarize
     from videos import itch_recording, steam_preview, steam_recording, youtube_segment
@@ -231,13 +233,25 @@ def steam_references():
             continue
         for game in games:
             video = game.get("video") or {}
+            reference = game.copy()
             if not editorial_segment(video):
-                continue
+                if not editorial_challenge(game):
+                    continue
+                # The note still applies if the clip disappears. Let the normal
+                # recording lookup run and keep its previous position in the ranking.
+                reference.pop("video", None)
             # A store link identifies the exact game even when another edition shares its name.
             for url in (game.get("url"), game.get("yearSourceUrl"), (video.get("preview") or {}).get("url")):
                 key = game_key(url or "")
                 if key.startswith("steam-"):
-                    references.setdefault(key, game)
+                    current = references.get(key)
+                    if current is None:
+                        references[key] = reference
+                    elif reference.get("video") and not current.get("video"):
+                        reuse_challenge(reference, current)
+                        references[key] = reference
+                    else:
+                        reuse_challenge(current, reference)
                     break
     return references
 
@@ -259,7 +273,7 @@ def steam_games(seen):
         items.update(store_items(ranked[start:start + 32]))
     curated = steam_references()
     def has_gameplay_clip(row):
-        if f"steam-{row['appid']}" in curated:
+        if curated.get(f"steam-{row['appid']}", {}).get("video"):
             return True
         trailers = items.get(row["appid"], {}).get("trailers", {})
         return any(clip.get("trailer_category") == 1 and clip.get("microtrailer")
@@ -284,7 +298,7 @@ def steam_games(seen):
         if not description:
             continue
         reference = curated.get(game_key(url))
-        video = reference["video"] if reference else None
+        video = (reference or {}).get("video")
         preview = (video or {}).get("preview") or steam_preview(item)
         if video is None:
             try:
@@ -325,6 +339,7 @@ def steam_games(seen):
             **release_fields(item, url, reference),
         }
         if reference:
+            reuse_challenge(game, reference)
             ideas = valid_ideas(reference.get("prototypeIdeas"))
             if ideas:
                 game["prototypeIdeas"] = ideas
@@ -411,6 +426,7 @@ def editorial_segment(media):
 def reuse_editorial(game, previous_game):
     if not previous_game or game_key(previous_game["url"]) != game_key(game["url"]):
         return
+    reuse_challenge(game, previous_game)
     old = previous_game.get("video") or {}
     old_preview = old.get("preview") or {}
     current = game["video"]
@@ -433,7 +449,15 @@ def reuse_editorial(game, previous_game):
 
 def build_issue(today, issue_id, previous):
     seen = {game_key(game["url"]) for issue in previous[:4] for game in issue["games"]}
-    older = {game_key(game["url"]): game for issue in reversed(previous[4:]) for game in issue["games"]}
+    older = {}
+    for issue in previous[4:]:
+        for game in issue["games"]:
+            key = game_key(game["url"])
+            if key not in older:
+                older[key] = game.copy()
+            else:
+                # An intervening automatic or legacy issue may lack the editor's note.
+                reuse_challenge(older[key], game)
     steam = available(steam_games, seen)
     itch = available(itch_games, seen)
     games = []
@@ -480,6 +504,9 @@ def build_issue(today, issue_id, previous):
     if errors and not reviewed:
         raise RuntimeError("The review source was unavailable. No archive changes were made.")
     add_prototype_ideas(games, previous)
+    for game in games:
+        if not editorial_challenge(game):
+            game["designChallenge"] = automatic_challenge(game)
     return {"id": issue_id, "date": today.isoformat(), "games": games}
 
 

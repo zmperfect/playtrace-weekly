@@ -434,6 +434,34 @@ function issueUpdate(game) {
   return line;
 }
 
+function designChallenge(game, headingTag = "h3", expanded = false, heading = "制作难点") {
+  const note = game.designChallenge || game.reference?.designChallenge;
+  if (![note?.focus, note?.impact, note?.test].every(value => typeof value === "string" && value.trim())) {
+    return document.createDocumentFragment();
+  }
+  const section = element("section", "design-challenge");
+  section.setAttribute("aria-label", `《${game.title}》的${heading}`);
+  const details = element("details", "challenge-details");
+  details.open = expanded;
+  const summary = element("summary");
+  const line = element("span", "prototype-title");
+  const source = note.sourceLabel && safeUrl(note.sourceUrl);
+  const basis = source ? "开发者资料" : note.automatic ? "自动原型假设" : "原型假设";
+  line.append(element("strong", "prototype-name", note.focus), element("span", "prototype-days", basis), icon("down"));
+  summary.append(line);
+  const plan = element("dl", "prototype-plan");
+  plan.append(element("dt", "", "做偏的体验"), element("dd", "", note.impact),
+    element("dt", "", "最小验证"), element("dd", "", note.test));
+  if (source) {
+    const credit = element("dd");
+    credit.append(watchLink(source, note.sourceLabel, `阅读《${game.title}》制作难点的开发者资料`));
+    plan.append(element("dt", "", "难点出处"), credit);
+  }
+  details.append(summary, plan);
+  section.append(element(headingTag, "prototype-heading", heading), details);
+  return section;
+}
+
 function prototypeIdeas(game, headingTag = "h3") {
   const ideas = Array.isArray(game.prototypeIdeas) ? game.prototypeIdeas.filter(idea =>
     typeof idea?.title === "string" && idea.title.trim() &&
@@ -483,7 +511,7 @@ function feature(game) {
   actions.append(read, gameLink(game, "external"));
   contents.append(top, element("h2", "", game.title), tags, videoSection(game, article, media));
   contents.append(issueUpdate(game), awardEvidence(game));
-  contents.append(reviewDigest(game) || element("p", "feature-signal", game.signal || game.mechanic), prototypeIdeas(game), actions);
+  contents.append(reviewDigest(game) || element("p", "feature-signal", game.signal || game.mechanic), designChallenge(game), prototypeIdeas(game), actions);
   article.append(media, contents);
   return article;
 }
@@ -502,7 +530,7 @@ function card(game, index, inNotes = false) {
   title.append(openButton(game, "", game.title));
   body.append(info, title, videoSection(game, article, artWrap));
   body.append(issueUpdate(game), awardEvidence(game));
-  body.append(reviewDigest(game) || element("p", "card-blurb", game.mechanic || game.signal), prototypeIdeas(game, "h4"));
+  body.append(reviewDigest(game) || element("p", "card-blurb", game.mechanic || game.signal), designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
   const entry = entries.get(entryKey(game));
   if (inNotes && entry?.note) body.append(element("p", "note-snippet", entry.note));
   const foot = element("div", "card-foot");
@@ -542,6 +570,10 @@ function openDetail(game, opener, target = "") {
   else if (game.review) wrap.append(element("p", "review-empty", "这款游戏暂未收录可核实的测评。"));
   const reference = referenceDigest(game, true);
   if (reference) wrap.append(reference);
+  wrap.append(designChallenge(game, "h3", true));
+  if (game.designChallenge && game.reference?.designChallenge && game.reference.designChallenge.focus !== game.designChallenge.focus) {
+    wrap.append(designChallenge(game.reference, "h3", true, "历年参考的制作难点"));
+  }
   wrap.append(prototypeIdeas(game));
   for (const [heading, text] of [["为什么入选", game.signal], ["玩家在做什么选择", game.mechanic]]) {
     if (!text) continue;
