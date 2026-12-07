@@ -1,6 +1,393 @@
 {
   "issues": [
     {
+      "id": "2026-W50",
+      "date": "2026-12-07",
+      "games": [
+        {
+          "id": "steam-552990",
+          "title": "World of Warships",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 100 名，较上周上升 38 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「在13个国家的科技树中规划航线，通过安装模组、解锁指挥官技能、为舰队搭配涂装与其他外观要素，精心打造属于您的海战策略与风格」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/552990/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/69cf32a1a275c1db00b7892cc2e723308737cbfd/ss_69cf32a1a275c1db00b7892cc2e723308737cbfd.jpg?t=1796389398",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "海战",
+            "海军",
+            "二战"
+          ],
+          "genres": [
+            "策略",
+            "射击"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "8nrCWB7RA-g",
+            "title": "Let's Play - World of Warships - Sinop | 60 fps | (GAMEPLAY NO COMMENTARY)",
+            "creator": "Lord Caesar Games",
+            "url": "https://www.youtube.com/watch?v=8nrCWB7RA-g",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/552990/1598359736/d81275f1fbe53a68e429db4f9ebfd1d6011f7d77/1753365505/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 8,
+                "cue": "Steam 实机短片「WoWS Gameplay Trailer №2」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/552990/"
+            }
+          },
+          "year": 2017,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/552990/",
+          "review": {
+            "core": "如果你是第一次点开《World of Warships》，大概率会有一个误解：这是不是一个“慢一点的射击游戏”。",
+            "appeal": "作为一个男孩，怎么可能不喜欢大舰巨炮的轰鸣呢，怎么可能不被战争中海上发生的那一切传奇故事所吸引呢？",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198930542184/recommended/552990/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199317461006/recommended/552990/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198930542184/recommended/552990/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199317461006/recommended/552990/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《World of Warships》的下一步",
+              "keep": "先做观察练习。从《World of Warships》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「如果你是第一次点开《World of Warships》，大概率会有一个误解：这是不是一个“慢一…」，取《World of Warships》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-4019220",
+          "title": "针影裁梦",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 71 名，较上周上升 34 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「在《针影裁梦》这款治愈风模拟游戏中，亲自掌控制作服装的全流程」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/4019220/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/6b964f0ee4ad9041718877ec563b0079c3353ce1/ss_6b964f0ee4ad9041718877ec563b0079c3353ce1.jpg?t=1796307568",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "制作",
+            "设计与插画",
+            "温馨惬意"
+          ],
+          "genres": [
+            "生存建造",
+            "休闲",
+            "模拟经营"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "Sae_1wpbnK0",
+            "title": "Dressmaker but I voice the characters pt 1 - Chill Gameplay With Commentary",
+            "creator": "🌸AnjaBoba🌸",
+            "url": "https://www.youtube.com/watch?v=Sae_1wpbnK0",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/4019220/1773598328/55042e1338f7c3c2bceab0322f61b697a7950ba9/1789984950/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 7,
+                "cue": "Steam 实机短片「Gameplay Trailer」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/4019220/"
+            }
+          },
+          "year": 2026,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/4019220/",
+          "review": {
+            "core": "因此，本作的核心玩法结构，依然是将一个整体分为平面的部件、标签和元素，由玩家反复进行鼠标点击拖拽拼贴组合，plus点点点接单看剧情，没别的操作了。",
+            "appeal": "没有所谓体力的限制，设计搭配漂亮的衣服不是为了用数值去“战斗”，而只是单纯的设计、制作，还顺便帮助游戏里有趣的姑娘们解决小麻烦。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198828124780/recommended/4019220/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199500406293/recommended/4019220/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198828124780/recommended/4019220/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199500406293/recommended/4019220/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《针影裁梦》的下一步",
+              "keep": "先做观察练习。从《针影裁梦》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「因此，本作的核心玩法结构，依然是将一个整体分为平面的部件、标签和元素，由玩家反复进行鼠标点击拖拽…」，取《针影裁梦》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-252490",
+          "title": "Rust",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 20 名，较上周上升 8 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「设计和建造基地来存放你的战利品、捍卫你的领土并控制岛上的资源」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/252490/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.jpg?t=1781536981",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "生存",
+            "制作",
+            "多人"
+          ],
+          "genres": [
+            "生存建造",
+            "叙事冒险",
+            "动作"
+          ],
+          "video": {
+            "provider": "steam",
+            "src": "https://video.fastly.steamstatic.com/store_trailers/252490/824633/5cc1654f16b5276ffc863ba20a16278255996ceb/1750487790/microtrailer.mp4",
+            "title": "官方实机短片",
+            "silent": true,
+            "creator": "Steam 商店",
+            "segment": {
+              "start": 0,
+              "end": 7,
+              "cue": "Steam 实机短片「The Primitive Update」",
+              "method": "official"
+            },
+            "url": "https://store.steampowered.com/app/252490/"
+          },
+          "year": 2018,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/252490/",
+          "review": {
+            "core": "这款游戏生存、建造、探索的底子无可替代，但原版 PVP 服对上班族、萌新太不友好，熬夜建好的房子一觉醒来就被夷为平地，很容易心态爆炸。",
+            "appeal": "The graphics can look beautiful, the combat can be insanely satisfying, and the base-building is addictive.",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199061613796/recommended/252490/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199062710715/recommended/252490/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199061613796/recommended/252490/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199062710715/recommended/252490/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "最后三块木板",
+              "keep": "留下把有限材料用在眼前需求或长期工具上的取舍。",
+              "change": "洪水三轮后到。木板既能堵漏也能垫高工具台，垫高后下一轮可以一次修两处，但这一轮会漏水。",
+              "build": "做一间仓库、三张漏点卡和三块可拖动的木板。只实现堵漏、垫高、涨水三个步骤，第三轮检查库存。",
+              "playtest": "给两个人同样的第一轮，观察他们是否选择不同用途，并能说出愿意承担哪项损失。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "在「最后三块木板」里，试玩者能提前看出这条关系吗？留下把有限材料用在眼前需求或长期工具上的取舍。",
+            "impact": "如果只能在操作结束后理解结果，重开时试玩者仍会逐个试选项，难以有意重现上次的结果。",
+            "test": "先把「最后三块木板」的起始局面画在纸上，让人圈出会随选择改变的地方。带着这个预测再试一次。给两个人同样的第一轮，观察他们是否选择不同用途，并能说出愿意承担哪项损失。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-2767030",
+          "title": "漫威争锋",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 15 名，较上周上升 3 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「《漫威争锋》是一款由漫威IP正版授权、网易自研的超级英雄PVP团队射击游戏」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/2767030/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/ee1c702df9e455152172d1db35947628c4f41dcf/ss_ee1c702df9e455152172d1db35947628c4f41dcf.jpg?t=1796112012",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "免费开玩",
+            "多人",
+            "英雄射击"
+          ],
+          "genres": [
+            "射击",
+            "动作",
+            "社交协作"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "Os1PgzleTyU",
+            "title": "Invisible Woman cosplay MARVEL RIVALS gameplay",
+            "creator": "Kat MacDonald",
+            "url": "https://www.youtube.com/watch?v=Os1PgzleTyU",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/2767030/1844208219/d56e70fe46d51ca0616ed5bfc4dbc9636fb94730/1786091746/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 6,
+                "cue": "Steam 实机短片「The Hood: The World is His | Character Reveal Trailer」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/2767030/"
+            }
+          },
+          "year": 2024,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/2767030/",
+          "review": {
+            "core": "对于普通玩家建议当成电子手办来玩，没事就低强度排位拿拿奖励，去时代广场社交聊天，一起玩玩pve刷刷刷，和一些新的娱乐模式。",
+            "appeal": "The game is fun, great that when it came out there was finally another good hero shooter game.",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199761525789/recommended/2767030/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198154710809/recommended/2767030/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199761525789/recommended/2767030/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198154710809/recommended/2767030/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "换班灯塔",
+              "keep": "取团队射击里瞄准同一目标、衔接不同角色动作的思路。",
+              "change": "改成一个人轮流值两班。守灯员照亮海面一处暗礁，接班的引航员只在亮光消失前看得清船要转向哪边。",
+              "build": "做俯视单屏、三处礁石和一艘自动前进的船。用鼠标打灯、左右键转舵，每次交接给灯光固定寿命。",
+              "playtest": "让试玩者跑同一路线两遍，记录第二遍是否提前照到下一处危险，以及为什么提前。",
+              "days": 2
+            }
+          ],
+          "designChallenge": {
+            "focus": "在「换班灯塔」里，试玩者能提前看出这条关系吗？取团队射击里瞄准同一目标、衔接不同角色动作的思路。",
+            "impact": "如果只能在操作结束后理解结果，重开时试玩者仍会逐个试选项，难以有意重现上次的结果。",
+            "test": "先把「换班灯塔」的起始局面画在纸上，让人圈出会随选择改变的地方。带着这个预测再试一次。让试玩者跑同一路线两遍，记录第二遍是否提前照到下一处危险，以及为什么提前。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-570",
+          "title": "Dota 2",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 2 名，较上周上升 1 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「粉丝们可以收集英雄饰品，和有趣的附加内容，但是进行游戏所需的一切在开始第一场比赛前就已经赋予」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/570/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_ad8eee787704745ccdecdfde3a5cd2733704898d.jpg?t=1796325005",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "免费开玩",
+            "多人在线战术竞技",
+            "多人"
+          ],
+          "genres": [
+            "多人在线战术竞技",
+            "策略",
+            "社交协作"
+          ],
+          "video": {
+            "provider": "bilibili",
+            "id": "BV144411J7tn",
+            "cid": 92076982,
+            "page": 2,
+            "title": "天辉拉野控线 · 小兵在路口拐进树林（第 2 P）",
+            "creator": "人间Universe",
+            "url": "https://www.bilibili.com/video/BV144411J7tn/?p=2",
+            "segment": {
+              "method": "editor",
+              "start": 77,
+              "end": 103,
+              "cue": "先找林中的红色野怪和路上的绿血条小兵。约 01:28，红、蓝两只野怪追到路边，与从左边赶来的小兵相遇。到 01:34，小兵已排成一列拐进林间，接着围着野怪交手。回放时盯住队尾，它到什么时候才离开大路？"
+            },
+            "silent": false
+          },
+          "year": 2013,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/570/",
+          "designChallenge": {
+            "focus": "拉野最难看清的是小兵何时把野怪当成新目标，特别是队头已走过路口、队尾刚到的时候。",
+            "impact": "小兵毫无征兆地转身，拉成功像碰巧。整队总一起拐走，提早或推迟半步就没了区别。",
+            "test": "让四个小兵经过岔路，玩家自己选择何时把野怪引到路边。暂停在拐弯前，请他圈出会跟走的兵，再逐帧放出结果，看误判总落在队伍的哪一端。"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "让一队小兵拐弯",
+              "keep": "保留英雄引怪、小兵自己选目标的间接控制。",
+              "change": "把地图缩成一条直路和一个岔口。给玩家一项任务，把这队小兵中的最后两个引进岔口，让前面的继续走。",
+              "build": "画一列等间距前进的圆点，岔路里放一只野怪。玩家按键把野怪引到路上，它稍后自己折返。A、B 两版只改小兵发现野怪的距离，其余速度、队形和路口位置都相同。",
+              "playtest": "每版试三次。让试玩者先指出打算在哪个小兵经过时引怪，再看实际拐走几个。留意第二次能不能有意把拐走的数量加一或减一。",
+              "days": 1
+            }
+          ],
+          "review": {
+            "core": "超过120名英雄、繁复的装备主动效果、反补与拉野机制，再加上天赋、魔晶、A杖以及先天技能等层层叠加的系统，让新手在前几十个小时里几乎必然处于茫然状态。",
+            "appeal": "从小我就看人玩dota 他们玩的都是美丽的dota 华丽的团战与多样的装备吸引住了我。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198206615496/recommended/570/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198637136362/recommended/570/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198206615496/recommended/570/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198637136362/recommended/570/"
+          }
+        }
+      ]
+    },
+    {
       "id": "2026-W49",
       "date": "2026-11-30",
       "designNote": {
