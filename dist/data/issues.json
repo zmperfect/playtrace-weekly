@@ -1,6 +1,372 @@
 {
   "issues": [
     {
+      "id": "2026-W51",
+      "date": "2026-12-14",
+      "games": [
+        {
+          "id": "steam-1361210",
+          "title": "战锤40K：暗潮",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 91 名，较上周上升 56 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「在这款激烈残酷的动作射击游戏中，你将击杀无数嗜血凶恶的敌人，夺回巢都特提恩」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/1361210/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/ss_eea5f1aae5032babe3f1cdbd0c8e32272f4787c5.jpg?t=1796672718",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "合作",
+            "玩家对战环境",
+            "第一人称射击"
+          ],
+          "genres": [
+            "社交协作",
+            "射击",
+            "动作",
+            "角色扮演",
+            "动作角色扮演"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "3dEMeYy7_7E",
+            "title": "Warhammer 40,000: Darktide - Gameplay de Primeiras Impressões",
+            "creator": "Põe Pra 2 Co-op Gaming",
+            "url": "https://www.youtube.com/watch?v=3dEMeYy7_7E",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/1361210/518016/7ef596ad69cc26907f4f275d6a26a651db223d15/1750677715/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 8,
+                "cue": "Steam 实机短片「Warhammer 40,000: Darktide - Launch Trailer」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/1361210/"
+            }
+          },
+          "year": 2022,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/1361210/",
+          "review": {
+            "core": "渣滓：不那么轮椅但飘逸的角色，喜欢闪避的买就完了。",
+            "appeal": "首先说结论：这是我在steam上最喜欢的射击游戏，没有之一。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199170122378/recommended/1361210/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199170122378/recommended/1361210/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199170122378/recommended/1361210/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "瓷器传送带",
+              "keep": "留下读懂前摇、在正确瞬间出手的判断。",
+              "change": "把敌人的起手换成传送带抖动。按早了会让盘子撞到挡板，按晚了会漏接；连续看准才会出现不同节奏的下一批。",
+              "build": "画一条带子、一个盘子和一块挡板。实现三种预警动画、一键接盘、成功和碎裂反馈，十个盘子结算。",
+              "playtest": "试一次正常预警、一次遮住预警；看接盘率和试玩者说出的视觉线索是否对应。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "在「瓷器传送带」里，试玩者能提前看出这条关系吗？留下读懂前摇、在正确瞬间出手的判断。",
+            "impact": "如果只能在操作结束后理解结果，重开时试玩者仍会逐个试选项，难以有意重现上次的结果。",
+            "test": "先把「瓷器传送带」的起始局面画在纸上，让人圈出会随选择改变的地方。带着这个预测再试一次。试一次正常预警、一次遮住预警；看接盘率和试玩者说出的视觉线索是否对应。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-367520",
+          "title": "Hollow Knight",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 82 名，较上周上升 45 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「连贯紧凑的 2D 操控：躲避攻击，向前冲刺，并使用骨钉技艺击败致命的敌人」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/367520/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.jpg?t=1776125684",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "类银河战士恶魔城",
+            "平台游戏",
+            "类魂系列"
+          ],
+          "genres": [
+            "平台跳跃",
+            "动作",
+            "叙事冒险"
+          ],
+          "video": {
+            "provider": "bilibili",
+            "id": "BV1dt411B78e",
+            "cid": 69865652,
+            "page": 35,
+            "title": "《空洞骑士》无护符全辐辉 · 假骑士",
+            "creator": "sasasa212",
+            "url": "https://www.bilibili.com/video/BV1dt411B78e/?p=35",
+            "segment": {
+              "method": "editor",
+              "start": 11,
+              "end": 41,
+              "cue": "先盯小骑士面前的白色刀弧，再盯假骑士的盔甲。原片 0:17 和 0:23 左右，骨钉扫到时盔甲跟着闪白；约 0:31，盔甲已经趴倒，露出里面的白色脑袋。试着只看敌人，数出命中了几下。"
+            }
+          },
+          "year": 2017,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/367520/",
+          "designChallenge": {
+            "focus": "骨钉击中后那一点后退要能改变下一刀的距离，又要让玩家知道是谁把自己推开了。",
+            "impact": "后退和敌人撞过来的表现太接近，玩家会把自己砍中的反馈误认成挨打，白白退掉一次追击。",
+            "test": "做一个横斩方块和一只移动甲虫。轮流播放砍中、被撞两种相似位移，先遮住生命条，让人分辨原因。再只改命中时甲虫的闪白，统计混淆了几次。"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "停在打中的那一下",
+              "keep": "保留靠近目标、挥刀、读出是否接触的过程。",
+              "change": "只改变命中瞬间的停顿，比较 0 毫秒和 65 毫秒。两个值都是原型的试验参数。",
+              "build": "做一个左右移动的靶和一段固定刀弧，两者重叠就记一次命中。两版保留相同的闪光、刀弧与移动速度。",
+              "playtest": "交错打中与挥空，让试玩者每刀后先说中没中，再对照记录。连续出刀时再问停顿会不会打断自己的节奏。",
+              "days": 1
+            }
+          ],
+          "review": {
+            "core": "战斗同样干脆利落：平砍、下劈拼刀、冲刺闪避与灵魂法术手感丝滑精准，搭配几十枚护符自由构筑流派。",
+            "appeal": "在继续探索了半个小时后逐渐感受到了乐趣，几个小时后开始上头。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198069193409/recommended/367520/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198288354388/recommended/367520/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198069193409/recommended/367520/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198288354388/recommended/367520/"
+          }
+        },
+        {
+          "id": "steam-1304930",
+          "title": "The Outlast Trials",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 88 名，较上周上升 37 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「Collect documents and items that will help prove Murkoff’s malpractice against its patients.」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/1304930/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/e50793028d3c31ee9db0ecf223089730bf1cd12a/ss_e50793028d3c31ee9db0ecf223089730bf1cd12a.jpg?t=1796927319",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "恐怖",
+            "多人",
+            "合作"
+          ],
+          "genres": [
+            "社交协作",
+            "潜行",
+            "动作"
+          ],
+          "video": {
+            "provider": "steam",
+            "src": "https://video.fastly.steamstatic.com/store_trailers/1304930/686943/d69c881cf5c0097bddd1020d0d95c5c5b6910d7c/1750671232/microtrailer.mp4",
+            "title": "官方实机短片",
+            "silent": true,
+            "creator": "Steam 商店",
+            "segment": {
+              "start": 0,
+              "end": 5,
+              "cue": "Steam 实机短片「The Outlast Trials - Accolades Trailer」",
+              "method": "official"
+            },
+            "url": "https://store.steampowered.com/app/1304930/"
+          },
+          "year": 2024,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/1304930/",
+          "review": {
+            "core": "二、不妨在地图中增加密室（可获取文档或成就）或可探索点（在此表扬密室与隐藏解谜成就）。",
+            "appeal": "画面和声音都很治愈，三年的抑郁症在玩这款游戏5个小时后就痊愈了",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198835559057/recommended/1304930/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199827816607/recommended/1304930/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198835559057/recommended/1304930/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199827816607/recommended/1304930/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《The Outlast Trials》的下一步",
+              "keep": "先做观察练习。从《The Outlast Trials》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「二、不妨在地图中增加密室（可获取文档或成就）或可探索点（在此表扬密室与隐藏解谜成就）。」，取《The Outlast Trials》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-1818450",
+          "title": "STALZONE",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 93 名，较上周上升 33 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「全球配对确保公平对局：系统将依据相近的战力进行配对，有效抑制纯粹的装备压制」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/1818450/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1818450/39def7a64e5c7e2376c9dc3c59e3daf7953cbe2e/ss_39def7a64e5c7e2376c9dc3c59e3daf7953cbe2e.jpg?t=1797021203",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "第一人称射击",
+            "大型多人在线角色扮演",
+            "玩家对战"
+          ],
+          "genres": [
+            "射击",
+            "社交协作",
+            "动作"
+          ],
+          "video": {
+            "provider": "steam",
+            "src": "https://video.fastly.steamstatic.com/store_trailers/1818450/272308693/5c01c2d3eb5f869d09a391d208fd15aac3481502/1796151616/microtrailer.mp4",
+            "title": "官方实机短片",
+            "silent": true,
+            "creator": "Steam 商店",
+            "segment": {
+              "start": 0,
+              "end": 8,
+              "cue": "Steam 实机短片「STALZONE — Frozen Wind trailer」",
+              "method": "official"
+            },
+            "url": "https://store.steampowered.com/app/1818450/"
+          },
+          "year": 2022,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/1818450/",
+          "review": {
+            "core": "作为FPS游戏，希望将来能把射击手感做得更好，加大武器威力的同时增加更高的后坐力，尤其在连射时叠加的后坐力表现；",
+            "appeal": "I enjoy crafting and just wish there was more of that in here from the start.",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198006415097/recommended/1818450/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561197991061097/recommended/1818450/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198006415097/recommended/1818450/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561197991061097/recommended/1818450/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《STALZONE》的下一步",
+              "keep": "先做观察练习。从《STALZONE》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「作为FPS游戏，希望将来能把射击手感做得更好，加大武器威力的同时增加更高的后坐力，尤其在连射时叠…」，取《STALZONE》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-553850",
+          "title": "HELLDIVERS™ 绝地潜兵2",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 24 名，较上周上升 12 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「投入这款紧张刺激且疯狂的第三人称射击游戏，应征成为绝地潜兵，穿越战火肆虐的星系，为自由而战」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/553850/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/aed08979e15f54798f287dd8820fb5838476b5fa/ss_aed08979e15f54798f287dd8820fb5838476b5fa.jpg?t=1796723888",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "在线合作",
+            "玩家对战环境",
+            "第三人称射击"
+          ],
+          "genres": [
+            "社交协作",
+            "射击",
+            "动作"
+          ],
+          "video": {
+            "provider": "steam",
+            "src": "https://video.fastly.steamstatic.com/store_trailers/553850/586622/3bec9e0e2b094162eabe087ca13ff91da51ea120/1750550136/microtrailer.mp4",
+            "title": "官方实机短片",
+            "silent": true,
+            "creator": "Steam 商店",
+            "segment": {
+              "start": 0,
+              "end": 8,
+              "cue": "Steam 实机短片「Co-op & Combat Trailer (US-EN)」",
+              "method": "official"
+            },
+            "url": "https://store.steampowered.com/app/553850/"
+          },
+          "year": 2024,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/553850/",
+          "review": {
+            "core": "载着我这类喜欢独特射击与社交游戏的玩家",
+            "appeal": "",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198974692261/recommended/553850/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198974692261/recommended/553850/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《HELLDIVERS™ 绝地潜兵2》的下一步",
+              "keep": "先做观察练习。从《HELLDIVERS™ 绝地潜兵2》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「载着我这类喜欢独特射击与社交游戏的玩家」，取《HELLDIVERS™ 绝地潜兵2》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        }
+      ]
+    },
+    {
       "id": "2026-W50",
       "date": "2026-12-07",
       "games": [
