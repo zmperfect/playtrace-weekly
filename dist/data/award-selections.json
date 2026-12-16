@@ -920,5 +920,334 @@
       "impact": "若结算时只有资源数字在跳，玩家很可能等船被困住才发现，刚刚是自己把路消掉了。",
       "test": "画一块五乘五棋盘，摆出两次都能得两滴水的交换，其中一次会断航。交换前让人描出船能走的路，再按预测和实际停船位置是否一致，检查哪里需要提示。"
     }
+  },
+  {
+    "id": "ref-mina-the-hollower",
+    "title": "挖掘者米娜",
+    "titleEn": "Mina the Hollower",
+    "year": 2026,
+    "genres": [
+      "动作",
+      "平台跳跃",
+      "动作手感"
+    ],
+    "tags": [
+      "钻地",
+      "跳跃",
+      "一键多用",
+      "松手起跳",
+      "像素",
+      "十二月选读"
+    ],
+    "mechanics": [
+      "短按小跳，按住钻地",
+      "出土的位置决定能跨多远"
+    ],
+    "core": "遇到缺口，轻按跳跃可以直接越过窄沟。碰上宽沟，就得提前按住同一个键钻入土里，朝沟边移动，松开时破土跃出。钻地还能从一些障碍下面穿过去，但能待在地下的时间很短。",
+    "lesson": "站在沟边时，玩家看的是对岸。学会钻地跳之后，还会回头看一眼脚下哪块土能钻。只改变起跳方式，就让沟前那段平地也有了玩法。",
+    "sourceLabel": "Mina the Hollower Guide · 钻地的按法、距离与地面限制",
+    "sourceUrl": "https://mina.pzfans.com/guides/burrow",
+    "url": "https://store.steampowered.com/app/1875580/",
+    "yearSourceUrl": "https://www.yachtclubgames.com/press/mina-the-hollower/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/368fcff2cd8f5ef01c5a89060a49f9a333076a87/header.jpg?t=1793298887",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Independent Game",
+        "status": "winner",
+        "url": "https://thegameawards.com/categories/best-independent-game"
+      }
+    ],
+    "video": {
+      "provider": "youtube",
+      "id": "ooNvlHb-CH0",
+      "url": "https://www.youtube.com/watch?v=ooNvlHb-CH0",
+      "creator": "Ebontis",
+      "title": "挖掘者米娜 · 钻地跳能跨过多宽的沟？",
+      "segment": {
+        "start": 765,
+        "end": 793,
+        "cue": "从作者讲解钻地跳的章节开始。拿地砖当尺子，看看普通跳和钻地跳各能跨几格。再倒回去看，算距离时该从入土处还是出土处算？",
+        "method": "editor",
+        "basis": "chapter"
+      }
+    },
+    "criticNote": {
+      "text": "Kerry Brunskill 认为，鲜明的颜色和清楚的轮廓给了她临场发挥的余地。只扫一眼，她就能分辨冰面还有多久会碎、眼前的沟要用哪种跳法。",
+      "label": "PC Gamer · Kerry Brunskill",
+      "url": "https://www.pcgamer.com/games/action/mina-the-hollower-review/"
+    },
+    "feelStudy": {
+      "kind": "jump",
+      "focus": "看起跳的位置 · 离沟边多近才敢跳？",
+      "exercise": "试试晚一步还能不能起跳",
+      "build": "原作要把握钻出地面的时机。这里借用周刊的方块跳台，单独试离开边缘后按键还能不能生效。两版的速度和跳距相同。",
+      "a": "一离开台沿就失去起跳机会。",
+      "b": "离开台沿后再保留 100 毫秒的起跳机会。",
+      "test": "盯着对岸，只凭余光起跳。哪一版更符合你觉得自己还踩在边上的那一刻？"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "借一段浪起飞",
+        "keep": "按住潜行，松开的地点就是起跳点。",
+        "change": "让浪头朝岸边移动。潜得越久越接近岸边，但只有在浪头下松手才能跃上高台。",
+        "build": "用侧视画面画一只浮标、一个移动浪峰和两级码头。按住下潜前游，松开检测和浪峰的距离，分别给小跳或大跳。落水自动回到起点。",
+        "playtest": "固定波速让人试三次，再略微提速。看他会不会根据浪峰调整松手时间，还是一直按同样久。",
+        "days": 1
+      }
+    ],
+    "designChallenge": {
+      "focus": "钻地后角色轮廓变小，玩家仍要知道此刻松手会从哪一格起跳。",
+      "impact": "如果扬起的土尘落后于判定位置，玩家以为自己还在岸上，松手却已掉下去。连续失败也很难知道要提前多少。",
+      "test": "在松手那一帧定住画面，让人点出预计的起跳格，再显示实际位置。若大家都指向后方，先调土痕最前端的位置，再考虑改跳距。"
+    }
+  },
+  {
+    "id": "ref-phantom-blade-zero",
+    "title": "影之刃零",
+    "titleEn": "Phantom Blade Zero",
+    "year": 2026,
+    "genres": [
+      "动作",
+      "动作手感",
+      "角色扮演",
+      "动作角色扮演"
+    ],
+    "tags": [
+      "ARPG",
+      "武侠",
+      "弹反",
+      "完美格挡",
+      "精准闪避",
+      "杀气",
+      "十二月选读"
+    ],
+    "mechanics": [
+      "持续格挡消耗自己的杀气",
+      "抓准时机把压力转给对手"
+    ],
+    "core": "面对能挡的连续来招，提前按住可以稳稳挡住，代价是自己的杀气逐渐耗尽。抓准交手瞬间完美格挡，或精准闪避后回击，就能压低对手的杀气。谁先耗尽，谁就会露出破绽。",
+    "lesson": "同样一串来招，第一次接触时可以先求稳，听清节拍。等摸清了其中两下，就敢在那两下改用轻点。玩家能在一段交锋里自己决定哪一拍值得冒险。",
+    "sourceLabel": "PlayStation Blog · 格挡、闪避与双方的杀气",
+    "sourceUrl": "https://blog.playstation.com/2026/10/28/phantom-blade-zero-how-boss-weapons-transform-combat-and-exploration/",
+    "url": "https://store.steampowered.com/app/4115450/",
+    "yearSourceUrl": "https://store.steampowered.com/app/4115450/?l=schinese",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/40b2044606b59e0cdd9fb89738895fea8a22067c/header_schinese.jpg?t=1793261976",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Action Game",
+        "status": "winner",
+        "url": "https://thegameawards.com/categories/best-action"
+      }
+    ],
+    "video": {
+      "provider": "youtube",
+      "id": "1ewhijwadWI",
+      "url": "https://www.youtube.com/watch?v=1ewhijwadWI",
+      "creator": "Fextralife",
+      "title": "影之刃零 · 完美格挡与精准闪避",
+      "segment": {
+        "start": 199,
+        "end": 223,
+        "cue": "这是作者专讲完美格挡与闪避的 24 秒。先看动作结束后两人的相对位置，再看双方杀气条。哪种回应让玩家能更快接上下一次动作？",
+        "method": "editor",
+        "basis": "chapter"
+      }
+    },
+    "criticNote": {
+      "text": "Luke Kemp 发现，首领的一串动作还没结束，自己已经有机会在格挡之间插入几次反击。没接住时，他下一次也可以先拉开距离，等机会再靠近。",
+      "label": "GamesRadar+ · Luke Kemp",
+      "url": "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-review/"
+    },
+    "feelStudy": {
+      "kind": "deflect",
+      "focus": "完美格挡 · 下一拍之前能不能认出成功？",
+      "exercise": "只凭接触处的亮光判断成功",
+      "build": "和《只狼》的手感研究共用三颗光点。提前按住模拟普通格挡，贴线轻点模拟完美格挡。这里对比视觉反馈，判定时间保持不变。",
+      "a": "完美格挡只亮起一小簇火花。",
+      "b": "完美格挡时亮环向外散开。",
+      "test": "盯着下一颗光点，能用余光认出上一次是哪种格挡吗？亮环会不会反而盖住下一拍？"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "接住雨点，弹回云里",
+        "keep": "提前按住可以保底，贴着节拍按能反过来推动进度。",
+        "change": "把攻守换成两只水桶。按住接雨，自己的桶会涨水。雨点到桶沿才轻点，就把它弹进云上的桶。先灌满云桶便过关。",
+        "build": "固定一组快慢相间的十滴雨，画两条水位线。只做按住、贴线轻点和漏接三种结果。漏接给自己的桶加两格水。",
+        "playtest": "让人玩两遍同一场雨。第二次是否会挑有把握的几滴弹回去，在没把握的地方继续按住？",
+        "days": 1
+      }
+    ],
+    "designChallenge": {
+      "focus": "玩家需要在下一次来招前判断谁损失了杀气，同时还得看得清对方的后续动作。",
+      "impact": "两种结果若只靠屏幕边缘的数值区别，视线会在角色和状态栏之间来回跳。若成功特效停留太久，又会遮住下一拍。",
+      "test": "把普通格挡和完美格挡随机混排，遮住状态栏，让人边看边报出每次是谁吃亏。再缩短两次接触的间隔，检查什么时候会开始漏认。"
+    }
+  },
+  {
+    "id": "ref-denshattack",
+    "title": "电车炫客",
+    "titleEn": "Denshattack!",
+    "year": 2026,
+    "genres": [
+      "短平快",
+      "竞速",
+      "平台跳跃",
+      "动作"
+    ],
+    "tags": [
+      "快节奏",
+      "连招",
+      "街机",
+      "电车",
+      "磨轨",
+      "特技",
+      "十二月选读"
+    ],
+    "mechanics": [
+      "跳出轨道做特技",
+      "用落地和磨轨接续连招"
+    ],
+    "core": "让电车沿轨道疾驰，找坡道起跳，在空中翻转，再对准下一段轨道落下。稳稳接回轨道还能继续串招。想多赚一次特技分，就得先看剩下的腾空时间够不够落稳。",
+    "lesson": "漂亮的一跳同时是下一跳的准备。前方轨道越早看得清，玩家越能一边落地一边盘算下一招。适合截取一小段连续操作研究快节奏，整关可比这一段长得多。",
+    "sourceLabel": "Undercoders · 跳跃、特技、磨轨与落地计分",
+    "sourceUrl": "https://store.steampowered.com/app/2524850/Denshattack/",
+    "url": "https://store.steampowered.com/app/2524850/",
+    "yearSourceUrl": "https://store.steampowered.com/app/2524850/?l=schinese",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/9e82089d034705eaa84ecb130d04ed1084ce574c/header.jpg?t=1796316687",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Independent Game",
+        "status": "nominee",
+        "url": "https://thegameawards.com/categories/best-independent-game"
+      }
+    ],
+    "video": {
+      "provider": "youtube",
+      "id": "I1vSSQBwBWY",
+      "url": "https://www.youtube.com/watch?v=I1vSSQBwBWY",
+      "creator": "Gaming Plus TV",
+      "title": "电车炫客 · 连招要踩准的节拍",
+      "segment": {
+        "start": 332,
+        "end": 362,
+        "cue": "从作者讲连招节奏的章节开始。先盯住车头前方，试着在电车腾空时猜下一处落点。再看一次连击数字，哪些动作把前后两跳串在了一起？",
+        "method": "editor",
+        "basis": "chapter"
+      }
+    },
+    "criticNote": {
+      "text": "Kerry Brunskill 喜欢电车跃出坡道、旋转后接上另一段轨道的瞬间，但也指出，某些彩虹轨道要等能量攒满才显形。玩家很难提前规划怎样把它接进连招。",
+      "label": "PC Gamer · Kerry Brunskill",
+      "url": "https://www.pcgamer.com/games/action/denshattack-review/"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "跳水表演赛，只有二十秒",
+        "keep": "在落地前多做一次花式，还是留够时间稳稳接上下一段？",
+        "change": "小球沿一排水鼓自动弹跳。每按一次键翻一圈，正面落鼓能继续加倍，翻到一半落下会清空连击。",
+        "build": "画五只高低不同的鼓，固定小球飞行轨迹，每一圈用相同时间。球上画一个朝向箭头，落鼓时检查朝向。二十秒结算，按一次键重来。",
+        "playtest": "记录玩家在哪一跳主动少转一圈。把下一只鼓提前半秒显示，看看他是否开始按落点控制翻转次数。",
+        "days": 1
+      }
+    ],
+    "designChallenge": {
+      "focus": "速度越快，越要给玩家一小段能看清后续路线的时间。",
+      "impact": "特技光效、计分文字和轨道若都挤在车头，玩家可能连得很高，却讲不清是自己选对了路线还是碰巧落稳。",
+      "test": "用同一条路线做两版，只把计分文字从落点旁挪到车尾。随机在半空暂停，比较两版中玩家能否指出下一段可落地的轨道。"
+    }
+  },
+  {
+    "id": "ref-big-walk",
+    "title": "大步走",
+    "titleEn": "Big Walk",
+    "year": 2026,
+    "genres": [
+      "社交协作",
+      "解谜",
+      "休闲"
+    ],
+    "tags": [
+      "Big Walk",
+      "合作解谜",
+      "隔音玻璃",
+      "手势",
+      "邻近语音",
+      "非语言沟通",
+      "十二月选读"
+    ],
+    "mechanics": [
+      "距离和墙壁改变声音",
+      "靠手势接力传递线索"
+    ],
+    "core": "和朋友在岛上边走边聊，离得越远声音越轻，隔着墙也可能听不清。碰上隔音玻璃，能看懂线索的人未必够得到机关，队友只好隔着玻璃比划，商量出一套双方都懂的信号。",
+    "lesson": "同一个挥手动作，第一次可能只是在打招呼，到了下一间房就能代表「这块不对」。看见队友没等自己说完就拿对了东西，是两个人一起学会了什么的证据。",
+    "sourceLabel": "House House · 距离语音与协作工具",
+    "sourceUrl": "https://bigwalk.game/presskit/",
+    "url": "https://store.steampowered.com/app/1478500/",
+    "yearSourceUrl": "https://store.steampowered.com/app/1478500/?l=schinese",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Multiplayer",
+        "status": "winner",
+        "url": "https://thegameawards.com/categories/best-multiplayer"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Games for Impact",
+        "status": "winner",
+        "url": "https://thegameawards.com/categories/games-for-impact"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Independent Game",
+        "status": "nominee",
+        "url": "https://thegameawards.com/categories/best-independent-game"
+      }
+    ],
+    "video": {
+      "provider": "youtube",
+      "id": "1_y98xKmJXQ",
+      "url": "https://www.youtube.com/watch?v=1_y98xKmJXQ",
+      "creator": "YourGibs",
+      "title": "大步走 · 隔着隔音玻璃模仿姿势",
+      "segment": {
+        "start": 6525,
+        "end": 6555,
+        "cue": "原片 1 小时 48 分 45 秒开始讲隔着玻璃比动作。先挑一个人看，猜他在向谁传递信息。再看另一侧的人，是重复动作、做出回应，还是还在等提示？",
+        "method": "editor",
+        "basis": "chapter"
+      }
+    },
+    "criticNote": {
+      "text": "Christopher Livingston 记下了一次三人接力。两名队友隔着玻璃看不到彼此，他看见一人挥动双臂，就模仿给另一人看。对方立刻放下手里的拼图，换了一块。",
+      "label": "PC Gamer · Christopher Livingston",
+      "url": "https://www.pcgamer.com/games/puzzle/big-walk-review/"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "隔窗打灯",
+        "keep": "把线索和操作分给两个人，让他们自己发明一套暗号。",
+        "change": "两人轮流看同一块屏幕。第一人看见目标图案，用两盏灯录三拍信号。第二人只看灯光，从四张卡里选出目标。",
+        "build": "做四个图案、两盏灯、三拍录制回放和一个交接遮屏。两人约定游戏中不开口，每轮公开正确图案，三轮后互换角色。",
+        "playtest": "不提供暗号表。看两人会不会复用上轮成功的信号。换角色后，原来的接收方能不能原样发回同一个暗号？",
+        "days": 1
+      }
+    ],
+    "designChallenge": {
+      "focus": "要让玩家清楚谁能看见什么，也要留给他们自行创造信号的空间。",
+      "impact": "若收信人错过了一个动作，发信人很难区分是暗号没讲清楚，还是对方根本没看见。",
+      "test": "第一轮发出信号就结束，第二轮让收信人先亮灯示意已就位。比较双方要求重播的次数，再问他们分别把哪一拍理解成了什么。"
+    }
   }
 ]

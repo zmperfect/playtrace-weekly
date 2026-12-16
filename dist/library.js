@@ -42,6 +42,7 @@ const awardEvents = new Map([
   ["The Game Awards", "The Game Awards（TGA）"]
 ]);
 const awardCategories = new Map([
+  ["Best Action Game", "最佳动作游戏"], ["Best Multiplayer", "最佳多人游戏"],
   ["Seumas McNally Grand Prize", "年度大奖"], ["Grand Prize", "年度大奖"],
   ["Game of the Year", "年度游戏"], ["Best Game", "最佳游戏"],
   ["Best Design", "最佳游戏设计"], ["Game Design", "最佳游戏设计"], ["Best Game Design", "最佳游戏设计"],
@@ -154,6 +155,7 @@ function rebuildLibrary() {
       if (releaseYear(row) === releaseYear(game) && !row.yearSourceUrl) row.yearSourceUrl = game.yearSourceUrl;
       if (!row.video && game.video) row.video = game.video;
       if (!row.feelStudy && game.feelStudy) row.feelStudy = game.feelStudy;
+      if (!row.expansion && game.expansion) row.expansion = game.expansion;
       if (!row.designNote && game.designNote) row.designNote = game.designNote;
       if ((!row.designChallenge || row.designChallenge.automatic) && game.designChallenge) row.designChallenge = game.designChallenge;
       if (!row.criticNote && game.criticNote) row.criticNote = game.criticNote;
@@ -439,7 +441,7 @@ function referenceDigest(game, expanded = false) {
   const criticUrl = safeUrl(critic?.url);
   if (criticUrl && typeof critic.text === "string" && critic.text.trim() && typeof critic.label === "string" && critic.label.trim()) {
     const line = element("p", "review-line critic-note");
-    line.append(element("strong", "review-label", "测评观察"), document.createTextNode(critic.text),
+    line.append(element("strong", "review-label", critic.heading || "测评观察"), document.createTextNode(critic.text),
       watchLink(criticUrl, critic.label, `阅读《${game.title}》的测评原文 · ${critic.label}`));
     box.append(line);
   }
@@ -607,7 +609,7 @@ function libraryCard(game, inNotes = false, studyView = false) {
     article.append(genreLinks(game));
     const evidence = yearEvidence(game);
     if (evidence) article.append(evidence);
-    article.append(awardEvidence(game));
+    article.append(issueUpdate(game), awardEvidence(game));
     const mechanisms = game.reference?.mechanics || game.mechanics || tagsOf(game);
     if (Array.isArray(mechanisms) && mechanisms.length) article.append(element("p", "library-mechanics", mechanisms.join(" / ")));
     const digest = referenceDigest(game) || reviewDigest(game);
@@ -615,7 +617,9 @@ function libraryCard(game, inNotes = false, studyView = false) {
     else if (game.mechanic) article.append(element("p", "library-mechanics", game.mechanic));
     const media = element("div", "library-media");
     const watch = videoSection(game, article, media);
-    article.append(media, watch, designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
+    article.append(media, watch);
+    if (game.exercise === "airmail") article.append(airmailExercise());
+    article.append(designChallenge(game, "h4"), expansionStudy(game, article), prototypeIdeas(game, "h4"));
     const topic = genresOf(game).find(genre => studyTopics.has(genre));
     if (topic && game.feelStudy?.exercise) {
       const play = element("a", "guide-back", game.feelStudy.kind === "drive-impact" ? "试玩双人立回和起手提示 A/B" : "试玩 A/B · " + game.feelStudy.exercise);
@@ -649,7 +653,8 @@ function filteredLibrary(filters) {
     }
     const reference = game.reference || {};
     const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
-      reference.core, reference.lesson, game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
+      reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
+      game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
       reference.designChallenge?.focus, reference.designChallenge?.impact, reference.designChallenge?.test,
       ...(Array.isArray(game.prototypeIdeas) ? game.prototypeIdeas.map(idea => idea?.title) : []),
       game.feelStudy?.focus, game.feelStudy?.exercise, ...(reference.mechanics || []), ...genres, ...tagsOf(game), ...tagsOf(reference),

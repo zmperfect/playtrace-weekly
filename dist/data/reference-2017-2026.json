@@ -2065,5 +2065,188 @@
       }
     },
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg?t=1788661023"
+  },
+  {
+    "id": "ref-dead-hand-2026",
+    "title": "Dead Hand",
+    "titleEn": "Dead Hand",
+    "year": 2026,
+    "genres": [
+      "卡牌",
+      "牌组构筑",
+      "Roguelike",
+      "策略"
+    ],
+    "tags": [
+      "牌组构建",
+      "手牌管理",
+      "资源取舍",
+      "生存",
+      "Studio Haute Roche",
+      "十二月选读"
+    ],
+    "mechanics": [
+      "行动与储备共用一手牌",
+      "营火交换"
+    ],
+    "core": "手上的牌有两种价值。打出去能立刻行动，留下来又能为后面提供资源。看见一张能解决眼前问题的牌时，得先看一眼打完还剩什么。",
+    "lesson": "把「出完这手牌，还撑得过下一轮吗」放在出牌之前。可以在玩家举起一张牌时，预览它打出后会留下的资源，再让他自己决定要不要放回去。",
+    "sourceLabel": "Studio Haute Roche · 双重用途与职业牌组",
+    "sourceUrl": "https://store.steampowered.com/app/4631120/Dead_Hand/?l=schinese",
+    "url": "https://store.steampowered.com/app/4631120/",
+    "yearSourceUrl": "https://store.steampowered.com/app/4631120/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4631120/23b47d5c5d5919c93cbe1f32923c30f8ac2ab724/header.jpg?t=1796758640",
+    "video": {
+      "provider": "youtube",
+      "id": "jKVgn3nmGo8",
+      "url": "https://www.youtube.com/watch?v=jKVgn3nmGo8",
+      "creator": "Studio Haute Roche",
+      "title": "Dead Hand · 10 月 Steam 新品节演示",
+      "segment": {
+        "start": 24,
+        "end": 49,
+        "method": "editor",
+        "cue": "这是 10 月试玩版的官方演示，镜头有剪辑。约 0:30 看画面下方抬起的牌，再看左边的 7/18 变为 6/18。下一步你会先看对方剩余的数值，还是自己的余量？"
+      }
+    },
+    "criticNote": {
+      "label": "Steam 社区 · __DrawdE__ 与 1.0.3 公告",
+      "url": "https://steamcommunity.com/app/4631120/",
+      "text": "玩家 __DrawdE__ 喜欢反复尝试不同的升级组合。12 月 10 日的合作更新又让营火多了一次交换机会。升级会跟着牌走，接收方得付费。自己已经用不上的牌，交给搭档还值多少？"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后一盏灯",
+        "keep": "同一张牌能帮你赶路，也能留作维持照明的燃料。",
+        "change": "夜里给海岛送信。每张灯油牌打出时能让小船前进一到三格，遇到风暴时也能烧掉一张来保住灯火。",
+        "build": "摆七格航线和六张牌，牌面分别写 1、2、2、2、3、3。第三格和第六格各有一次风暴，经过时必须再弃一张手牌。抵岸时每张剩牌算一封加急信。",
+        "playtest": "第一局让风暴收任意牌，第二局规定每次只能用三点牌供灯。看试玩者会不会把两张最快的牌一直留在手中，改用小牌赶路。",
+        "days": 1
+      }
+    ],
+    "designChallenge": {
+      "focus": "玩家要能在打出一张牌前，看出自己会放弃哪种后续选择。",
+      "impact": "如果只有结算时才提示资源短缺，玩家只能记住这局手气不好。要是所有牌都显示一长串未来结果，又很难比较眼前几张。",
+      "test": "给出相同的三张牌。第一版只显示当下效果，第二版选中时把即将用掉的储备格描边。请试玩者先指一张下一轮仍想用的牌，出牌后检查它还可不可用。"
+    }
+  },
+  {
+    "id": "ref-dirt-town",
+    "title": "Dirt Town",
+    "titleEn": "Dirt Town",
+    "year": 2026,
+    "genres": [
+      "模拟经营",
+      "生存建造",
+      "休闲",
+      "社交协作"
+    ],
+    "tags": [
+      "沙盒",
+      "物理",
+      "地形",
+      "筑路",
+      "工程车",
+      "十二月选读"
+    ],
+    "mechanics": [
+      "搬运泥土",
+      "用通行结果检验路面"
+    ],
+    "yearNote": "2026 年 12 月开启抢先体验",
+    "core": "在树林里挑一条通往矿点的路线，移走石块、推开土坡、填平低处，再把运输车开上去。挖走的沟和堆起的土会留下来，下一趟车还得经过这里。",
+    "lesson": "让玩家亲自用一次自己造的东西。刚修完的路看着很平，换一辆车过去却会侧倾。车身的倾斜就能告诉人该回到哪一小段补土。",
+    "sourceLabel": "Skyturns · 地形持久化与材料模拟",
+    "sourceUrl": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+    "url": "https://store.steampowered.com/app/5275590/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+    "video": {
+      "provider": "youtube",
+      "id": "dEUmkFtJqs4",
+      "url": "https://www.youtube.com/watch?v=dEUmkFtJqs4",
+      "title": "Dirt Town · 林间修路",
+      "creator": "Oualgene",
+      "segment": {
+        "start": 2682,
+        "end": 2712,
+        "method": "editor",
+        "cue": "开头看车左侧的褐色土路。车头转回来，车顶跟着歪向一边。顺着前面的两条车辙看，你会先削掉高处，还是给低处添一层土？"
+      }
+    },
+    "criticNote": {
+      "text": "实况作者 Oualgene 先在陡坡上反复翻车，后来骑车勘察，发现绕林子反而更好走。路线选择有了代价，勘察也就值得花时间。",
+      "label": "Oualgene · 37:00 重新找路",
+      "url": "https://www.youtube.com/watch?v=dEUmkFtJqs4&t=2220s",
+      "heading": "玩家观察"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "修三铲，送一车",
+        "days": 2,
+        "keep": "路面留下修改痕迹，下一次通车就是验收。",
+        "change": "每趟车出发前只能挪三铲土，不能凭空加土。车上放一颗会滚动的橙子，带着橙子到站才计分。",
+        "build": "侧面画十二列土和一辆自动行进的小车。点击一列取土，再点一列填土。用前后轮的高度差决定车身倾角，用倾角给橙子加速度。",
+        "playtest": "让人先指出最可能掉货的坡。第一次掉落后，留着原来的地形再给三铲，看看他会回去补路，还是试着移平更早的一处凸起。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "玩家只改了一铲土，也要能察觉车轮和货物的反应。",
+      "impact": "若画出的路面与碰撞高度不一致，车会在肉眼看平的地方颠一下。试玩者接下来只能到处乱填。",
+      "test": "固定车速，连续两次经过同一个坑，第二次只填一铲。并排回放轮胎最低点和货物弹起的高度，确认差别出现在动过土的地方。"
+    }
+  },
+  {
+    "id": "ref-seam-wick",
+    "title": "Seam",
+    "titleEn": "Seam",
+    "year": 2026,
+    "genres": [
+      "短平快",
+      "休闲",
+      "动作"
+    ],
+    "tags": [
+      "一键",
+      "单键",
+      "节奏",
+      "反应",
+      "街机",
+      "Wick",
+      "裂缝",
+      "穿云邮差",
+      "十二月选读"
+    ],
+    "mechanics": [
+      "按住压低张力",
+      "主动松手恢复握力"
+    ],
+    "core": "按住石板中间的裂缝，张力会下降，握力也会消耗。松手可以恢复握力，裂缝却又开始张开。握力用尽会有 1.6 秒无法按压，石板每崩掉一块，下一轮就更难守。第五次碎裂时结算坚持的秒数。",
+    "lesson": "松手也能是一件值得练习的事。裂缝几乎合拢时继续按，消耗还在，收益却越来越小。试试在它看起来还不够安全的时候松手。",
+    "sourceLabel": "Wick · itch.io 规则与试玩",
+    "sourceUrl": "https://wickseam.itch.io/seam",
+    "url": "https://wickseam.itch.io/seam",
+    "action": "试玩原作",
+    "exercise": "airmail",
+    "criticNote": {
+      "label": "Wick · 开发日志与 12 月 3 日修正",
+      "url": "https://wickseam.itch.io/seam/devlog/1822365/the-69-seconds-was-my-script-not-the-game",
+      "text": "作者记录过一个有用的失败。加速警告放在角落，试玩者连玩两次都没读到。视线一直留在裂缝上，最该变化的也许就是裂缝本身。",
+      "heading": "开发手记"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "穿云邮差",
+        "days": 1,
+        "keep": "按住得到眼前的好处，主动松开给下一次操作留余地。",
+        "change": "把压力换成飞行高度。按住借风升高，松开滑翔回气。风力耗尽就停吹一秒，十二秒内尽量多穿过几只邮环。",
+        "build": "画一架纸飞机和五个高低错开的邮环，横向自动前进。用一个按键控制升降，给转向留一点惯性。",
+        "playtest": "先一直按到停吹，再试着在穿环前提早松手。比较两次的穿环数与停吹次数，看看提前松手在哪个环最划算。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "玩家正盯着裂缝，怎么让他提前察觉自己的握力快没了？",
+      "impact": "只在角落显示数字，玩家可能一直按到失去控制，误以为触屏没反应。",
+      "test": "用同一条压力曲线做两版。一版只保留角落的握力条，另一版在握力余下两成时让指尖附近的光圈收紧。比较第一次松手时还剩多少握力。"
+    }
   }
 ]

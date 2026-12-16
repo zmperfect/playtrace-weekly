@@ -10,15 +10,15 @@
           "source": "Steam",
           "signal": "Steam 热玩榜第 91 名，较上周上升 56 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「在这款激烈残酷的动作射击游戏中，你将击杀无数嗜血凶恶的敌人，夺回巢都特提恩」（摘自商店介绍）",
-          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "mechanic": "小队想去岔路搜东西，走多远才算掉队？靠近同伴能建立连携，摆脱贴身的敌人后，连携能帮你补回蓝色韧性条。",
+          "prompt": "两人分头去拿奖励时，如果只要有一个人留在中间，就能让两边继续互相照应，谁会留下来？",
           "url": "https://store.steampowered.com/app/1361210/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/ss_eea5f1aae5032babe3f1cdbd0c8e32272f4787c5.jpg?t=1796672718",
           "action": "查看 Steam 商店",
           "tags": [
             "合作",
-            "玩家对战环境",
-            "第一人称射击"
+            "队伍站位",
+            "韧性恢复"
           ],
           "genres": [
             "社交协作",
@@ -29,10 +29,17 @@
           ],
           "video": {
             "provider": "youtube",
-            "id": "3dEMeYy7_7E",
-            "title": "Warhammer 40,000: Darktide - Gameplay de Primeiras Impressões",
-            "creator": "Põe Pra 2 Co-op Gaming",
-            "url": "https://www.youtube.com/watch?v=3dEMeYy7_7E",
+            "id": "7Ccip7MGTCY",
+            "url": "https://www.youtube.com/watch?v=7Ccip7MGTCY",
+            "title": "[2025 Relevant] USEFUL THINGS You Need To Know As A Beginner! | Warhammer40k: DARKTIDE",
+            "creator": "Ryken XIV",
+            "segment": {
+              "start": 495,
+              "end": 524,
+              "method": "editor",
+              "cue": "从教程的「What is Coherency」看起。把注意力放在队友距离和血条上方的蓝条。队友就在身旁，蓝条却没回升时，还要看有没有敌人贴身。",
+              "basis": "chapter"
+            },
             "preview": {
               "provider": "steam",
               "src": "https://video.fastly.steamstatic.com/store_trailers/1361210/518016/7ef596ad69cc26907f4f275d6a26a651db223d15/1750677715/microtrailer.mp4",
@@ -52,42 +59,49 @@
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/1361210/",
           "review": {
-            "core": "渣滓：不那么轮椅但飘逸的角色，喜欢闪避的买就完了。",
-            "appeal": "首先说结论：这是我在steam上最喜欢的射击游戏，没有之一。",
+            "core": "四个人可以排成一条链。只要相邻的队员还在连携范围内，队首和队尾也能连上。中间那个人一拐弯，就可能把整队拆成两组。",
+            "appeal": "PC Gamer 的 Sean Martin 提到，独自行动时，即使能靠近战击败敌人补回韧性，压力依旧更大。最值得借的是让「回头等一下」也有用。落后的同伴追上来，两个人都受益。",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561199170122378/recommended/1361210/"
+                "label": "Steam · kuli 的连携与韧性测试",
+                "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3094028505"
+              },
+              {
+                "label": "PC Gamer · Sean Martin 等人的组队体验",
+                "url": "https://www.pcgamer.com/warhammer-40k-darktide-tips-hints/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199170122378/recommended/1361210/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199170122378/recommended/1361210/"
+            ]
           },
           "prototypeIdeas": [
             {
-              "title": "瓷器传送带",
-              "keep": "留下读懂前摇、在正确瞬间出手的判断。",
-              "change": "把敌人的起手换成传送带抖动。按早了会让盘子撞到挡板，按晚了会漏接；连续看准才会出现不同节奏的下一批。",
-              "build": "画一条带子、一个盘子和一块挡板。实现三种预警动画、一键接盘、成功和碎裂反馈，十个盘子结算。",
-              "playtest": "试一次正常预警、一次遮住预警；看接盘率和试玩者说出的视觉线索是否对应。",
+              "title": "雪地里的第三盏灯",
+              "keep": "让站在中间的人决定队伍能否连成一线。",
+              "change": "两名队友沿平行雪道自动前进。你提灯走在中间，三盏灯相连就一起回暖。岔路有热茶，绕去拿会让另一边暂时断开。",
+              "build": "画两条雪道、三个光圈和三根温度条。左右键移动中间的灯，放三杯热茶。坚持 40 秒，按全队剩余温度计分。",
+              "playtest": "第二次把热茶放得更远。看玩家会不会先等落后的人回暖，再跑去拿茶。",
               "days": 1
             }
           ],
           "designChallenge": {
-            "focus": "在「瓷器传送带」里，试玩者能提前看出这条关系吗？留下读懂前摇、在正确瞬间出手的判断。",
-            "impact": "如果只能在操作结束后理解结果，重开时试玩者仍会逐个试选项，难以有意重现上次的结果。",
-            "test": "先把「瓷器传送带」的起始局面画在纸上，让人圈出会随选择改变的地方。带着这个预测再试一次。试一次正常预警、一次遮住预警；看接盘率和试玩者说出的视觉线索是否对应。",
-            "automatic": true
+            "focus": "怎样让站在中间的人知道，自己再走一步就会让队伍断开？",
+            "impact": "等温度掉了才闪红，玩家很容易以为同伴踩到了雪坑。直接画满屏大圆，又会挡住奖励。",
+            "test": "两次跑同一段雪道。第一轮只显示温度，第二轮加一条接近断开时变细的光线。记录玩家能否在同伴受冻前主动回头。"
+          },
+          "titleEn": "Warhammer 40,000: Darktide",
+          "issueUpdate": {
+            "date": "2026-12-08",
+            "text": "新职业 Sisters Novitiate 的一项天赋按连携范围内的同伴人数恢复韧性，同伴也能获得一半的恢复量。可以用它观察多等一个人值不值。",
+            "label": "Fatshark · 新职业天赋",
+            "url": "https://playdarktide.com/news/the-sisters-novitiate-class-dlc-available-now-alongside-a-free-update"
           }
         },
         {
           "id": "steam-367520",
-          "title": "Hollow Knight",
+          "title": "空洞骑士",
           "source": "Steam",
           "signal": "Steam 热玩榜第 82 名，较上周上升 45 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「连贯紧凑的 2D 操控：躲避攻击，向前冲刺，并使用骨钉技艺击败致命的敌人」（摘自商店介绍）",
+          "mechanic": "横斩碰到目标时，盔甲闪白，小骑士也被轻轻顶开。下一次出手前先看脚下，刚才够得着的距离，这次还够吗？",
           "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
           "url": "https://store.steampowered.com/app/367520/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.jpg?t=1776125684",
@@ -136,38 +150,36 @@
             }
           ],
           "review": {
-            "core": "战斗同样干脆利落：平砍、下劈拼刀、冲刺闪避与灵魂法术手感丝滑精准，搭配几十枚护符自由构筑流派。",
-            "appeal": "在继续探索了半个小时后逐渐感受到了乐趣，几个小时后开始上头。",
+            "core": "横斩碰到目标时，盔甲闪白，小骑士也被轻轻顶开。下一次出手前先看脚下，刚才够得着的距离，这次还够吗？",
+            "appeal": "PC Gamer 的评测特别提到命中时的脆响和小幅后退。第一遍开声音，第二遍静音，只看盔甲的亮灭。试着数两次命中数，哪一下最容易漏掉？",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561198069193409/recommended/367520/"
+                "label": "Team Cherry · 游戏与战斗介绍",
+                "url": "https://www.hollowknight.com/"
               },
               {
-                "label": "体验原评",
-                "url": "https://steamcommunity.com/profiles/76561198288354388/recommended/367520/"
+                "label": "PC Gamer · Hollow Knight 评测",
+                "url": "https://www.pcgamer.com/hollow-knight-review/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198069193409/recommended/367520/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198288354388/recommended/367520/"
-          }
+            ]
+          },
+          "titleEn": "Hollow Knight"
         },
         {
           "id": "steam-1304930",
-          "title": "The Outlast Trials",
+          "title": "逃生：试炼",
           "source": "Steam",
           "signal": "Steam 热玩榜第 88 名，较上周上升 37 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「Collect documents and items that will help prove Murkoff’s malpractice against its patients.」（摘自商店介绍）",
-          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "mechanic": "警察局关卡里，电视给出符号，附近区域里相同的标记指向门钥匙。离开电视之后，你既要记住图案，还得记得它属于哪一扇门。",
+          "prompt": "如果你只来得及给队友喊两个词，会报图案，还是先报房间名？",
           "url": "https://store.steampowered.com/app/1304930/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/e50793028d3c31ee9db0ecf223089730bf1cd12a/ss_e50793028d3c31ee9db0ecf223089730bf1cd12a.jpg?t=1796927319",
           "action": "查看 Steam 商店",
           "tags": [
-            "恐怖",
-            "多人",
-            "合作"
+            "合作恐怖",
+            "符号配对",
+            "空间记忆"
           ],
           "genres": [
             "社交协作",
@@ -175,54 +187,71 @@
             "动作"
           ],
           "video": {
-            "provider": "steam",
-            "src": "https://video.fastly.steamstatic.com/store_trailers/1304930/686943/d69c881cf5c0097bddd1020d0d95c5c5b6910d7c/1750671232/microtrailer.mp4",
-            "title": "官方实机短片",
-            "silent": true,
-            "creator": "Steam 商店",
+            "provider": "youtube",
+            "id": "SzwGcxmDm08",
+            "url": "https://www.youtube.com/watch?v=SzwGcxmDm08",
+            "title": "EASIEST METHOD! 2025 How To Complete \"Kill The Snitch\" - Outlast Trials",
+            "creator": "Jacksonn",
             "segment": {
-              "start": 0,
-              "end": 5,
-              "cue": "Steam 实机短片「The Outlast Trials - Accolades Trailer」",
-              "method": "official"
+              "start": 287,
+              "end": 315,
+              "method": "editor",
+              "cue": "含恐怖画面。从教程的「Finding The Symbols」开始。看到提示就暂停，用「地点＋图案」记一次，再看下一处标记能不能和它配对。",
+              "basis": "chapter"
             },
-            "url": "https://store.steampowered.com/app/1304930/"
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/1304930/686943/d69c881cf5c0097bddd1020d0d95c5c5b6910d7c/1750671232/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 5,
+                "cue": "Steam 实机短片「The Outlast Trials - Accolades Trailer」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/1304930/"
+            }
           },
           "year": 2024,
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/1304930/",
           "review": {
-            "core": "二、不妨在地图中增加密室（可获取文档或成就）或可探索点（在此表扬密室与隐藏解谜成就）。",
-            "appeal": "画面和声音都很治愈，三年的抑郁症在玩这款游戏5个小时后就痊愈了",
+            "core": "同一套配对规则会在不同房间重复。一个人可以留在电视旁报图案，另一个人去找。只喊「爱心」很容易弄混，补上「哪扇门」才是一条能用的线索。",
+            "appeal": "被打断后还记得上一条线索，重逢时就有话可说。PC Gamer 的 Nova Wright 在抢先体验时也指出了反例，熟练的小队反复找钥匙，紧张感很快就变成了跑腿感。",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561198835559057/recommended/1304930/"
+                "label": "Pro Game Guides · Saqib Soomro 的警局钥匙流程",
+                "url": "https://progameguides.com/outlast-trials/the-outlast-trials-how-to-find-all-keys-in-kill-the-snitch/"
               },
               {
-                "label": "体验原评",
-                "url": "https://steamcommunity.com/profiles/76561199827816607/recommended/1304930/"
+                "label": "PC Gamer · Nova Wright 的合作试玩",
+                "url": "https://www.pcgamer.com/the-outlast-trials-opening-moments-are-beyond-terrifying-but-it-loses-steam-fast-in-multiplayer/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198835559057/recommended/1304930/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199827816607/recommended/1304930/"
+            ]
           },
           "prototypeIdeas": [
             {
-              "title": "猜《The Outlast Trials》的下一步",
-              "keep": "先做观察练习。从《The Outlast Trials》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
-              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
-              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
-              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "title": "开幕前的道具间",
+              "keep": "离开提示区后，得记住哪个地点对应哪个图案。",
+              "change": "舞台监督只给你看三秒钟的布景单。两间化妆室各要一件道具，中途临时交换演员的出场顺序。你可以折返查单，但幕布还会继续升起。",
+              "build": "画两扇门、六件图形道具和一张布景单。用倒计时控制幕布，拖动道具交给演员。二十秒后揭晓两间房的结果。",
+              "playtest": "第二轮只换演员出场顺序。看玩家是否会把图形和房间名一起念出来，还是仍按看到的先后顺序拿取。",
               "days": 1
             }
           ],
           "designChallenge": {
-            "focus": "结合这条描述「二、不妨在地图中增加密室（可获取文档或成就）或可探索点（在此表扬密室与隐藏解谜成就）。」，取《The Outlast Trials》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
-            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
-            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
-            "automatic": true
+            "focus": "怎样让中途的打断改变玩家的判断，又不让人来回白跑？",
+            "impact": "每次打断都迫使玩家从头再看，大家很快会把走回屏幕当成固定流程。",
+            "test": "同样中断两秒，一版清空提示，一版只在车票上保留站名。比较折返次数，再问每次回头具体想确认哪条线索。"
+          },
+          "titleEn": "The Outlast Trials",
+          "issueUpdate": {
+            "date": "2026-12-08",
+            "text": "第八季的 Winter Kills 限时活动要求玩家寻找热源，还能把写着自己名字的礼物送到出口旁。可以想想，多绕一个房间要付出多少保暖时间。",
+            "label": "Red Barrels · 第八季公告",
+            "url": "https://redbarrelsgames.com/support/projectcerberus-patchnotes/"
           }
         },
         {
@@ -231,15 +260,15 @@
           "source": "Steam",
           "signal": "Steam 热玩榜第 93 名，较上周上升 33 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「全球配对确保公平对局：系统将依据相近的战力进行配对，有效抑制纯粹的装备压制」（摘自商店介绍）",
-          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "mechanic": "在野外倒下，部分兑换材料会装进只有原主能打开的遗失背包。捡到的人能看到失主是谁，可以寄回去，也可以拿去拍卖。",
+          "prompt": "如果背包上的名字，恰好是昨天帮过你的人，你还会给它标同样的价吗？",
           "url": "https://store.steampowered.com/app/1818450/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1818450/39def7a64e5c7e2376c9dc3c59e3daf7953cbe2e/ss_39def7a64e5c7e2376c9dc3c59e3daf7953cbe2e.jpg?t=1797021203",
           "action": "查看 Steam 商店",
           "tags": [
-            "第一人称射击",
-            "大型多人在线角色扮演",
-            "玩家对战"
+            "开放世界",
+            "遗失背包",
+            "玩家交易"
           ],
           "genres": [
             "射击",
@@ -247,71 +276,88 @@
             "动作"
           ],
           "video": {
-            "provider": "steam",
-            "src": "https://video.fastly.steamstatic.com/store_trailers/1818450/272308693/5c01c2d3eb5f869d09a391d208fd15aac3481502/1796151616/microtrailer.mp4",
-            "title": "官方实机短片",
-            "silent": true,
-            "creator": "Steam 商店",
+            "provider": "youtube",
+            "id": "OjWOF1_prhc",
+            "url": "https://www.youtube.com/watch?v=OjWOF1_prhc",
+            "title": "5 More tips for StalCraft",
+            "creator": "MaximumAggro",
             "segment": {
-              "start": 0,
-              "end": 8,
-              "cue": "Steam 实机短片「STALZONE — Frozen Wind trailer」",
-              "method": "official"
+              "start": 112,
+              "end": 140,
+              "method": "editor",
+              "cue": "旧版 STALCRAFT 教程，从「Lost backpack Owner search」开始。留意查找失主时能知道哪些信息。光知道名字，和知道对方属于哪一方，会改变你的决定吗？",
+              "basis": "chapter"
             },
-            "url": "https://store.steampowered.com/app/1818450/"
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/1818450/272308693/5c01c2d3eb5f869d09a391d208fd15aac3481502/1796151616/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 8,
+                "cue": "Steam 实机短片「STALZONE — Frozen Wind trailer」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/1818450/"
+            }
           },
           "year": 2022,
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/1818450/",
           "review": {
-            "core": "作为FPS游戏，希望将来能把射击手感做得更好，加大武器威力的同时增加更高的后坐力，尤其在连射时叠加的后坐力表现；",
-            "appeal": "I enjoy crafting and just wish there was more of that in here from the start.",
+            "core": "背包把一次损失拆成两个人的选择。拾到的人可以把包交还或开价，失主则要衡量取回它能省下多少时间。可以交易的是取回材料的机会。",
+            "appeal": "同一串名字能触发不同的规矩。Steam 玩家 Kashra Fall 说哪怕是对手也会把包寄回去，Kanaya 则先查阵营，同阵营免费寄回，遇到对手才挂拍卖。",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561198006415097/recommended/1818450/"
+                "label": "Steam 社区 · 物品掉落与背包归属",
+                "url": "https://steamcommunity.com/app/1818450/discussions/0/3950280854049435760/"
               },
               {
-                "label": "体验原评",
-                "url": "https://steamcommunity.com/profiles/76561197991061097/recommended/1818450/"
+                "label": "Steam 社区 · Kashra Fall 和 Kanaya 的选择",
+                "url": "https://steamcommunity.com/app/1818450/discussions/0/5822622429938513669/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198006415097/recommended/1818450/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561197991061097/recommended/1818450/"
+            ]
           },
           "prototypeIdeas": [
             {
-              "title": "猜《STALZONE》的下一步",
-              "keep": "先做观察练习。从《STALZONE》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
-              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
-              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
-              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "title": "失物招领处的熟人",
+              "keep": "让拾到的东西带着原主的名字，拾到的人也有自己的利益。",
+              "change": "经营一间车站失物处。每天只容得下一件免费寄回的包裹，其他包裹要失主付邮费。第二天有位失主会回来，手上提着你的行李。",
+              "build": "用四张人物卡、两天的收件单和一枚免邮章。预写三条回信，按前一天的选择决定次日谁主动帮你付邮费。",
+              "playtest": "让同一个失主第二次出现，一版只显示编号，一版保留姓名与上次的回信。看玩家会不会主动认出对方，改掉原来的分配顺序。",
               "days": 1
             }
           ],
           "designChallenge": {
-            "focus": "结合这条描述「作为FPS游戏，希望将来能把射击手感做得更好，加大武器威力的同时增加更高的后坐力，尤其在连射时叠…」，取《STALZONE》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
-            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
-            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
-            "automatic": true
+            "focus": "失主的名字得让人记得住，又不能直接替玩家决定该帮谁。",
+            "impact": "名字只闪一下，包裹就只剩价格差异。给每个人加好感分，又容易变成每次只帮分数最高的人。",
+            "test": "把相同的两批包裹交给试玩者，分别显示姓名、姓名加一句上次的来信。最后收起名单，请他讲讲自己记得哪位失主，为什么。"
+          },
+          "titleEn": "STALCRAFT: X",
+          "issueUpdate": {
+            "date": "2026-12-09",
+            "text": "圣诞树活动也给拾取物安排了两种去处。礼物可以带回基地卖掉，也能自己拆出装饰品升级树。对比遗失背包，少了失主的名字，决定会不会快很多？",
+            "label": "EXBO · 节日更新",
+            "url": "https://store.steampowered.com/news/app/1818450/view/719049336226320024"
           }
         },
         {
           "id": "steam-553850",
-          "title": "HELLDIVERS™ 绝地潜兵2",
+          "title": "绝地潜兵 2",
           "source": "Steam",
           "signal": "Steam 热玩榜第 24 名，较上周上升 12 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「投入这款紧张刺激且疯狂的第三人称射击游戏，应征成为绝地潜兵，穿越战火肆虐的星系，为自由而战」（摘自商店介绍）",
-          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "mechanic": "样本由个人携带，带上撤离机后全队共享。携带者倒下会把样本掉在原地，其他人能捡起接手。谁去拿、何时回头，成了临走前的最后一次分工。",
+          "prompt": "队友离出口只差几步，掉在远处的样本却够全队升级。谁最适合折返？",
           "url": "https://store.steampowered.com/app/553850/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/aed08979e15f54798f287dd8820fb5838476b5fa/ss_aed08979e15f54798f287dd8820fb5838476b5fa.jpg?t=1796723888",
           "action": "查看 Steam 商店",
           "tags": [
-            "在线合作",
-            "玩家对战环境",
-            "第三人称射击"
+            "团队撤离",
+            "共享奖励",
+            "样本回收"
           ],
           "genres": [
             "社交协作",
@@ -319,52 +365,90 @@
             "动作"
           ],
           "video": {
-            "provider": "steam",
-            "src": "https://video.fastly.steamstatic.com/store_trailers/553850/586622/3bec9e0e2b094162eabe087ca13ff91da51ea120/1750550136/microtrailer.mp4",
-            "title": "官方实机短片",
-            "silent": true,
-            "creator": "Steam 商店",
+            "provider": "youtube",
+            "id": "Xj_gkqUb_MY",
+            "url": "https://www.youtube.com/watch?v=Xj_gkqUb_MY",
+            "title": "Stop STRUGGLING for Samples in HD2",
+            "creator": "JustAverage",
             "segment": {
-              "start": 0,
-              "end": 8,
-              "cue": "Steam 实机短片「Co-op & Combat Trailer (US-EN)」",
-              "method": "official"
+              "start": 331,
+              "end": 360,
+              "method": "editor",
+              "cue": "从「Don’t Get Greedy」看起，5:56 转入「Samples Are Shared」。先替小队决定何时该收手，再想想，知道样本全队共享后，你还会让同一个人去捡吗？",
+              "basis": "chapter"
             },
-            "url": "https://store.steampowered.com/app/553850/"
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/553850/586622/3bec9e0e2b094162eabe087ca13ff91da51ea120/1750550136/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 8,
+                "cue": "Steam 实机短片「Co-op & Combat Trailer (US-EN)」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/553850/"
+            }
           },
           "year": 2024,
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/553850/",
           "review": {
-            "core": "载着我这类喜欢独特射击与社交游戏的玩家",
-            "appeal": "",
+            "core": "样本到手和结算之间还隔着撤离。样本盒掉在地上后，地图会给出标记，别人也能代为带走。有人跑完全程，有人只接最后一棒，两人拿到的样本数相同。",
+            "appeal": "Digital Trends 的 Tomas Franzese 记得一次撤离失败，四十分钟攒的样本都丢了。时间投入让折返有了分量。PC Gamer 的 Harvey Randall 也记录过误会，有人以为队友把共享资源抢走了。",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561198974692261/recommended/553850/"
+                "label": "PC Gamer · Sean Martin 的样本回收说明",
+                "url": "https://www.pcgamer.com/helldivers-2-samples-farm/"
+              },
+              {
+                "label": "Digital Trends · Tomas Franzese 评测",
+                "url": "https://www.digitaltrends.com/gaming/helldivers-2-ps5-review/"
+              },
+              {
+                "label": "PC Gamer · Harvey Randall 的组队观察",
+                "url": "https://www.pcgamer.com/some-helldivers-2-players-are-inexplicably-killing-each-other-for-resources-despite-a-dozen-different-ui-elements-telling-you-theyre-shared/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198974692261/recommended/553850/"
+            ]
           },
           "prototypeIdeas": [
             {
-              "title": "猜《HELLDIVERS™ 绝地潜兵2》的下一步",
-              "keep": "先做观察练习。从《HELLDIVERS™ 绝地潜兵2》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
-              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
-              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
-              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
-              "days": 1
+              "title": "打烊前的最后一盘",
+              "keep": "一人携带，全队受益。倒计时将至时，谁该回去接手？",
+              "change": "切换控制两名点心师，端盘走得慢，却能沿长桌把盘子滑给同伴。盘子滑过头就得绕去捡。打烊时只结算摆进橱窗的点心。",
+              "build": "画两排错开的长桌、两位点心师和三个托盘。按键切人，方向键走，空格滑盘。二十秒结算，所有人共用一个分数。",
+              "playtest": "把最后一盘放在单人往返来不及的位置。观察玩家第二局会不会提前留一个人在橱窗旁接盘。",
+              "days": 2
             }
           ],
           "designChallenge": {
-            "focus": "结合这条描述「载着我这类喜欢独特射击与社交游戏的玩家」，取《HELLDIVERS™ 绝地潜兵2》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
-            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
-            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
-            "automatic": true
+            "focus": "队友接走样本的瞬间，怎么让原来的携带者知道自己也得到了好处？",
+            "impact": "只让原持有者的数字清零，即使最后结算写着共享，交接时也像是把自己的收益白送了。",
+            "test": "固定一次交接。一版只换携带者的头像，另一版同时保留全队的「在途」和「已上船」两栏。结算前分别问两名试玩者，现在离开各能拿到多少。"
+          },
+          "titleEn": "HELLDIVERS 2",
+          "issueUpdate": {
+            "date": "2026-12-08",
+            "text": "8.0.0 允许拿起并抛出样本盒。把它交给离撤离点更近的人，能不能省下一趟路？上方教程讲的是更新前就有的共享规则。",
+            "label": "Arrowhead · 8.0.0 更新说明",
+            "url": "https://store.steampowered.com/news/app/553850/view/708915602349098093"
           }
         }
-      ]
+      ],
+      "designNote": {
+        "label": "十二月选读 · 新增 7 款",
+        "title": "什么时候松手，反而更有用？",
+        "intro": "看米娜钻地跃起，和《电车炫客》一起踩准落点。还有《影之刃零》《大步走》、Dead Hand、Dirt Town 和 Seam，附 12 秒试玩《穿云邮差》。",
+        "query": "十二月选读"
+      },
+      "seriesSelection": {
+        "label": "旧作新玩法 · 12 月 11 日",
+        "title": "《丝之歌》从斜刺借力到海边收线",
+        "intro": "碰到齿轮就要准备横冲，看到水面一动却得等一等。对照本篇与《悲恸之海》的两段实机，试着替玩家挑出按键的时机。",
+        "query": "丝之歌"
+      }
     },
     {
       "id": "2026-W50",
@@ -372,30 +456,40 @@
       "games": [
         {
           "id": "steam-552990",
-          "title": "World of Warships",
+          "title": "战舰世界",
           "source": "Steam",
           "signal": "Steam 热玩榜第 100 名，较上周上升 38 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「在13个国家的科技树中规划航线，通过安装模组、解锁指挥官技能、为舰队搭配涂装与其他外观要素，精心打造属于您的海战策略与风格」（摘自商店介绍）",
-          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "mechanic": "在占领模式中，控制一片区域就能持续得分。对手进入圈内，原持有方就会停分。只要双方都留在圈里，占领进度也会停住。",
+          "prompt": "如果只看双方总分和小地图，能看出哪一次进圈阻止了对方继续得分吗？",
           "url": "https://store.steampowered.com/app/552990/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/69cf32a1a275c1db00b7892cc2e723308737cbfd/ss_69cf32a1a275c1db00b7892cc2e723308737cbfd.jpg?t=1796389398",
           "action": "查看 Steam 商店",
           "tags": [
             "海战",
             "海军",
-            "二战"
+            "二战",
+            "据点争夺",
+            "积分节奏"
           ],
           "genres": [
             "策略",
-            "射击"
+            "射击",
+            "社交协作"
           ],
           "video": {
             "provider": "youtube",
-            "id": "8nrCWB7RA-g",
-            "title": "Let's Play - World of Warships - Sinop | 60 fps | (GAMEPLAY NO COMMENTARY)",
-            "creator": "Lord Caesar Games",
-            "url": "https://www.youtube.com/watch?v=8nrCWB7RA-g",
+            "id": "gQ38OwbOW6g",
+            "title": "战舰世界 · 占领区域",
+            "creator": "DeepDivePatrick",
+            "url": "https://www.youtube.com/watch?v=gQ38OwbOW6g",
+            "segment": {
+              "start": 765,
+              "end": 795,
+              "method": "editor",
+              "cue": "从作者的占点章节开始。先看小地图上圈内有哪些队伍，再看据点图标。试着分辨两件事，谁拥有这个点，谁能靠它继续得分。",
+              "basis": "chapter"
+            },
             "preview": {
               "provider": "steam",
               "src": "https://video.fastly.steamstatic.com/store_trailers/552990/1598359736/d81275f1fbe53a68e429db4f9ebfd1d6011f7d77/1753365505/microtrailer.mp4",
@@ -415,38 +509,37 @@
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/552990/",
           "review": {
-            "core": "如果你是第一次点开《World of Warships》，大概率会有一个误解：这是不是一个“慢一点的射击游戏”。",
-            "appeal": "作为一个男孩，怎么可能不喜欢大舰巨炮的轰鸣呢，怎么可能不被战争中海上发生的那一切传奇故事所吸引呢？",
+            "core": "占领和得分有两套计时。先要在圈内等到占领完成，随后才会按间隔得分。若对方进圈，即使图标还保留原来的颜色，这个点也暂时不会给原持有方加分。",
+            "appeal": "GameSpot 的 Cameron Woolsey 回忆，慢慢绕过小岛后，突然与另一条船擦身而过。占点也有这种反差，等待的时间很长，对手跨过圈线的一瞬间，比分走势就变了。",
+            "coreSourceUrl": "https://wiki.worldofwarships.com/Ship%3AGame_Modes",
+            "appealSourceUrl": "https://www.gamespot.com/reviews/world-of-warships-review/1900-6416247/",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561198930542184/recommended/552990/"
+                "label": "战舰世界 Wiki · 占领模式",
+                "url": "https://wiki.worldofwarships.com/Ship%3AGame_Modes"
               },
               {
-                "label": "体验原评",
-                "url": "https://steamcommunity.com/profiles/76561199317461006/recommended/552990/"
+                "label": "GameSpot · Cameron Woolsey 评测",
+                "url": "https://www.gamespot.com/reviews/world-of-warships-review/1900-6416247/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198930542184/recommended/552990/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199317461006/recommended/552990/"
+            ]
           },
           "prototypeIdeas": [
             {
-              "title": "猜《World of Warships》的下一步",
-              "keep": "先做观察练习。从《World of Warships》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
-              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
-              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
-              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "title": "两座灯塔，一艘渡船",
+              "keep": "进入对方的区域就能让它停分，接管还要再等几秒。",
+              "change": "两队各有一艘渡船。一座灯塔开局就归对方，另一座还没点亮。灯塔每秒为持有方加一分，争夺时停分。先去干扰对方，还是先点亮空塔？",
+              "build": "画两座灯塔和一条水道。点击选目的地，航行需三秒，独占两秒点亮。对手沿固定路线往返，三十秒后比总分。",
+              "playtest": "中途暂停一次，请试玩者预测下一秒哪座塔会亮、哪座塔会加分。再看落后时是否主动驶入对方的灯圈。",
               "days": 1
             }
           ],
           "designChallenge": {
-            "focus": "结合这条描述「如果你是第一次点开《World of Warships》，大概率会有一个误解：这是不是一个“慢一…」，取《World of Warships》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
-            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
-            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
-            "automatic": true
-          }
+            "focus": "如何同时显示据点的归属和它此刻是否在得分？",
+            "impact": "颜色只表示归属时，玩家可能看到自己的灯还亮着，就以为还有分数进账，直到结算才发现追不上了。",
+            "test": "同一局做两版。一版只涂阵营色，另一版把每次加分画成飞向计分板的光点，争夺时光点停下。让玩家在中途指出哪个据点还在产分，记录答对所需时间。"
+          },
+          "titleEn": "World of Warships"
         },
         {
           "id": "steam-4019220",
@@ -454,27 +547,36 @@
           "source": "Steam",
           "signal": "Steam 热玩榜第 71 名，较上周上升 34 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「在《针影裁梦》这款治愈风模拟游戏中，亲自掌控制作服装的全流程」（摘自商店介绍）",
-          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "mechanic": "听客人说清穿衣场合和喜好，先画款式，再选布、裁片、在人台上拼合，最后缝制交付。相同的要求可以做出很不一样的裙子。",
+          "prompt": "如果两件衣服都能让客人满意，哪一处细节会让你一眼认出这是自己做的那件？",
           "url": "https://store.steampowered.com/app/4019220/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/6b964f0ee4ad9041718877ec563b0079c3353ce1/ss_6b964f0ee4ad9041718877ec563b0079c3353ce1.jpg?t=1796307568",
           "action": "查看 Steam 商店",
           "tags": [
             "制作",
             "设计与插画",
-            "温馨惬意"
+            "温馨惬意",
+            "服装设计",
+            "自由搭配",
+            "拼贴"
           ],
           "genres": [
-            "生存建造",
-            "休闲",
-            "模拟经营"
+            "模拟经营",
+            "休闲"
           ],
           "video": {
             "provider": "youtube",
-            "id": "Sae_1wpbnK0",
-            "title": "Dressmaker but I voice the characters pt 1 - Chill Gameplay With Commentary",
-            "creator": "🌸AnjaBoba🌸",
-            "url": "https://www.youtube.com/watch?v=Sae_1wpbnK0",
+            "id": "nQQbNyClAnE",
+            "title": "针影裁梦 · 拼合第一件裙装",
+            "creator": "The Cozy Gaming Club",
+            "url": "https://www.youtube.com/watch?v=nQQbNyClAnE",
+            "segment": {
+              "start": 913,
+              "end": 943,
+              "method": "editor",
+              "cue": "从作者的拼合章节开始。盯住一块裁片，留意它贴上人台后如何改变衣服轮廓。猜猜下一片会接在哪条边，再看作者的选择。",
+              "basis": "chapter"
+            },
             "preview": {
               "provider": "steam",
               "src": "https://video.fastly.steamstatic.com/store_trailers/4019220/1773598328/55042e1338f7c3c2bceab0322f61b697a7950ba9/1789984950/microtrailer.mp4",
@@ -494,38 +596,37 @@
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/4019220/",
           "review": {
-            "core": "因此，本作的核心玩法结构，依然是将一个整体分为平面的部件、标签和元素，由玩家反复进行鼠标点击拖拽拼贴组合，plus点点点接单看剧情，没别的操作了。",
-            "appeal": "没有所谓体力的限制，设计搭配漂亮的衣服不是为了用数值去“战斗”，而只是单纯的设计、制作，还顺便帮助游戏里有趣的姑娘们解决小麻烦。",
+            "core": "订单会提出风格、材质或颜色要求。玩家可以从设计、布料、配饰几个方面凑足需要的分数。裁好的平面布片拼到人台上，才看得出自己的搭配最后是什么模样。",
+            "appeal": "《黎明报》的 Nazish Talati 提到，设计定下后游戏就备好了纸样，裁片也容易在人台上就位。少花时间对付难缝的接缝，就有余力多试一种搭配，甚至给同一位客人再做一版。",
+            "coreSourceUrl": "https://www.dawn.com/news/2048704",
+            "appealSourceUrl": "https://www.dawn.com/news/2048704",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561198828124780/recommended/4019220/"
+                "label": "Cozy Lives · 制衣流程",
+                "url": "https://store.steampowered.com/app/4019220/Dressmaker?l=schinese"
               },
               {
-                "label": "体验原评",
-                "url": "https://steamcommunity.com/profiles/76561199500406293/recommended/4019220/"
+                "label": "Dawn · Nazish Talati 评测",
+                "url": "https://www.dawn.com/news/2048704"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198828124780/recommended/4019220/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199500406293/recommended/4019220/"
+            ]
           },
           "prototypeIdeas": [
             {
-              "title": "猜《针影裁梦》的下一步",
-              "keep": "先做观察练习。从《针影裁梦》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
-              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
-              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
-              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "title": "留一块给落款",
+              "keep": "一张订单给出约束，最后的作品还留得下个人偏好。",
+              "change": "改做三块拼布的手袋。客人只指定两种特征，满足后第三块可自由搭配。交货时客人说出自己最喜欢哪个细节。",
+              "build": "六块带花纹的布片，三个吸附位置，两位客人。拖入立刻显示拼好的手袋，交货后把两件作品并排挂上墙。",
+              "playtest": "把同一张订单交给三个人。看他们能否做出三件都合格的不同作品，并说出哪一处是特意留给自己的。",
               "days": 1
             }
           ],
           "designChallenge": {
-            "focus": "结合这条描述「因此，本作的核心玩法结构，依然是将一个整体分为平面的部件、标签和元素，由玩家反复进行鼠标点击拖拽…」，取《针影裁梦》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
-            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
-            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
-            "automatic": true
-          }
+            "focus": "怎样把审美要求说清楚，又给不同的搭配留出余地？",
+            "impact": "要求太含糊，交货像碰运气。唯一正确的布片如果被直接点亮，玩家又只需照着提示拖动。",
+            "test": "准备两套能过关的搭配和一套只差一个条件的搭配。先让玩家预测客人会接受哪些，交货后只让客人点评一个具体细节，再看玩家能否只改一块就过关。"
+          },
+          "titleEn": "Dressmaker"
         },
         {
           "id": "steam-252490",
@@ -533,70 +634,89 @@
           "source": "Steam",
           "signal": "Steam 热玩榜第 20 名，较上周上升 8 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「设计和建造基地来存放你的战利品、捍卫你的领土并控制岛上的资源」（摘自商店介绍）",
-          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "mechanic": "把采来的木石搭成小屋，再往工具柜里存维护材料。多接一间房，眼下要花料，以后的维护开销也会增加。",
+          "prompt": "背包只剩一批材料。你愿意今天就把屋子扩出去，还是多留一晚的维护费？",
           "url": "https://store.steampowered.com/app/252490/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.jpg?t=1781536981",
           "action": "查看 Steam 商店",
           "tags": [
             "生存",
             "制作",
-            "多人"
+            "多人",
+            "基地建造",
+            "资源管理",
+            "腐蚀"
           ],
           "genres": [
             "生存建造",
-            "叙事冒险",
+            "社交协作",
             "动作"
           ],
           "video": {
-            "provider": "steam",
-            "src": "https://video.fastly.steamstatic.com/store_trailers/252490/824633/5cc1654f16b5276ffc863ba20a16278255996ceb/1750487790/microtrailer.mp4",
-            "title": "官方实机短片",
-            "silent": true,
-            "creator": "Steam 商店",
+            "provider": "youtube",
+            "id": "LQF_kQjqRoI",
+            "title": "Rust · 两格起步小屋",
+            "creator": "Evil Wurst",
+            "url": "https://www.youtube.com/watch?v=LQF_kQjqRoI",
             "segment": {
-              "start": 0,
-              "end": 7,
-              "cue": "Steam 实机短片「The Primitive Update」",
-              "method": "official"
+              "start": 152,
+              "end": 182,
+              "method": "editor",
+              "cue": "从作者搭建两格小屋的章节开始。先只看地基占了几格，再看墙和门安在哪里。把你觉得可以推迟到明天再建的部分圈出来。",
+              "basis": "chapter"
             },
-            "url": "https://store.steampowered.com/app/252490/"
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/252490/824633/5cc1654f16b5276ffc863ba20a16278255996ceb/1750487790/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 7,
+                "cue": "Steam 实机短片「The Primitive Update」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/252490/"
+            }
           },
           "year": 2018,
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/252490/",
           "review": {
-            "core": "这款游戏生存、建造、探索的底子无可替代，但原版 PVP 服对上班族、萌新太不友好，熬夜建好的房子一觉醒来就被夷为平地，很容易心态爆炸。",
-            "appeal": "The graphics can look beautiful, the combat can be insanely satisfying, and the base-building is addictive.",
+            "core": "地基、墙、屋顶和门窗都会影响维护开销。工具柜储备的材料不够时，建筑会逐渐损坏。于是扩建时除了看背包里够不够，还得估算自己多久能再回来。",
+            "appeal": "Evil Wurst 的两格小屋演示把建造和维护的用料分开列。把储物箱挤进一间小屋，能省下扩建的长期成本。但也有 Steam 玩家抱怨，熬夜盖好的屋子隔天就没了。投入越深，安顿下来的满足感和失去它的挫败感就越强。",
+            "coreSourceUrl": "https://wiki.facepunch.com/rust/the_tool_cupboard",
+            "appealSourceUrl": "https://www.youtube.com/watch?v=LQF_kQjqRoI&t=152",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561199061613796/recommended/252490/"
+                "label": "Facepunch · 工具柜与建筑维护",
+                "url": "https://wiki.facepunch.com/rust/the_tool_cupboard"
               },
               {
-                "label": "体验原评",
-                "url": "https://steamcommunity.com/profiles/76561199062710715/recommended/252490/"
+                "label": "Evil Wurst · 两格小屋用料与实机",
+                "url": "https://www.youtube.com/watch?v=LQF_kQjqRoI&t=152"
+              },
+              {
+                "label": "Steam · 玩家谈下线后的损失",
+                "url": "https://steamcommunity.com/profiles/76561199061613796/recommended/252490/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199061613796/recommended/252490/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199062710715/recommended/252490/"
+            ]
           },
           "prototypeIdeas": [
             {
-              "title": "最后三块木板",
-              "keep": "留下把有限材料用在眼前需求或长期工具上的取舍。",
-              "change": "洪水三轮后到。木板既能堵漏也能垫高工具台，垫高后下一轮可以一次修两处，但这一轮会漏水。",
-              "build": "做一间仓库、三张漏点卡和三块可拖动的木板。只实现堵漏、垫高、涨水三个步骤，第三轮检查库存。",
-              "playtest": "给两个人同样的第一轮，观察他们是否选择不同用途，并能说出愿意承担哪项损失。",
+              "title": "暴雪前的小屋",
+              "keep": "扩建带来更多空间，也会提高下一晚的消耗。",
+              "change": "木材既能搭储物间也能供暖。储物间能装更多木头，夜里也得跟着生火。暴雪那天无法外出采集。",
+              "build": "用方格表示一间小屋和两个可扩建位置。每天选一次采集或扩建，显示库存上限和今晚耗材，五天后结算。",
+              "playtest": "把暴雪从第五晚提前到第三晚，让同一人再玩一次。看他是否会改变扩建日期，并能指出是哪一晚会缺木头。",
               "days": 1
             }
           ],
           "designChallenge": {
-            "focus": "在「最后三块木板」里，试玩者能提前看出这条关系吗？留下把有限材料用在眼前需求或长期工具上的取舍。",
-            "impact": "如果只能在操作结束后理解结果，重开时试玩者仍会逐个试选项，难以有意重现上次的结果。",
-            "test": "先把「最后三块木板」的起始局面画在纸上，让人圈出会随选择改变的地方。带着这个预测再试一次。给两个人同样的第一轮，观察他们是否选择不同用途，并能说出愿意承担哪项损失。",
-            "automatic": true
+            "focus": "如何让玩家在放下新房间之前看懂一次性造价和以后每晚的消耗？",
+            "impact": "如果只显示当前造价，玩家可能觉得库存足够，到暴雪那晚才发现取暖开销已经翻倍，想不起是哪次扩建造成的。",
+            "test": "让玩家在同样的库存下选扩建或等待。第二轮把扩建预览改成两格并排的数字，分别显示施工后余量和还能供暖几夜。比较两轮预测哪晚会耗尽木材的误差。"
           }
         },
         {
@@ -605,15 +725,18 @@
           "source": "Steam",
           "signal": "Steam 热玩榜第 15 名，较上周上升 3 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「《漫威争锋》是一款由漫威IP正版授权、网易自研的超级英雄PVP团队射击游戏」（摘自商店介绍）",
-          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "mechanic": "陆行鲨杰夫能把范围内的队友和对手一起吞下，移动一段再把他们吐出来。同样的一口，可能带队友脱困，也可能把队友带离正在争夺的目标。",
+          "prompt": "只看杰夫吞下角色之后的几秒。如果把出口换到场地另一侧，谁会最先赶回目标区？",
           "url": "https://store.steampowered.com/app/2767030/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/ee1c702df9e455152172d1db35947628c4f41dcf/ss_ee1c702df9e455152172d1db35947628c4f41dcf.jpg?t=1796112012",
           "action": "查看 Steam 商店",
           "tags": [
             "免费开玩",
             "多人",
-            "英雄射击"
+            "英雄射击",
+            "团队协作",
+            "群体位移",
+            "陆行鲨杰夫"
           ],
           "genres": [
             "射击",
@@ -622,10 +745,17 @@
           ],
           "video": {
             "provider": "youtube",
-            "id": "Os1PgzleTyU",
-            "title": "Invisible Woman cosplay MARVEL RIVALS gameplay",
-            "creator": "Kat MacDonald",
-            "url": "https://www.youtube.com/watch?v=Os1PgzleTyU",
+            "id": "VNVwzVPXfQU",
+            "title": "漫威争锋 · 杰夫的群体位移",
+            "creator": "BIG Bodsta",
+            "url": "https://www.youtube.com/watch?v=VNVwzVPXfQU",
+            "segment": {
+              "start": 350,
+              "end": 380,
+              "method": "editor",
+              "cue": "从作者的终极技能章节开始。看杰夫吞下角色后往哪里游，再比较大家出来时与目标区的距离。片段来自 2025 年，重点看位置变化。",
+              "basis": "chapter"
+            },
             "preview": {
               "provider": "steam",
               "src": "https://video.fastly.steamstatic.com/store_trailers/2767030/1844208219/d56e70fe46d51ca0616ed5bfc4dbc9636fb94730/1786091746/microtrailer.mp4",
@@ -645,38 +775,37 @@
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/2767030/",
           "review": {
-            "core": "对于普通玩家建议当成电子手办来玩，没事就低强度排位拿拿奖励，去时代广场社交聊天，一起玩玩pve刷刷刷，和一些新的娱乐模式。",
-            "appeal": "The game is fun, great that when it came out there was finally another good hero shooter game.",
+            "core": "杰夫的终极技能会同时影响两队。吞下后，队友获得治疗，对手受到伤害。之后大家会被带到新的位置。评估这次操作时，除了数吞下多少人，还得看哪一队先回到目标区。",
+            "appeal": "PC Gamer 的 Morgan Park 记录过玩家 EndergirlQueen 分享的一次反转，杰夫把一整队带出了地图，自己也一起出局。一个平时负责治疗的角色，借助场地边缘就能改变整场争夺。",
+            "coreSourceUrl": "https://www.marvelrivals.com/20241123/41360_1195674.html",
+            "appealSourceUrl": "https://www.pcgamer.com/games/third-person-shooter/marvel-rival-players-discover-a-little-shark-lad-can-instakill-the-whole-enemy-team-by-eating-them-and-hurling-himself-off-a-cliff/",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561199761525789/recommended/2767030/"
+                "label": "漫威争锋官网 · 陆行鲨杰夫",
+                "url": "https://www.marvelrivals.com/20241123/41360_1195674.html"
               },
               {
-                "label": "体验原评",
-                "url": "https://steamcommunity.com/profiles/76561198154710809/recommended/2767030/"
+                "label": "PC Gamer · Morgan Park 玩家案例",
+                "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rival-players-discover-a-little-shark-lad-can-instakill-the-whole-enemy-team-by-eating-them-and-hurling-himself-off-a-cliff/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199761525789/recommended/2767030/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198154710809/recommended/2767030/"
+            ]
           },
           "prototypeIdeas": [
             {
-              "title": "换班灯塔",
-              "keep": "取团队射击里瞄准同一目标、衔接不同角色动作的思路。",
-              "change": "改成一个人轮流值两班。守灯员照亮海面一处暗礁，接班的引航员只在亮光消失前看得清船要转向哪边。",
-              "build": "做俯视单屏、三处礁石和一艘自动前进的船。用鼠标打灯、左右键转舵，每次交接给灯光固定寿命。",
-              "playtest": "让试玩者跑同一路线两遍，记录第二遍是否提前照到下一处危险，以及为什么提前。",
+              "title": "末班摆渡车",
+              "keep": "一次操作会把两组人同时带走，停车点决定谁占便宜。",
+              "change": "红蓝旅客各有一个站台。摆渡车经过时把圈内所有人接走，只有一次停车机会。蓝客赶上火车得分，红客赶上火车扣分。",
+              "build": "俯视图画两座站台、六名自动步行的旅客和三个停车点。拖车圈人，松手下客，五秒后火车开走。",
+              "playtest": "先摆一个把所有人都载走会吃亏的局面。第二次看玩家是否会主动少接一个人或换个停车点，并说出想让谁赶不上车。",
               "days": 2
             }
           ],
           "designChallenge": {
-            "focus": "在「换班灯塔」里，试玩者能提前看出这条关系吗？取团队射击里瞄准同一目标、衔接不同角色动作的思路。",
-            "impact": "如果只能在操作结束后理解结果，重开时试玩者仍会逐个试选项，难以有意重现上次的结果。",
-            "test": "先把「换班灯塔」的起始局面画在纸上，让人圈出会随选择改变的地方。带着这个预测再试一次。让试玩者跑同一路线两遍，记录第二遍是否提前照到下一处危险，以及为什么提前。",
-            "automatic": true
-          }
+            "focus": "同一次位移会改变多个人的位置，怎样让玩家看清谁被带走、谁被留下？",
+            "impact": "只做一个夸张的吞入特效，玩家容易数清总人数，却说不清哪位队友因此错过了目标。",
+            "test": "固定旅客起点和车速。第一版只显示车内总数，第二版加红蓝座位和落点影子。停车前请玩家指出最先到站的两个人，记录是否猜对。"
+          },
+          "titleEn": "Marvel Rivals"
         },
         {
           "id": "steam-570",
@@ -684,7 +813,7 @@
           "source": "Steam",
           "signal": "Steam 热玩榜第 2 名，较上周上升 1 位。",
           "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
-          "mechanic": "「粉丝们可以收集英雄饰品，和有趣的附加内容，但是进行游戏所需的一切在开始第一场比赛前就已经赋予」（摘自商店介绍）",
+          "mechanic": "小兵通常会沿大路往前走。把野怪引到路口，野怪折返时就可能带着这队小兵一起拐进树林。下次两边的小兵会在哪里相遇，也跟着变了。",
           "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
           "url": "https://store.steampowered.com/app/570/",
           "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_ad8eee787704745ccdecdfde3a5cd2733704898d.jpg?t=1796325005",
@@ -692,7 +821,9 @@
           "tags": [
             "免费开玩",
             "多人在线战术竞技",
-            "多人"
+            "多人",
+            "刀塔2",
+            "刀塔 2"
           ],
           "genres": [
             "多人在线战术竞技",
@@ -734,22 +865,20 @@
             }
           ],
           "review": {
-            "core": "超过120名英雄、繁复的装备主动效果、反补与拉野机制，再加上天赋、魔晶、A杖以及先天技能等层层叠加的系统，让新手在前几十个小时里几乎必然处于茫然状态。",
-            "appeal": "从小我就看人玩dota 他们玩的都是美丽的dota 华丽的团战与多样的装备吸引住了我。",
+            "core": "小兵通常会沿大路往前走。把野怪引到路口，野怪折返时就可能带着这队小兵一起拐进树林。下次两边的小兵会在哪里相遇，也跟着变了。",
+            "appeal": "PC Gamer 的 Chris Thursten 写过两名近战队友争取最后一击的经历。把兵线拉近一点，能让队友少走几步险路。不过队友正想推塔时，拐走一队小兵也可能让他失去掩护。",
             "sources": [
               {
-                "label": "玩法原评",
-                "url": "https://steamcommunity.com/profiles/76561198206615496/recommended/570/"
+                "label": "Valve · 野怪营地与线上小兵的仇恨规则",
+                "url": "https://www.dota2.com/duelingfates"
               },
               {
-                "label": "体验原评",
-                "url": "https://steamcommunity.com/profiles/76561198637136362/recommended/570/"
+                "label": "PC Gamer · Chris Thursten",
+                "url": "https://www.pcgamer.com/dota-2-review-2013/"
               }
-            ],
-            "mode": "excerpts",
-            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198206615496/recommended/570/",
-            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198637136362/recommended/570/"
-          }
+            ]
+          },
+          "titleEn": "Dota 2"
         }
       ]
     },
@@ -844,19 +973,51 @@
               "build": "用一个小三角、三个圆盘和两岸平台做一屏关卡。只实现左右移、跳、斜下冲和命中反弹，用掉的圆盘变灰，落水立即重来。",
               "playtest": "先允许重复使用圆盘，再打开一次性规则。看试玩者会在哪一步停下来观察，重新起跳时有没有改变出手位置。",
               "days": 1
+            },
+            {
+              "title": "风铃响了再收信",
+              "days": 1,
+              "keep": "先有几次容易让人抢按的小动静，真正要按的一次另有信号。",
+              "change": "风会让铃铛摇晃，只有信到时，铃下的红结才会被拽直。按早了会惊走送信的鸟。",
+              "build": "画窗、风铃、红结。每轮随机吹一到三次风，再给一次短暂拉直的信号。做按键判定、收信或飞走的反馈，八封信结算。",
+              "playtest": "一版只听铃声，一版能看见红结但没有声音。换一组风的间隔再玩，看玩家是在数拍子，还是看懂了信号。"
             }
           ],
           "titleEn": "Hollow Knight: Silksong",
           "issueUpdate": {
-            "date": "2026-11-27",
-            "text": "Team Cherry 宣布免费扩展《Sea of Sorrow》计划于 12 月 11 日推出，将开放岛屿、堡垒和海底洞穴。下面的斜刺实机来自本篇。",
-            "label": "Team Cherry 公告",
-            "url": "https://www.teamcherry.com.au/blog/its-cherry-time"
+            "date": "2026-12-11",
+            "text": "免费扩展《悲恸之海》（Sea of Sorrow）已开放。第二幕中段即可寻找入口。第一段看本篇斜刺，第二段看扩展钓鱼。",
+            "label": "Team Cherry 发布公告",
+            "url": "https://www.teamcherry.com.au/blog/sos-release"
           },
           "designChallenge": {
             "focus": "斜刺碰到齿轮后，玩家要在反弹的上升段认出自己已经能横冲了。",
             "impact": "闪光慢半拍，玩家会等着看命中再冲，错过平台。碰撞还没发生就闪，又会诱使人提前转向。",
             "test": "画一个齿轮和侧上方的平台，固定弹起高度。分别在接触当帧和稍后闪光，让人斜刺后接横冲，记下按键相对接触的时间和落空次数。"
+          },
+          "expansion": {
+            "title": "悲恸之海 · 先别收线",
+            "text": "长按控制抛线距离，轻啄几次之后才可能真正咬钩。太早按就会收回空线。PC Gamer 的 Sean Martin 觉得手柄的震动特别有用。试着只看水面判断时机，再想想，没有震动的设备该把哪个信号放大。",
+            "sourceLabel": "PC Gamer · Sean Martin 的钓鱼实测",
+            "sourceUrl": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
+            "video": {
+              "provider": "youtube",
+              "id": "LjhMAx0NgNs",
+              "url": "https://www.youtube.com/watch?v=LjhMAx0NgNs",
+              "creator": "Ayazmon",
+              "title": "Sea of Sorrow · 海边钓鱼",
+              "segment": {
+                "start": 508,
+                "end": 538,
+                "method": "editor",
+                "cue": "把视线放在右下方的水面，觉得该收线了就点一下桌面。约 8:52，鱼虫已经落到大黄蜂身后的灯下。第二遍留意，从水面有动静到鱼虫上岸，中间隔了多久？"
+              }
+            },
+            "designChallenge": {
+              "focus": "轻啄要让人警觉，真正咬钩的那一下又要让人确信可以按了。",
+              "impact": "如果只让手柄震动更强，键鼠玩家容易把第一次轻啄当成确认。反复空手后，他们可能只想背等待时间。",
+              "test": "随机安排一至三次轻啄。关掉震动，一版仅改变水花大小，另一版让真咬钩时的浮标整个沉下去。统计第一次误按和正确收线各有多少次。"
+            }
           }
         },
         {

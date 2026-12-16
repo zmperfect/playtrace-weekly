@@ -99,7 +99,10 @@ function selectedSegment(clip) {
 
 function clockTime(seconds) {
   const whole = Math.floor(seconds);
-  return Math.floor(whole / 60) + ":" + String(whole % 60).padStart(2, "0");
+  const hours = Math.floor(whole / 3600);
+  const minutes = Math.floor(whole / 60) % 60;
+  const prefix = hours ? hours + ":" + String(minutes).padStart(2, "0") : String(minutes);
+  return prefix + ":" + String(whole % 60).padStart(2, "0");
 }
 
 function playableSource(video) {
@@ -201,12 +204,12 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     link.searchParams.set("t", Math.floor(originalPart.start));
     originalUrl = link.href;
   }
-  const fullLabel = preview ? `${original?.label || "平台"} 完整实况 · ${video.creator || "未署名"}` : "原片";
+  const fullLabel = preview ? `${original?.label || "平台"} 原片 · ${video.creator || "未署名"}` : "原片";
   const fullLink = () => watchLink(originalUrl, fullLabel, `在新窗口打开《${game.title}》${fullLabel}`);
 
   function showCaption() {
     const part = selectedSegment(clip);
-    if (switchSource) switchSource.textContent = source === original ? "改看备用短片" : "切回玩家实况";
+    if (switchSource) switchSource.textContent = source === original ? "改看备用短片" : "切回原片选段";
     toggle.dataset.playLabel = part ? "播放选段" : "播放实机";
     if (stage.hidden) toggle.querySelector(".watch-verb").textContent = toggle.dataset.playLabel;
     const duration = part ? Math.round(part.end - part.start) : 0;
@@ -221,7 +224,8 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     const platform = previewUrl ? watchLink(previewUrl, source.label, `查看《${game.title}》预览片来源`) : document.createTextNode(source.label);
     const sound = clip.silent === true ? " · 无声" : clip.silent === false ? " · 有声" : "";
     const continuation = part && clip.provider === "bilibili" ? " · 选段结束后继续播放" : "";
-    credit.replaceChildren(platform, document.createTextNode(` · ${clip.creator || "未署名"}${sound}${continuation}`));
+    const basis = part?.method === "chapter" || part?.basis === "chapter" ? " · 按作者章节选取" : "";
+    credit.replaceChildren(platform, document.createTextNode(` · ${clip.creator || "未署名"}${basis}${sound}${continuation}`));
   }
 
   function play() {
@@ -434,6 +438,24 @@ function issueUpdate(game) {
   return line;
 }
 
+// Keep a later expansion next to its original observation without changing
+// the game's identity, saved notes or primary recording.
+function expansionStudy(game, article) {
+  const study = game.expansion;
+  if (!study) return document.createDocumentFragment();
+  const box = element("section", "expansion-study");
+  box.append(element("h4", "study-title", study.title), element("p", "review-line", study.text));
+  if (article) {
+    const media = element("div", "library-media");
+    const watch = videoSection({ ...study, id: game.id + "-expansion" }, article, media);
+    box.append(media, watch);
+  }
+  const url = safeUrl(study.sourceUrl);
+  if (url) box.append(watchLink(url, study.sourceLabel, study.sourceLabel));
+  box.append(designChallenge(study, "h4", !article, "扩展玩法难点"));
+  return box;
+}
+
 function designChallenge(game, headingTag = "h3", expanded = false, heading = "制作难点") {
   const note = game.designChallenge || game.reference?.designChallenge;
   if (![note?.focus, note?.impact, note?.test].every(value => typeof value === "string" && value.trim())) {
@@ -516,7 +538,7 @@ function feature(game) {
   actions.append(read, gameLink(game, "external"));
   contents.append(top, element("h2", "", game.title), tags, videoSection(game, article, media));
   contents.append(issueUpdate(game), awardEvidence(game));
-  contents.append(reviewDigest(game) || element("p", "feature-signal", game.signal || game.mechanic), designChallenge(game), prototypeIdeas(game), actions);
+  contents.append(reviewDigest(game) || element("p", "feature-signal", game.signal || game.mechanic), designChallenge(game), expansionStudy(game, article), prototypeIdeas(game), actions);
   article.append(media, contents);
   return article;
 }
@@ -535,7 +557,7 @@ function card(game, index, inNotes = false) {
   title.append(openButton(game, "", game.title));
   body.append(info, title, videoSection(game, article, artWrap));
   body.append(issueUpdate(game), awardEvidence(game));
-  body.append(reviewDigest(game) || element("p", "card-blurb", game.mechanic || game.signal), designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
+  body.append(reviewDigest(game) || element("p", "card-blurb", game.mechanic || game.signal), designChallenge(game, "h4"), expansionStudy(game, article), prototypeIdeas(game, "h4"));
   const entry = entries.get(entryKey(game));
   if (inNotes && entry?.note) body.append(element("p", "note-snippet", entry.note));
   const foot = element("div", "card-foot");
@@ -579,7 +601,7 @@ function openDetail(game, opener, target = "") {
   if (game.designChallenge && game.reference?.designChallenge && game.reference.designChallenge.focus !== game.designChallenge.focus) {
     wrap.append(designChallenge(game.reference, "h3", true, "历年参考的制作难点"));
   }
-  wrap.append(prototypeIdeas(game));
+  wrap.append(expansionStudy(game), prototypeIdeas(game));
   for (const [heading, text] of [["为什么入选", game.signal], ["玩家在做什么选择", game.mechanic]]) {
     if (!text) continue;
     const observation = element("section", "observation");
@@ -671,7 +693,7 @@ function weekly() {
   ]) {
     if (!note) continue;
     const section = element("section", className);
-    section.append(element("span", "review-label", label));
+    section.append(element("span", "review-label", note.label || label));
     const title = element("h2");
     const link = element("a", "", note.title);
     link.href = libraryUrl({ genre: note.genre, q: note.query });

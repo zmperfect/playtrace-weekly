@@ -45,12 +45,18 @@
 
 《无畏契约》卡片还附有周刊自制的镜头实验。点空一次，留意发射声和准星张开。接着边转头边点中橙色方块，会多听到一声短促的命中提示。两版都让方块和前景装置停 65 毫秒，A 版允许镜头继续转，B 版镜头同时停顿。可以用鼠标、键盘或双指触屏试玩，音效可随时开关。
 
+## 十二月选读
+
+[打开七款新选游](https://zmperfect.github.io/playtrace-weekly/#library?q=十二月选读) 收录《挖掘者米娜》《影之刃零》《电车炫客》《大步走》、Dead Hand、Dirt Town 和 Seam。前六款可播放选段。Seam 卡片提供作者的原作链接和周刊原创的 12 秒单键练习《穿云邮差》，按住上升，松开回气。练习的场景和参数由周刊设计。
+
+[《丝之歌》两段实机](https://zmperfect.github.io/playtrace-weekly/#library?q=丝之歌) 把本篇斜刺和《悲恸之海》的收线时机放在一起。第 50、51 期新增的八段选片依据录像作者的章节定位，卡片保留 Steam 备用短片。YouTube 播放器会尝试在选段终点停止，原片链接可以继续观看。
+
 ## 周刊目录
 
 <!-- weekly-index:start -->
 
-- [阅读本期 · 2026-W51](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W51)　战锤40K：暗潮、Hollow Knight、The Outlast Trials、STALZONE、HELLDIVERS™ 绝地潜兵2
-- [阅读 · 2026-W50](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W50)　World of Warships、针影裁梦、Rust、漫威争锋、Dota 2
+- [阅读本期 · 2026-W51](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W51)　战锤40K：暗潮、空洞骑士、逃生：试炼、STALZONE、绝地潜兵 2
+- [阅读 · 2026-W50](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W50)　战舰世界、针影裁梦、Rust、漫威争锋、Dota 2
 - [阅读 · 2026-W49](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W49)　空洞骑士：丝之歌、Bloons TD 6、博德之门 3、VRChat、双人成行
 - [阅读 · 2026-W48](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W48)　PEAK、杀戮尖塔 2、Admin、Bongo Cat、Riba
 
