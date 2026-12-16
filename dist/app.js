@@ -224,7 +224,8 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     const platform = previewUrl ? watchLink(previewUrl, source.label, `查看《${game.title}》预览片来源`) : document.createTextNode(source.label);
     const sound = clip.silent === true ? " · 无声" : clip.silent === false ? " · 有声" : "";
     const continuation = part && clip.provider === "bilibili" ? " · 选段结束后继续播放" : "";
-    const basis = part?.method === "chapter" || part?.basis === "chapter" ? " · 按作者章节选取" : "";
+    const basis = part?.basis === "visual" ? " · 画面已核对"
+      : part?.method === "chapter" || part?.basis === "chapter" ? " · 按作者章节选取" : "";
     credit.replaceChildren(platform, document.createTextNode(` · ${clip.creator || "未署名"}${basis}${sound}${continuation}`));
   }
 

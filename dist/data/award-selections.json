@@ -968,9 +968,9 @@
       "segment": {
         "start": 765,
         "end": 793,
-        "cue": "从作者讲解钻地跳的章节开始。拿地砖当尺子，看看普通跳和钻地跳各能跨几格。再倒回去看，算距离时该从入土处还是出土处算？",
+        "cue": "看上下错开的两道黑坑。约 13:03，右边的米娜钻进地里，只剩一串土屑。约 13:06，她向左跃过缺口。想估计这一跳能跨多远，该从入土处还是出土处量起？",
         "method": "editor",
-        "basis": "chapter"
+        "basis": "visual"
       }
     },
     "criticNote": {
@@ -1048,13 +1048,13 @@
       "id": "1ewhijwadWI",
       "url": "https://www.youtube.com/watch?v=1ewhijwadWI",
       "creator": "Fextralife",
-      "title": "影之刃零 · 完美格挡与精准闪避",
+      "title": "影之刃零 · 一次交手里谁先拿回主动",
       "segment": {
-        "start": 199,
-        "end": 223,
-        "cue": "这是作者专讲完美格挡与闪避的 24 秒。先看动作结束后两人的相对位置，再看双方杀气条。哪种回应让玩家能更快接上下一次动作？",
+        "start": 863,
+        "end": 878,
+        "cue": "只看木车上这次交手。先留意两人碰在一起时迸出的火星，约 14:33，蓝光横着闪过。遮住字幕，看谁先向前逼近，谁得重新找位置。",
         "method": "editor",
-        "basis": "chapter"
+        "basis": "visual"
       }
     },
     "criticNote": {
@@ -1132,13 +1132,13 @@
       "id": "I1vSSQBwBWY",
       "url": "https://www.youtube.com/watch?v=I1vSSQBwBWY",
       "creator": "Gaming Plus TV",
-      "title": "电车炫客 · 连招要踩准的节拍",
+      "title": "电车炫客 · 腾空、接轨、再起跳",
       "segment": {
-        "start": 332,
-        "end": 362,
-        "cue": "从作者讲连招节奏的章节开始。先盯住车头前方，试着在电车腾空时猜下一处落点。再看一次连击数字，哪些动作把前后两跳串在了一起？",
+        "start": 368,
+        "end": 386,
+        "cue": "看电车腾空后落在哪条轨道上。约 6:17，它接回廊桥里的黄轨，分数从 400 变成 800。再看下一跳，左边的清单什么时候跳出「COMPLETE」？",
         "method": "editor",
-        "basis": "chapter"
+        "basis": "visual"
       }
     },
     "criticNote": {
@@ -1220,13 +1220,13 @@
       "id": "1_y98xKmJXQ",
       "url": "https://www.youtube.com/watch?v=1_y98xKmJXQ",
       "creator": "YourGibs",
-      "title": "大步走 · 隔着隔音玻璃模仿姿势",
+      "title": "大步走 · 对着姿势牌给队友比动作",
       "segment": {
-        "start": 6525,
-        "end": 6555,
-        "cue": "原片 1 小时 48 分 45 秒开始讲隔着玻璃比动作。先挑一个人看，猜他在向谁传递信息。再看另一侧的人，是重复动作、做出回应，还是还在等提示？",
+        "start": 6771,
+        "end": 6793,
+        "cue": "先从红墙旁那排小人姿势牌里挑一张。约 1:53:00，红衣玩家蹲下举手，旁边的同伴也开始比划。把声音关掉，光看手臂和膝盖，你能认出他们在学哪一张吗？",
         "method": "editor",
-        "basis": "chapter"
+        "basis": "visual"
       }
     },
     "criticNote": {

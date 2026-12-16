@@ -2103,10 +2103,11 @@
       "creator": "Studio Haute Roche",
       "title": "Dead Hand · 10 月 Steam 新品节演示",
       "segment": {
-        "start": 24,
-        "end": 49,
+        "start": 28,
+        "end": 46,
         "method": "editor",
-        "cue": "这是 10 月试玩版的官方演示，镜头有剪辑。约 0:30 看画面下方抬起的牌，再看左边的 7/18 变为 6/18。下一步你会先看对方剩余的数值，还是自己的余量？"
+        "cue": "这是 10 月试玩版的官方剪辑。从发牌开始，看左下角两排数字。约 0:33，7/18 变成 6/18。等「BREAKING POINT」打出后，上面一排从 4/6 降到 2/6。下一张牌还打得起吗？",
+        "basis": "visual"
       }
     },
     "criticNote": {
@@ -2164,13 +2165,14 @@
       "provider": "youtube",
       "id": "dEUmkFtJqs4",
       "url": "https://www.youtube.com/watch?v=dEUmkFtJqs4",
-      "title": "Dirt Town · 林间修路",
+      "title": "Dirt Town · 把土坡推成路",
       "creator": "Oualgene",
       "segment": {
-        "start": 2682,
-        "end": 2712,
+        "start": 301,
+        "end": 330,
         "method": "editor",
-        "cue": "开头看车左侧的褐色土路。车头转回来，车顶跟着歪向一边。顺着前面的两条车辙看，你会先削掉高处，还是给低处添一层土？"
+        "cue": "先看铲子前面越堆越高的土，再看履带后面留下的路。约 5:23，车头推到草坡边。等镜头转回来，顺着土路往回看，哪一段还值得再推一遍？",
+        "basis": "visual"
       }
     },
     "criticNote": {

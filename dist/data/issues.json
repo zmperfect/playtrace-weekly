@@ -29,16 +29,16 @@
           ],
           "video": {
             "provider": "youtube",
-            "id": "7Ccip7MGTCY",
-            "url": "https://www.youtube.com/watch?v=7Ccip7MGTCY",
-            "title": "[2025 Relevant] USEFUL THINGS You Need To Know As A Beginner! | Warhammer40k: DARKTIDE",
-            "creator": "Ryken XIV",
+            "id": "o0yAVIV0BZ4",
+            "url": "https://www.youtube.com/watch?v=o0yAVIV0BZ4",
+            "title": "战锤40K：暗潮 · 连携人数与韧性恢复",
+            "creator": "Realm Space Gaming",
             "segment": {
-              "start": 495,
-              "end": 524,
+              "start": 86,
+              "end": 114,
               "method": "editor",
-              "cue": "从教程的「What is Coherency」看起。把注意力放在队友距离和血条上方的蓝条。队友就在身旁，蓝条却没回升时，还要看有没有敌人贴身。",
-              "basis": "chapter"
+              "cue": "先跟着白箭头找左下角的连携图标。约 1:42，画面放大，连携人数从 3 变成 4。蓝色韧性值从 55 涨到 180，下面的 91 一直没动。你从哪一刻看出队友靠近了？",
+              "basis": "visual"
             },
             "preview": {
               "provider": "steam",
@@ -193,11 +193,11 @@
             "title": "EASIEST METHOD! 2025 How To Complete \"Kill The Snitch\" - Outlast Trials",
             "creator": "Jacksonn",
             "segment": {
-              "start": 287,
-              "end": 315,
+              "start": 392,
+              "end": 414,
               "method": "editor",
-              "cue": "含恐怖画面。从教程的「Finding The Symbols」开始。看到提示就暂停，用「地点＋图案」记一次，再看下一处标记能不能和它配对。",
-              "basis": "chapter"
+              "cue": "含恐怖画面。右上角的 fire 和 moon 已经变绿，只剩 diamond 还是白色。看暖气片旁的问号和菱形标记。约 6:47，三项全部变绿。你先从场景还是清单看出找对了？",
+              "basis": "visual"
             },
             "preview": {
               "provider": "steam",
@@ -282,11 +282,11 @@
             "title": "5 More tips for StalCraft",
             "creator": "MaximumAggro",
             "segment": {
-              "start": 112,
-              "end": 140,
+              "start": 114,
+              "end": 135,
               "method": "editor",
-              "cue": "旧版 STALCRAFT 教程，从「Lost backpack Owner search」开始。留意查找失主时能知道哪些信息。光知道名字，和知道对方属于哪一方，会改变你的决定吗？",
-              "basis": "chapter"
+              "cue": "这是旧版 STALCRAFT。先在物品栏找到 Lost Backpack，再看玩家翻开手持终端查人。约 2:13，资料页的头像换了。知道失主的名字和阵营后，你会把包还给他吗？",
+              "basis": "visual"
             },
             "preview": {
               "provider": "steam",
@@ -372,10 +372,10 @@
             "creator": "JustAverage",
             "segment": {
               "start": 331,
-              "end": 360,
+              "end": 350,
               "method": "editor",
-              "cue": "从「Don’t Get Greedy」看起，5:56 转入「Samples Are Shared」。先替小队决定何时该收手，再想想，知道样本全队共享后，你还会让同一个人去捡吗？",
-              "basis": "chapter"
+              "cue": "看右侧的样本提示。约 5:38，紫色的超级样本计数出现。再看队友往哪里跑，接驳船几秒后才落地。这几秒里，你会继续找样本，还是先赶到舱门口？",
+              "basis": "visual"
             },
             "preview": {
               "provider": "steam",
@@ -484,11 +484,11 @@
             "creator": "DeepDivePatrick",
             "url": "https://www.youtube.com/watch?v=gQ38OwbOW6g",
             "segment": {
-              "start": 765,
-              "end": 795,
+              "start": 958,
+              "end": 987,
               "method": "editor",
-              "cue": "从作者的占点章节开始。先看小地图上圈内有哪些队伍，再看据点图标。试着分辨两件事，谁拥有这个点，谁能靠它继续得分。",
-              "basis": "chapter"
+              "cue": "先看右下角小地图里的圆圈，再看海面上的红色浮标。约 16:22，船身越过浮标连线，船上方多了一行提示。此时抬头看顶部的 A 点，进圈和占下它之间还差什么？",
+              "basis": "visual"
             },
             "preview": {
               "provider": "steam",
@@ -571,11 +571,11 @@
             "creator": "The Cozy Gaming Club",
             "url": "https://www.youtube.com/watch?v=nQQbNyClAnE",
             "segment": {
-              "start": 913,
-              "end": 943,
+              "start": 963,
+              "end": 991,
               "method": "editor",
-              "cue": "从作者的拼合章节开始。盯住一块裁片，留意它贴上人台后如何改变衣服轮廓。猜猜下一片会接在哪条边，再看作者的选择。",
-              "basis": "chapter"
+              "cue": "盯住右侧的一块蓝色裁片，猜它会接在人台的哪一边。约 16:17，裙身合拢，接着两只白袖子也有了位置。你是靠裁片的形状，还是靠衣服上剩下的空隙猜出来的？",
+              "basis": "visual"
             },
             "preview": {
               "provider": "steam",
@@ -659,11 +659,11 @@
             "creator": "Evil Wurst",
             "url": "https://www.youtube.com/watch?v=LQF_kQjqRoI",
             "segment": {
-              "start": 152,
-              "end": 182,
+              "start": 158,
+              "end": 186,
               "method": "editor",
-              "cue": "从作者搭建两格小屋的章节开始。先只看地基占了几格，再看墙和门安在哪里。把你觉得可以推迟到明天再建的部分圈出来。",
-              "basis": "chapter"
+              "cue": "从草地上第一块蓝色地基开始，数数小屋占了几格。约 2:52，贴满纸条的工具柜已经靠墙放好。镜头拉远后，看看玩家先保护了哪一角，哪一面还敞着。",
+              "basis": "visual"
             },
             "preview": {
               "provider": "steam",
@@ -750,11 +750,11 @@
             "creator": "BIG Bodsta",
             "url": "https://www.youtube.com/watch?v=VNVwzVPXfQU",
             "segment": {
-              "start": 350,
-              "end": 380,
+              "start": 355,
+              "end": 371,
               "method": "editor",
-              "cue": "从作者的终极技能章节开始。看杰夫吞下角色后往哪里游，再比较大家出来时与目标区的距离。片段来自 2025 年，重点看位置变化。",
-              "basis": "chapter"
+              "cue": "这是 2025 年的训练场演示。先数蓝圈里有几个目标，再跟着杰夫游到平台边。约 6:09，看红色血条从哪一侧落下。要是朝平台中央吐出去，结果会怎样？",
+              "basis": "visual"
             },
             "preview": {
               "provider": "steam",
@@ -1005,12 +1005,13 @@
               "id": "LjhMAx0NgNs",
               "url": "https://www.youtube.com/watch?v=LjhMAx0NgNs",
               "creator": "Ayazmon",
-              "title": "Sea of Sorrow · 海边钓鱼",
+              "title": "悲恸之海 · 两次收线，两种结果",
               "segment": {
-                "start": 508,
-                "end": 538,
+                "start": 527,
+                "end": 556,
                 "method": "editor",
-                "cue": "把视线放在右下方的水面，觉得该收线了就点一下桌面。约 8:52，鱼虫已经落到大黄蜂身后的灯下。第二遍留意，从水面有动静到鱼虫上岸，中间隔了多久？"
+                "cue": "盯着右下方的水面，觉得该收线时就轻敲一下桌面。约 8:54 和 9:11 各有一次白色水花。两次都收了线，哪次灯下出现了「TAKE」？",
+                "basis": "visual"
               }
             },
             "designChallenge": {
