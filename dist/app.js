@@ -202,6 +202,9 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     ? originalPart.moments.filter(item => item?.label && Number.isInteger(item.start) && Number.isInteger(item.end) &&
         originalPart.start <= item.start && item.start < item.end && item.end <= originalPart.end)
     : [];
+  const extra = originalPart && original?.embed && video.provider === "youtube" && video.extra?.label
+    ? selectedSegment({ segment: video.extra }) : null;
+  if (extra) moments.push(extra);
   const replay = element("div", "watch-replays");
   const replayButtons = new Map();
   let switchSource;
@@ -305,6 +308,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     }
     if (moments.length && source === original) {
       timing.textContent = current ? current.label + " · " + rangeText(current) : rangeText(originalPart);
+      cue.textContent = current?.cue || originalPart.cue;
     }
   }
 
@@ -347,7 +351,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     replay.setAttribute("aria-label", `《${game.title}》关键动作回看`);
     replay.append(element("span", "", "回看"));
     for (const moment of moments) {
-      const jump = button("watch-jump", moment.label, () => openVideo(moment));
+      const jump = button(moment === extra ? "watch-jump watch-extra" : "watch-jump", moment.label, () => openVideo(moment));
       jump.prepend(element("span", "", clockTime(moment.start)));
       jump.setAttribute("aria-controls", stage.id);
       replayButtons.set(moment, jump);

@@ -47,9 +47,22 @@
 
 ## 十二月选读
 
+在[六组玩法精选](https://zmperfect.github.io/playtrace-weekly/#library?q=六组玩法精选)里可以连看 15 款新收的实机。每段 26–30 秒，附三个回看时间点、制作难点和两个一两天能试的原型点子。《潜水员戴夫》可从水下捕鱼跳到「夜班上菜」。B 站播放器会从指定位置开始，到选段结束后继续播放。
+
+六个专题还选了 6 款旧作，方便对照。每组可以任选两款放到最前面，复制筛选链接可保留顺序。
+
+| 专题 | 新收游戏 | 旧作对照 |
+| --- | --- | --- |
+| [打击感与连招](https://zmperfect.github.io/playtrace-weekly/#library?genre=打击感与连招) | 师父、鬼泣5、黑神话：悟空、死亡细胞 | — |
+| [高速移动](https://zmperfect.github.io/playtrace-weekly/#library?genre=高速移动) | 泰坦陨落2、霓虹白客、斯普拉遁3 | 蔚蓝 |
+| [极简操作](https://zmperfect.github.io/playtrace-weekly/#library?genre=极简操作) | Downwell、节奏医生、Sandtrix | — |
+| [连锁与滚雪球](https://zmperfect.github.io/playtrace-weekly/#library?genre=连锁与滚雪球) | 球比伦战记 | 吸血鬼幸存者、小丑牌 |
+| [玩法融合](https://zmperfect.github.io/playtrace-weekly/#library?genre=玩法融合) | 光与影：33号远征队、潜水员戴夫、原神 | 邪恶冥刻 |
+| [自动化与成长](https://zmperfect.github.io/playtrace-weekly/#library?genre=自动化与成长) | 异星工厂 | 星露谷物语、我的世界 |
+
 [12 月 17 日加选 · 五款游戏](https://zmperfect.github.io/playtrace-weekly/#library?q=十二月新收录) 收录《绝区零》《白银之城》《流放之路 2》《末世神枪》和 Beatblock。每段实机 24 至 29 秒，点下方带时间的按钮可以单独重看关键动作。五张卡片各附两个一至两天能做的原型点子和一项制作难点。
 
-[二次元动作专题](https://zmperfect.github.io/playtrace-weekly/#library?genre=二次元动作) 可从《鸣潮》《战双帕弥什》《崩坏3》《绝区零》和《白银之城》任选两款放在最前面。十种组合各有一条观察提示。复制筛选链接会保留选中的两款和顺序。
+[二次元动作专题](https://zmperfect.github.io/playtrace-weekly/#library?genre=二次元动作) 可从《鸣潮》《战双帕弥什》《崩坏3》《绝区零》《白银之城》和《原神》任选两款放在最前面。十五种组合各有一条观察提示。复制筛选链接会保留选中的两款和顺序。
 
 前三款使用 B 站实机，观察金圈迎击、超算消球和 QTE 换人。《崩坏3》使用「严霜意志」第 7 P，关卡带有额外加成。播放器按秒跳到选段或关键动作起点，结束时间供观察参考，B 站会继续播放。其余两款使用早期 YouTube 演示。
 

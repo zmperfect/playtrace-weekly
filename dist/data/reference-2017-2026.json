@@ -185,7 +185,8 @@
     "genres": [
       "平台跳跃",
       "动作",
-      "动作手感"
+      "动作手感",
+      "高速移动"
     ],
     "feelStudy": {
       "kind": "jump",
@@ -247,10 +248,28 @@
       "creator": "linsyking",
       "url": "https://www.bilibili.com/video/BV1Pf4y187b2/",
       "segment": {
-        "method": "editor",
         "start": 1891,
-        "end": 1914,
-        "cue": "玩家从尖刺旁贴墙上攀，借空中冲刺抓住悬空石台的边缘，再翻到台面上。"
+        "end": 1916,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "31:31，从尖刺夹着的通道开始。约 31:43，看角色从左侧冲向悬空石台，右边还有一颗绿色菱形。再试一次时，他从哪里开始冲刺？",
+        "moments": [
+          {
+            "start": 1891,
+            "end": 1899,
+            "label": "尖刺通道"
+          },
+          {
+            "start": 1900,
+            "end": 1907,
+            "label": "抓住石台"
+          },
+          {
+            "start": 1907,
+            "end": 1916,
+            "label": "再试落点"
+          }
+        ]
       },
       "preview": {
         "provider": "steam",
@@ -1177,7 +1196,8 @@
       "卡牌",
       "牌组构筑",
       "Roguelike",
-      "解谜"
+      "解谜",
+      "玩法融合"
     ],
     "mechanics": [
       "献祭出牌",
@@ -1212,10 +1232,28 @@
       "creator": "我卡费了之神",
       "url": "https://www.bilibili.com/video/BV1JL411u7SY/",
       "segment": {
-        "start": 144,
-        "end": 169,
-        "cue": "盯住桌上对齐的四个牌位。结算后镜头转向天平，再回到手牌和下一次落牌的位置。",
-        "method": "editor"
+        "start": 165,
+        "end": 194,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看四个牌位。约 2:55，狼落在从左数第三路。接着看左边的天平，最后再看地图在什么地方展开。打完这一手，玩家面前要选的东西变成了什么？",
+        "moments": [
+          {
+            "start": 166,
+            "end": 174,
+            "label": "挑一张牌"
+          },
+          {
+            "start": 174,
+            "end": 182,
+            "label": "狼与天平"
+          },
+          {
+            "start": 185,
+            "end": 194,
+            "label": "桌上铺地图"
+          }
+        ]
       },
       "preview": {
         "provider": "steam",
@@ -1368,7 +1406,8 @@
     "year": 2022,
     "genres": [
       "动作",
-      "Roguelike"
+      "Roguelike",
+      "连锁与滚雪球"
     ],
     "mechanics": [
       "周期自动攻击",
@@ -1405,8 +1444,26 @@
       "segment": {
         "start": 150,
         "end": 174,
-        "cue": "看人物在草地上绕开接近的蝙蝠。攻击周期性出现，地上的蓝色经验宝石给走位提供了另一个目标。",
-        "method": "editor"
+        "method": "editor",
+        "basis": "visual",
+        "cue": "2:33，蝙蝠逼近，先看人物往哪里让。约 2:40，地上多了蓝色经验宝石。再到橙色火把旁边，新一波敌人已经靠过来。什么时候回头捡最安全？",
+        "moments": [
+          {
+            "start": 150,
+            "end": 158,
+            "label": "避开蝙蝠"
+          },
+          {
+            "start": 158,
+            "end": 167,
+            "label": "掉落宝石"
+          },
+          {
+            "start": 168,
+            "end": 174,
+            "label": "火把边走位"
+          }
+        ]
       },
       "preview": {
         "provider": "steam",
@@ -1588,7 +1645,8 @@
     "genres": [
       "卡牌",
       "牌组构筑",
-      "Roguelike"
+      "Roguelike",
+      "连锁与滚雪球"
     ],
     "mechanics": [
       "扑克牌型计分",
@@ -1622,10 +1680,28 @@
       "creator": "谜之声",
       "url": "https://www.bilibili.com/video/BV1Tt421h71n/",
       "segment": {
-        "method": "editor",
         "start": 216,
-        "end": 242,
-        "cue": "从手牌里挑出三张同点数的牌，左侧开始结算筹码和倍率；再打一组三条，总分从约 878 万涨到约 1696 万。"
+        "end": 243,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "约 3:42 打出三条，接着左侧的总分到了 8,784,000。约 3:58 又是三条，结算后总分到了 16,963,200。回看第二手，这一手单独赚了多少分？",
+        "moments": [
+          {
+            "start": 216,
+            "end": 224,
+            "label": "第一手三条"
+          },
+          {
+            "start": 224,
+            "end": 231,
+            "label": "看总分"
+          },
+          {
+            "start": 236,
+            "end": 243,
+            "label": "第二次结算"
+          }
+        ]
       },
       "preview": {
         "provider": "steam",
@@ -3046,5 +3122,1853 @@
         ]
       }
     }
+  },
+  {
+    "id": "ref-sifu",
+    "title": "师父",
+    "titleEn": "Sifu",
+    "year": 2022,
+    "yearNote": "2022 年 2 月 8 日登陆 PS4 和 PS5。",
+    "yearSourceUrl": "https://www.playstation.com/en-us/games/sifu/",
+    "genres": [
+      "动作",
+      "格斗",
+      "打击感与连招"
+    ],
+    "tags": [
+      "师傅",
+      "師父",
+      "SIFU",
+      "功夫",
+      "白眉拳",
+      "架势",
+      "架势条",
+      "结构值",
+      "招架",
+      "弹反",
+      "格挡",
+      "原地闪避",
+      "下段",
+      "扫腿",
+      "处决",
+      "推搡",
+      "衰老",
+      "打击感",
+      "连招",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "高低段闪避",
+      "招架破势",
+      "推人控场"
+    ],
+    "core": "拳头快到面前时，可以架住、招架，或原地俯身让过。架住会把自己的架势条往上推，招架能让对手失去平衡，闪过高拳或抬腿避开扫堂腿又能让自己站稳。把对手的架势打崩，就有机会收招制伏他。",
+    "lesson": "躲开一拳也可以留在反击距离内。盯住两个人的脚。后撤拉开了距离，原地闪身却让你有机会在对手收拳前，抢先还他一掌。",
+    "sourceLabel": "Sloclap · 架势、招架与原地闪避",
+    "sourceUrl": "https://blog.playstation.com/2021/11/18/how-sifus-kung-fu-combat-works/",
+    "url": "https://store.steampowered.com/app/2138710/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2023,
+        "category": "Animation",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2023"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2023,
+        "category": "Original Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2023"
+      }
+    ],
+    "criticNote": {
+      "label": "PC Gamer · Tyler Wilde",
+      "url": "https://www.pcgamer.com/sifu-review/",
+      "text": "Tyler Wilde 喜欢近身交手时临场变招的流畅感。他也写到，打不过后面的首领，就会想回上一关少死几次，给自己留个更年轻的开局。少挨一拳的收益，由此能延续到下一关。"
+    },
+    "designNote": {
+      "title": "拳头躲过去了，脚还站在哪儿？",
+      "sections": [
+        {
+          "heading": "原地闪身和后撤差了几步？",
+          "text": "先看一套连续攻击里，角色的头怎么让开拳头。再看最后一拳打空时，他还够不够得着对手。可以把《死亡细胞》翻到敌人背后的画面放在旁边，比较这两种闪避各自留下的反击角度。",
+          "sources": []
+        },
+        {
+          "heading": "为什么把站得最近的人推走？",
+          "text": "想象第二个人正从背后逼近。把面前的人推向他，能让两个人一起失去出手机会。这样一招即使伤害很小，也能为玩家腾出转身、换目标的时间。",
+          "sources": [
+            {
+              "label": "Sloclap · 多人战斗与动态锁定",
+              "url": "https://blog.playstation.com/2021/11/18/how-sifus-kung-fu-combat-works/"
+            }
+          ]
+        },
+        {
+          "heading": "打赢一关，为什么还想再来一次？",
+          "text": "倒地后可以起身再战，但会变老。通关年龄又会成为下一关的起点。哪怕这次已经过关，玩家仍有个很具体的练习目标，比如下次躲掉那记总让自己倒地的扫腿。",
+          "sources": [
+            {
+              "label": "Sloclap · 复活、年龄和关卡记录",
+              "url": "https://blog.playstation.com/2021/11/18/how-sifus-death-and-aging-system-functions/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "脚下的粉笔圈",
+        "days": 1,
+        "keep": "贴身闪过来招，马上就能还击。",
+        "change": "擂台上画一个小圈。退到圈外能躲过任何攻击，但只有双脚留在圈里，才够得着对方胸前的铃铛。",
+        "build": "侧视画一个小人和两根先后扫来的软杆。上键抬脚，下键弯腰，后键退一步。最后一根杆扫过后给半秒按空格拍铃，退步再回来要用掉这半秒。",
+        "playtest": "第一轮每次躲开都得分，第二轮只有躲开后拍响铃才得分。记录两轮各有几次玩家愿意留在圈内读招。"
+      },
+      {
+        "title": "借你挡一下",
+        "days": 2,
+        "keep": "把刚接下的一次进攻，变成脱离包围的机会。",
+        "change": "三名追兵围着信使。信使只能推开最靠近的人，让他滑出去挡住另一名追兵。",
+        "build": "俯视一间小屋，鼠标指定推的方向。追兵碰墙停下，撞到另一人就一起停一秒。让角色撑过二十秒，把每次推动的轨迹画出来。",
+        "playtest": "一版自动向正前方推，一版允许瞄准。观察玩家是否会主动绕一步，让两个追兵排成一线，再决定出手。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "拳头只差几厘米就会打中，怎样让人看懂自己躲过的是拳还是扫腿？",
+      "impact": "贴身时两个人常常重叠，若高拳和扫腿都从同样的拧腰动画开始，玩家只能背顺序，换个敌人就得重学。",
+      "test": "让两招到达的时间完全相同。一版从手脚伸出才看得出方向，另一版提前露出提膝或抬肘。把出招顺序打乱，测十次里玩家第一次就选对高低的次数。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1ta411a7eX",
+      "url": "https://www.bilibili.com/video/BV1ta411a7eX/",
+      "creator": "兔子家的米米",
+      "title": "躲过一拳，为什么还站在原地？",
+      "segment": {
+        "start": 40,
+        "end": 69,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "对杨的徒手战，含后期配乐。约 0:44，看黑衣人后仰时双脚退了多远。到 0:55，白衣人被压到木柜前。距离拉开后，谁先贴回去？",
+        "moments": [
+          {
+            "start": 41,
+            "end": 47,
+            "label": "贴身让拳"
+          },
+          {
+            "start": 50,
+            "end": 58,
+            "label": "逼到柜边"
+          },
+          {
+            "start": 58,
+            "end": 68,
+            "label": "角落换位"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-devil-may-cry-5",
+    "title": "鬼泣5",
+    "titleEn": "Devil May Cry 5",
+    "year": 2019,
+    "yearNote": "2019 年 3 月 8 日原版发售。",
+    "yearSourceUrl": "https://blog.playstation.com/2019/03/08/old-dante-new-tricks-capcom-talks-devil-may-cry-5-out-today-on-ps4/",
+    "genres": [
+      "动作",
+      "打击感与连招"
+    ],
+    "tags": [
+      "鬼泣 5",
+      "DMC5",
+      "DMC 5",
+      "尼禄",
+      "Nero",
+      "但丁",
+      "维吉尔",
+      "机械臂",
+      "空中连击",
+      "浮空",
+      "连段",
+      "连招",
+      "打击感",
+      "红刀",
+      "绯红女皇",
+      "EX-Act",
+      "MAX-Act",
+      "Exceed",
+      "华丽度",
+      "风格切换",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "挑空追击",
+      "挥刀蓄力",
+      "华丽度评分"
+    ],
+    "core": "拿尼禄练一套短连招。先把敌人挑到空中，追上去连砍，再一刀劈回地面。挥刀时还能按准时机给剑加油门，让下一刀带火。想把华丽度打高，还得换着招式打，尽量别挨打。",
+    "lesson": "一刀可以有两个练习目标。新手看有没有砍中，熟手还会听引擎有没有响，准备把下一刀打得更漂亮。加油门失败，眼前这一刀照样挥完，玩家马上又有一次练习机会。",
+    "sourceLabel": "PlayStation · 尼禄冲刺、下劈与 MAX-Act",
+    "sourceUrl": "https://blog.playstation.com/2019/03/14/devil-may-cry-5-tips-for-demon-slaying-success/",
+    "url": "https://store.steampowered.com/app/601150/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2019,
+        "category": "Best Action Game",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2019"
+      }
+    ],
+    "criticNote": {
+      "label": "PC Gamer · Tom Senior",
+      "url": "https://www.pcgamer.com/devil-may-cry-5-review/",
+      "text": "Tom Senior 形容最尽兴的时候，是评分升到 SSS 后，一边在场地里穿梭，一边临场把刀、枪和机械臂的动作接起来。重复同一套连招不利于拿高分，玩家有理由主动试下一种接法。"
+    },
+    "designNote": {
+      "title": "下一招是在上一刀的哪一刻决定的？",
+      "sections": [
+        {
+          "heading": "敌人被打远了，怎么把距离补回来？",
+          "text": "看攻击结束时两人的高度和间距。尼禄的牵引能把小型敌人带到手边，碰上大型敌人还可以把自己拉过去。把每一招结束后的站位画出来，检查下一招能不能接到。",
+          "sources": [
+            {
+              "label": "PC Gamer · 尼禄的拉近与追击",
+              "url": "https://www.pcgamer.com/devil-may-cry-5-review/"
+            }
+          ]
+        },
+        {
+          "heading": "听到命中声再按会不会太晚？",
+          "text": "绯红女皇的加油门时机跟着挥刀动作走。普通连砍、突刺和挑空的节奏各不相同。看练习录像时，先找剑开始加速和角色即将落地的时刻，再看蓄力格什么时候增加。",
+          "sources": [
+            {
+              "label": "游民星空 · 尼禄各招式的红刀时机",
+              "url": "https://www.gamersky.com/handbook/201903/1162890.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "为什么愿意换掉最顺手的一招？",
+          "text": "用但丁时，武器和战斗风格都能临场换。可以做个小试验，第一轮只求打倒对手，第二轮专盯华丽度。看哪一次自己主动把熟悉的结尾换成了别的攻击。",
+          "sources": [
+            {
+              "label": "Capcom 访谈 · 但丁的即时风格切换",
+              "url": "https://blog.playstation.com/2019/03/08/old-dante-new-tricks-capcom-talks-devil-may-cry-5-out-today-on-ps4/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "回弹上弦",
+        "days": 1,
+        "keep": "这次命中后还能再按一下，替下一招蓄力。",
+        "change": "在修表铺里敲齿轮。木槌回弹到最高点时捏一下扳机，就能让下一锤多敲进一颗齿。",
+        "build": "画一把沿弧线摆动的木槌，空格敲、左键上弦。成功时响一声咔嗒，弹簧变亮。失误也能完成普通敲击。准备回弹速度不同的两块木板。",
+        "playtest": "一版判定放在落锤时，另一版放在回弹顶点。各敲十次，看看玩家何时开始盯着槌头预判下一次上弦。"
+      },
+      {
+        "title": "别让灯落地",
+        "days": 2,
+        "keep": "根据目标的落点即兴接招，还能自己追求更漂亮的打法。",
+        "change": "杂技演员用托、勾、拨三种动作让纸灯留在空中。重复动作也能保住灯，三种动作连用才会点亮灯上的花纹。",
+        "build": "一个会下坠的圆，三个键分别给它向上、向内和斜上的速度。只记录最近三次接触，凑齐三种动作亮一瓣花。",
+        "playtest": "先隐藏花纹，再打开。各玩三十秒，对比每轮换招次数和掉灯次数。找出玩家是否为了凑花纹愿意冒一次险。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "玩家能分清这刀砍中了，和下一刀已经蓄好力了吗？",
+      "impact": "受击火花、剑身火焰和评分同时闪，上一刀的伤害和下一刀的奖励容易混在一起。玩家即使偶然成功，也不知道下次该何时按。",
+      "test": "两版都给目标相同的受击火花。蓄力成功时，一版只放大这团火花，另一版让剑柄发亮并保留到下一刀。出手前偶尔暂停，问试玩者下一刀是否有强化，再看他能不能连续复现。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1RJ411A7hS",
+      "url": "https://www.bilibili.com/video/BV1RJ411A7hS/",
+      "creator": "雨宮莲",
+      "title": "一刀把人打远，下一刀如何接上？",
+      "segment": {
+        "start": 16,
+        "end": 46,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "血宫第 101 层，尼禄对维吉尔。看尼禄怎样追上空中的对手。约 0:32 两人拉开，先盯两人之间的距离和蓝光，再看 0:43 左右刀锋重新碰到对手时，右侧字母变成了什么。",
+        "moments": [
+          {
+            "start": 17,
+            "end": 25,
+            "label": "追到空中"
+          },
+          {
+            "start": 29,
+            "end": 38,
+            "label": "拉开距离"
+          },
+          {
+            "start": 39,
+            "end": 46,
+            "label": "重新贴身"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-black-myth-wukong",
+    "title": "黑神话：悟空",
+    "titleEn": "Black Myth: Wukong",
+    "year": 2024,
+    "yearNote": "2024 年 8 月 20 日在中国发售。",
+    "yearSourceUrl": "https://store.playstation.com/zh-hans-hk/concept/10007144",
+    "genres": [
+      "动作",
+      "动作角色扮演",
+      "角色扮演",
+      "打击感与连招"
+    ],
+    "tags": [
+      "黑神话悟空",
+      "黑悟空",
+      "黑猴",
+      "黑神話",
+      "游戏科学",
+      "天命人",
+      "西游记",
+      "棍势",
+      "识破",
+      "劈棍",
+      "破棍式",
+      "轻棍",
+      "重棍",
+      "快慢刀",
+      "完美闪避",
+      "闪身",
+      "打击感",
+      "连招",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "积攒棍势",
+      "轻棍接重棍",
+      "识破来招"
+    ],
+    "core": "轻棍连打积攒棍势。有了棍势，可以留到敌人露出大破绽时打一记重棍，也可以学会劈棍的「识破」，在轻棍中接重棍打出破棍式。让破棍式的起手撞上来招，就有机会化解这一击。",
+    "lesson": "《只狼》让人盯住敌人的刀尖，《黑神话》这招还得知道自己这一棍挥到了哪儿。敌人的刀迟迟不落，要不要多打一记轻棍，还是干脆闪走保住棍势？",
+    "sourceLabel": "游民星空 · 劈棍天赋「识破」",
+    "sourceUrl": "https://www.gamersky.com/handbook/202408/1803183_11.shtml",
+    "url": "https://store.steampowered.com/app/2358720/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2024,
+        "category": "Best Action Game",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2024"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2024,
+        "category": "Players' Voice",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2024"
+      }
+    ],
+    "criticNote": {
+      "label": "PC Gamer · Tyler Colp",
+      "url": "https://www.pcgamer.com/games/rpg/black-myth-wukong-review/",
+      "text": "Tyler Colp 特别提到首领之间的难度落差。有的战斗让人尽情看招式，有的却要求全神贯注。做一组连续战斗时，可以特意留出一场，让玩家痛快用上刚刚学会的重击。"
+    },
+    "designNote": {
+      "title": "这一格棍势，拿来保命还是等重击？",
+      "sections": [
+        {
+          "heading": "把录像往前倒一棍",
+          "text": "看见双方兵器交错时，往前看上一记轻棍。打出破棍式要先有棍势，还要在轻棍连段里转入重棍。动作的难度分在两处，既要提前准备好衔接，又得把它对上来招。",
+          "sources": [
+            {
+              "label": "游民星空 · 劈棍衔接时机拆解",
+              "url": "https://www.gamersky.com/handbook/202409/1809896.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "对手多等半拍会改变哪一步？",
+          "text": "把同一段抬刀动作想成两个版本，一次直接落下，一次举在头顶再等半拍。后者能让已经开始的破棍式扑空。看清刀刃加速下落的瞬间，就能理解玩家为什么会停掉原本很顺的轻棍连打。",
+          "sources": []
+        },
+        {
+          "heading": "闪过一击也能为下一击做准备",
+          "text": "完美闪避还能积攒棍势。试着跟踪一场战斗里从闪避到重击的间隔。有时拉开距离会错过眼前的还手时机，却为下一轮留下更重的一击。",
+          "sources": [
+            {
+              "label": "Xbox Wire · 完美闪避与棍势",
+              "url": "https://news.xbox.com/en-us/2025/08/18/five-tips-to-help-you-get-started-with-black-myth-wukong-on-xbox-series-xs/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "趁热打铁",
+        "days": 1,
+        "keep": "先做一次普通动作，再在恰当时刻变招，借来对面的力量。",
+        "change": "小锤敲热铁片，趁锤头弹起时把铁片送到落下的大锤底下。大锤正好压中热铁，直接打成一枚硬币。",
+        "build": "两颗键控制敲和送。小锤每次弹起后有 0.3 秒可送，送到要 0.2 秒。大锤有直落和悬停再落两种动作。用锤头的高度提示落点。",
+        "playtest": "先只出直落，再混入慢落。看玩家遇到悬停时，能不能主动把第一锤也往后挪。"
+      },
+      {
+        "title": "唯一的一阵风",
+        "days": 2,
+        "keep": "手里攒出的力量，既能解眼前的危机，也能留到最好的一次出手。",
+        "change": "小船划过急流。划三桨存一阵风，可以立刻推开漂木，也能等到顺风航道里把船送过两道门。",
+        "build": "三条水道，左右键划桨换道，空格耗风。摆两段各十秒的河面，一段漂木后紧跟加速门，另一段先有岔路可以绕开漂木。",
+        "playtest": "记录玩家用风的位置。换掉河道顺序后，他会不会为后面的加速门留风，又能在无路可绕时舍得立刻用掉？"
+      }
+    ],
+    "designChallenge": {
+      "focus": "轻棍转重棍失败时，玩家看得出是棍势不足、衔接晚了，还是对手又停了一拍吗？",
+      "impact": "如果每次都只看到自己被打飞，玩家很容易把三类失败一起归结成反应慢，反而会在慢刀前出手更早。",
+      "test": "用同一段抬刀安排三种失败。第一版只显示受伤，第二版分别让空棍势格闪一下、轻棍完整收回、破棍式提前挥空。请试玩者先说下一轮准备改哪一步，再记录调整是否有效。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1nQWMeyExv",
+      "url": "https://www.bilibili.com/video/BV1nQWMeyExv/",
+      "creator": "毛啊毛毛毛",
+      "title": "寅虎出刀时，棍子收不收？",
+      "segment": {
+        "start": 10,
+        "end": 39,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "纯棍术对寅虎。约 0:16，大刀横过镜头，留意天命人离刀柄有多近。再看 0:30 前后对手消失，场地突然空出来。下一次碰撞之前，玩家是站定等，还是迎上去？",
+        "moments": [
+          {
+            "start": 12,
+            "end": 19,
+            "label": "贴着大刀"
+          },
+          {
+            "start": 19,
+            "end": 26,
+            "label": "棍刀交错"
+          },
+          {
+            "start": 28,
+            "end": 38,
+            "label": "消失再现"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dead-cells",
+    "title": "死亡细胞",
+    "titleEn": "Dead Cells",
+    "year": 2018,
+    "yearNote": "2018 年 8 月推出正式版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/588650/",
+    "genres": [
+      "动作",
+      "平台跳跃",
+      "Roguelike",
+      "打击感与连招"
+    ],
+    "tags": [
+      "重生细胞",
+      "死亡細胞",
+      "横版动作",
+      "银河城",
+      "像素",
+      "动作平台",
+      "Roguelite",
+      "肉鸽",
+      "翻滚",
+      "闪避",
+      "盾反",
+      "背刺",
+      "暴击",
+      "命中停顿",
+      "打击感",
+      "连招",
+      "下砸",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "翻滚穿身",
+      "背后暴击",
+      "武器搭配"
+    ],
+    "core": "每局沿途拿到不同的武器和技能，再调整自己的打斗习惯。翻滚能短暂无敌，还能从敌人面前穿到背后。比如拿到背刺能暴击的匕首，原本只用来保命的一滚，正好把你送到伤害最高的位置。",
+    "lesson": "先看滚过去的终点，再看下一刀。滚得太短会留在正面，滚得太远要折回来追。换一把武器，舒服的距离可能又变了。只改一条暴击条件，就能让玩家重新琢磨该从哪儿出手。",
+    "sourceLabel": "Motion Twin · 翻滚、穿身和技能取舍",
+    "sourceUrl": "https://blog.playstation.com/2018/07/10/dead-cells-invades-ps4-august-7-6-tips-for-surviving/",
+    "url": "https://store.steampowered.com/app/588650/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Action Game",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2018"
+      }
+    ],
+    "criticNote": {
+      "label": "PC Gamer · Chris Thursten",
+      "url": "https://www.pcgamer.com/dead-cells-review/",
+      "text": "Chris Thursten 特别喜欢二段跳、空中翻滚和下砸可以连着用。他还提到撞碎木门就能震晕门后的敌人。走进一个房间的动作，本身就能成为进攻的第一招。"
+    },
+    "designNote": {
+      "title": "从穿过敌人到回身命中，中间空了多久？",
+      "sections": [
+        {
+          "heading": "滚过去之后，谁先转身？",
+          "text": "等敌人朝一个方向挥击，再看玩家什么时候穿到另一侧。如果落地时刚好够得着，反击就接得很紧。再倒回去看翻滚前站得多远，这段距离早在按键前就影响了结果。",
+          "sources": []
+        },
+        {
+          "heading": "把一次暴击拆开看",
+          "text": "在 2017 年的开发访谈里，团队举了当时的暴击做法。命中瞬间停一帧，接一小段慢动作，再配粒子和专用音效。做原型时逐项关掉，听听拿掉音效后，还能不能立刻辨认暴击。",
+          "sources": [
+            {
+              "label": "Game Developer · Motion Twin 谈武器条件和命中反馈",
+              "url": "https://www.gamedeveloper.com/design/designing-each-of-the-50-weapons-in-i-dead-cells-i-to-feel-distinctive"
+            }
+          ]
+        },
+        {
+          "heading": "走出平台以后还能起跳吗？",
+          "text": "开发者还给离开平台边缘的角色留了几帧起跳机会。把一段平台放在打斗场地的末端，比较玩家打完转身时，是放心地一路跑跳，还是要先停下确认脚下的位置。",
+          "sources": [
+            {
+              "label": "Game Developer · 开发者演示离地后的起跳宽限",
+              "url": "https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "背面盖章",
+        "days": 1,
+        "keep": "一次闪避同时给反击找好位置。",
+        "change": "给迎面走来的快递箱背面盖章。只能从底下滑过去，盖好后箱子自己离开。",
+        "build": "一条直道，左右移动，空格滑行，按下盖章键会停住伸手。箱子有一宽一窄两种，章只能盖在背面一小段区域。",
+        "playtest": "一版滑行距离固定，另一版允许提前盖章打断滑行。让人连过十只箱子，统计滑过头后折回来的次数。"
+      },
+      {
+        "title": "重锤的半拍",
+        "days": 2,
+        "keep": "用极短的节奏变化让命中的轻重可辨。",
+        "change": "敲碎按顺序滑来的陶罐。打中裂纹会整只碎开，打偏只崩一角，下一只罐仍沿原节拍到达。",
+        "build": "做一颗敲击键。两版共用相同伤害、碎片和声音，第二版命中裂纹时让锤头停 50 毫秒，再加速收回。两版下一锤可按的时刻相同。",
+        "playtest": "隐藏分数，随机交换两版顺序。问哪一版更有重量，再记录暴击后的下一锤有多少次按晚了。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "角色从敌人身下穿过时，下一刀究竟该朝哪边？",
+      "impact": "如果按攻击就决定方向，翻滚穿到另一侧时，剑有可能还朝着原先那一边。若必须等站稳再按，玩家提前输入的那一刀又容易丢。",
+      "test": "把木桩放在三种距离。两版都允许翻滚快结束时先按攻击，一版按下就锁方向，另一版到出刀才按木桩所在方向转身。记录哪一种更少挥空，再多放一个木桩检查有没有打错人。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1y54y1h7XS",
+      "url": "https://www.bilibili.com/video/BV1y54y1h7XS/?p=2",
+      "creator": "喜欢玩曜的仔",
+      "title": "王手把路堵住了，往哪边滚？",
+      "page": 2,
+      "segment": {
+        "start": 8,
+        "end": 37,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "第 2 P，国王之手无伤战。先看巨刃落下时角色站在哪一侧。约 0:24，两层场地同时有目标，角色先扫过下层，再跳到上层。落地后看下一刀转向哪里。",
+        "moments": [
+          {
+            "start": 10,
+            "end": 19,
+            "label": "巨刃压身"
+          },
+          {
+            "start": 22,
+            "end": 31,
+            "label": "上下换层"
+          },
+          {
+            "start": 31,
+            "end": 37,
+            "label": "落地反打"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-neon-white",
+    "title": "霓虹白客",
+    "titleEn": "Neon White",
+    "year": 2022,
+    "yearNote": "2022 年 6 月 16 日在 Steam 发行。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1533420/Neon_White/",
+    "genres": [
+      "射击",
+      "动作",
+      "平台跳跃",
+      "短平快",
+      "高速移动"
+    ],
+    "tags": [
+      "Neon White",
+      "霓虹白",
+      "第一人称射击",
+      "FPS",
+      "跑酷",
+      "速通",
+      "竞速",
+      "弃牌",
+      "空中跳跃",
+      "冲刺",
+      "捷径",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "弃牌位移",
+      "限时清敌",
+      "路线优化"
+    ],
+    "core": "捡到的牌就是枪。手枪牌能开几枪，也能在空中丢掉，换一次额外跳跃。片中的紫卡能射击，丢出去还能向下砸穿红色地板。要清掉所有恶魔再冲线，你舍得在哪一步把枪扔了？",
+    "lesson": "第一次玩，玩家先找敌人。等记住敌人位置，才发现开枪顺序也在改变路线。提前打掉高台上的那只，就能放心把手枪变成一次跳跃，抄近路上楼。",
+    "sourceLabel": "游戏总监 Ben Esposito · 武器与移动怎么共用一张牌",
+    "sourceUrl": "https://blog.playstation.com/?p=372564",
+    "url": "https://store.steampowered.com/app/1533420/Neon_White/",
+    "action": "Steam 商店",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/header.jpg?t=1785424399",
+    "criticNote": {
+      "label": "PC Gamer · Natalie Clayton",
+      "url": "https://www.pcgamer.com/neon-white-review/",
+      "text": "Natalie Clayton 发现，顺着最明显的路线跑得够快，通常就能拿金牌。想再上一级，她得重新看待手里的爆炸物，借爆炸把自己送过整栋楼。"
+    },
+    "designNote": {
+      "title": "第二次跑，能少拐几个弯？",
+      "sections": [
+        {
+          "heading": "敌人能不能顺路解决？",
+          "text": "片中玩家冲出平台，跨过一段距离才向下砸。试着在弃牌前暂停，看看脚下有没有敌人，落地后能不能立刻接着跑。换成另一张「净化」牌，玩家还能借清敌的爆炸向上跳。",
+          "sources": [
+            {
+              "label": "开发者技巧 · 用弃牌同时解决两件事",
+              "url": "https://blog.playstation.com/?p=372564"
+            }
+          ]
+        },
+        {
+          "heading": "先画出落点，再放牌",
+          "text": "想象终点在高台上，近路底下有一道沟。把手枪放到沟前，玩家只要捡起来就能跳。挪到上一个拐角前，再放两个敌人，玩家过弯时就要掂量这把枪还能不能留到沟边。",
+          "sources": []
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "投完最后一封信",
+        "days": 1,
+        "keep": "一件道具能完成任务，也能换来一条近路。",
+        "change": "骑车送信时带三架纸飞机。每投递一封信就要放飞一架，把飞机垫在车轮下也能跨过水洼。路上有两个信箱、两处水洼，只能抄一次近路。",
+        "build": "俯视图画两条长短不同的绕行小路。按方向键骑车，靠信箱按一下投递，靠水洼按一下飞过。漏投就得折返。记录总用时。",
+        "playtest": "把较大的水洼藏到第二个弯后。重跑时，玩家会不会主动绕过第一处，把飞机留到更值的地方？"
+      },
+      {
+        "title": "一响两用",
+        "days": 2,
+        "keep": "一次出手既能清目标，又能把自己送上高处。",
+        "change": "一颗爆米花在地上炸开，冲击圈能点亮附近的灯，也能把纸杯弹上架子。灯全亮且杯子落在架子上才算过关。",
+        "build": "固定侧视镜头，只做一盏低灯、一层高架和一颗可反复摆放的玉米粒。点击安放，再按空格引爆。杯子离爆心越近，升得越高。",
+        "playtest": "一版先显示冲击圈，另一版只保留上一轮落点。看哪一版让玩家更快找到既能亮灯又能上架的位置。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "玩家冲到沟边时，还能一眼认出手里的枪能把自己送向哪里吗？",
+      "impact": "刚捡到新牌就要起跳。若只靠枪形和颜色区分，玩家得低头认牌，抬头时可能已经冲过边缘。",
+      "test": "把两种牌随机放在同一块起跳板前。先只显示牌面，再在准星下加一个短箭头表示向上或向前。分别记下十次里选错动作和认对却按晚的次数。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1oc411R7RP",
+      "url": "https://www.bilibili.com/video/BV1oc411R7RP/?p=7",
+      "creator": "妹妹霞龙",
+      "title": "枪里还有子弹，为什么扔掉？",
+      "page": 7,
+      "segment": {
+        "start": 3,
+        "end": 29,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "第 7 P。盯住右下角的紫卡。约 0:13，玩家向下砸穿红色地板，紫卡换成了刀。再看第二次拿到紫卡后，玩家为什么先跳离平台，再向下砸？",
+        "moments": [
+          {
+            "start": 5,
+            "end": 11,
+            "label": "拾取紫卡"
+          },
+          {
+            "start": 11,
+            "end": 16,
+            "label": "弃牌下砸"
+          },
+          {
+            "start": 21,
+            "end": 29,
+            "label": "从高处切入"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-splatoon-3",
+    "title": "斯普拉遁3",
+    "titleEn": "Splatoon 3",
+    "year": 2022,
+    "yearNote": "2022 年 9 月 9 日在 Nintendo Switch 发行。这里以占地对战为例。",
+    "yearSourceUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Splatoon-3-1924751.html",
+    "genres": [
+      "射击",
+      "动作",
+      "社交协作",
+      "高速移动"
+    ],
+    "tags": [
+      "斯普拉遁 3",
+      "喷射战士3",
+      "喷射战士 3",
+      "漆弹大作战3",
+      "喷喷3",
+      "Splatoon3",
+      "TPS",
+      "第三人称射击",
+      "涂地",
+      "喷墨",
+      "占地对战",
+      "任天堂",
+      "团队对抗",
+      "潜墨",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "涂地铺路",
+      "潜墨补给",
+      "覆盖争地"
+    ],
+    "core": "占地对战里，四人一队，结束时地面涂得更多的一方获胜。喷出己方的墨汁，再潜进去，就能加速游动、补充墨量，还能顺着涂好的墙爬上去。遇到敌方颜色，前进就困难得多。",
+    "lesson": "打在空地上的一枪也能帮助队友。试着只看队友下一步要去哪，把散开的两片颜色接成一条路。他能沿路冲上去，受压时也能原路退回来。",
+    "sourceLabel": "任天堂 · 移动、涂地与队友配合",
+    "sourceUrl": "https://www.nintendo.com/us/whatsnew/up-your-game-in-splatoon-3-with-these-quick-tips/",
+    "url": "https://www.nintendo.com/us/store/products/splatoon-3-switch/",
+    "action": "任天堂官网",
+    "image": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000046395/94a4095cda06c4d85c637d1af451979f9933302b6b17174d97c45de7a68584a2",
+    "criticNote": {
+      "label": "Nintendo Life · Alex Olney",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch/splatoon-3",
+      "text": "Alex Olney 觉得涂地和潜游依旧熟悉，整套体验却顺畅了很多。他提到地图既紧凑又开阔。看实机时可以留意，一小块交火区周围能铺出几条不同的退路。"
+    },
+    "designNote": {
+      "title": "开第一枪时，先看看脚下",
+      "sections": [
+        {
+          "heading": "同一片墨，能用几次？",
+          "text": "先找一条刚喷出的墨迹。角色潜进去移动时，墨量也能恢复。等玩家再次冒头开火，看看出发时那段路还在不在。对手只要盖住其中一小截，就有机会打断撤退。",
+          "sources": [
+            {
+              "label": "任天堂 · 游泳形态与补充墨量",
+              "url": "https://www.nintendo.com/us/store/products/splatoon-3-switch/"
+            }
+          ]
+        },
+        {
+          "heading": "追人还是补路？",
+          "text": "假设身前有一个正在后退的对手，脚边有一条敌方墨带把两名队友隔开。把下一梭墨打向对手，还是先往脚下打一横？试着跟随队友的视角再想一遍。",
+          "sources": []
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雨夜接站",
+        "days": 1,
+        "keep": "给自己铺的快车道，也能让同伴走得更快。",
+        "change": "雨夜里，玩家只有一盏手电，照过的地砖会亮四秒。两名自动前进的乘客在亮砖上走得更快，经过同一段路的时间却相差三秒。",
+        "build": "俯视小棋盘，画两条汇合后再分开的固定路线。鼠标按住照亮脚下的砖，扫过一格要半秒。两人都赶上末班车才赢。",
+        "playtest": "第一轮给两条独立路线，第二轮增加共用路段。看玩家会不会晚一点照亮交会点，让一次照明帮到两个人。"
+      },
+      {
+        "title": "退潮邮差",
+        "days": 2,
+        "keep": "边铺路边赶路，还得给返程留一条能补给的路。",
+        "change": "小船能在沙洲上划出水道，入水才能快速航行和补水。潮水每六秒抹掉横向一排水道，去程最近的路线回来时可能已经断了。",
+        "build": "做一个单屏海湾，鼠标拖出水道，方向键开船。只放一座岛、一件包裹和一条提前闪烁的退潮线。断水时仍能拖船慢走。",
+        "playtest": "一版潮线按固定方向移动，另一版出发前显示下次退潮范围。记录玩家是否会主动多铺一条回程支路，以及第一次断路后花多久重新起航。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "两块墨看着连在一起，玩家潜过去时会不会突然卡住？",
+      "impact": "飞溅的边缘很好看，最细的一段却可能根本过不去。若画面和实际通行范围对不上，队友会在最需要撤退的地方被迫停下。",
+      "test": "做几条宽窄不一的墨路，混入两条只有飞溅点接触的假通路。让玩家先指出能游过去的路，再实际走一遍。第二轮只把可通行的连续区域画得更实，比较误判次数。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1B14y1h7mc",
+      "url": "https://www.bilibili.com/video/BV1B14y1h7mc/",
+      "creator": "RurouniZy",
+      "title": "这片墨，能把自己送到哪里？",
+      "segment": {
+        "start": 46,
+        "end": 76,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看青墨怎样盖过粉色地面。约 1:05，玩家向前补了一条路，随后身影没入墨中。经过白色车头再爬墙时，留意墙上哪一块提前涂好了。",
+        "moments": [
+          {
+            "start": 46,
+            "end": 55,
+            "label": "铺开青墨"
+          },
+          {
+            "start": 62,
+            "end": 70,
+            "label": "潜墨过场"
+          },
+          {
+            "start": 70,
+            "end": 76,
+            "label": "沿墙上游"
+          }
+        ]
+      }
+    },
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2022,
+        "category": "Best Multiplayer",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2022"
+      }
+    ]
+  },
+  {
+    "id": "ref-ball-x-pit",
+    "title": "球比伦战记",
+    "titleEn": "BALL x PIT",
+    "year": 2025,
+    "yearNote": "2025 年 10 月 15 日发售。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2062430/BALL_x_PIT/?l=schinese",
+    "genres": [
+      "Roguelike",
+      "射击",
+      "动作",
+      "短平快",
+      "连锁与滚雪球"
+    ],
+    "tags": [
+      "弹球",
+      "打砖块",
+      "弹珠",
+      "反弹",
+      "肉鸽",
+      "生存",
+      "弹球融合",
+      "弹珠进化",
+      "清怪",
+      "连锁",
+      "反弹角度",
+      "基地建设",
+      "球比伦",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "反弹清怪",
+      "接球再射",
+      "融合与进化"
+    ],
+    "core": "怪物一排排逼近。把球斜打进缺口，让它在敌群里多撞几次。球弹回来时可以迎上去接住，早点打出下一发。升级还能拿到特殊球，升满后可以合并效果，某些组合还会进化成新球。",
+    "lesson": "正面贴近敌人，球来回得快，却只打到最前面。送进后排，球能多撞几次，自己却得等它绕回来。只用一颗普通球，已经能让人权衡每一球打几下、下一球要等多久。",
+    "sourceLabel": "The Jimquisition · 接球、融合与进化",
+    "sourceUrl": "https://www.thejimquisition.com/post/ball-x-pit-sphere-itself-review",
+    "url": "https://store.steampowered.com/app/2062430/BALL_x_PIT/?l=schinese",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062430/a157aa8de4bd9070194ddffb27c31636355dca05/header.jpg?t=1794503272",
+    "criticNote": {
+      "label": "PC Gamer · Robin Valentine",
+      "url": "https://www.pcgamer.com/games/roguelike/ball-x-pit-review/",
+      "text": "Robin Valentine 觉得最有趣的是把两颗球的本事装到一起，或让它们进化出新效果。他也指出，单靠打出刁钻角度能争取的优势有限。可以观察升级前后，玩家更想调整准星，还是更想再升一级。"
+    },
+    "designNote": {
+      "title": "一颗球，什么时候该把它接回来？",
+      "sections": [
+        {
+          "heading": "把眼睛从准星移到回程的球上",
+          "text": "漏接后球会从底部回来。接住它能省时间，但迎上去有可能正撞进敌人的火力里。等一排怪压到身前，留意玩家是先找安全位置，还是先跑去接球。",
+          "sources": [
+            {
+              "label": "The Jimquisition · 接球与自动射击",
+              "url": "https://www.thejimquisition.com/post/ball-x-pit-sphere-itself-review"
+            }
+          ]
+        },
+        {
+          "heading": "升级之后，原来的好角度还好吗？",
+          "text": "如果每次碰撞都能多触发一次效果，打进窄缝的价值就高了。换成能钻穿敌人的弹珠，试着把准星移到排得最深的一列。一个好升级可以让人重新看同一排怪。",
+          "sources": [
+            {
+              "label": "Steam · 球体融合与钻头弹珠",
+              "url": "https://store.steampowered.com/app/2062430/BALL_x_PIT/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "回到城里，仍在想怎么弹",
+          "text": "战斗中想让球撞上尽量多的敌人，回城后又要让弹出去的英雄多碰几处资源和建筑。这次玩家可以亲手改变建筑间距，替下一次反弹安排路线。",
+          "sources": [
+            {
+              "label": "PC Gamer · 城镇采集与建设",
+              "url": "https://www.pcgamer.com/games/roguelike/ball-x-pit-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "窄巷回球",
+        "days": 1,
+        "keep": "把多撞几下的诱惑和接下一球的焦急放在一起。",
+        "change": "只给一颗球。每七秒石墙下压一层，接住回球能立刻再发，漏接要等一秒。",
+        "build": "画六列砖和一条接球线。正中留一格缺口，缺口后面放两排薄砖。左右键移动接球点，鼠标瞄准，点击发射。",
+        "playtest": "把漏接等待改成零秒再试。比较两局里玩家主动跑去接球的次数，以及墙快落底时的瞄准方向。"
+      },
+      {
+        "title": "第二次碰撞",
+        "days": 2,
+        "keep": "弹珠变强后，玩家愿意专门找一种新角度。",
+        "change": "只放两种强化。一个让球第一次撞墙后分裂，另一个让球穿透第一只敌人。两种强化可以同时带。",
+        "build": "做一个左右有墙的房间，摆出前排盾牌和后排三只小怪。每局三发，强化用两枚开关切换，分裂只触发一次。",
+        "playtest": "先后给出单强化和双强化。统计玩家是否会改打侧墙，并请他在出手前指出哪只怪会先倒。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "分裂球满屏乱飞时，玩家还能认出刚才那次瞄准带来的效果吗？",
+      "impact": "自动发射、分裂和连锁同时发生，玩家可能只看见一群敌人消失，却说不出下一球该往哪里打。",
+      "test": "固定十只怪的位置。第一版只显示伤害数字，第二版给同一颗球分出的子球保留半秒同色轨迹。换掉一块挡板再试，看玩家能否预测下一发会绕去哪里。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1huWBzPEVp",
+      "url": "https://www.bilibili.com/video/BV1huWBzPEVp/",
+      "creator": "施乌魏溶",
+      "title": "同一颗球，撞到哪一格最划算？",
+      "segment": {
+        "start": 511,
+        "end": 540,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "战士的雪地战斗。约 8:36，光线从碰撞处横竖铺开。到 8:43，数数有几条光束同时扫过。玩家从左走到右，下一球沿哪条缝钻进敌群？",
+        "moments": [
+          {
+            "start": 512,
+            "end": 519,
+            "label": "十字扫过"
+          },
+          {
+            "start": 519,
+            "end": 526,
+            "label": "连续触发"
+          },
+          {
+            "start": 529,
+            "end": 539,
+            "label": "换边找缝"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-rhythm-doctor",
+    "title": "节奏医生",
+    "titleEn": "Rhythm Doctor",
+    "year": 2025,
+    "yearNote": "2021 年 2 月进入抢先体验，2025 年 12 月发布正式版。这里沿用正式版年份。",
+    "yearSourceUrl": "https://store.steampowered.com/app/774181/Rhythm_Doctor/?l=schinese",
+    "genres": [
+      "节奏",
+      "休闲",
+      "短平快",
+      "极简操作"
+    ],
+    "tags": [
+      "音游",
+      "单键",
+      "第七拍",
+      "心跳",
+      "心电图",
+      "听拍",
+      "切分",
+      "视觉干扰",
+      "预判",
+      "节拍",
+      "节奏游戏",
+      "节奏天国",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "听六拍按第七拍",
+      "延迟落点",
+      "视觉干扰"
+    ],
+    "core": "入门关跟着心跳数到六，在第七拍按空格。下一遍还按同一颗键，但这回屏幕可能让你分心，或者节奏故意让你多等一下。先记住声音的间隔，再试着提前猜出落点。",
+    "lesson": "动作游戏里的慢刀也可以这样教。先让人连续接准三次等间隔的挥击，第四次把刀停在半空，同时把蓄力声拉长。玩家能否听出应该晚按，比弹反特效有多大更值得先试。",
+    "sourceLabel": "7th Beat Games · 单键节奏与关卡设计",
+    "sourceUrl": "https://store.steampowered.com/app/774181/Rhythm_Doctor/?l=schinese",
+    "url": "https://store.steampowered.com/app/774181/Rhythm_Doctor/?l=schinese",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774181/header.jpg?t=1793376386",
+    "criticNote": {
+      "label": "PC Gamer · Mollie Taylor",
+      "url": "https://www.pcgamer.com/games/rhythm/rhythm-doctor-review/",
+      "text": "Mollie Taylor 举了两个让同一颗键变难的例子。冻结音要把原定的按键往后推，多连音要听护士喊了几下。教学里的示范病人反复登场，久而久之她连练习对象的遭遇都开始在意。"
+    },
+    "designNote": {
+      "title": "第七拍到了，谁在提醒你？",
+      "sections": [
+        {
+          "heading": "先给足线索，再拿走一个",
+          "text": "先听一次心跳，第二轮只看画面，第三轮挡住屏幕跟着轻点。自己数到第七拍时，留意哪一种提示让你在最后一刻抢按了。",
+          "sources": [
+            {
+              "label": "节奏医生官网 · 单键玩法",
+              "url": "https://www.rhythmdr.com/"
+            }
+          ]
+        },
+        {
+          "heading": "只变一个条件",
+          "text": "固定前六拍，在最后一拍加一个停顿。玩家如果总在原来的时刻按下，可能已经学会了节拍，只是没认出这次的变化。下一轮先演示一遍停顿音，再看误差。",
+          "sources": [
+            {
+              "label": "PC Gamer · 冻结音与多连音",
+              "url": "https://www.pcgamer.com/games/rhythm/rhythm-doctor-review/"
+            }
+          ]
+        },
+        {
+          "heading": "听觉也能承担教学",
+          "text": "一段熟悉的报数可以先伴着教学示范出现，之后在更忙乱的段落中再次响起。试试把文字提示全部藏掉，只留报数，观察玩家是否仍然知道下一步。",
+          "sources": []
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "隐去的两拍",
+        "days": 1,
+        "keep": "节拍已经进了身体，最后一键要靠自己补上。",
+        "change": "七盏灯依次亮起，敲到第七拍让小车跳沟。每过两轮就关掉一个靠近终点的提示灯。",
+        "build": "七个圆点、一段循环鼓点和一颗空格键。最后一盏灯只在结算时点亮。前两轮显示前六拍，随后依次隐藏第六、第五拍的画面，保留声音。",
+        "playtest": "录下每轮偏早或偏晚的毫秒数。最后交换条件，灯全亮但抽掉第五、六拍的鼓声，看哪次更容易抢拍。"
+      },
+      {
+        "title": "会拖拍的木偶",
+        "days": 2,
+        "keep": "在熟悉的节奏上学会多等一下。",
+        "change": "木偶敲三下鼓后挥棒。第三声是短鼓就按原拍格挡，长鼓就晚半拍。",
+        "build": "只画一只摆臂、两个音效和一条误差线。相邻鼓点隔 0.6 秒，短招落在第三声后 0.6 秒，长招落在 0.9 秒。按键仅判断一次。",
+        "playtest": "先四轮短招，再穿插长招。一版只拉长音效，一版连摆臂也多停半拍。记录玩家第几次能连续接住两种招。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "系统播放慢了，怎样避免把误差全算到玩家头上？",
+      "impact": "音频输出、屏幕刷新和输入都有延迟。若玩家每次都觉得自己跟上了，却连续得到「太晚」，他会改去猜设备的脾气。",
+      "test": "先让试玩者跟着十六个等间隔鼓点轻敲，取稳定几拍的偏差中位数。用原判定和扣除该偏差的判定各玩一轮，分开看偏差的方向与分散程度。"
+    },
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2024,
+        "category": "Excellence in Audio",
+        "status": "winner",
+        "url": "https://igf.com/archive-2024/"
+      }
+    ],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1PZ4y1P7yE",
+      "url": "https://www.bilibili.com/video/BV1PZ4y1P7yE/",
+      "creator": "丘露帆",
+      "title": "不看心电图，还能按准第七拍吗？",
+      "segment": {
+        "start": 24,
+        "end": 53,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "第 1 P《东方电舞曲》。先看下方那只手和红按钮。约 0:33，诊室变成星空，行星从心电图前穿过。试着只看最右端的心形，提前猜出下次按键的时刻。",
+        "moments": [
+          {
+            "start": 25,
+            "end": 32,
+            "label": "诊室数拍"
+          },
+          {
+            "start": 32,
+            "end": 40,
+            "label": "换到星空"
+          },
+          {
+            "start": 42,
+            "end": 52,
+            "label": "行星干扰"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-sandtrix",
+    "title": "Sandtrix",
+    "titleEn": "Sandtrix",
+    "year": 2023,
+    "yearNote": "按开发者页面记录的 2023 年基础版收录。Sandtrix+ 是同年的扩充版，封面和玩家评测来自扩充版，玩法以基础版为准。",
+    "yearSourceUrl": "https://msky-dev.itch.io/sandtrix",
+    "genres": [
+      "解谜",
+      "休闲",
+      "短平快",
+      "极简操作"
+    ],
+    "tags": [
+      "流沙方块",
+      "沙子",
+      "俄罗斯方块",
+      "消消乐",
+      "物理消除",
+      "沙粒",
+      "连锁",
+      "消除",
+      "连消",
+      "Setris",
+      "Sandtrix+",
+      "益智",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "落地散沙",
+      "同色横贯",
+      "限时连消"
+    ],
+    "core": "先移动和旋转方块。它一碰到地面就散成沙，沿着斜坡流进低处。只要同色沙粒连通左右两壁，弯弯曲曲也能消掉。上面的沙接着落下，赶在连消时间用完前再接通一种颜色。",
+    "lesson": "还差一小段就能横贯时，先看看缺口旁的坡。把同色块放在坡顶，可能比直接往缺口里塞更好。规则只要求连通，沙粒自己滚动的那一刻就成了玩家下注后等答案的时间。",
+    "sourceLabel": "msky-dev · 免费基础版与扩充版",
+    "sourceUrl": "https://msky-dev.itch.io/sandtrix",
+    "url": "https://www.crazygames.com/game/sandtrix",
+    "action": "试玩网页版",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2546310/1417766c9052f123f0187e5f228edd3b7a2637fb/header.jpg?t=1795433303",
+    "criticNote": {
+      "label": "Steam 玩家 · Epilexia（Sandtrix+）",
+      "url": "https://steamcommunity.com/app/2546310/reviews/?browsefilter=toprated",
+      "text": "Steam 玩家 Epilexia 记得第一次看方块在落地时散开有多意外。等玩熟了，他最紧张的是怎样安置下一块杂色，才能保住自己铺到一半的同色沙线。"
+    },
+    "designNote": {
+      "title": "方块碎掉之后，怎么把握下一次消除？",
+      "sections": [
+        {
+          "heading": "缺口和落点可以分开",
+          "text": "找一条只差一点就接通的色带，先猜沙粒会沿哪边滑。若斜坡上有别的颜色，试着把落点偏一格，再看缺口能不能填满。",
+          "sources": [
+            {
+              "label": "CrazyGames · 玩法、难度和模式",
+              "url": "https://www.crazygames.com/game/sandtrix"
+            }
+          ]
+        },
+        {
+          "heading": "先替第二种颜色铺路",
+          "text": "先看最底下那条能消的颜色，再看它上面的两段同色沙。如果下面的支撑突然消失，它们是往一处汇合，还是被别的颜色隔开？",
+          "sources": [
+            {
+              "label": "俄罗斯方块中文维基 · Sandtrix 流沙与连消",
+              "url": "https://tetris.huijiwiki.com/wiki/Sandtrix"
+            }
+          ]
+        },
+        {
+          "heading": "让时间改变风险",
+          "text": "无尽模式里可以慢慢等合适的块。三分钟冲分时，留着一条随时能消的沙线，等另一条也快接好再动手，会不会更划算？",
+          "sources": []
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "横风沙盘",
+        "days": 2,
+        "keep": "落点选定之后，仍有一小段时间能改变沙子的去向。",
+        "change": "只掉落小方块。每块着地后允许吹一次横风，把表层松散的沙推向一侧。",
+        "build": "做一个 48×36 的三色网格，从下往上更新。沙粒先往下，堵住再走斜下。左右键决定风向，风持续五次更新。连通左右两壁的同色区域消失。",
+        "playtest": "同一组方块玩两遍，一遍无风，一遍有风。看玩家会不会主动把块落在坡顶，并留风给第二次连消。"
+      },
+      {
+        "title": "给蓝沙搭桥",
+        "days": 1,
+        "keep": "在动手前想象撤掉支撑会怎样。",
+        "change": "暂停落块，预摆两团蓝沙和三根可抽出的柱子。只准抽两根，让蓝沙从左壁连到右壁。",
+        "build": "画 24×16 格，只算蓝沙、挡板和空位。点柱子后让沙向下、斜下滑到稳定。做三关，保留一键回到初始摆法。",
+        "playtest": "让玩家点之前指一下两团沙会在哪里接头。重来时若只改第一根柱子，问他是否看懂了第二步为什么失败。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "只差一粒沙就能消，玩家看得出哪里还断着吗？",
+      "impact": "整块形状散开后，远处两条色带看起来像已经搭上。玩家分不清是差一格，还是沙还在动。",
+      "test": "固定三张只差一粒的局面，分别显示原画面和从左壁延伸的同色轮廓。先不许落块，给两秒指出缺口，再比较首块能否补上。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1Th4y1G7du",
+      "url": "https://www.bilibili.com/video/BV1Th4y1G7du/",
+      "creator": "猫球社长",
+      "title": "哪一小撮沙把两边接上了？",
+      "segment": {
+        "start": 6,
+        "end": 34,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "留意右边的 Lines。约 0:26，计数到 9。左边落下一块红色的 L 形方块后，先看沙坡怎么塌，再看计数跳到 12。试着倒回去找第一处接通的颜色。",
+        "moments": [
+          {
+            "start": 8,
+            "end": 16,
+            "label": "方块散开"
+          },
+          {
+            "start": 21,
+            "end": 27,
+            "label": "填平缺口"
+          },
+          {
+            "start": 27,
+            "end": 34,
+            "label": "连续消除"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-factorio",
+    "title": "异星工厂",
+    "titleEn": "Factorio",
+    "year": 2020,
+    "yearNote": "2020 年 8 月 14 日发布 1.0 正式版。以基础游戏里的自动生产为例。",
+    "yearSourceUrl": "https://store.steampowered.com/app/427520/Factorio/?l=schinese",
+    "genres": [
+      "模拟经营",
+      "策略",
+      "生存建造",
+      "自动化与成长"
+    ],
+    "tags": [
+      "工厂",
+      "自动化",
+      "流水线",
+      "生产线",
+      "物流",
+      "输送带",
+      "传送带",
+      "机械臂",
+      "组装机",
+      "红瓶",
+      "沙盒",
+      "产能",
+      "科技树",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "拆分配方",
+      "自动搬运",
+      "查找瓶颈"
+    ],
+    "core": "先手工做出几件零件，再把重复劳动交给机器。传送带送料，机械臂把材料塞进组装机，再把成品取出来送往下一站。哪一段一直空着，哪一段堵成一排，告诉你接下来该去哪里改。",
+    "lesson": "最值得保留的时刻是接上最后一格传送带。齿轮开始移动，原本等料的机器跟着转，第一瓶成品终于到达实验室。玩家刚才那一小步操作，靠物件的移动一路传到远处。",
+    "sourceLabel": "Wube Software · 从矿机到装配线",
+    "sourceUrl": "https://www.factorio.com/game/content",
+    "url": "https://store.steampowered.com/app/427520/Factorio/?l=schinese",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+    "criticNote": {
+      "label": "PC Gamer · Rick Lane",
+      "url": "https://www.pcgamer.com/factorio-review/",
+      "text": "Rick Lane 真正着迷的时刻，是搭出了一条专门生产组装机的流水线。他还比较了两种建法，一条产线自给自足，或让多个车间从同一条主干线上取料。后一种省去重复建设，却得照顾远端能分到多少。"
+    },
+    "designNote": {
+      "title": "停工的机器为什么可能不用修？",
+      "sections": [
+        {
+          "heading": "先盯一瓶红色科技包",
+          "text": "做一瓶基础科技包需要铜板和铁齿轮。只跟着其中一种材料走，找到它在哪个路口转弯、被哪只机械臂拿走。再看另一种有没有同时到达。",
+          "sources": [
+            {
+              "label": "异星工厂官方维基 · 机自科技包",
+              "url": "https://wiki.factorio.com/Automation_science_pack/zh"
+            }
+          ]
+        },
+        {
+          "heading": "从停下来的机器往两头找",
+          "text": "若原料入口空着，沿传送带逆着找，看看哪个路口把货分走了。如果入口已经堆满，先检查出口有没有空间让机械臂放下成品。两种情况，加一台同样的组装机都可能白忙。",
+          "sources": []
+        },
+        {
+          "heading": "把扩建本身也自动化",
+          "text": "先生产研究用的科技包。再让它去做下一条产线会用到的传送带、机械臂和组装机。后一个选择暂时分走原料，换来的是下一次动工时能直接开建。",
+          "sources": [
+            {
+              "label": "PC Gamer · 共用原料线和组装机生产",
+              "url": "https://www.pcgamer.com/factorio-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "邮局堵在哪",
+        "days": 1,
+        "keep": "沿着停住的物件，反向找出整条线的问题。",
+        "change": "两条传送带把信封和邮票送进盖章机。只能给一处提速，目标是让最多的信按时出门。",
+        "build": "做四个有容量的队列，分别放信封、邮票、成品和待发车的信。每秒推进一次，盖章机每次各取一件。预设缺邮票和发车慢两关，各跑 30 秒。",
+        "playtest": "第一轮只显示总件数，第二轮把每个队列画成一排小格。让试玩者先指出卡在哪，再花一次提速机会，比较判断是否准确。"
+      },
+      {
+        "title": "会造车的车间",
+        "days": 2,
+        "keep": "用眼下的产量换更快的扩张。",
+        "change": "每台小车每轮运一件货。货能交订单，也能留三件造一辆新车，新车下一轮出发。",
+        "build": "从一辆车开始，提供交货、存货和造车按钮。做八轮与十四轮两个班次，始终显示剩余轮数、库存和车数。结束只算交付的件数。",
+        "playtest": "先玩短班再玩长班。看玩家是否会主动调整最后一辆车的开工时间，并说出它还来得及跑几趟。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "机器看起来都停了，玩家怎样分清缺料和成品运不出去？",
+      "impact": "同样是转轮停转，缺料要往上游找，出口满了则该看下游。如果每台机器只显示同一盏红灯，玩家容易买错设备。",
+      "test": "布置两条长度相同的停产线。第一版只亮故障灯，第二版还让空抓的机械臂伸向入口，放不下货的手臂停在出口。记录试玩者检查的第一个位置。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV129Y7eiETk",
+      "url": "https://www.bilibili.com/video/BV129Y7eiETk/",
+      "creator": "极光限影",
+      "title": "机器造出瓶子，谁把它送到下一站？",
+      "segment": {
+        "start": 103,
+        "end": 130,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "红绿科技瓶教程，有快放。约 1:49，镜头从两排组装机移向右边。看传送带伸出去以后，研究中心摆在哪里，机械臂又是怎样跨过空隙把瓶子递进去的。",
+        "moments": [
+          {
+            "start": 103,
+            "end": 111,
+            "label": "找成品出口"
+          },
+          {
+            "start": 112,
+            "end": 120,
+            "label": "接入研究中心"
+          },
+          {
+            "start": 120,
+            "end": 130,
+            "label": "查看整条线"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dave-the-diver",
+    "title": "潜水员戴夫",
+    "titleEn": "DAVE THE DIVER",
+    "year": 2023,
+    "yearNote": "2022 年 10 月在 Steam 开放抢先体验，2023 年 6 月 28 日发布正式版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1868140/Dave_the_Diver/?l=schinese",
+    "genres": [
+      "模拟经营",
+      "休闲",
+      "动作",
+      "玩法融合"
+    ],
+    "tags": [
+      "潜水",
+      "经营",
+      "探索",
+      "捕鱼",
+      "鱼叉",
+      "餐厅",
+      "寿司店",
+      "蓝洞",
+      "班乔",
+      "氧气",
+      "菜单",
+      "餐厅经营",
+      "白天黑夜",
+      "六组玩法精选"
+    ],
+    "mechanics": [
+      "潜水捕鱼",
+      "排菜单上菜",
+      "收入换装备"
+    ],
+    "core": "白天盯着氧气，瞄准鱼、射出鱼叉，把渔获带回去。晚上拿今天抓到的鱼排菜单，班乔做寿司，戴夫给客人上菜。用赚到的钱升级潜水装备，下一趟就有机会带回新的食材。",
+    "lesson": "想让两个玩法彼此牵挂，先把一件具体的东西带过场。白天费力拉上来的一条鱼，晚上能看见它进了哪道菜。新菜谱又缺一味料，玩家明早下水前已经知道要往哪游。",
+    "sourceLabel": "MINTROCKET · 白天捕捞与夜间营业",
+    "sourceUrl": "https://blog.playstation.com/2024/01/31/dave-the-diver-splashes-onto-ps5-and-ps4-this-april-godzilla-dlc-revealed/",
+    "url": "https://store.steampowered.com/app/1868140/Dave_the_Diver/?l=schinese",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
+    "criticNote": {
+      "label": "PC Gamer · Christopher Livingston",
+      "url": "https://www.pcgamer.com/dave-the-diver-review/",
+      "text": "Christopher Livingston 记下了一次临时的厨师对决。原本照常营业的一晚，变成了接下来几天都要凑齐指定食材的挑战。他还观察到，新菜谱会让熟悉的海域突然多一个值得去的地方。"
+    },
+    "designNote": {
+      "title": "现在还要再追一条鱼吗？",
+      "sections": [
+        {
+          "heading": "追鱼时别只盯鱼叉",
+          "text": "只看鱼的位置，游快一点似乎总有好处。把氧气和返程也算进去，再想想今晚想做的菜还缺什么。一条近处的普通鱼，可能比远处的稀有鱼更值得追。",
+          "sources": [
+            {
+              "label": "Steam · 蓝洞探索和寿司店",
+              "url": "https://store.steampowered.com/app/1868140/Dave_the_Diver/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "同一条鱼，从猎物变成订单",
+          "text": "水下要看距离和出手机会，上岸后要看食材与菜单，开门后又得看哪位顾客还在等。每次切换都让上一段操作的结果继续有用。",
+          "sources": []
+        },
+        {
+          "heading": "让店里的决定传回海里",
+          "text": "开一张需要新食材的菜单，再让寿司店收入换来更好的潜水装备。下一趟下海时，玩家既有想去的地方，也有更大机会到得了。",
+          "sources": [
+            {
+              "label": "PC Gamer · 菜谱、食材和装备",
+              "url": "https://www.pcgamer.com/dave-the-diver-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "潮汐便当",
+        "days": 1,
+        "keep": "白天采到的东西，晚上真的会有人点。",
+        "change": "上午只能走八步，沿海滩捡紫菜和贝壳。傍晚三位客人依次买便当，前一晚可以先看到两张订单。",
+        "build": "画一条左右各四格的海滩，摊位居中。每格可取两份材料，往返都耗步数，回到摊位才能结算。做两种便当，一种要两份紫菜，一种要一份紫菜和一枚贝壳。每晚刷新材料，做三天。",
+        "playtest": "轮流给出提前看订单和收摊才揭晓的两种规则。比较玩家第二天出门的第一步，以及剩在背包里的食材。"
+      },
+      {
+        "title": "最后一盏灯",
+        "days": 2,
+        "keep": "决定继续深入还是先带着成果回家。",
+        "change": "白天去洞里捡发光石，晚上用石头点灯招揽客人。每多亮一盏，次日就能提前看清洞里更远的一格。",
+        "build": "一列十格，初始电量十格，视野两格。每走一步扣一格电，回到洞口才交货。普通石点一盏，稀有石点三盏。每晚可用两盏灯换两格永久电量，被换掉的灯不再照路。",
+        "playtest": "同一张洞穴图玩三天。记下玩家折返时剩余电量，再问第二天深入是因为看到了更值钱的石头，还是刚换过电池。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "营业结束后，玩家能看出今晚卖得差和白天捕了什么有关系吗？",
+      "impact": "食材、菜单、上菜速度都会影响收入。若最后只报一个总数，玩家很难判断明天该换个捕捞点，还是今晚应该少接一份单。",
+      "test": "安排两晚相同的总收入。一晚缺食材，另一晚菜做好却没人送。分别给出总账和带鱼种、缺货、久等记录的账单，看玩家能否选出对应的改法。"
+    },
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "Game Design",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2024"
+      }
+    ],
+    "video": {
+      "provider": "youtube",
+      "id": "stCnndmvQmE",
+      "url": "https://www.youtube.com/watch?v=stCnndmvQmE",
+      "creator": "Loopy Longplays",
+      "title": "再追一条鱼，还剩多少氧气？",
+      "segment": {
+        "start": 1971,
+        "end": 1999,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看 32:56 左右鱼叉的连线，再盯左下角的氧气。第二次出现收获提示后，画面边缘很快泛红。换你来玩，会在哪一次收鱼后掉头？",
+        "moments": [
+          {
+            "start": 1973,
+            "end": 1981,
+            "label": "鱼叉收鱼"
+          },
+          {
+            "start": 1985,
+            "end": 1993,
+            "label": "再追一条"
+          },
+          {
+            "start": 1993,
+            "end": 1999,
+            "label": "氧气告急"
+          }
+        ]
+      },
+      "extra": {
+        "label": "夜班上菜",
+        "start": 2612,
+        "end": 2639,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "43:32，换到寿司店。先看顾客头上冒出的订单，再看戴夫端着盘子经过吧台，哪一份送到了谁的面前？点「整段重播」可以回到白天捕鱼。"
+      }
+    }
+  },
+  {
+    "id": "ref-genshin-impact",
+    "title": "原神",
+    "titleEn": "Genshin Impact",
+    "year": 2020,
+    "yearNote": "2020 年 9 月 28 日正式上线。",
+    "yearSourceUrl": "https://blog.playstation.com/2020/09/28/your-journey-in-genshin-impact-begins-now/",
+    "genres": [
+      "角色扮演",
+      "动作角色扮演",
+      "动作",
+      "二次元动作",
+      "玩法融合"
+    ],
+    "tags": [
+      "米哈游",
+      "开放世界",
+      "元素反应",
+      "切人",
+      "后台技能",
+      "雷国队",
+      "蒸发",
+      "冻结",
+      "雷电将军",
+      "班尼特",
+      "行秋",
+      "香菱",
+      "Genshin",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "离场留招",
+      "元素反应",
+      "队伍轮换"
+    ],
+    "core": "先用一个角色给目标施加元素，再换人接上另一种元素。水碰到冰能冻结，遇到火能打出蒸发。队伍里有人负责铺好条件，有人负责把握时机，换人的次序会改变结果。",
+    "lesson": "把镜头里的四个人减到一个，玩家依然能看见队友的贡献。认准香菱的火轮，哪怕她已经离场，你仍然可以带着它靠近下一群敌人。",
+    "sourceLabel": "米哈游 · 队伍搭配与元素反应",
+    "sourceUrl": "https://blog.playstation.com/2020/09/28/your-journey-in-genshin-impact-begins-now/",
+    "url": "https://ys.mihoyo.com/",
+    "action": "游戏官网",
+    "image": "https://blog.playstation.com/tachyon/2020/09/50382753728_4bd6b35aa4_k.jpg?crop_strategy=smart&resize=1088%2C612",
+    "criticNote": {
+      "label": "GameSpot · Heidi Kemps",
+      "url": "https://www.gamespot.com/reviews/genshin-impact-review-direct-hit/1900-6417583/",
+      "text": "Heidi Kemps 提到，带上同元素的角色能拿到队伍加成，多带几种元素又方便应付沿路的谜题。哪怕还没进战斗，玩家就得想好这次出门想做什么。"
+    },
+    "designNote": {
+      "title": "切走一个角色，留下几个动作？",
+      "sections": [
+        {
+          "heading": "把四个人的动作叠在一起",
+          "text": "片中先让几名队友依次出招。香菱的火轮跟着当前角色转，行秋的剑雨配合普攻打出。再看雷电将军挥刀时，画面上还能找到两位队友留下的招式。单独追一种颜色，比盯着伤害数字更容易读懂顺序。",
+          "sources": [
+            {
+              "label": "B 站 · 雷国队的技能与循环",
+              "url": "https://www.bilibili.com/opus/635232161437319191"
+            }
+          ]
+        },
+        {
+          "heading": "同一条规则，可以长出另一种玩法吗？",
+          "text": "战斗里，湿透的敌人遇冷会冻住。把目标换成一片水面，冰就能变成落脚点。试着把你设计的技能从敌人身上挪到地形上，看看玩家能用它去哪里。",
+          "sources": [
+            {
+              "label": "开发者介绍 · 冻结敌人和水面",
+              "url": "https://blog.playstation.com/2020/09/28/your-journey-in-genshin-impact-begins-now/"
+            }
+          ]
+        },
+        {
+          "heading": "换人前，先看哪里？",
+          "text": "对照《绝区零》的支援，试着分别暂停在换人前一瞬。一次看敌人的来招，一次看队友留下的技能还转多久。输入很接近，但玩家预判的对象换了。",
+          "sources": []
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "接力浇水",
+        "days": 1,
+        "keep": "离场的队友继续影响当前角色。",
+        "change": "洒水员留下一道旋转的水柱，换成滑冰员后，只能在刚浇湿的地面冲刺。",
+        "build": "用方格画两条弯道。空格切人，洒水器留在切换地点转三秒。让湿格逐渐变干，干地上只能走。",
+        "playtest": "第二轮改成喷头跟人走。比较两轮里玩家会在弯道前切换，还是到了弯心才切换。"
+      },
+      {
+        "title": "水结成什么",
+        "days": 2,
+        "keep": "同一组元素对不同目标产生相关的效果。",
+        "change": "冻住水池能过河，冻住巡逻的水滴却会堵路。",
+        "build": "俯视画一条河和两只巡逻水滴。一次只能冻住一格，三秒后融化。把出口放在河对面。",
+        "playtest": "只教玩家冻住水滴。看第一次到河边时，有多少人会直接对水面试一下。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "怎样让玩家在一片特效里判断该不该换人？",
+      "impact": "如果持续攻击和即时命中一样亮，玩家会看漏上一位角色的招式已经结束，下一轮只能按背下来的顺序打。",
+      "test": "固定同一段战斗，一版火轮直接消失，一版在最后一圈逐渐缩小。随机改变持续时间，记录玩家能否在火轮结束时及时换回施法者。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1Rg4y1s7EX",
+      "url": "https://www.bilibili.com/video/BV1Rg4y1s7EX/",
+      "creator": "翻滚丷大头鱼",
+      "title": "人换下场了，谁的招还在转？",
+      "segment": {
+        "start": 6,
+        "end": 35,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "3.5 版深境螺旋，雷电将军、行秋、香菱、班尼特。约 0:16 留意橙色火轮，换人后继续找它。到 0:25，紫色刀光、蓝色剑雨和火轮有没有同时打在敌人身上？",
+        "moments": [
+          {
+            "start": 7,
+            "end": 14,
+            "label": "轮流铺技能"
+          },
+          {
+            "start": 14,
+            "end": 21,
+            "label": "火轮跟人走"
+          },
+          {
+            "start": 21,
+            "end": 29,
+            "label": "刀光叠剑雨"
+          }
+        ]
+      }
+    },
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Best Mobile Game",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2021"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2022,
+        "category": "Players' Voice",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2022"
+      }
+    ]
+  },
+  {
+    "id": "ref-expedition-33",
+    "title": "光与影：33号远征队",
+    "titleEn": "Clair Obscur: Expedition 33",
+    "year": 2025,
+    "yearNote": "2025 年 4 月 24 日发行。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/",
+    "genres": [
+      "角色扮演",
+      "策略",
+      "玩法融合"
+    ],
+    "tags": [
+      "光与影33号远征队",
+      "33号远征队",
+      "远征队33",
+      "光与影",
+      "Expedition 33",
+      "回合制",
+      "弹反",
+      "招架",
+      "闪避",
+      "QTE",
+      "指令输入",
+      "快慢刀",
+      "古斯塔夫",
+      "玛埃尔",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "回合内按键",
+      "连段招架",
+      "闪避与反击"
+    ],
+    "core": "轮到自己时，先看行动顺序和行动点，再选技能。出招时按准提示可以增强攻击。轮到敌人，仍要看清每一刀的落点。闪避比较宽容，连续格挡整套攻击则有机会反击。",
+    "lesson": "看懂敌人抬手以后，还有一次主动选择。第一次见到这招，可以先躲。等你能数清中间停了几拍，再用更冒险的方式把伤害打回去。",
+    "sourceLabel": "PlayStation · 回合选择与实时应对",
+    "sourceUrl": "https://www.playstation.com/en-us/games/clair-obscur--expedition-33/",
+    "url": "https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/header.jpg",
+    "criticNote": {
+      "label": "PC Gamer · Justin Wagner",
+      "url": "https://www.pcgamer.com/games/rpg/clair-obscur-expedition-33-review/",
+      "text": "PC Gamer 提到，精准格挡可以赚回资源，但一场长战打到最后才出现陌生招式，几次失手就要从头再来。玩家最需要练的那一刀，恰好最难反复见到。"
+    },
+    "designNote": {
+      "title": "菜单合上以后，战斗才走了半回合",
+      "sections": [
+        {
+          "heading": "什么时候能松手想一想？",
+          "text": "约 0:24，菜单把两次交锋隔开。选招时，可以先想该花多少行动点。招式发动后，注意力立刻转向接下来的按键提示。回看同一段，试试能否只靠画面判断哪一刻可以停下来读字。",
+          "sources": [
+            {
+              "label": "PlayStation · 战斗系统",
+              "url": "https://www.playstation.com/en-us/games/clair-obscur--expedition-33/"
+            }
+          ]
+        },
+        {
+          "heading": "同一套连击，值得冒几次险？",
+          "text": "刚遇到一个敌人，先用闪避学节奏。等记住整套出手，再试格挡反击。若每次都只来一刀，风险只在一个瞬间。把慢刀放在最后，玩家还得克制前面快刀养出的惯性。",
+          "sources": [
+            {
+              "label": "GameSpot · 开发者谈如何把即时防守放进回合制",
+              "url": "https://www.gamespot.com/articles/clair-obscur-expedition-33-is-picking-up-where-lost-odyssey-left-off/1100-6529778/"
+            }
+          ]
+        },
+        {
+          "heading": "答错一次，多久能再试？",
+          "text": "GamesRadar+ 喜欢长战中逐渐掌握交手节奏的回报。和 PC Gamer 的感受放在一起，值得测一个具体数字。玩家失误以后，要等多久才会再遇到同一招？",
+          "sources": [
+            {
+              "label": "GamesRadar+ · 评测",
+              "url": "https://www.gamesradar.com/games/rpg/clair-obscur-expedition-33-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "三响以后",
+        "days": 1,
+        "keep": "先做回合决策，再亲手把它执行好。",
+        "change": "每轮先选宽容的护盾或精确的反击。护盾接住两拍能免伤，反击要三拍全中才能打回去。",
+        "build": "只画三颗从右往左经过判定线的光点。按空格接招，做两套节奏，第二套把最后一拍延后。每轮结算后重新选。",
+        "playtest": "让同一个人连玩六轮。记下他哪一轮第一次改选反击，以及换节奏后会不会改回护盾。"
+      },
+      {
+        "title": "借下一回合练一次",
+        "days": 2,
+        "keep": "敌人的出招可以靠观察逐渐学会。",
+        "change": "漏接最后一击时，允许花下一回合的一次攻击机会，立刻重试这一击。",
+        "build": "做一名有两种连击的木偶。用圆环收缩表现落点，记录最近一次出招。重试成功减免刚才受到的伤害。",
+        "playtest": "让两组玩家各遇到五次慢刀，只有一组能重试。比较第五次的首次防守成功率，再问他们愿不愿意牺牲攻击机会。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "慢刀拖到什么时候，玩家还能从动作里读出落点？",
+      "impact": "如果只有起手有提示，随后的停顿完全静止，初见就只能猜。长战里一次猜错还可能抹掉前面好几分钟的成果。",
+      "test": "让两版攻击都在起手后 1.2 秒落下。一版中途定住，一版在最后 0.3 秒逐渐压低肩膀。混入快刀，比较初见成功率和提前按键的次数。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1nfLUzwERM",
+      "url": "https://www.bilibili.com/video/BV1nfLUzwERM/",
+      "creator": "初羽空白",
+      "title": "在敌人的回合，你还要按几次键？",
+      "segment": {
+        "start": 13,
+        "end": 42,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "序章古斯塔夫与玛埃尔切磋。约 0:17，先看对手举剑和双方碰撞。约 0:24，画面停下来让玩家选招。连击中间又出现按键提示，下一轮举剑时留给你的时间还有多长？",
+        "moments": [
+          {
+            "start": 14,
+            "end": 22,
+            "label": "应对来剑"
+          },
+          {
+            "start": 23,
+            "end": 31,
+            "label": "选招接连击"
+          },
+          {
+            "start": 32,
+            "end": 41,
+            "label": "攻守再交换"
+          }
+        ]
+      }
+    },
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Game of the Year",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2025"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Best RPG",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2025"
+      }
+    ]
   }
 ]

@@ -73,7 +73,7 @@ function genreGuide() {
     const note = element("span", "guide-example", example);
     const genreLabel = genreLabels.get(name) || name;
     note.id = "guide-note-" + name.replaceAll(" ", "-");
-    link.setAttribute("aria-label", genreLabel + "，" + cue + "。查看同类游戏");
+    link.setAttribute("aria-label", genreLabel + "，" + cue + (/[。？！]$/.test(cue) ? "" : "。") + "查看同类游戏");
     link.setAttribute("aria-describedby", note.id);
     const label = element("span", "guide-label");
     label.append(element("strong", "", genreLabel), element("span", "guide-cue", cue), icon("arrow"));
@@ -148,11 +148,15 @@ function genreGuide() {
   const studies = element("section", "guide-studies");
   const studyLinks = element("ul", "guide-entries");
   studyLinks.append(
-    row([animeActionTag, "迎击、消球，还是换人接力？", "《鸣潮》盯刀尖，《战双帕弥什》盯球列，《崩坏3》盯队友头像。也可以选《绝区零》和《白银之城》，对比换人挡招和自己闪开。"]),
+    row([animeActionTag, "迎击、消球，还是换人接力？", "《鸣潮》盯刀尖，《战双帕弥什》盯球列，《崩坏3》盯队友头像。再看《绝区零》换人挡招、《白银之城》自己闪开、《原神》换人留招。"]),
     row([feelTag, "看一个动作如何回应按键", "从《只狼》的招架或《黑暗之魂 III》的快慢刀开始。看过实机，再亲手比较两个版本。"]),
     row([fpsTag, "听开火的声音，看回弹与命中反馈", "在《无畏契约》的小原型里，先听点空和命中的声音，再换一版感受命中时镜头跟着停一下的区别。"])
   );
   studies.append(element("h2", "", "想研究手感时"), studyLinks);
-  guide.append(head, terms, groups, overlap, studies);
+  const designs = element("section", "guide-studies");
+  const list = element("ul", "guide-entries");
+  for (const [name, topic] of designTopics) list.append(row([name, topic.cue, topic.intro]));
+  designs.append(element("h2", "", "选两款，拆开一个玩法"), list);
+  guide.append(head, terms, designs, groups, overlap, studies);
   return guide;
 }

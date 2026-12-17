@@ -818,7 +818,8 @@
     "titleEn": "Minecraft",
     "year": 2011,
     "genres": [
-      "生存建造"
+      "生存建造",
+      "自动化与成长"
     ],
     "mechanics": [
       "方块拆建",
@@ -858,8 +859,26 @@
       "segment": {
         "start": 20,
         "end": 46,
-        "cue": "看玩家把地基中间的空格铺成木地板，再沿外围加墙、立柱。留出哪几格，就能让一面墙变成入口？",
-        "method": "editor"
+        "method": "editor",
+        "basis": "visual",
+        "cue": "木地板铺好以后，先看外围围出了多大的房间。约 0:28，绿色墙面升起来，接着前面立起浅色柱子。到 0:43，留空的那几格派上了什么用场？",
+        "moments": [
+          {
+            "start": 20,
+            "end": 26,
+            "label": "铺出地基"
+          },
+          {
+            "start": 26,
+            "end": 33,
+            "label": "围出墙面"
+          },
+          {
+            "start": 37,
+            "end": 46,
+            "label": "立柱留门"
+          }
+        ]
       }
     }
   },
@@ -1836,7 +1855,8 @@
     "year": 2016,
     "genres": [
       "模拟经营",
-      "角色扮演"
+      "角色扮演",
+      "自动化与成长"
     ],
     "mechanics": [
       "农田养护",
@@ -1873,8 +1893,26 @@
       "segment": {
         "start": 425,
         "end": 450,
-        "cue": "留意房子前面一行行的耕地，以及玩家手里当前选中的工具。每次操作落到具体的一格田里。",
-        "method": "editor"
+        "method": "editor",
+        "basis": "visual",
+        "cue": "夏季第一天，顺着玩家手里的种子袋往脚下看。约 7:15，人物在屋前折返。到 7:25，手里举着黄色袋子。每次折返之后，找一找还有哪一格没种。",
+        "moments": [
+          {
+            "start": 425,
+            "end": 434,
+            "label": "沿田播种"
+          },
+          {
+            "start": 434,
+            "end": 442,
+            "label": "门前折返"
+          },
+          {
+            "start": 442,
+            "end": 450,
+            "label": "再走一排"
+          }
+        ]
       },
       "preview": {
         "provider": "steam",
@@ -2100,6 +2138,259 @@
             "start": 20,
             "end": 28,
             "label": "第二轮接力"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-titanfall-2",
+    "title": "泰坦陨落2",
+    "titleEn": "Titanfall 2",
+    "year": 2016,
+    "yearNote": "2016 年 10 月 28 日首发。这里看铁驭的移动与射击。",
+    "yearSourceUrl": "https://news.xbox.com/en-us/2016/10/28/titanfall-2-welcome-back-frontier/",
+    "genres": [
+      "射击",
+      "动作",
+      "平台跳跃",
+      "高速移动"
+    ],
+    "tags": [
+      "泰坦陨落 2",
+      "泰坦降临2",
+      "泰坦降临 2",
+      "Titanfall2",
+      "TF2",
+      "铁驭",
+      "训练场",
+      "试炼",
+      "第一人称射击",
+      "FPS",
+      "跑酷",
+      "蹬墙",
+      "滑铲",
+      "二段跳",
+      "机甲",
+      "六组玩法精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "跑墙换位",
+      "空中射击",
+      "滑铲过弯"
+    ],
+    "core": "铁驭能沿墙跑，蹬墙跃向对面，再用空中第二跳修正落点。贴地时又能滑铲过弯。拿训练场来试，跑到终点要计时，漏掉一个靶子还要加两秒。站稳再瞄和边跑边打，哪种更快？",
+    "lesson": "墙也能当路。把靶子放在拐角后面，沿地面走要绕到正前方才能开枪，沿外墙跑就可能提前看见目标。玩家为了多打中一枪，会主动去练一条看起来更险的路线。",
+    "sourceLabel": "PlayStation Blog · 铁驭的跑墙、滑铲与射击技巧",
+    "sourceUrl": "https://blog.playstation.com/2016/10/26/titanfall-2-out-friday-14-tips-to-refine-your-titan-technique/",
+    "url": "https://store.steampowered.com/app/1237970/Titanfall2/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/header.jpg?t=1796675885",
+    "criticNote": {
+      "label": "PC Gamer · Chris Thursten",
+      "url": "https://www.pcgamer.com/titanfall-2-review/",
+      "text": "Chris Thursten 很喜欢战役介绍新玩法的节奏。玩家刚学会一招，关卡就把要求往上提，很快又换个点子。他也觉得有些好点子收得太早，刚玩出味道就结束了。"
+    },
+    "designNote": {
+      "title": "先跑一遍，再把准星加回来",
+      "sections": [
+        {
+          "heading": "跑得快，还是罚得少？",
+          "text": "训练场有十五个目标。先想象不打靶，找出身体会经过的路线。第二遍只看枪口，哪些靶子正好在前进方向，哪些要求人往前飞、枪朝侧面转？一次漏靶的罚时可能抵掉一整段漂亮的跑墙。",
+          "sources": [
+            {
+              "label": "TrueAchievements · Maka91 的铁驭试炼路线",
+              "url": "https://www.trueachievements.com/a225199/becomes-the-master-achievement"
+            }
+          ]
+        },
+        {
+          "heading": "同一堵墙，两种读法",
+          "text": "在《泰坦陨落2》里先找能起跑的墙面，再决定从哪里离墙。《斯普拉遁3》里玩家还能自己往墙上涂墨，给下一次攀爬铺路。把一张地图里的直墙去掉一截，想想两边的玩家各能做什么补救。",
+          "sources": []
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "弯道快门",
+        "days": 1,
+        "keep": "身体保持高速移动，眼睛和手去追另一个目标。",
+        "change": "坐在自动行驶的小车上拍路边的鸟。按住切线键，小车会绕上外侧高架，多花半秒，但能越过矮墙提前看见鸟。",
+        "build": "俯视图画内外两条固定轨迹，鼠标移取景框，点一下拍照。只做一个弯、三只鸟和两段围墙。漏一只加两秒。",
+        "playtest": "把第二只鸟挪到墙后。观察玩家会不会为那张照片提前选外侧高架，还是在原路线反复猛点。"
+      },
+      {
+        "title": "贴墙滑邮",
+        "days": 2,
+        "keep": "掌握离墙时机，把下一个落点和需要命中的目标放在同一条线上。",
+        "change": "纸飞机在两排楼之间贴墙滑行。松开按键就斜飞向对面，穿过亮窗投递一封信。错过也能继续滑到下扇窗。",
+        "build": "做一条向上滚动的街道，按住贴墙，松手以固定角度飞向对面。六扇窗交替亮起，每次经过时留下一小段航迹。",
+        "playtest": "先用固定街宽，再把中段加宽。看试玩者会不会提前离墙，并能用航迹说出上次错在早了还是晚了。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "镜头倾斜多少，既能让人感觉贴上墙，又不打乱瞄准？",
+      "impact": "完全不倾斜，玩家可能分不清自己已经贴墙还是仍在空中。突然大幅旋转，玩家又要先找回地平线，才顾得上准星。",
+      "test": "固定跑墙速度和靶位，只改进入墙面时镜头侧倾的幅度，分别试 0 度、5 度、12 度。让玩家报出贴墙瞬间，再打第一个靶，比较误判次数和首枪命中率。"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1Zv411L76N",
+      "url": "https://www.bilibili.com/video/BV1Zv411L76N/",
+      "creator": "嘻哈游戏王",
+      "title": "墙在倾斜，准星怎么还追得上靶子？",
+      "segment": {
+        "start": 1,
+        "end": 29,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "铁驭训练场，15 个靶全部命中，用时 24.90 秒。约 0:13，画面倾斜，准星已经在找通道深处的橙色靶。盯住下一次换墙，开枪时脚落地了吗？",
+        "moments": [
+          {
+            "start": 2,
+            "end": 10,
+            "label": "起跑清靶"
+          },
+          {
+            "start": 11,
+            "end": 19,
+            "label": "墙上瞄准"
+          },
+          {
+            "start": 20,
+            "end": 29,
+            "label": "冲过终点"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-downwell",
+    "title": "Downwell",
+    "titleEn": "Downwell",
+    "year": 2015,
+    "yearNote": "2015 年 10 月 15 日在 Steam 发行。",
+    "yearSourceUrl": "https://store.steampowered.com/app/360740/Downwell/",
+    "genres": [
+      "动作",
+      "平台跳跃",
+      "射击",
+      "Roguelike",
+      "短平快",
+      "极简操作"
+    ],
+    "tags": [
+      "井下探险",
+      "井下探險",
+      "井底冒险",
+      "井下冒险",
+      "下井大战",
+      "枪靴",
+      "踩怪",
+      "连击",
+      "街机",
+      "后坐力",
+      "像素",
+      "竖屏",
+      "下落",
+      "单键多用",
+      "六组玩法精选"
+    ],
+    "mechanics": [
+      "开枪减速",
+      "踩怪补弹",
+      "空中连击"
+    ],
+    "core": "人一直往井下掉。在空中按跳跃键，脚底的枪靴会朝下开火，后坐力让你暂时慢下来。踩中能踩的怪物能补弹、接着连击。落到普通平台上也能装满子弹，连击却会结算。",
+    "lesson": "留一个敌人活着，有时比把它打掉更划算。眼看子弹见底，正下方一只可以踩的怪物就是下一次补给。要是刚才为了减速把它打掉，接下来可能只好找平台落脚。",
+    "sourceLabel": "开发者手记 · 枪靴的后坐力",
+    "sourceUrl": "https://blog.playstation.com/2016/05/05/downwell-drops-onto-ps4-ps-vita-may-24/",
+    "url": "https://store.steampowered.com/app/360740/Downwell/",
+    "action": "Steam 商店",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360740/header.jpg?t=1769028721",
+    "criticNote": {
+      "label": "Nintendo Life · Gavin Lane",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/downwell",
+      "text": "Gavin Lane 形容自己刚开始玩时，往往撞上了才看清撞到什么。敌人里有些不能踩，有些又不怕子弹。练熟之后再回头看，射击创造的那一瞬间正好够人辨认下一个落点。"
+    },
+    "designNote": {
+      "title": "最后一发，要不要打？",
+      "sections": [
+        {
+          "heading": "看看枪响后多出了多少时间",
+          "text": "先看脚底喷火那一刻，人物相对井壁的下降速度变了多少。下一遍把注意力移向画面下沿，观察玩家有没有趁减速横移，让双脚正好落到怪物身上。",
+          "sources": [
+            {
+              "label": "PC Gamer · 空中连击为什么让人上瘾",
+              "url": "https://www.pcgamer.com/the-compulsive-chain-combos-of-downwell/"
+            }
+          ]
+        },
+        {
+          "heading": "能踩的怪物是一块会动的跳板",
+          "text": "普通平台可以稳住节奏，踩怪却能补弹又保住连击。新手先找能站住的地方，熟手会主动找下一只怪。默认配色里，通体鲜红的敌人要避开或射击，不能当落脚点。",
+          "sources": [
+            {
+              "label": "Destructoid · 识别敌人、补弹与连击",
+              "url": "https://www.destructoid.com/downwell-tips-and-tricks-to-get-down-the-well-well/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后一口风",
+        "days": 1,
+        "keep": "把攻击、临时刹车和寻找落点压到同一个决定里。",
+        "change": "下落的蒲公英只有两口风。往下吹可以减速，却也会把下方能落脚的叶子吹走。落到叶子上才能把风补满。",
+        "build": "一条竖井、三列叶片，左右键漂移，按空格吹风。吹风时只让正下方最近的一片叶子横移一格。落到井底前尽量多踩叶片。",
+        "playtest": "一版只让人减速，一版让叶子一起移动。玩家会不会先移开半步再吹，主动保住原来的落点？"
+      },
+      {
+        "title": "挂灯笼",
+        "days": 2,
+        "keep": "安全落脚可以休息，冒险连续落在小目标上才能把分数越攒越高。",
+        "change": "小工沿脚手架下落。踩中灯笼就点亮它并弹起，落到宽木板则收下这一串得分。踩空掉进网里，本串只得一半。",
+        "build": "固定十二盏灯、三块宽板和底部安全网。左右键控制横移，落点自动判定。每串的第几盏就值几分，结算时归零。",
+        "playtest": "把最后一盏灯移到宽板外侧，再把半分保护改成整串清零。记录玩家在哪一盏主动落板，观察损失的大小怎样影响贪下一跳的意愿。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "下落快到什么程度，玩家还来得及认出下一只怪能不能踩？",
+      "impact": "若能踩和不能踩的轮廓太接近，玩家只能一路开火自保，踩怪续弹的选择也就消失了。",
+      "test": "锁定下落速度和敌人顺序。第一版只靠颜色区分，第二版给危险目标加尖刺轮廓。每人下井三次，比较误踩次数和主动留下怪物当跳板的次数。"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "AWKk7rGNOjc",
+      "url": "https://www.youtube.com/watch?v=AWKk7rGNOjc",
+      "creator": "BQuanchi Gaming",
+      "title": "开枪是为了命中，还是为了慢一点？",
+      "segment": {
+        "start": 53,
+        "end": 79,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "盯右侧弹药条。约 1:05，画面出现 EMPTY，角色继续往下掉。再看弹药何时恢复。约 1:15，连击奖励跳出来，之前错过的那些平台还值得踩吗？",
+        "moments": [
+          {
+            "start": 56,
+            "end": 62,
+            "label": "脚下开火"
+          },
+          {
+            "start": 63,
+            "end": 70,
+            "label": "弹尽再装填"
+          },
+          {
+            "start": 71,
+            "end": 79,
+            "label": "连击结算"
           }
         ]
       }
