@@ -47,6 +47,10 @@
 
 ## 十二月选读
 
+[12 月 17 日加选 · 五款游戏](https://zmperfect.github.io/playtrace-weekly/#library?q=十二月新收录) 收录《绝区零》《白银之城》《流放之路 2》《末世神枪》和 Beatblock。每段实机 24 至 29 秒，点下方带时间的按钮可以单独重看关键动作。五张卡片各附两个一至两天能做的原型点子和一项制作难点。
+
+[二次元动作专题](https://zmperfect.github.io/playtrace-weekly/#library?genre=二次元动作) 并排对照《绝区零》的切人招架和《白银之城》的化解、闪避与打断。两段都是较早的教学录像，意在观察动作时机。《绝区零》于 2024 年发行，2026 年 12 月更新到 3.4 版。
+
 [打开七款新选游](https://zmperfect.github.io/playtrace-weekly/#library?q=十二月选读) 收录《挖掘者米娜》《影之刃零》《电车炫客》《大步走》、Dead Hand、Dirt Town 和 Seam。前六款可播放选段。Seam 卡片提供作者的原作链接和周刊原创的 12 秒单键练习《穿云邮差》，按住上升，松开回气。练习的场景和参数由周刊设计。
 
 [《丝之歌》两段实机](https://zmperfect.github.io/playtrace-weekly/#library?q=丝之歌) 把本篇斜刺和《悲恸之海》的收线时机放在一起。后者用 29 秒对比两次收线，可以先猜哪一次会出现拾取提示。

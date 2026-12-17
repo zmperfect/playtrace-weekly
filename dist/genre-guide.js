@@ -148,6 +148,7 @@ function genreGuide() {
   const studies = element("section", "guide-studies");
   const studyLinks = element("ul", "guide-entries");
   studyLinks.append(
+    row([animeActionTag, "看谁接招，什么时候反击", "对照《绝区零》和《白银之城》。金光亮起时，前者可以换队友接招，后者要留意对手什么时候打到身前。"]),
     row([feelTag, "看一个动作如何回应按键", "从《只狼》的招架或《黑暗之魂 III》的快慢刀开始。看过实机，再亲手比较两个版本。"]),
     row([fpsTag, "听开火的声音，看回弹与命中反馈", "在《无畏契约》的小原型里，先听点空和命中的声音，再换一版感受命中时镜头跟着停一下的区别。"])
   );

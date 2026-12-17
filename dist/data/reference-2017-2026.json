@@ -2250,5 +2250,522 @@
       "impact": "只在角落显示数字，玩家可能一直按到失去控制，误以为触屏没反应。",
       "test": "用同一条压力曲线做两版。一版只保留角落的握力条，另一版在握力余下两成时让指尖附近的光圈收紧。比较第一次松手时还剩多少握力。"
     }
+  },
+  {
+    "id": "ref-zenless-zone-zero",
+    "title": "绝区零",
+    "titleEn": "Zenless Zone Zero",
+    "year": 2024,
+    "yearNote": "2024 年 7 月 4 日公测，2026 年 12 月 2 日更新至 3.4 版「长日终尽」。",
+    "yearSourceUrl": "https://www.playstation.com/zh-hans-hk/games/zenless-zone-zero/",
+    "genres": [
+      "二次元动作",
+      "动作",
+      "动作角色扮演",
+      "角色扮演"
+    ],
+    "tags": [
+      "二次元动作",
+      "十二月新收录",
+      "絕區零",
+      "ZZZ",
+      "米哈游",
+      "长日终尽",
+      "打击感",
+      "切人",
+      "换人",
+      "弹反",
+      "极限支援",
+      "招架支援",
+      "回避支援",
+      "连携技"
+    ],
+    "mechanics": [
+      "切人招架",
+      "支援突击",
+      "失衡连携"
+    ],
+    "core": "敌人出招闪金光时，按切人键让队友接手。擅长招架的队友能挡下这一击，给敌人积累大量失衡值。紧接着点普攻就能发动支援突击。换成回避支援，队友会闪开，让眼前的敌人短暂慢下来。",
+    "lesson": "给换人一个具体的时机。平时按，改变的是谁在场上。快挨打时按，同一颗键还能救下队友，给新上场的人争取第一击。设计这类动作时，值得把「挡住了」和「现在能追击」分别演清楚。",
+    "sourceLabel": "绝区零 BWIKI · 极限支援与支援突击",
+    "sourceUrl": "https://wiki.biligame.com/zzz/%E6%88%98%E6%96%97",
+    "url": "https://zzz.mihoyo.com/",
+    "action": "游戏官网",
+    "image": "https://blog.zh-hant.playstation.com/tachyon/sites/8/2024/07/7cc868f0054f77ed226286b01b9323836461ff0d-scaled.jpeg?crop_strategy=smart&resize=1088%2C612",
+    "criticNote": {
+      "label": "GamesRadar+ · Marloes Valentina Stella",
+      "url": "https://www.gamesradar.com/games/action-rpg/zenless-zone-zero-review/",
+      "text": "Marloes Valentina Stella 喜欢等一个反击机会、切准时机再连续进攻的节奏。她也提到，主线里敌人很少真正威胁到她。拿来做原型时，可以先试试漏接一次会不会改变下一步选择。"
+    },
+    "designNote": {
+      "title": "两次换人，谁先动手？",
+      "sections": [
+        {
+          "heading": "敌人要打过来时",
+          "text": "盯着金光到双方接触之间的空隙。若队友接下这次攻击，留意他什么时候从防守姿势转入支援突击。",
+          "sources": []
+        },
+        {
+          "heading": "敌人已经失衡时",
+          "text": "打到敌人失衡，再用重击触发连携技，这时换人是为了接上队友的进攻。把这次选择和刚才临危接招的选择放在一起看，同一队人就有了两种不同的登场节奏。",
+          "sources": [
+            {
+              "label": "战斗说明 · 连携技与失衡",
+              "url": "https://wiki.biligame.com/zzz/%E6%88%98%E6%96%97"
+            }
+          ]
+        },
+        {
+          "heading": "换个版本，还能看懂这次切人吗？",
+          "text": "这次收录赶上 3.4 版「长日终尽」。回看早期录像时，可以只比切人前敌人是在出手还是已经失衡。这样即使配队和伤害数字都变了，也能分清哪一下是救场，哪一下是追打。",
+          "sources": [
+            {
+              "label": "绝区零 · 3.4 版更新公告",
+              "url": "https://zenless.hoyoverse.com/m/zh-cn/news/167559"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "换手救球",
+        "days": 1,
+        "keep": "切换操控对象的瞬间，也能防住一次本要失手的来球。",
+        "change": "两名球员轮流守门。球快过线时可直接挡回去，也可换人托起球，再按击球键把球拍回对场。",
+        "build": "只做一条球道、两名球员和两颗按键。按击球直接挡回得一分。换人要等球进入门线前更窄的一段。切准时球停在头顶半秒，这时再拍回得两分。",
+        "playtest": "每轮十球。第一轮两种接法都得一分，第二轮换人追打得两分。看试玩者会不会为了多一分，主动等到球快过线才换人。"
+      },
+      {
+        "title": "最后一张候补票",
+        "days": 2,
+        "keep": "在自己闪开和花一次支援机会之间做选择。",
+        "change": "舞台上有两名演员，替补救场要花一张票。每轮只给一张，连续两次自行避开障碍可以再赚一张。",
+        "build": "横向滚动一条舞台，固定出现三次单个障碍和两组紧挨的双障碍。跳跃只能躲一件，换人时能扫走面前一小段里的全部障碍。把余票画在候场演员手里。",
+        "playtest": "先给无限票，再限制为一张。观察玩家第一次把票留给哪一组障碍，下一轮会不会提前改用跳跃。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "换人、挡住、追击发生得很近，玩家能否分辨哪一步需要自己再按一次？",
+      "impact": "如果切人后整个屏幕都在闪，玩家可能以为反击会自动打完。也有人会从头连按，碰巧触发了追击却说不清怎么做到的。",
+      "test": "用同样的追击判定做两版。一版全程亮光，另一版在挡住时闪一下，队友收手准备追击时再让拳头亮起。记录首轮主动追击的次数，再撤掉亮光试一次。"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "601qaJ807J8",
+      "url": "https://www.youtube.com/watch?v=601qaJ807J8",
+      "creator": "The Sacred Spear",
+      "title": "金光亮起，谁来接这一招？",
+      "segment": {
+        "start": 11,
+        "end": 37,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "这是早期训练场演示。约 0:14，金色十字一闪，白衣熊人挡在前面。到 0:24，再盯着红衣角色，看看挡下绿刃和接着反击的是谁。",
+        "moments": [
+          {
+            "start": 13,
+            "end": 18,
+            "label": "换人挡招"
+          },
+          {
+            "start": 22,
+            "end": 28,
+            "label": "挡后追击"
+          },
+          {
+            "start": 28,
+            "end": 36,
+            "label": "连换两人"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-silver-palace",
+    "title": "白银之城",
+    "titleEn": "Silver Palace",
+    "year": 2026,
+    "yearNote": "2026 年 12 月 14 日全球公测。",
+    "yearSourceUrl": "https://www.taptap.cn/moment/880178663713145952",
+    "genres": [
+      "二次元动作",
+      "动作",
+      "动作角色扮演",
+      "角色扮演",
+      "叙事冒险"
+    ],
+    "tags": [
+      "二次元动作",
+      "十二月新收录",
+      "白銀之城",
+      "侦探",
+      "推理",
+      "开放世界",
+      "弹反",
+      "化解",
+      "闪避",
+      "打断",
+      "搭档",
+      "乐元素"
+    ],
+    "mechanics": [
+      "辨色读招",
+      "化解反击",
+      "搭档分工",
+      "交叉验证证词"
+    ],
+    "core": "敌人亮黄光时，等攻击快碰到你再消耗体力化解，接着就能反击。红光要闪，蓝光可以用强招打断。选搭档时也要想好分工，谁负责把敌人打晕，谁趁机打出高伤害？",
+    "lesson": "把「用哪招」和「什么时候按」分开。黄光一亮，玩家就知道可以弹反，但还得盯着对方的手。试着让两招亮起同样的黄光，一招直扑，一招停半拍再落下。第二招就能检验玩家有没有在读动作。",
+    "sourceLabel": "白银之城 · 侦探实战手册（二）",
+    "sourceUrl": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=235",
+    "url": "https://silverpalace.leyuansu.com/zh-cn/",
+    "action": "游戏官网",
+    "image": "https://wp.icy-veins.com/wp-content/uploads/2025/12/silver-palace.webp",
+    "criticNote": {
+      "heading": "试玩观察",
+      "label": "AUTOMATON · Takahara 试玩与制作组访谈",
+      "url": "https://automaton-china.com/all/article/interview/20261212-33440-bai-yin-zhi-cheng-shi-wan-cai-fang/",
+      "text": "Takahara 在街头遇到强敌，得盯着起手动作找弹反时机。另一次闲逛时，他撞见一位老妇人和警察争执。她说十分钟前仓库里还有人，店主却矢口否认。光是这十分钟的空白，就给了他进店查证的理由。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "接住最后一拍",
+        "days": 1,
+        "keep": "先认出哪种来招可以接，再等它真的到手。",
+        "change": "接杂技搭档抛来的球。金色实心球要踩点接住，红色空心球要侧身放过。金球里有一半会在空中顿一下。",
+        "build": "画一只手和一条抛物线。用两个键接球、侧身，每轮十二球。接球只在碰到手掌前的短时间内有效，按早了就让手先合上。",
+        "playtest": "固定出球顺序。第一轮只在出手时亮色，第二轮让球落到手边时再收缩一圈。记下慢球上提前合手的次数，看看第二个提示有没有帮到玩家。"
+      },
+      {
+        "title": "错开的末班船",
+        "days": 2,
+        "keep": "让街头的一句争执引出值得亲手核对的线索。",
+        "change": "末班船开走了，旅客坚称自己提前五分钟就到了。两人都说了真话，问题出在他们看的钟上。",
+        "build": "只画一座码头。旅客说到站时钟楼指向 8:55，船长说按船钟 9:00 开船。玩家能找到开船鸣笛那一刻的两张照片，分别拍到钟楼 8:53 和船钟 9:00。把两张照片拖到一起，再判断旅客早到还是迟到。",
+        "playtest": "先让人只读证词作答。看过照片后，请他说出旅客到站时船钟的读数。若能算出 9:02，再问是哪条线索让他改了主意。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "搭档的技能特效铺满画面时，玩家还能看出敌人的动作什么时候落下来吗？",
+      "impact": "黄光能告诉玩家这招可以接。若后半段挥动被遮住，玩家只好按亮光后的固定节奏猜，碰上慢招就容易提前按。",
+      "test": "让同一对快慢招各出现五次。第二轮只把敌人手臂前方的友方特效调淡。分别统计选错应对方式和选对却按早的次数，看哪一项明显下降。"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "Ffaw_O9euBE",
+      "url": "https://www.youtube.com/watch?v=Ffaw_O9euBE",
+      "creator": "Moga",
+      "title": "接下、闪开，还是抢先打断？",
+      "segment": {
+        "start": 119,
+        "end": 147,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "公测前的赞助演示，含剪辑。约 2:05 看近身碰撞的火花，2:17 红光一闪，角色侧身躲过。到了庭院，敌人身前亮起圆环，这回玩家等到对方出手了吗？",
+        "moments": [
+          {
+            "start": 123,
+            "end": 130,
+            "label": "化解反击"
+          },
+          {
+            "start": 133,
+            "end": 139,
+            "label": "红光闪避"
+          },
+          {
+            "start": 139,
+            "end": 147,
+            "label": "打断蓄力"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-path-of-exile-2",
+    "title": "流放之路 2",
+    "titleEn": "Path of Exile 2",
+    "year": 2026,
+    "genres": [
+      "动作角色扮演",
+      "角色扮演",
+      "动作",
+      "社交协作"
+    ],
+    "tags": [
+      "流放之路：降临",
+      "流放之路2",
+      "POE2",
+      "暗黑类",
+      "技能宝石",
+      "技能联动",
+      "武僧",
+      "冰川之刺",
+      "冻结",
+      "构筑",
+      "十二月新收录"
+    ],
+    "mechanics": [
+      "用技能宝石搭配招式",
+      "拉开距离让最后一根冰棱命中",
+      "用冻结换爆发"
+    ],
+    "yearNote": "2024 年开启抢先体验，2026 年 12 月 12 日国服《流放之路：降临》上线 1.0 正式版。",
+    "core": "同一套技能，站近一步可能就打不出想要的效果。武僧能后跳留下冰晶，再用「冰川之刺」沿地面打出一排冰棱。最后那根大冰棱能引爆冰晶，也能消耗目标的冻结状态，换来一次重击。",
+    "lesson": "把配招的乐趣放到走位里。敌人冻住时，它暂时不能行动。可以趁机调整距离，争取让最后一击落在它脚下，也可以先趁它不能动摆脱包围。",
+    "sourceLabel": "流亡 2 编年史 · 冰川之刺的末端效果",
+    "sourceUrl": "https://poe2db.tw/cn/Glacial_Cascade",
+    "url": "https://store.steampowered.com/app/2694490/",
+    "yearSourceUrl": "https://www.3dmgame.com/news/202612/3963080.html",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
+    "criticNote": {
+      "label": "GamesRadar+ · Alessandro Fillari 的抢先体验评测",
+      "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2-review-early-access/",
+      "text": "Fillari 玩武僧时，选了一招范围雷电来敲「风雷钟」，又把两招的持续时间都延长。雷电多跳几次，钟就多响几次。一个原本只影响时长的选择，改变了整套招式的威力。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "冰面快递",
+        "days": 1,
+        "keep": "把暂时的安全换成立刻见效的一击，距离决定能不能换到。",
+        "change": "包裹沿冰道滑向悬崖。你能让它们一起停两秒，再用一列三格长的波纹把它们送回收件箱。",
+        "build": "画十格横道和左右移动的小人。包裹每秒滑一格。每轮可按一次冻结键，另一键向右发波，只有第三格能收走冻住的包裹。小人每秒能走三格，发波后停半秒。",
+        "playtest": "先让人收一个包裹，再让两个相隔三格滑来。观察他会不会等到两个都进入可达范围才按冻结，接着按什么顺序收。"
+      },
+      {
+        "title": "阵雨敲钟",
+        "days": 2,
+        "keep": "把一招的持续效果变成另一招反复触发的条件。",
+        "change": "你要用钟声唤醒睡莲。每滴雨只敲响落点的钟，钟声能唤醒周围一圈花。",
+        "build": "画五乘五的池塘、两口钟和一片匀速移动的雨云。每局可让雨多下一轮，或让钟声多传一圈。八秒后数开了几朵花。",
+        "playtest": "先让睡莲排成一列，再换成两团。让同一个人各玩两局，看他会不会随花的位置改变选项和摆钟顺序。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "连成一排的特效里，怎么让人看出真正能消耗冻结的是最后一根冰棱？",
+      "impact": "前几段也能打中，伤害数字叠在一起时，玩家容易以为大伤害是随机暴击。下一次他就不会刻意退那一步。",
+      "test": "把两个冻住的目标分别放在路径的中段和末端。第一版只让末段更亮，第二版再让末段的冰壳裂开、冻结标记熄灭。换个距离，看看试玩者能否一次站到对的位置。"
+    },
+    "action": "Steam 商店",
+    "video": {
+      "provider": "youtube",
+      "id": "MmNuj582tEs",
+      "url": "https://www.youtube.com/watch?v=MmNuj582tEs",
+      "creator": "Rynze",
+      "title": "拉开几步，让冰刺落在敌群里",
+      "segment": {
+        "start": 5399,
+        "end": 5423,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "这是正式版前的武僧开荒录像。看红土地上的蓝色冰晶。约 1:30:08 第一片冰雾炸开，玩家绕过黑色石柱。到 1:30:14，第二波敌人在左边追上来，这次他离冰晶有几步？",
+        "moments": [
+          {
+            "start": 5404,
+            "end": 5411,
+            "label": "第一波冰爆"
+          },
+          {
+            "start": 5411,
+            "end": 5418,
+            "label": "转身再出招"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-guns-of-eschaton",
+    "title": "末世神枪",
+    "titleEn": "Guns of Eschaton",
+    "year": 2026,
+    "genres": [
+      "射击",
+      "FPS 手感",
+      "动作",
+      "社交协作"
+    ],
+    "tags": [
+      "FPS",
+      "第一人称射击",
+      "类魂",
+      "弹反",
+      "格挡",
+      "子弹时间",
+      "第一人称",
+      "准星反馈",
+      "西部",
+      "十二月新收录"
+    ],
+    "mechanics": [
+      "闪身与回瞄",
+      "看闪光招架",
+      "按顺序命中弱点"
+    ],
+    "yearNote": "2026 年 12 月发售。",
+    "core": "边移动边找弱点，遇到来招得先判断是闪身拉开，还是招架反击。图鉴给出每种怪物的弱点顺序，对准下一处时，准星会由白变黄。要不要冒险留在原地打完这一组？",
+    "lesson": "看看敌人怎样迫使玩家把视线从目标上挪开。一次闪身要找回方向，一次格挡要等手臂放下。什么时候重新看见准星，决定了防守后还剩多少反击时间。",
+    "sourceLabel": "Eschatology Entertainment · 图鉴、格挡与闪身",
+    "sourceUrl": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/?l=schinese",
+    "url": "https://store.steampowered.com/app/3734220/",
+    "yearSourceUrl": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/?l=schinese",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/5a60319590f92352f3598879ffe10f0d98b79a36/header_schinese.jpg?t=1797251678",
+    "criticNote": {
+      "label": "PC Gamer · Phil Iwaniuk",
+      "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+      "text": "Iwaniuk 遇到新敌人时才会翻图鉴，熟悉后就靠准星变色确认顺序。他也写到，急着准备下一击，有时就赶不上招架。认出目标只解决了一半，另一半是决定何时出手。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "接光换一秒",
+        "days": 1,
+        "keep": "抓准防守时机，换一小段能从容操作的时间。",
+        "change": "用镜子接住闪光，再把反光送回一盏移动的灯。接准了，灯会暂时放慢，指针仍能自由移动。",
+        "build": "屏幕中央画一面镜子，三盏灯沿圆周走。光圈缩到镜面边缘时按空格，成功后灯速降至四分之一，持续一秒。用鼠标点亮指定的灯。",
+        "playtest": "同一条路线玩两轮。一轮从接光瞬间开始计时，一轮等镜面退开再计时。看哪一轮玩家更少抱怨自己明明接到了却来不及点。"
+      },
+      {
+        "title": "星图校准员",
+        "days": 1,
+        "keep": "靠准星的细微变化确认下一个目标，让熟练的人慢慢摆脱提示图。",
+        "change": "在移动的星盘上依次点亮三颗星。按住空格可以翻星图，但星盘照常转动。",
+        "build": "在圆盘上摆五种符号，开局随机给出三个符号的顺序。指针经过正确符号时由空心变实心，点错就从头开始。",
+        "playtest": "让玩家用同一顺序连玩三局，记下每局打开星图的次数。第四局改变符号的位置但保留顺序，看他记住了图案还是位置。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "格挡动作遮住屏幕后，玩家得在慢动作结束前找回准星和刚才的目标。",
+      "impact": "格挡特效越醒目，越容易盖住准星变色的那一瞬。人会记得自己挡住了，却不知道接下来能做什么。",
+      "test": "让同一目标横穿屏幕。两版都给一秒慢动作，一版让准星随格挡动作消失，另一版让准星始终可见。记录格挡后重新对准所花的时间，以及有几次错过了慢动作。"
+    },
+    "action": "Steam 商店",
+    "video": {
+      "provider": "youtube",
+      "id": "B0wHvqOqBds",
+      "url": "https://www.youtube.com/watch?v=B0wHvqOqBds",
+      "creator": "Esoterickk",
+      "title": "火圈逼近时，准星还能跟上吗？",
+      "segment": {
+        "start": 296,
+        "end": 325,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "首领战实录，含战斗结局。约 5:05，地上燃起一圈火，玩家后撤，立柱一度挡住视线。5:11 开始换弹。再看准星回到首领身上时，上方的红条还剩多少。",
+        "moments": [
+          {
+            "start": 300,
+            "end": 308,
+            "label": "火圈出现"
+          },
+          {
+            "start": 308,
+            "end": 317,
+            "label": "移动与回瞄"
+          },
+          {
+            "start": 316,
+            "end": 325,
+            "label": "最后一轮"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-beatblock",
+    "title": "Beatblock",
+    "titleEn": "Beatblock",
+    "year": 2026,
+    "yearNote": "2025 年 9 月 26 日开启抢先体验，2026 年 12 月 15 日正式发售。",
+    "genres": [
+      "节奏",
+      "短平快",
+      "动作"
+    ],
+    "tags": [
+      "十二月新收录",
+      "音游",
+      "音乐",
+      "街机",
+      "反应",
+      "挡板",
+      "节拍",
+      "BubbleTabby"
+    ],
+    "mechanics": [
+      "旋转挡板接拍",
+      "跟随长弧",
+      "绕开地雷"
+    ],
+    "core": "小脸站在圆心，你转动它身边的弧形挡板。普通方块可以提前转过去等，长弧要一路跟着走，遇到地雷就得把挡板让开。同一个方向刚刚还在得分，下一拍就可能得赶紧离开。",
+    "lesson": "让玩家先学会接，再教他让。试着把一串等距方块里的第四个换成地雷，音乐照常往下走。前三拍越顺手，第四拍主动让开的那一下就越有意思。",
+    "sourceLabel": "BubbleTabby · 曲目、方块与关卡编辑器",
+    "sourceUrl": "https://store.steampowered.com/app/3045200/Beatblock/",
+    "url": "https://store.steampowered.com/app/3045200/",
+    "yearSourceUrl": "https://store.steampowered.com/app/3045200/Beatblock/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3045200/9b009d43cca0f95cbbcdb77619fa2d47f9a2cee6/header.jpg?t=1797357667",
+    "criticNote": {
+      "label": "PC Gamer · Mollie Taylor 试玩手记",
+      "url": "https://www.pcgamer.com/games/rhythm/i-was-almost-fooled-by-beatblocks-deceptively-simple-style-before-being-floored-by-what-a-delightfully-brutal-rhythm-game-it-is/",
+      "text": "Mollie Taylor 在试玩版教程里很快就会接方块、跟长弧。几种音符一混起来，她就得一边管挡板方向，一边分辨哪些拍子还要额外点一下。单个动作都容易，难处藏在相邻两拍的切换里。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雨棚漏一拍",
+        "days": 1,
+        "keep": "沿着节拍反复做同一件事，偶尔要主动空出一拍。",
+        "change": "两盆花共用一顶小雨棚。普通雨滴要让花喝到，冰雹要替花挡住。雨棚始终罩住左边或右边的一盆。",
+        "build": "画两盆花、一顶棚，按空格换边。每拍落一颗，提前两拍显示落点。左右交替落八拍，把第五颗冰雹换成雨滴。连对八拍开一朵花。",
+        "playtest": "比较两轮相同落点。第一轮全是冰雹，第二轮只改第五颗。看玩家何时意识到这次保持不动就能得分，下一轮能否主动留住这拍。"
+      },
+      {
+        "title": "灯塔接力",
+        "days": 2,
+        "keep": "短拍只需对准，长拍得一路跟到结束。",
+        "change": "灯塔的光会留在海面一拍。两条船相遇时，能不能提前离开第一条船，借余光同时照到两条？",
+        "build": "画一座灯塔、两条沿圆周移动的小船。鼠标控制光束朝向，船身亮起的四拍里每拍检查一次受光。让第二条船在第一条船的最后一拍亮起，位置相隔四分之一圈。",
+        "playtest": "第一轮让光照立刻消失，第二轮保留一拍并画出渐暗的光带。记录提前转向的人数，以及两条船都亮满四拍的次数。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "玩家正盯着挡板接这一拍，余光里还得能分清下一拍该接还是该躲。",
+      "impact": "如果危险块只靠颜色区分，背景一闪，玩家可能看清了来向，却来不及改动作。如果失误时只重置连击数，很难知道刚才错在哪里。",
+      "test": "固定速度、拍点和来向，做两条难度相同的十六拍练习。一版只改危险块颜色，另一版再给它加尖角。交换试玩顺序，分别统计误接危险块和漏接普通块的次数。"
+    },
+    "action": "Steam 商店",
+    "video": {
+      "provider": "youtube",
+      "id": "EIgVsfhcgFs",
+      "url": "https://www.youtube.com/watch?v=EIgVsfhcgFs",
+      "creator": "Midnight Iris",
+      "title": "挡板何时接住，何时让开？",
+      "segment": {
+        "start": 36,
+        "end": 64,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "正式版前的《Gritted Strings》实机。只盯着笑脸旁的白色挡板。约 0:47，黑刺从左下方涌来。到 0:54，白色长弧靠近。看玩家什么时候转开，什么时候又得贴着弧线走。",
+        "moments": [
+          {
+            "start": 40,
+            "end": 46,
+            "label": "接白块"
+          },
+          {
+            "start": 46,
+            "end": 53,
+            "label": "躲黑刺"
+          },
+          {
+            "start": 53,
+            "end": 60,
+            "label": "跟长弧"
+          }
+        ]
+      }
+    }
   }
 ]

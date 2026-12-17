@@ -1,6 +1,7 @@
 "use strict";
 
 const feelTag = "动作手感";
+const animeActionTag = "二次元动作";
 const fpsTag = "FPS 手感";
 const mobaGenre = "多人在线战术竞技";
 const slgGenre = "模拟策略";
@@ -8,6 +9,11 @@ const deckbuildingGenre = "牌组构筑";
 const quickGenre = "短平快";
 const csCompareHash = "#compare/cs";
 const studyTopics = new Map([
+  [animeActionTag, {
+    intro: "同样是敌人抬手，《绝区零》让你选谁来接，《白银之城》让你选怎么接。先看两段实机，再点时间回看那几秒。遮住伤害数字，你能看出何时轮到自己反击吗？",
+    paired: true,
+    order: ["ref-zenless-zone-zero", "ref-silver-palace"]
+  }],
   [feelTag, {
     intro: "先看实机里的一个动作，再亲手比较 A、B 两版。快慢刀改出手前的等待，弹反改火花，近战命中改停顿。试玩数值由周刊设定。",
     order: ["drive-impact", "cadence", "deflect", "impact", "rebound", "jump", "sword", "beat"]
@@ -17,7 +23,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = ["动作", feelTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = ["动作", feelTag, animeActionTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
@@ -450,7 +456,7 @@ function referenceDigest(game, expanded = false) {
 }
 
 function studyPlayer(game, article, media, { segment, scrollOnPlay = true } = {}) {
-  const study = game.feelStudy;
+  const study = game.feelStudy || {};
   const recording = study.video || game.reference?.video || game.video;
   // The study uses this recording's timecode and cue together, including on later weekly appearances.
   const video = { ...recording, preview: undefined };
@@ -579,7 +585,7 @@ function feelContent(game, article) {
   return content;
 }
 
-function libraryCard(game, inNotes = false, studyView = false) {
+function libraryCard(game, inNotes = false, topic = null) {
   const article = element("article", "library-card");
   const head = element("div", "library-card-head");
   const names = element("div");
@@ -590,7 +596,7 @@ function libraryCard(game, inNotes = false, studyView = false) {
   names.append(meta, heading);
   if (game.titleEn && game.titleEn !== game.title) names.append(element("p", "library-en", game.titleEn));
   const imageUrl = safeUrl(game.image, true);
-  if (imageUrl && !studyView) {
+  if (imageUrl && !topic?.paired && !(topic && game.feelStudy)) {
     const image = element("img", "library-thumb");
     image.alt = "";
     image.loading = "lazy";
@@ -601,7 +607,13 @@ function libraryCard(game, inNotes = false, studyView = false) {
   }
   head.append(names, bookmark(game));
   article.append(head);
-  if (studyView && game.feelStudy) {
+  if (topic?.paired) {
+    const footage = element("section", "study-footage paired-footage");
+    const media = element("div", "library-media");
+    const source = game.reference || game;
+    footage.append(element("h4", "study-title", source.video?.title || "实机观察"), media, studyPlayer(game, article, media));
+    article.append(footage, referenceDigest(game) || reviewDigest(game) || "", designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
+  } else if (topic && game.feelStudy) {
     article.classList.add("study-card");
     article.dataset.study = game.feelStudy.kind;
     article.append(feelContent(game, article), designChallenge(game, "h4"));
@@ -620,10 +632,10 @@ function libraryCard(game, inNotes = false, studyView = false) {
     article.append(media, watch);
     if (game.exercise === "airmail") article.append(airmailExercise());
     article.append(designChallenge(game, "h4"), expansionStudy(game, article), prototypeIdeas(game, "h4"));
-    const topic = genresOf(game).find(genre => studyTopics.has(genre));
-    if (topic && game.feelStudy?.exercise) {
+    const studyGenre = genresOf(game).find(genre => studyTopics.has(genre));
+    if (studyGenre && game.feelStudy?.exercise) {
       const play = element("a", "guide-back", game.feelStudy.kind === "drive-impact" ? "试玩双人立回和起手提示 A/B" : "试玩 A/B · " + game.feelStudy.exercise);
-      play.href = libraryUrl({ genre: topic, q: game.title });
+      play.href = libraryUrl({ genre: studyGenre, q: game.title });
       article.append(play);
     }
   }
@@ -701,7 +713,8 @@ function refreshLibraryResults() {
     options.dataset.view = studyView ? "study" : "library";
     options.open = !studyView || Boolean(filters.q || filters.year || filters.period || filters.award);
   }
-  results.classList.toggle("study-results", studyView);
+  results.classList.toggle("study-results", studyView && !topic.paired);
+  results.classList.toggle("paired-results", Boolean(topic?.paired));
   document.title = heading + " · 游感周刊";
   const matches = filteredLibrary({ ...filters, genre: "" });
   showGenreOptions(document.getElementById("library-genres"), filters, matches);
@@ -733,12 +746,12 @@ function refreshLibraryResults() {
     if (studyView) {
       const order = topic.order;
       const rank = game => {
-        const index = order.indexOf(game.feelStudy?.kind);
+        const index = order.indexOf(topic.paired ? game.reference?.id || game.id : game.feelStudy?.kind);
         return index < 0 ? order.length : index;
       };
       games.sort((a, b) => rank(a) - rank(b));
     }
-    results.replaceChildren(...games.map(game => libraryCard(game, false, studyView)));
+    results.replaceChildren(...games.map(game => libraryCard(game, false, topic)));
   } else if (referenceFiles.some(file => file.state === "loading") && !failed.length) {
     results.replaceChildren();
   } else {

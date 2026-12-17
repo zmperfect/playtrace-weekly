@@ -138,8 +138,9 @@ function playableSource(video) {
 
 function stopVideo() {
   if (!activeVideo) return;
-  const { stage, toggle, article, mediaBox } = activeVideo;
+  const { stage, toggle, article, mediaBox, resetRange } = activeVideo;
   activeVideo = null;
+  resetRange();
   const video = stage.querySelector("video");
   if (video) {
     video.pause();
@@ -197,6 +198,12 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
   const cue = element("p", "watch-cue");
   const title = element("p", "watch-title");
   const credit = element("p", "watch-credit");
+  const moments = video.provider === "youtube" && Array.isArray(originalPart?.moments)
+    ? originalPart.moments.filter(item => item?.label && Number.isInteger(item.start) && Number.isInteger(item.end) &&
+        originalPart.start <= item.start && item.start < item.end && item.end <= originalPart.end)
+    : [];
+  const replay = element("div", "watch-replays");
+  const replayButtons = new Map();
   let switchSource;
   let originalUrl = safeUrl(video.url, video.provider === "local") || (original && !original.embed ? original.url.href : safeUrl(game.url));
   if (originalUrl && originalPart?.start && original?.embed) {
@@ -209,6 +216,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
 
   function showCaption() {
     const part = selectedSegment(clip);
+    replay.hidden = source !== original;
     if (switchSource) switchSource.textContent = source === original ? "改看备用短片" : "切回原片选段";
     toggle.dataset.playLabel = part ? "播放选段" : "播放实机";
     if (stage.hidden) toggle.querySelector(".watch-verb").textContent = toggle.dataset.playLabel;
@@ -229,7 +237,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     credit.replaceChildren(platform, document.createTextNode(` · ${clip.creator || "未署名"}${basis}${sound}${continuation}`));
   }
 
-  function play() {
+  function play(moment) {
     stage.replaceChildren();
     const playerTitle = `${game.title} · ${clip.title || "实机视频"}`;
     if (source.embed) {
@@ -238,7 +246,13 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
       frame.allow = "autoplay; fullscreen; encrypted-media; picture-in-picture";
       frame.allowFullscreen = true;
       frame.referrerPolicy = "strict-origin-when-cross-origin";
-      frame.src = source.url.href;
+      const url = new URL(source.url);
+      if (moment) {
+        url.searchParams.set("start", moment.start);
+        url.searchParams.set("end", moment.end);
+        frame.title += " · " + moment.label;
+      }
+      frame.src = url.href;
       stage.append(frame);
       return;
     }
@@ -279,22 +293,29 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     player.play().catch(() => { /* Native controls remain available if autoplay is restricted. */ });
   }
 
-  const toggle = button("watch-toggle", undefined, () => {
-    const alreadyOpen = !stage.hidden;
+  function selectRange(current) {
+    for (const [moment, control] of replayButtons) {
+      control.setAttribute("aria-pressed", String(current === moment));
+    }
+  }
+
+  function openVideo(moment) {
     stopVideo();
-    if (alreadyOpen) return;
-    activeVideo = { stage, toggle, article, mediaBox };
+    activeVideo = { stage, toggle, article, mediaBox, resetRange: () => selectRange(null) };
+    selectRange(moment);
     article.classList.add("video-open");
     mediaBox.classList.add("media-playing");
     toggle.setAttribute("aria-expanded", "true");
     toggle.querySelector(".watch-verb").textContent = "收起视频";
     toggle.querySelector("use").setAttribute("href", "#close");
     stage.hidden = false;
-    play();
+    play(moment);
     if (scrollOnPlay && (stage.getBoundingClientRect().top < 0 || stage.getBoundingClientRect().bottom > window.innerHeight)) {
       stage.scrollIntoView({ block: "nearest" });
     }
-  });
+  }
+
+  const toggle = button("watch-toggle", undefined, () => stage.hidden ? openVideo() : stopVideo());
   toggle.setAttribute("aria-controls", stage.id);
   toggle.setAttribute("aria-expanded", "false");
   toggle.append(icon("play"), element("span", "watch-verb", "播放实机"), element("span", "sr-only", `《${game.title}》`));
@@ -304,6 +325,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
       const wasPlaying = !stage.hidden;
       source = source === original ? preview : original;
       clip = source === original ? video : video.preview;
+      selectRange(null);
       showCaption();
       if (wasPlaying) play();
       else toggle.click();
@@ -311,6 +333,24 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     bar.append(switchSource);
   } else if (originalUrl && !preview) bar.append(fullLink());
   section.append(bar, timing, cue, title, credit);
+  if (moments.length) {
+    replay.setAttribute("role", "group");
+    replay.setAttribute("aria-label", `《${game.title}》关键动作回看`);
+    replay.append(element("span", "", "回看"));
+    for (const moment of moments) {
+      const jump = button("watch-jump", moment.label, () => openVideo(moment));
+      jump.prepend(element("span", "", clockTime(moment.start)));
+      jump.setAttribute("aria-controls", stage.id);
+      replayButtons.set(moment, jump);
+      replay.append(jump);
+    }
+    const full = button("watch-jump replay-full", "整段重播", () => openVideo());
+    full.setAttribute("aria-controls", stage.id);
+    replayButtons.set(undefined, full);
+    replay.append(full);
+    selectRange(null);
+    section.append(replay);
+  }
   if (originalUrl && preview) {
     const full = element("div", "watch-full");
     full.append(fullLink());
@@ -689,6 +729,7 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   for (const [note, label, className] of [
+    [issue.extraSelection, "本期加选", "weekly-extra-selection"],
     [issue.designNote, "本期设计手记", "weekly-design-note"],
     [issue.seriesSelection, "系列选读", "weekly-series-selection"]
   ]) {
