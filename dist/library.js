@@ -10,9 +10,9 @@ const quickGenre = "短平快";
 const csCompareHash = "#compare/cs";
 const studyTopics = new Map([
   [animeActionTag, {
-    intro: "同样是敌人抬手，《绝区零》让你选谁来接，《白银之城》让你选怎么接。先看两段实机，再点时间回看那几秒。遮住伤害数字，你能看出何时轮到自己反击吗？",
+    intro: "选两款放到最前面对照。先看半分钟实机，再点时间回看那一下。留意什么时候按键，以及按完后谁能先动。",
     paired: true,
-    order: ["ref-zenless-zone-zero", "ref-silver-palace"]
+    order: ["ref-wuthering-waves", "ref-punishing-gray-raven", "ref-honkai-impact-3rd", "ref-zenless-zone-zero", "ref-silver-palace"]
   }],
   [feelTag, {
     intro: "先看实机里的一个动作，再亲手比较 A、B 两版。快慢刀改出手前的等待，弹反改火花，近战命中改停顿。试玩数值由周刊设定。",
@@ -245,6 +245,7 @@ function libraryFilters() {
 function libraryUrl(filters = {}) {
   const params = new URLSearchParams();
   for (const key of ["genre", "year", "period", "q", "award", "awardStatus"]) if (filters[key]) params.set(key, filters[key]);
+  if (filters.genre === animeActionTag && filters.pair) params.set("pair", filters.pair);
   const query = params.toString();
   return query ? "#library?" + query : "#library";
 }
@@ -585,6 +586,59 @@ function feelContent(game, article) {
   return content;
 }
 
+const combatPairs = [
+  ["鸣潮", "战双帕弥什", "《鸣潮》看 0:29，挥刀迎上落下的首领，碰撞那一刻就知道有没有截住。《战双》看 0:09，闪过之后敌人慢了下来，玩家还能继续连斩，把消球留到稍后。"],
+  ["鸣潮", "崩坏3", "《鸣潮》要把挥刀的时间算进去，让刀尖赶上金圈收拢。《崩坏3》里上一招已经打中，队友头像才亮。一个要预判碰撞，一个要抓住追击机会。"],
+  ["鸣潮", "绝区零", "都能正面挡回去。《鸣潮》盯刀尖和敌人之间还差几步，《绝区零》盯金光出现后谁冲到最前面。试着遮住伤害数字，你从哪里看出挡住了？"],
+  ["鸣潮", "白银之城", "《鸣潮》从 0:25 看侧翻接迎击，《白银之城》从 2:13 看侧闪和打断。两边都躲开了红光，下一次主动出手时，对手的招已经落下了吗？"],
+  ["战双帕弥什", "崩坏3", "先看亮起来的东西。《战双》是手里那排球，留着也能继续挥刀。《崩坏3》是场下队友，点亮的头像决定谁能接力。你会马上按，还是再等一招？"],
+  ["战双帕弥什", "绝区零", "《绝区零》在快挨打时按换人，队友立刻挡在前面。《战双》先闪开，再看球列决定消哪颗。比较防守成功到下一次选择之间，能喘几口气。"],
+  ["战双帕弥什", "白银之城", "同样闪过一击，《白银之城》还要盯对手是否开始蓄力，《战双》却值得低头看一眼球。哪种设计给了你把视线移开敌人的时间？"],
+  ["崩坏3", "绝区零", "对比两次换人。《崩坏3》约 0:06 两个头像都亮了，玩家还能决定先让谁追击。《绝区零》约 0:14 金光一闪，队友得赶在挨打前进场。"],
+  ["崩坏3", "白银之城", "《崩坏3》看右侧头像亮了多久，《白银之城》看敌人身前的圆环持续多久。错过前一种提示会少一次接力，错过后一种可能就得躲招了。"],
+  ["绝区零", "白银之城", "《绝区零》看金光之后谁来挡，《白银之城》看红光之后角色往哪躲。前者换了进攻的人，后者换了人和敌人之间的位置。"]
+];
+
+function combatComparison(games, results) {
+  const panel = element("section", "combat-compare");
+  panel.setAttribute("aria-label", "战斗手感对照");
+  const requested = new URLSearchParams(location.hash.split("?")[1]).get("pair")?.split(",") || [];
+  const selected = requested.map(title => games.find(game => game.title === title));
+  const pair = selected.length === 2 && selected.every(Boolean) && selected[0] !== selected[1] ? selected : games.slice(0, 2);
+  const prompt = element("p");
+  prompt.setAttribute("aria-live", "polite");
+  const cards = new Map(games.map((game, i) => [game, results.children[i]]));
+  const selects = pair.map((game, i) => {
+    const select = element("select");
+    select.setAttribute("aria-label", i ? "第二款对照游戏" : "第一款对照游戏");
+    for (const option of games) {
+      const key = option.reference?.mechanics?.[0] || option.mechanics?.[0];
+      select.add(new Option(option.title + (key ? " · " + key : ""), option.id));
+    }
+    select.addEventListener("change", () => {
+      const next = games.find(item => item.id === select.value);
+      if (next === pair[1 - i]) pair[1 - i] = pair[i];
+      pair[i] = next;
+      stopVideo();
+      arrange();
+      history.replaceState(null, "", libraryUrl({ ...libraryFilters(), pair: pair.map(item => item.title).join(",") }));
+    });
+    panel.append(select);
+    return select;
+  });
+  function arrange() {
+    const titles = pair.map(game => game.title);
+    const match = combatPairs.find(([a, b]) => titles.includes(a) && titles.includes(b));
+    prompt.textContent = match?.[2] || "各看一次敌人起手、角色回应和下一次攻击。谁先动了？";
+    selects.forEach((select, i) => { select.value = pair[i].id; });
+    const ordered = pair.concat(games.filter(game => !pair.includes(game)));
+    results.replaceChildren(...ordered.map(game => cards.get(game)));
+  }
+  panel.append(prompt);
+  arrange();
+  return panel;
+}
+
 function libraryCard(game, inNotes = false, topic = null) {
   const article = element("article", "library-card");
   const head = element("div", "library-card-head");
@@ -612,7 +666,9 @@ function libraryCard(game, inNotes = false, topic = null) {
     const media = element("div", "library-media");
     const source = game.reference || game;
     footage.append(element("h4", "study-title", source.video?.title || "实机观察"), media, studyPlayer(game, article, media));
-    article.append(footage, referenceDigest(game) || reviewDigest(game) || "", designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
+    const more = element("details", "combat-more");
+    more.append(element("summary", "", "玩法拆解、制作难点与原型点子"), referenceDigest(game) || reviewDigest(game) || "", designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
+    article.append(footage, more);
   } else if (topic && game.feelStudy) {
     article.classList.add("study-card");
     article.dataset.study = game.feelStudy.kind;
@@ -699,13 +755,15 @@ function refreshLibraryResults() {
   const results = document.getElementById("library-results");
   if (!results) return;
   stopVideo();
+  document.querySelector(".combat-compare")?.remove();
   const filters = libraryFilters();
   const topic = studyTopics.get(filters.genre);
   const studyView = Boolean(topic);
   const genreTitle = genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const heading = filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
-  document.getElementById("library-intro").textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
+  const intro = document.getElementById("library-intro");
+  intro.textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
   document.getElementById("library-cs-compare").hidden = filters.genre !== fpsTag;
   document.getElementById("library-popcorn").hidden = filters.genre !== quickGenre;
   const options = document.getElementById("library-options");
@@ -727,6 +785,12 @@ function refreshLibraryResults() {
   award.value = filters.award;
   document.getElementById("library-award-status").value = filters.awardStatus;
   const games = filters.genre ? matches.filter(game => genresOf(game).includes(filters.genre)) : matches;
+  if (filters.genre === animeActionTag && (filters.q || filters.period || filters.year || filters.award)) {
+    if (games.length < 2) intro.textContent = games.length ? "先看实机，点时间重看关键动作。" : "当前筛选下没有匹配的游戏。";
+    const reset = element("a", "guide-back", "回到完整专题对照");
+    reset.href = libraryUrl({ genre: animeActionTag });
+    intro.append(" ", reset);
+  }
   document.getElementById("library-count").textContent = `${games.length} 款游戏`;
   document.getElementById("library-clear").hidden = !Object.values(filters).some(Boolean);
   const notice = document.getElementById("library-status");
@@ -752,6 +816,7 @@ function refreshLibraryResults() {
       games.sort((a, b) => rank(a) - rank(b));
     }
     results.replaceChildren(...games.map(game => libraryCard(game, false, topic)));
+    if (filters.genre === animeActionTag && games.length >= 2) results.before(combatComparison(games, results));
   } else if (referenceFiles.some(file => file.state === "loading") && !failed.length) {
     results.replaceChildren();
   } else {

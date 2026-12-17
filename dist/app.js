@@ -198,7 +198,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
   const cue = element("p", "watch-cue");
   const title = element("p", "watch-title");
   const credit = element("p", "watch-credit");
-  const moments = video.provider === "youtube" && Array.isArray(originalPart?.moments)
+  const moments = original?.embed && Array.isArray(originalPart?.moments)
     ? originalPart.moments.filter(item => item?.label && Number.isInteger(item.start) && Number.isInteger(item.end) &&
         originalPart.start <= item.start && item.start < item.end && item.end <= originalPart.end)
     : [];
@@ -211,8 +211,12 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     link.searchParams.set("t", Math.floor(originalPart.start));
     originalUrl = link.href;
   }
-  const fullLabel = preview ? `${original?.label || "平台"} 原片 · ${video.creator || "未署名"}` : "原片";
+  const fullLabel = preview ? `${original?.label || "平台"} 原片 · ${video.creator || "未署名"}` : video.provider === "bilibili" ? "B 站原片" : "原片";
   const fullLink = () => watchLink(originalUrl, fullLabel, `在新窗口打开《${game.title}》${fullLabel}`);
+
+  function rangeText(part) {
+    return `${clockTime(part.start)}–${clockTime(Math.ceil(part.end))} · ${Math.round(part.end - part.start)} 秒`;
+  }
 
   function showCaption() {
     const part = selectedSegment(clip);
@@ -220,9 +224,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     if (switchSource) switchSource.textContent = source === original ? "改看备用短片" : "切回原片选段";
     toggle.dataset.playLabel = part ? "播放选段" : "播放实机";
     if (stage.hidden) toggle.querySelector(".watch-verb").textContent = toggle.dataset.playLabel;
-    const duration = part ? Math.round(part.end - part.start) : 0;
-    timing.textContent = part
-      ? `${clockTime(part.start)}–${clockTime(Math.ceil(part.end))} · ${duration} 秒`
+    timing.textContent = part ? rangeText(part)
       : clip.provider === "steam" || clip.provider === "local" ? "实机短片" : "完整实况 · 暂无精选时间点";
     cue.hidden = !part;
     if (part) cue.textContent = part.cue;
@@ -231,7 +233,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     const previewUrl = source === preview && safeUrl(clip.url, clip.provider === "local");
     const platform = previewUrl ? watchLink(previewUrl, source.label, `查看《${game.title}》预览片来源`) : document.createTextNode(source.label);
     const sound = clip.silent === true ? " · 无声" : clip.silent === false ? " · 有声" : "";
-    const continuation = part && clip.provider === "bilibili" ? " · 选段结束后继续播放" : "";
+    const continuation = part && clip.provider === "bilibili" ? " · 到点后继续播放" : "";
     const basis = part?.basis === "visual" ? " · 画面已核对"
       : part?.method === "chapter" || part?.basis === "chapter" ? " · 按作者章节选取" : "";
     credit.replaceChildren(platform, document.createTextNode(` · ${clip.creator || "未署名"}${basis}${sound}${continuation}`));
@@ -248,8 +250,12 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
       frame.referrerPolicy = "strict-origin-when-cross-origin";
       const url = new URL(source.url);
       if (moment) {
-        url.searchParams.set("start", moment.start);
-        url.searchParams.set("end", moment.end);
+        if (clip.provider === "bilibili") {
+          url.searchParams.set("t", moment.start);
+        } else {
+          url.searchParams.set("start", moment.start);
+          url.searchParams.set("end", moment.end);
+        }
         frame.title += " · " + moment.label;
       }
       frame.src = url.href;
@@ -296,6 +302,9 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
   function selectRange(current) {
     for (const [moment, control] of replayButtons) {
       control.setAttribute("aria-pressed", String(current === moment));
+    }
+    if (moments.length && source === original) {
+      timing.textContent = current ? current.label + " · " + rangeText(current) : rangeText(originalPart);
     }
   }
 
@@ -344,7 +353,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
       replayButtons.set(moment, jump);
       replay.append(jump);
     }
-    const full = button("watch-jump replay-full", "整段重播", () => openVideo());
+    const full = button("watch-jump replay-full", video.provider === "bilibili" ? "回到选段" : "整段重播", () => openVideo());
     full.setAttribute("aria-controls", stage.id);
     replayButtons.set(undefined, full);
     replay.append(full);

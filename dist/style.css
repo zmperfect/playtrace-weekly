@@ -386,6 +386,12 @@ dialog h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.055em;line-height:1.13
 .paired-footage .watch-toggle:has(.study-poster)[aria-expanded=false]::after{background:linear-gradient(0deg,rgba(12,19,8,.9),transparent 48%)}
 .paired-footage .watch-bar>.watch-original{margin-left:auto}
 .paired-footage .watch-range{margin-top:0}
+.combat-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin-bottom:14px}
+.combat-compare select{width:100%;min-width:0;padding:10px 12px;border:1px solid #94a379;border-radius:6px;background:#fffefa;color:#2f4020;font:700 15px var(--sans);cursor:pointer}
+.combat-compare select:focus-visible,.combat-more>summary:focus-visible{outline:3px solid #718c00;outline-offset:2px}
+.combat-compare p{grid-column:1/-1;margin:0;padding:10px 14px;border-left:3px solid #83964d;background:#edf1e2;color:#34442a;font-size:14px;line-height:1.7}
+.combat-more>summary{padding-top:12px;color:#40552b;font-size:14px;font-weight:700;cursor:pointer}
+@media(max-width:620px){.combat-compare{grid-template-columns:minmax(0,1fr);gap:7px}.combat-compare select{font-size:14px}.combat-compare p{padding:9px 11px;font-size:13px}}
 @media(max-width:800px){.library-results.paired-results{grid-template-columns:minmax(0,1fr)}}
 .study-footage .watch-cue,.study-build,.study-question,.study-versions{font-size:14px;line-height:1.65}
 .study-footage>.watch-original{white-space:normal;text-decoration:underline;text-underline-offset:2px}
