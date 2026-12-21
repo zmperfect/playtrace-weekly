@@ -76,7 +76,8 @@
 
 <!-- weekly-index:start -->
 
-- [阅读本期 · 2026-W51](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W51)　战锤40K：暗潮、空洞骑士、逃生：试炼、STALZONE、绝地潜兵 2
+- [阅读本期 · 2026-W52](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W52)　艾尔登法环、Stardew Valley、Team Fortress 2、ASTRONEER、足球经理27
+- [阅读 · 2026-W51](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W51)　战锤40K：暗潮、空洞骑士、逃生：试炼、STALZONE、绝地潜兵 2
 - [阅读 · 2026-W50](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W50)　战舰世界、针影裁梦、Rust、漫威争锋、Dota 2
 - [阅读 · 2026-W49](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W49)　空洞骑士：丝之歌、Bloons TD 6、博德之门 3、VRChat、双人成行
 - [阅读 · 2026-W48](https://zmperfect.github.io/playtrace-weekly/#issue/2026-W48)　PEAK、杀戮尖塔 2、Admin、Bongo Cat、Riba

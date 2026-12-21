@@ -1,6 +1,418 @@
 {
   "issues": [
     {
+      "id": "2026-W52",
+      "date": "2026-12-21",
+      "games": [
+        {
+          "id": "steam-1245620",
+          "title": "艾尔登法环",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 46 名，较上周上升 15 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「・专属于你的角色 不只能自订操纵角色的外表，更能自行搭配武器、装备，与魔法── 想成为力量取胜的顽强战士，或选择在魔法领域登峰造极，都能照自己的游玩风格决定」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/1245620/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.jpg?t=1790290043",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "类魂系列",
+            "开放世界",
+            "黑暗奇幻"
+          ],
+          "genres": [
+            "动作",
+            "角色扮演",
+            "社交协作",
+            "动作角色扮演"
+          ],
+          "video": {
+            "provider": "bilibili",
+            "id": "BV1K3411H7DQ",
+            "cid": 563636951,
+            "title": "如何躲大树守卫跳跃和盾技能",
+            "creator": "平街gai",
+            "url": "https://www.bilibili.com/video/BV1K3411H7DQ/",
+            "segment": {
+              "start": 26,
+              "end": 51,
+              "cue": "看大树守卫的坐骑转身、武器抬起，以及角色在攻击前后怎样改变与它的距离。",
+              "method": "editor"
+            },
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/1245620/377844/2912096cfadf6d63b7a35b7e7bc4e488c91cb31e/1750649918/microtrailer.mp4",
+              "title": "ELDEN RING - Official Gameplay Trailer",
+              "creator": "Steam 商店官方短片",
+              "url": "https://store.steampowered.com/app/1245620/",
+              "segment": {
+                "start": 0,
+                "end": 7.858,
+                "cue": "关注角色和巨大敌人之间的距离。",
+                "method": "official"
+              }
+            }
+          },
+          "year": 2022,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/1245620/",
+          "designChallenge": {
+            "focus": "遇到早期强敌时，旁路得让人从眼前看见一点收获和回来的方向，绕开挑战才会成为玩家自己的计划。",
+            "impact": "玩家以为只有眼前的关口能过，只好反复撞墙。即使碰巧绕开了，也未必记得带新装备回来试。",
+            "test": "在一张灰盒地图上放强敌、可见的岔路和一件能改变打法的道具。第一次落败后不打标记，记录人往哪走、拿到道具后会不会主动折返。"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "先别敲大钟",
+              "keep": "保留遇到障碍后可以绕路学习另一种办法。",
+              "change": "把强敌换成听不清的钟门。先去两条岔路中的一条，分别练习分辨长音或短音，回来可以用不同节奏开门。",
+              "build": "做一扇钟门、两个练习点、两套三拍节奏；练习和开门共用同一组按键。",
+              "playtest": "看第一次失败后玩家是否主动绕路，回来能否演示自己学会的节奏。",
+              "days": 1
+            }
+          ],
+          "review": {
+            "core": "玩家可以像切换法术一样，在武器上预设多个战技，战斗中实时切换，实现流畅的连招组合。",
+            "appeal": "然后是音效真的夯神了，不管是探索交互还是战斗，每种音效都十分抓耳，仿佛真的沉浸在交界地一样，代入感极强",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199844530866/recommended/1245620/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199574593189/recommended/1245620/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199844530866/recommended/1245620/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199574593189/recommended/1245620/"
+          }
+        },
+        {
+          "id": "steam-413150",
+          "title": "Stardew Valley",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 14 名，较上周上升 12 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「Raise animals, grow crops, start an orchard, craft useful machines, and more!」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/413150/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.jpg?t=1786554168",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "农场模拟",
+            "像素图形",
+            "多人"
+          ],
+          "genres": [
+            "模拟经营",
+            "角色扮演",
+            "生存建造"
+          ],
+          "video": {
+            "provider": "bilibili",
+            "id": "BV1oR4y1A7Zz",
+            "cid": 718490446,
+            "title": "【星露谷物语】夏天第一天干什么？——森林农场实况夏1、2",
+            "creator": "废柴宇川",
+            "url": "https://www.bilibili.com/video/BV1oR4y1A7Zz/",
+            "segment": {
+              "start": 425,
+              "end": 450,
+              "method": "editor",
+              "basis": "visual",
+              "cue": "夏季第一天，顺着玩家手里的种子袋往脚下看。约 7:15，人物在屋前折返。到 7:25，手里举着黄色袋子。每次折返之后，找一找还有哪一格没种。",
+              "moments": [
+                {
+                  "start": 425,
+                  "end": 434,
+                  "label": "沿田播种"
+                },
+                {
+                  "start": 434,
+                  "end": 442,
+                  "label": "门前折返"
+                },
+                {
+                  "start": 442,
+                  "end": 450,
+                  "label": "再走一排"
+                }
+              ]
+            },
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/413150/336433/0058de516bf7c46986ba1e81172ffd3c2ca6cad7/1750527541/microtrailer.mp4",
+              "title": "Stardew Valley Trailer 1080p",
+              "creator": "Steam 商店官方短片",
+              "url": "https://store.steampowered.com/app/413150/",
+              "segment": {
+                "start": 0,
+                "end": 7.917,
+                "cue": "从农田、畜舍切到菜单，观察同一座农场的不同活动。",
+                "method": "official"
+              }
+            }
+          },
+          "year": 2016,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/413150/",
+          "designChallenge": {
+            "focus": "浇水占去的早晨，要随田地规模逐步增长，让玩家能在扩种之前估出明天还剩多少自己的时间。",
+            "impact": "多种几格一直稳赚，人就很少考虑别的生活。时间负担突然跳高，昨天很开心铺下的田今天全成了家务。",
+            "test": "给一天十二枚时间筹码，让人自己在四格和八格田之间扩种。连续玩三个早晨，记录哪一天第一次主动少种、把筹码留给钓鱼，并问他前一天能不能料到。"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "小桶菜园",
+              "keep": "今天种多少，会改变之后几天的照料负担。",
+              "change": "每日可用的灌溉水固定为一小桶，玩家须选哪些地先浇。",
+              "build": "做六格田、三格水和七天日历，放两种成熟天数不同的种子，只记浇过水的生长日。",
+              "playtest": "第三天水不够时，玩家更愿意保快熟的菜，还是留水给利润高的慢苗？",
+              "days": 1
+            }
+          ],
+          "review": {
+            "core": "矿井的战斗比较简单，主要靠装备和数值硬顶，喜欢动作游戏的玩家可能会觉得有些单薄。",
+            "appeal": "这套系统并不追求操作爽快，而是强调“判断是否继续”的紧张感。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199395925744/recommended/413150/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198371690610/recommended/413150/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199395925744/recommended/413150/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198371690610/recommended/413150/"
+          }
+        },
+        {
+          "id": "steam-440",
+          "title": "Team Fortress 2",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 20 名，较上周上升 7 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「不断更新的游戏模式、地图、装备，当然还有最重要的——帽子！」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/440/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440/ss_ea21f7bbf4f79bada4554df5108d04b6889d3453.jpg?t=1757348372",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "免费开玩",
+            "英雄射击",
+            "多人"
+          ],
+          "genres": [
+            "射击",
+            "动作",
+            "社交协作"
+          ],
+          "video": {
+            "provider": "steam",
+            "src": "https://video.fastly.steamstatic.com/store_trailers/440/393/c904e24c94bdea912a900a3210da17e2d7d64fe9/1749861208/microtrailer.mp4",
+            "title": "官方实机短片",
+            "silent": true,
+            "creator": "Steam 商店",
+            "segment": {
+              "start": 0,
+              "end": 7,
+              "cue": "Steam 实机短片「Team Fortress 2 Trailer 2」",
+              "method": "official"
+            },
+            "url": "https://store.steampowered.com/app/440/"
+          },
+          "year": 2007,
+          "yearNote": "Steam 标注的原版发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/440/",
+          "review": {
+            "core": "如果你喜欢多人联机、团队合作或者想尝试一款与传统射击游戏风格不同的作品，我非常推荐《Team Fortress 2》。",
+            "appeal": "最喜欢的还是游戏轻松幽默的氛围以及不同职业之间丰富的配合方式。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199877275847/recommended/440/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199877275847/recommended/440/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199877275847/recommended/440/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《Team Fortress 2》的下一步",
+              "keep": "先做观察练习。从《Team Fortress 2》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「如果你喜欢多人联机、团队合作或者想尝试一款与传统射击游戏风格不同的作品，我非常推荐《Team F…」，取《Team Fortress 2》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-361420",
+          "title": "ASTRONEER",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 98 名，较上周上升 7 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「在独自一人，或与好友一起解开宇宙奥秘的同时，建造基地、掌控资源管理、实现生产线自动化等」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/361420/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/baccfbf427680d6386be11c280dde2912d263fed/ss_baccfbf427680d6386be11c280dde2912d263fed.jpg?t=1797445319",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "多人",
+            "开放世界生存制作",
+            "开放世界"
+          ],
+          "genres": [
+            "生存建造",
+            "社交协作",
+            "叙事冒险"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "AdSkB3TyQBE",
+            "title": "ASTRONEER SPACE SURVIVAL! - Astroneer Gameplay Ep1",
+            "creator": "ScrapMan",
+            "url": "https://www.youtube.com/watch?v=AdSkB3TyQBE",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/361420/884131610/ad495b3e4a38a2772433db2d9f975dafd08fde99/1797444225/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 7,
+                "cue": "Steam 实机短片「ASTRONEER | 10 Year Anniversary」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/361420/"
+            }
+          },
+          "year": 2016,
+          "yearNote": "Steam 标注的原版发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/361420/",
+          "review": {
+            "core": "也不自觉因为探索到新奇的地图收集到升级资源能兑换更高的科技更大的活动范围而兴奋",
+            "appeal": "卡通治愈的画风 + 丰富的星球探索 + 有成就感的基地建造，佛系挖挖矿、建建家、开开火箭，乐趣十足。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199648432858/recommended/361420/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199524812423/recommended/361420/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199648432858/recommended/361420/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199524812423/recommended/361420/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "最后三块木板",
+              "keep": "留下把有限材料用在眼前需求或长期工具上的取舍。",
+              "change": "洪水三轮后到。木板既能堵漏也能垫高工具台，垫高后下一轮可以一次修两处，但这一轮会漏水。",
+              "build": "做一间仓库、三张漏点卡和三块可拖动的木板。只实现堵漏、垫高、涨水三个步骤，第三轮检查库存。",
+              "playtest": "给两个人同样的第一轮，观察他们是否选择不同用途，并能说出愿意承担哪项损失。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "在「最后三块木板」里，试玩者能提前看出这条关系吗？留下把有限材料用在眼前需求或长期工具上的取舍。",
+            "impact": "如果只能在操作结束后理解结果，重开时试玩者仍会逐个试选项，难以有意重现上次的结果。",
+            "test": "先把「最后三块木板」的起始局面画在纸上，让人圈出会随选择改变的地方。带着这个预测再试一次。给两个人同样的第一轮，观察他们是否选择不同用途，并能说出愿意承担哪项损失。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-4530370",
+          "title": "足球经理27",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 65 名，较上周上升 2 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「全面升级的观众、球场与比赛环境，让每一场比赛都成为更具沉浸感的足球盛宴，为球员提供更宽广的比赛舞台」（摘自商店介绍）",
+          "prompt": "先只给玩家一种资源，哪两个用途最值得让人犹豫？",
+          "url": "https://store.steampowered.com/app/4530370/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/cdf9b7284171c68a66f187e8af0ed95f60d960cb/ss_cdf9b7284171c68a66f187e8af0ed95f60d960cb.jpg?t=1796173149",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "管理",
+            "足球",
+            "模拟"
+          ],
+          "genres": [
+            "模拟经营",
+            "体育",
+            "策略"
+          ],
+          "video": {
+            "provider": "steam",
+            "src": "https://video.fastly.steamstatic.com/store_trailers/4530370/68786810/3436353bfe9e6413c3ba99c3e7c56cc1b0b31c95/1793167037/microtrailer.mp4",
+            "title": "官方实机短片",
+            "silent": true,
+            "creator": "Steam 商店",
+            "segment": {
+              "start": 0,
+              "end": 7,
+              "cue": "Steam 实机短片「Gameplay Match (SC)」",
+              "method": "official"
+            },
+            "url": "https://store.steampowered.com/app/4530370/"
+          },
+          "year": 2026,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/4530370/",
+          "review": {
+            "core": "都说这一代战术设计好玩，但是根本不给反馈，战术设计改动根本不知道到底是正确的还是错误的。",
+            "appeal": "比赛的部分战术的部分我觉得还好，挺有乐趣的。",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198862391437/recommended/4530370/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198097630284/recommended/4530370/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198862391437/recommended/4530370/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198097630284/recommended/4530370/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《足球经理27》的下一步",
+              "keep": "先做观察练习。从《足球经理27》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「都说这一代战术设计好玩，但是根本不给反馈，战术设计改动根本不知道到底是正确的还是错误的。」，取《足球经理27》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        }
+      ]
+    },
+    {
       "id": "2026-W51",
       "date": "2026-12-14",
       "games": [
