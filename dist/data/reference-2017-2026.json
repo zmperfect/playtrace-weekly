@@ -4970,5 +4970,1613 @@
         "url": "https://thegameawards.com/rewind/year-2025"
       }
     ]
+  },
+  {
+    "id": "ref-starfall-samurai",
+    "title": "兔兔斩星记",
+    "titleEn": "Starfall Samurai",
+    "year": 2026,
+    "yearNote": "Steam 商店标注的正式版发行日为 2026 年 12 月 15 日。",
+    "yearSourceUrl": "https://store.steampowered.com/app/4967630/",
+    "genres": [
+      "动作",
+      "休闲",
+      "短平快"
+    ],
+    "tags": [
+      "兔兔斩星记 Starfall Samurai",
+      "兔子武士",
+      "斩星",
+      "斩击",
+      "划线",
+      "一闪",
+      "陨石",
+      "小行星",
+      "胡萝卜",
+      "刀法",
+      "秘技",
+      "清屏",
+      "增量游戏",
+      "转生",
+      "鼠标操作",
+      "星际跳跃",
+      "家园防卫",
+      "YANCHA GAMES",
+      "十二月新游精选"
+    ],
+    "mechanics": [
+      "拖动瞄准",
+      "松手出刀",
+      "秘技连锁"
+    ],
+    "core": "按住鼠标拖出刀路，等几颗小行星挤到一起再松手。捡起碎片里的胡萝卜，强化刀法、解锁秘技。遇到更硬的星体时，要决定留在这里多收一轮，还是跳去更深的星带找稀有目标。",
+    "lesson": "瞄准两颗石头时，第三颗正慢慢飘进刀路。舍不得提前松开的那一下，把玩家的注意力从手指移到了石头之间的空隙。等斩击范围变宽，刚才需要耐心等的那一刀，现在随手就能劈中。",
+    "sourceLabel": "YANCHA GAMES · 出刀、秘技与星带推进",
+    "sourceUrl": "https://store.steampowered.com/app/4967630/",
+    "url": "https://store.steampowered.com/app/4967630/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4967630/771920c24d9df4b7e09ba607acfd415653309848/header.jpg?t=1797848563",
+    "criticNote": {
+      "label": "Steam 中文玩家 · 12 月 16 日评测，GAME-LOG 收录",
+      "url": "https://gamelog-jp.com/game/4967630/",
+      "text": "一位玩了两小时的玩家喜欢看斩击范围逐渐变大，但解锁长按斩击后，卡在首领前反复攒胡萝卜的过程让他犯困。回看升级前后的两刀，除了打得更多，玩家有没有换一种瞄法？"
+    },
+    "designNote": {
+      "title": "这一刀是你瞄得准，还是刀变宽了？",
+      "sections": [
+        {
+          "heading": "把镜头停在松手前",
+          "text": "先挑两颗隔得最远的星体，用手指把它们连起来。现在看第三颗往哪里飘。只要再等一点就能多砍一颗，但第一颗也可能先离开。哪怕鼠标停住，最划算的出手时刻仍在变化。",
+          "sources": []
+        },
+        {
+          "heading": "升级后，还用得着瞄准吗？",
+          "text": "初期可以沿着一条直线数清命中了几颗。解锁剑气和闪电之后，试着把第一刀和随后触发的秘技分开看。若想让玩家愿意继续找角度，可以让精准的第一刀决定连锁从哪儿开始。",
+          "sources": [
+            {
+              "label": "开发者介绍 · 从一闪到秘技连锁",
+              "url": "https://store.steampowered.com/app/4967630/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一线晾干",
+        "days": 1,
+        "keep": "移动的目标偶尔排成一线，松手就能全收。",
+        "change": "用一根晾衣绳接住风里的衣服。湿毛巾会拉弯绳子，绳下的衣物还可能被顺手捞到。",
+        "build": "画一屏横向飘动的衣服。用鼠标拖出线段，松手接住碰线的衣服。若接到毛巾，把绳子中点向下移一格，再判定一次。每局只给三根绳。",
+        "playtest": "第一局关掉下坠，第二局打开。看玩家会不会故意把绳拉在目标上方，专门等一条毛巾。"
+      },
+      {
+        "title": "借一刀",
+        "days": 2,
+        "keep": "一次瞄准引出一串连续命中。",
+        "change": "每次切过蓝色气泡，下一刀会沿同一条线延迟半秒自动再切一次。第二刀切到蓝泡不能继续触发。",
+        "build": "用两排反向移动的气泡，玩家每局能划五刀。松手后保留半秒虚线，再闪一次。分开显示首刀和第二刀的命中数。",
+        "playtest": "先让两排同速，再让第二排快一倍。看玩家是否愿意让首刀少切一颗，给半秒后的那一刀留出更好的位置。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "特效铺满屏幕时，怎样让玩家看出自己第一刀究竟切到了哪几颗？",
+      "impact": "如果刀光、爆裂和连锁闪电同时出现，玩家会分不清角度选得好，还是升级后的秘技替自己清了场。下一刀就很难有意调整。",
+      "test": "同一组目标，一版所有命中同时亮起，一版让直线上的目标先闪白，隔 90 毫秒再显示连锁。播放后请人点出第一刀命中的目标，比较两版点对的数量。"
+    },
+    "releaseDate": "2026-12-15",
+    "pick": {
+      "order": 1,
+      "group": "马上动手"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "69ZVz7T60y8",
+      "url": "https://www.youtube.com/watch?v=69ZVz7T60y8",
+      "creator": "리키리킹",
+      "title": "两颗陨石差半个身位，现在出刀吗？",
+      "segment": {
+        "start": 97,
+        "end": 126,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先盯着准星，猜玩家什么时候会松手。约 1:44，上方两颗陨石一起碎开，胡萝卜落下来。再看画面中下方，两颗陨石越靠越近。约 1:57，第二刀划过，两团白光几乎连在一起。",
+        "moments": [
+          {
+            "start": 99,
+            "end": 106,
+            "label": "一刀穿两颗"
+          },
+          {
+            "start": 108,
+            "end": 115,
+            "label": "找下一条线"
+          },
+          {
+            "start": 115,
+            "end": 122,
+            "label": "并排碎开"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-snowballz",
+    "title": "SNOWBALLZ",
+    "titleEn": "SNOWBALLZ",
+    "year": 2026,
+    "yearNote": "MOROZ GAMES 的雪球对战游戏于 2026 年 12 月 10 日在 Steam 发售。",
+    "yearSourceUrl": "https://store.steampowered.com/app/5618230/",
+    "genres": [
+      "射击",
+      "动作",
+      "社交协作",
+      "短平快"
+    ],
+    "tags": [
+      "打雪仗",
+      "雪球大战",
+      "雪球",
+      "雪仗",
+      "投掷",
+      "抛物线",
+      "弹道",
+      "预判",
+      "提前量",
+      "击退",
+      "空中命中",
+      "爆头",
+      "第一人称射击",
+      "FPS",
+      "派对",
+      "占点",
+      "死亡竞赛",
+      "多人对战",
+      "MOROZ GAMES",
+      "十二月新游精选"
+    ],
+    "mechanics": [
+      "抛射预判",
+      "命中击退",
+      "据点争夺"
+    ],
+    "core": "搓一颗雪球，估好对手的去向，朝他将要经过的位置扔出去。出手后还能躲进掩体或绕到侧面。个人混战要顾四周，换成守堡模式，把对方从据点里砸出去也能帮队友。",
+    "lesson": "对手刚从屋顶起跳，你扔出去的雪球已经在半路了。看两条弧线在空中碰上，马上就知道自己猜对了。换到屋檐边，同样一球还能直接改变对方的落点。",
+    "sourceLabel": "MOROZ GAMES · 投掷、掩护与守堡",
+    "sourceUrl": "https://moroz.games/snowballz.html",
+    "url": "https://store.steampowered.com/app/5618230/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5618230/8389c6a252f2cd26a12919733cd98499a605b7c4/header.jpg?t=1797594751",
+    "criticNote": {
+      "label": "Steam 日语玩家 · 12 月 11 日评测，GAME-LOG 收录",
+      "url": "https://gamelog-jp.com/game/5618230/",
+      "text": "一位玩家很享受开局远投和连续跳跃的惯性，另一位却在教程里就因为每次投掷都晃动镜头而感到不适。试着只盯远处的目标，看松手那一刻还能不能跟住它。"
+    },
+    "designNote": {
+      "title": "瞄准那个人，还是瞄准他要去的地方？",
+      "sections": [
+        {
+          "heading": "出手时，准星为什么空着？",
+          "text": "挑一名横着跑的对手，在雪球离手时暂停。先在屏幕上指出你猜的碰撞位置，再看雪球飞过去。若球落在脚后，下一次应该更早出手，还是把准星往前挪？",
+          "sources": [
+            {
+              "label": "Steam · 远投和空中命中",
+              "url": "https://store.steampowered.com/app/5618230/"
+            }
+          ]
+        },
+        {
+          "heading": "同一颗球，换个方向扔",
+          "text": "守堡时，正面扔中可能只把人往据点深处推。绕到侧面，让对手身后正好是边缘，就有机会用击退把人送出去。战场上那道边界，给了绕路一个很直观的理由。",
+          "sources": [
+            {
+              "label": "MOROZ GAMES · Hold the Fort",
+              "url": "https://moroz.games/snowballz.html"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "抢最后一张浮垫",
+        "days": 1,
+        "keep": "对方起跳后，提前把球扔到两条弧线交会的地方。",
+        "change": "池边的小鸭会跳向同一张浮垫。用水球在半空中推它一把，让它正好落在垫子上。",
+        "build": "侧视一池水、一张垫子。小鸭按固定弧线跳，每次起跳给一颗水球。点击选方向，水球以固定速度飞出，命中后只改小鸭的水平速度。",
+        "playtest": "小鸭的落点交替偏左或偏右。一版显示上次碰撞点，一版只画落点。看五跳以后哪版更容易把鸭子送到垫子中央。"
+      },
+      {
+        "title": "冰台抢旗",
+        "days": 2,
+        "keep": "命中方向决定能否把人赶出据点。",
+        "change": "两名滑冰者争夺台心旗帜。扔球会让自己也向后滑一截，出手前要顾及身后的冰面。",
+        "build": "单屏俯视圆形冰台。方向键移动，鼠标瞄准投球，对手只会朝中心滑。每秒给站在圈里的人一分，二十秒结束。",
+        "playtest": "一版出手不反冲，一版后滑半个身位。统计玩家绕到侧面出手的次数，以及把对手打出去时自己也滑出圈的次数。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "抛出去的白球在雪地里还能不能被看清？",
+      "impact": "远处的雪球只有几个像素，背景又亮。看不清它从对手身前还是身后飞过，玩家就不知道下一球该提前还是放慢。",
+      "test": "保持飞行速度和镜头不变，轮流在白屋顶和阴影里投球。一版用纯白球，另一版加细暗边和一小段尾迹。每次擦身后请玩家说是早了还是晚了，比较两种背景下的判断。"
+    },
+    "releaseDate": "2026-12-10",
+    "pick": {
+      "order": 2,
+      "group": "马上动手"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "1KSqFKPvy78",
+      "url": "https://www.youtube.com/watch?v=1KSqFKPvy78",
+      "creator": "IchibanThug Gaming",
+      "title": "绕到箱子另一面，谁能先扔出雪球？",
+      "segment": {
+        "start": 1111,
+        "end": 1137,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "跟着绿帽子看一次追逐。对手翻上蓝色货箱又落到背后，视野断了一下。约 18:43，转过箱角，贴脸炸开一团雪花，伤害数字跳出。刚准备再扔，自己也冻住了。数数几秒后又能动。",
+        "moments": [
+          {
+            "start": 1113,
+            "end": 1119,
+            "label": "翻上箱顶"
+          },
+          {
+            "start": 1120,
+            "end": 1126,
+            "label": "绕角命中"
+          },
+          {
+            "start": 1127,
+            "end": 1135,
+            "label": "冻住再上场"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-rayman-legends-retold",
+    "title": "雷曼：传奇再叙",
+    "titleEn": "Rayman Legends Retold",
+    "year": 2026,
+    "yearNote": "2026 年 12 月 3 日发售。这一版重制了 2013 年的《雷曼：传奇》，并新增四个音乐关。",
+    "yearSourceUrl": "https://zh-cn.ubisoft.com/news_detail?id=4442",
+    "genres": [
+      "平台跳跃",
+      "动作",
+      "节奏",
+      "社交协作"
+    ],
+    "tags": [
+      "雷曼传奇再叙",
+      "雷曼传奇",
+      "Rayman Legends",
+      "雷曼重制版",
+      "育碧",
+      "音乐关卡",
+      "音乐跑酷",
+      "跑跳",
+      "横版过关",
+      "滑翔",
+      "挥拳",
+      "节拍",
+      "骑龙",
+      "本地合作",
+      "四人同屏",
+      "功夫足球",
+      "碎梦林地",
+      "十二月新游精选"
+    ],
+    "mechanics": [
+      "踩拍跑跳",
+      "空中滑翔",
+      "挥拳开路"
+    ],
+    "core": "在横向关卡里加速、起跳、滑翔、挥拳，沿途救出被藏起来的伙伴。音乐关把动作排成了一串，脚下踏过一个平台，下一次跳跃和出拳就紧跟着来了。单人能过，也能和最多三位朋友同屏跑。",
+    "lesson": "第一次跑到坑边，眼睛先找落脚点。第二次，听见熟悉的节奏就会想按跳。平时靠眼睛记住的一段路，现在身体也记得，跑顺时连打碎障碍物都像在给乐曲伴奏。",
+    "sourceLabel": "育碧中国 · 关卡、音乐与本地合作",
+    "sourceUrl": "https://zh-cn.ubisoft.com/news_detail?id=4442",
+    "url": "https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/",
+    "action": "Steam 商店",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg?t=1796401127",
+    "criticNote": {
+      "label": "Nintendo Life · Ollie Reynolds",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
+      "text": "Ollie Reynolds 认为新增的四个音乐关能和原版名关媲美。他还喜欢在第六国度用光暂时打通地形，趁障碍恢复前穿过去。两种关卡都让玩家提前想好，下一次往前冲的机会在哪里。"
+    },
+    "designNote": {
+      "title": "谁在告诉你下一次该跳了？",
+      "sections": [
+        {
+          "heading": "盯脚下，还是看前面？",
+          "text": "留意跑道尽头和下一个平台出现的先后。落脚点早一点露出来，玩家就能把眼睛往前移，放心用节奏管脚下。试着找一次落地马上挥拳的地方，看看挡路的家伙提前多久就能看见。",
+          "sources": [
+            {
+              "label": "Steam · 跑跳与音乐关卡",
+              "url": "https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/"
+            }
+          ]
+        },
+        {
+          "heading": "一个动作能跨过几拍？",
+          "text": "短跳能很快回到地面，滑翔则可以把一次腾空拖得更长。想象把一串小平台换成一道大缺口，起跳和落地仍然能踩在原来的拍子上，中间却空出了喘息的时间。",
+          "sources": []
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "末班车接包裹",
+        "days": 1,
+        "keep": "前方地形先预告动作，再让玩家顺着节拍连着做完。",
+        "change": "快递车匀速前进，低包裹要蹲接，高包裹要跳接。每接住一件就多亮一扇车窗。",
+        "build": "画两条高度线，安排十个包裹。地面灯每隔半秒亮一次。方向键上跳下蹲，接到包裹时车身压一下弹回来，一趟结束马上重开。",
+        "playtest": "做两条总时长相同的路线，一条包裹间隔固定，另一条把两个间隔拉长再缩短。比较第二趟玩家能提前做对几次动作。"
+      },
+      {
+        "title": "风筝过桥",
+        "days": 2,
+        "keep": "短跳和长时间滞空交替，落地之后还能顺着原来的速度跑。",
+        "change": "桥面分成许多小段，贴地跑一步能续一格风。按住跳跃键展开风筝，每多飞一格消耗一格风。",
+        "build": "横版自动前进，只用一个按键。先排三道小沟，再排一道宽河，末尾放一座低桥。用纸尾长度显示剩下的风。",
+        "playtest": "分别让风在起跳时补满和落地后才补。看玩家会不会为了后面的宽河，主动在小沟之间早点落地。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "同一个节拍，到底要让玩家踩准起跳、落地还是打中的时刻？",
+      "impact": "按下去和落地之间隔着一段飞行时间。若地上每个亮点有时代表起跳、有时又代表落脚，玩家越想跟上节奏，越容易在同一个坑边踩空。",
+      "test": "固定跑速和跳高，给六个相同的缺口。一版让地面灯在该起跳时闪，一版在该落地时闪。记录每次按键离理想起跳点差多少，观察误差会不会越积越大。"
+    },
+    "releaseDate": "2026-12-03",
+    "pick": {
+      "order": 3,
+      "group": "马上动手"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "i_Cm4CHudsU",
+      "url": "https://www.youtube.com/watch?v=i_Cm4CHudsU",
+      "creator": "NintendoBase",
+      "title": "沿绳滑下、起跳、出拳，哪一下会丢速度？",
+      "segment": {
+        "start": 23,
+        "end": 52,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看滑下来落到木桥的那一下，再把视线移到身后的红色追兵。约 0:34 起，桥面一段段下沉，前面还摞着敌人。看玩家怎么把出拳塞进两次起跳之间，再看追兵贴得有多近。",
+        "moments": [
+          {
+            "start": 25,
+            "end": 31,
+            "label": "沿绳下滑"
+          },
+          {
+            "start": 32,
+            "end": 40,
+            "label": "桥上突破"
+          },
+          {
+            "start": 43,
+            "end": 51,
+            "label": "追兵贴近"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-standard-procedures",
+    "title": "Standard Procedures",
+    "titleEn": "Standard Procedures",
+    "year": 2026,
+    "yearNote": "Steam 商店记录的发行日为 2026 年 12 月 14 日。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3585490/Standard_Procedures/",
+    "genres": [
+      "射击",
+      "社交协作",
+      "动作"
+    ],
+    "tags": [
+      "标准程序",
+      "标准流程",
+      "警匪",
+      "警匪谈判",
+      "人质谈判",
+      "近距离语音",
+      "布娃娃物理",
+      "物理模拟",
+      "物理射击",
+      "枪战",
+      "双手操作",
+      "第一人称射击",
+      "FPS",
+      "4v4",
+      "多人联机",
+      "Hipton",
+      "十二月新游精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "人质谈判",
+      "近距离交谈",
+      "双手分开控制"
+    ],
+    "core": "在常规四对四的人质模式里，警方要把人带回来，对方可以翻看人质的证件，估个价再开口。两边能用语音谈条件，交易得来的钱还能带进后面的回合买装备。谈不拢时，随时可能有人动手。",
+    "lesson": "只要双方还在谈价，听懂对方的一句承诺就和看清他手里拿着什么一样重要。手臂各自受控，扔出、拿起、跌倒都看得见。嘴上说好要交东西，手上偏偏出了岔子，另一边会把这当成失误还是反悔？",
+    "sourceLabel": "Hipton · 对战模式、角色物理与交谈",
+    "sourceUrl": "https://store.steampowered.com/app/3585490/Standard_Procedures/",
+    "url": "https://store.steampowered.com/app/3585490/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+    "criticNote": {
+      "label": "PC Gamer · Morgan Park",
+      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+      "text": "Morgan Park 写到，自己本想操作手里的枪，结果把它丢到队友头上，连累对方滚下楼。等他终于能熟练地在柜台后趴下、装填再出手时，先前的笨拙让这一回成功显得格外痛快。"
+    },
+    "designNote": {
+      "title": "一句「我放下了」值多少钱？",
+      "sections": [
+        {
+          "heading": "给谈判桌上一样看得见的东西",
+          "text": "如果只有一句「给多少钱」，两边没什么根据可以争。加上一份能翻看的证件，玩家就得决定透露哪条信息，对面也有了追问的理由。再把谈下来的钱留到下一回合，今天的让步会影响明天能带什么进场。",
+          "sources": [
+            {
+              "label": "PC Gamer · 证件、报价和后续装备",
+              "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/"
+            }
+          ]
+        },
+        {
+          "heading": "身体一歪，误会就有了来由",
+          "text": "试着只看一个人交出物品的手。东西从哪只手掉下，砸到了谁，他又撞翻了什么？能顺着画面一环环看懂，队友事后才讲得出那个让大家笑出来的瞬间。第一次玩建议找愿意交流的熟人，Steam 目前未列出简体中文支持。",
+          "sources": [
+            {
+              "label": "开发者 · 双手操控与身体受力",
+              "url": "https://store.steampowered.com/app/3585490/Standard_Procedures/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "旧货交换会",
+        "days": 1,
+        "keep": "两边依据不同的信息谈出一个价格。",
+        "change": "玩家摆出一件旧货，系统只让他看见一张鉴定单。电脑买家只认其中一个特征，卖家只能公开两条信息。",
+        "build": "单屏放六件道具，每件写三条特征。电脑买家先问一句，玩家翻开两格再报价。成交后才能用收入买下一件旧货，三轮结算。",
+        "playtest": "一版让所有买家都只看年份，另一版有人看年份、有人看材质。记录玩家听完第一句后，会不会改掉准备翻开的格子。"
+      },
+      {
+        "title": "把箱子递给我",
+        "days": 2,
+        "keep": "对方既能听见承诺，也能看见没有照做的手。",
+        "change": "同屏两人隔着传送带交接易碎糕点。双方各有一只不断摆动的夹子，说好「接住了」才敢松开。",
+        "build": "左右两边各画一条摆臂，各用一个键控制夹紧。两臂在中间重叠时能共同夹住盒子。三十秒内把五盒糕点从左边送到架上。",
+        "playtest": "让一组能看到两侧夹子的开合，另一组只能看到自己一侧，允许都用语音。比较第一次掉落之后，双方能否说清谁应该早按或晚松。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "怎样让角色的笨拙既有意外，也能被玩家练熟？",
+      "impact": "如果拿错东西、松错手、碰到门框都只表现为一阵乱晃，玩家连上一次哪里按错都认不出来，第二局也只能碰运气。",
+      "test": "固定一次过门递盒子的任务，连续试五次。对照只看手部动画和额外显示左右手握持状态两种版本。记下误丢次数，问旁观者能否指出盒子第一次碰到的地方。"
+    },
+    "releaseDate": "2026-12-14",
+    "pick": {
+      "order": 4,
+      "group": "和朋友玩"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1zWmDz1Eq8",
+      "url": "https://www.bilibili.com/video/BV1zWmDz1Eq8/",
+      "creator": "AUG_伊巴什",
+      "title": "双方都拿着枪，谁先走出掩体？",
+      "segment": {
+        "start": 70,
+        "end": 100,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "这段从谈价后的交接开始。先认准银色车旁蒙着头的人，注意他什么时候跟着镜头移动。约 1:30，走出巷口，街上的武装人员进入视野。交接双方隔着多远？带路的人什么时候才敢转身？",
+        "moments": [
+          {
+            "start": 71,
+            "end": 79,
+            "label": "带上人质"
+          },
+          {
+            "start": 83,
+            "end": 91,
+            "label": "跟出巷口"
+          },
+          {
+            "start": 91,
+            "end": 100,
+            "label": "会面转身"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-mouse-work",
+    "title": "Mouse Work",
+    "titleEn": "Mouse Work",
+    "year": 2026,
+    "yearNote": "2026 年 12 月 7 日登陆 Nintendo Switch 2，使用 Joy-Con 2 的鼠标操作。",
+    "yearSourceUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Mouse-Work-3239961.html",
+    "genres": [
+      "休闲",
+      "社交协作",
+      "短平快"
+    ],
+    "tags": [
+      "小鼠打工",
+      "老鼠打工",
+      "鼠标工作",
+      "鼠标小游戏",
+      "派对游戏",
+      "小游戏合集",
+      "聚会",
+      "本地合作",
+      "双人",
+      "四人",
+      "任天堂",
+      "Switch 2",
+      "Switch2",
+      "Joy-Con 2",
+      "Nitrome",
+      "攀岩",
+      "灭虫",
+      "关弹窗",
+      "鼠标拖拽",
+      "体感",
+      "十二月新游精选"
+    ],
+    "mechanics": [
+      "光标拖放",
+      "职业轮换",
+      "多人分工"
+    ],
+    "core": "让一只小鼠去上班，用手里的光标完成工作。当攀岩教练，要交替拖动学员的双手去抓岩点。轮到技术支持，又得赶在桌面被弹窗挤满前一个个关掉。18 种工作各有三种挑战，可以独自玩，也能四人合作。",
+    "lesson": "玩家一看见弹窗右上角就知道要干什么。第一扇关得轻松，第三扇却可能正好盖住第二扇的关闭键。让熟悉的小动作互相打架，几秒钟就有了手忙脚乱的喜感。",
+    "sourceLabel": "任天堂香港 · 工作内容与多人规则",
+    "sourceUrl": "https://ec.nintendo.com/HK/zh/titles/70010000115536",
+    "url": "https://ec.nintendo.com/HK/zh/titles/70010000115536",
+    "action": "任天堂商店",
+    "image": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000115533/8472683dbf4f414f2b187ff0eb7b8a8dedcbffd1ef64067a6593d0fae0f207f6",
+    "criticNote": {
+      "label": "Nintendo Life · Jim Norman",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work",
+      "text": "Jim Norman 特别喜欢潜入和关弹窗，觉得它们各自都能做成完整游戏。但带热气球穿障碍的关卡让他独自苦练了许久，找来搭档后却轻松过了。相同的工作量，能不能同时照看两边，难度差得很远。"
+    },
+    "designNote": {
+      "title": "多一只鼠标，为什么有时反而更忙？",
+      "sections": [
+        {
+          "heading": "先让人试对一次，再添一件麻烦事",
+          "text": "拍虫子时，光标追到虫子身上就想点下去。等有的虫子开始往外发射弹丸，玩家要在追和躲之间换动作。第一次看懂的目标依旧有用，新的难处恰好就在手指习惯停下来的地方。",
+          "sources": [
+            {
+              "label": "Nintendo Life · 不同工作的进阶变化",
+              "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work"
+            }
+          ]
+        },
+        {
+          "heading": "多一双手，先分清谁做哪一步",
+          "text": "多人关可以让几个人被绑在一起，也可以让每个人拿到不同的能力。前一种会让人喊「等等我」，后一种会让人问「现在轮到谁」。想做合作关时，可以先决定希望玩家开口说哪句话。",
+          "sources": [
+            {
+              "label": "任天堂 · 随玩家人数调整的工作规则",
+              "url": "https://ec.nintendo.com/HK/zh/titles/70010000115536"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "手忙脚乱的衣帽间",
+        "days": 1,
+        "keep": "所有人都知道怎么拖东西，忙起来却会互相挡路。",
+        "change": "把帽子拖到对应颜色的衣钩。每放好一顶，旁边的空钩都会向下滑一格。",
+        "build": "一屏六个衣钩、三色帽子。帽子从传送带上经过，鼠标拖放，放错会弹回去。20 秒后统计挂好的数量。",
+        "playtest": "第一轮衣钩固定，第二轮相邻空钩会移动。看玩家会不会先用较低的衣钩，把高处的空位留给后面的帽子。"
+      },
+      {
+        "title": "两人擦窗队",
+        "days": 2,
+        "keep": "一个人得来回切换，两个人可以同时干，但得商量在哪儿交接。",
+        "change": "一把刷子只能抹出泡沫，另一块刮板只能擦掉还没干的泡沫。刷子跑得太快，后面就得返工。",
+        "build": "把窗户画成 6×4 格。鼠标拖刷子，方向键移刮板，泡沫三秒后变干。两人共用一台电脑，单人也可左右手分别控制。",
+        "playtest": "先让泡沫一直有效，再改成三秒。对比两轮的返工次数，留意玩家是随手乱擦，还是会商量好一行一行来。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "忙起来时，怎样分清自己的光标和队友的光标？",
+      "impact": "几只光标同时挤进一个角落，谁抓住了东西、谁还在空点，很容易看错。玩家会花时间找手，来不及看下一项任务。",
+      "test": "请两个人同时把屏幕中央的物件拖回各自一侧。一版只靠颜色区分光标，另一版再加不同轮廓，抓住时给物件也画同样的边。统计两人争抢同一件东西时，空拖了几次。"
+    },
+    "releaseDate": "2026-12-07",
+    "pick": {
+      "order": 5,
+      "group": "和朋友玩"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "UDUaL34lFSg",
+      "url": "https://www.youtube.com/watch?v=UDUaL34lFSg",
+      "creator": "Handheld Players",
+      "title": "光标只拖一只手，身体怎么荡过去？",
+      "segment": {
+        "start": 1126,
+        "end": 1155,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "选的是攀岩这份工作。先找出挂住身体的那只手，另一只手跟着光标找落点。约 18:55，抓住黑白转杆的蓝色端头，身体跟着转过去。看玩家在杆子转到什么角度时换手抓下一块。",
+        "moments": [
+          {
+            "start": 1127,
+            "end": 1134,
+            "label": "单手悬挂"
+          },
+          {
+            "start": 1134,
+            "end": 1142,
+            "label": "借转杆摆动"
+          },
+          {
+            "start": 1143,
+            "end": 1154,
+            "label": "换手攀高"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-dumpster-gang",
+    "title": "浣熊模拟器",
+    "titleEn": "Dumpster Gang",
+    "year": 2026,
+    "yearNote": "Steam 商店记录的发行日为 2026 年 12 月 3 日。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2870790/Dumpster_Gang/",
+    "genres": [
+      "社交协作",
+      "潜行",
+      "动作"
+    ],
+    "tags": [
+      "小浣熊",
+      "浣熊",
+      "四人联机",
+      "多人合作",
+      "物理沙盒",
+      "搬家",
+      "双人搬运",
+      "追逐",
+      "营救",
+      "捣蛋",
+      "捕兽人",
+      "偷东西",
+      "藏身处",
+      "Curve Games",
+      "十二月新游精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "合抬重物",
+      "捣乱引来追兵",
+      "开笼救人"
+    ],
+    "core": "一到四只浣熊闯进民宅，照着清单翻垃圾桶、堵马桶、搬走看上的东西。小件可以扔，重物能合抬。闹出足够大的动静，捕兽人就会来设陷阱、抓浣熊。队友一进笼子，其他人还得设法把他捞出来。",
+    "lesson": "最想搬回家的东西，恰好最妨碍逃跑。两个人抬着家具走到拐角，一个想把家具扔下去救人，另一个还在努力把长边转过去。一个拐角就足够让队伍临时改计划。",
+    "sourceLabel": "Coyote House Games · 搬运、追捕与营救",
+    "sourceUrl": "https://store.steampowered.com/app/2870790/Dumpster_Gang/",
+    "url": "https://store.steampowered.com/app/2870790/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
+    "criticNote": {
+      "label": "InsertCoins.press · Alexandrosse",
+      "url": "https://insertcoins.press/en/articles/dumpster-gang-test",
+      "text": "Alexandrosse 记住的是两个人合搬家具，其中一个偏在最糟的时机松手。他觉得单人游玩的乐趣也随之减了不少。失手后还有个同伴看见、埋怨，或者回来帮忙，这一段也算在乐趣里。"
+    },
+    "designNote": {
+      "title": "搬走一把椅子，要几只浣熊？",
+      "sections": [
+        {
+          "heading": "门能过，手里的东西能过吗？",
+          "text": "空手可以爬墙、钻通风管。抱起大件之后，先看看自己还能走哪条路。给玩家一个很窄的近道，再给家具留一条远一点的宽路，队伍就有理由在入口处分头行动。",
+          "sources": [
+            {
+              "label": "开发者 · 攀爬、钻管和搬运",
+              "url": "https://store.steampowered.com/app/2870790/Dumpster_Gang/"
+            }
+          ]
+        },
+        {
+          "heading": "一只浣熊被抓，其他人的任务也变了",
+          "text": "队友进笼子之前，几个人各做各的也能推进清单。笼子一落地，所有人又有了一个都认得的目的地。试着留意第一个回头的人，他离笼子最近，还是刚好腾得出手？",
+          "sources": [
+            {
+              "label": "开发者 · 捕兽人的陷阱和救援",
+              "url": "https://store.steampowered.com/app/2870790/Dumpster_Gang/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雨棚过巷",
+        "days": 1,
+        "keep": "同一件大东西让两个操作者协调转弯。",
+        "change": "两人各拉住一顶雨棚的一角。拐弯时谁先松手，棚子就绕着另一角转。",
+        "build": "俯视图做一条直角巷，一根长杆和两个把手。让杆子自动前进，左右两键各松开一端，按住时绕另一端匀速旋转。碰墙只停下，随时可以再转。",
+        "playtest": "先自己按两个键，再和朋友各管一键。记录第一次在拐角停住后，双方能不能说清下一步该谁先松。"
+      },
+      {
+        "title": "花车掉队了",
+        "days": 2,
+        "keep": "队友被困后，正在搬货的人要决定什么时候折返。",
+        "change": "三辆小花车沿轨道自动回家。落下的栅栏会困住末车，头车可以倒回去开闸，但车上的花瓣会一路掉落。",
+        "build": "只画一圈轨道、两道闸。按住空格让头车倒行，经过踏板即开闸。三十秒后按运到终点的花束数和花瓣数计分。",
+        "playtest": "让一版闸门落下时点亮对应踏板，另一版只给被困车辆闪灯。看玩家第一次倒车时会不会停在正确位置。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "怎样让合抬时的意外看得明白？",
+      "impact": "家具卡住时，玩家得分清是同伴松手、自己推错方向，还是桌角撞墙。三种情况如果只表现为原地发抖，就连吵架都不知道该怪谁。",
+      "test": "在同一个拐角依次制造一次松手和一次碰撞。一版只显示家具，另一版松手时把手弹开、碰墙时标亮接触点。让试玩者在两秒内说出原因，再看第二次能不能自己把家具转过去。"
+    },
+    "releaseDate": "2026-12-03",
+    "pick": {
+      "order": 6,
+      "group": "和朋友玩"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV11YkXzUELM",
+      "url": "https://www.bilibili.com/video/BV11YkXzUELM/",
+      "creator": "宝玉Hameln",
+      "title": "浣熊能搬起大板，为什么过不了矮桌？",
+      "segment": {
+        "start": 591,
+        "end": 621,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "盯着戴三角帽的小浣熊。黑色大板一抬就挡住了镜头，放平才看清矮桌和沙发之间的缝。约 10:04，换个角度再拖，看看板的另一头扫到了哪里。结尾又竖了起来。",
+        "moments": [
+          {
+            "start": 593,
+            "end": 600,
+            "label": "大板挡视线"
+          },
+          {
+            "start": 600,
+            "end": 610,
+            "label": "绕到另一侧"
+          },
+          {
+            "start": 612,
+            "end": 621,
+            "label": "再竖起大板"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-sandcastle",
+    "title": "沙堡",
+    "titleEn": "Sandcastle",
+    "year": 2026,
+    "yearNote": "2026 年 12 月 15 日在 Steam 发售。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3216520/Sandcastle/",
+    "genres": [
+      "休闲",
+      "模拟经营"
+    ],
+    "tags": [
+      "沙滩",
+      "造沙堡",
+      "堆沙子",
+      "海边",
+      "沙盒",
+      "建造",
+      "物理模拟",
+      "地形",
+      "水流",
+      "潮汐",
+      "冲刷",
+      "解压",
+      "沙城堡",
+      "Bubblebird Studio",
+      "十二月新游精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "堆湿沙",
+      "开沟引流",
+      "海浪侵蚀"
+    ],
+    "core": "在海滩上堆塔、垒墙、挖护城河。太薄的塔身可能会垮，潮水还会从低处漫进来。你可以用湿沙加厚塔基，也可以从旁边挖一条沟，带海水绕个弯。",
+    "lesson": "堆完墙，最想做的事竟然是看浪打上来。水从两堵墙接头的地方漏进去，下一铲沙该放哪儿，玩家已经有了主意。即使没有计时器，潮起潮落也给了人一次次动手的理由。",
+    "sourceLabel": "Bubblebird Studio · 湿沙塑形和潮水侵蚀",
+    "sourceUrl": "https://store.steampowered.com/app/3216520/Sandcastle/",
+    "url": "https://store.steampowered.com/app/3216520/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg?t=1797358769",
+    "criticNote": {
+      "label": "Ophelia Payne · 沙堡评测",
+      "url": "https://opheliapayne.com/2026/12/18/sandcastle-review/",
+      "text": "在海边长大的 Ophelia Payne 喜欢这里的沙子会随湿度变化，水里的草和鱼也跟着动。她还提到，可以解锁一个小人走进自己建的场景。刚才俯视的一座小沙堡，从门口看又有多大？"
+    },
+    "designNote": {
+      "title": "一波海浪，怎样让人再拿起铲子？",
+      "sections": [
+        {
+          "heading": "加高和改道，哪一个管用？",
+          "text": "找一处进水口。把墙补高，能挡住眼前这股水，下一处薄弱点却可能在墙的另一头。如果给水留一条更低的路，让它先流向空地，就能试出另一种结果。两种办法只用同一堆沙。",
+          "sources": [
+            {
+              "label": "开发者 · 塑形、护城河与水流",
+              "url": "https://store.steampowered.com/app/3216520/Sandcastle/"
+            }
+          ]
+        },
+        {
+          "heading": "留下上次失败的痕迹",
+          "text": "做一个只剩下一处缺口的房子，让退潮后的小水洼留在缺口后面。玩家沿水线找源头，就能推回刚才水走的路。若每次退潮都把地面恢复得一干二净，这个线索就消失了。",
+          "sources": []
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一铲救灯塔",
+        "days": 1,
+        "keep": "退潮后根据水路，决定下一铲落在哪里。",
+        "change": "每次退潮只能铲走一格沙，填到另一格。要让灯塔底下连续三次不进水。",
+        "build": "俯视画 9×9 格小岛，格子只有高地和洼地。每轮从左边沿相邻洼地逐格涌入，退去后留下浅色水印。点两格搬沙。",
+        "playtest": "用同一座岛各玩一次，有水印和无水印各一版。看第二次涨潮前，有几个人把沙补到了上次的入水口。"
+      },
+      {
+        "title": "借一股浪",
+        "days": 2,
+        "keep": "挖低一处地形就能改变来水方向。",
+        "change": "海面上有一只小纸船，玩家得开沟把它送进院子，院子里的三丛花却不能沾水。",
+        "build": "做一屏方格海滩、两个岔口和一扇院门。玩家先挖三格，再放水。船随水沿最低的相邻格前进，同高时优先直行，画出航迹并允许立刻重试。",
+        "playtest": "第一局只判纸船是否进门，第二局加入花丛。看玩家会不会在上游改道，还是一直在院门前加高。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "墙塌下去时，玩家能看懂是沙太干、太薄，还是被水冲开的吗？",
+      "impact": "如果三种情况都在同一瞬间散成一摊，玩家很难决定该浇水、加厚还是改道。",
+      "test": "做三段短演示，分别让干沙从顶部掉粒、薄墙先开裂、进水处从底部被掏空。再做一版只显示垮塌结果。每段后让试玩者选一种修法，比较第一次选对的次数。"
+    },
+    "releaseDate": "2026-12-15",
+    "pick": {
+      "order": 7,
+      "group": "放松解压"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV16MUqzGEyg",
+      "url": "https://www.bilibili.com/video/BV16MUqzGEyg/",
+      "creator": "苏安安Susanne",
+      "title": "同一片沙，扣个桶和划一铲差在哪？",
+      "segment": {
+        "start": 78,
+        "end": 107,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看小岛边缘，一排塔很快就立起来了。约 1:30，镜头贴近岸边，小铲子沿水边切出落差。再拉远时，留意玩家怎么顺着弯曲的海岸排出一长段城墙。",
+        "moments": [
+          {
+            "start": 79,
+            "end": 86,
+            "label": "沙桶造塔"
+          },
+          {
+            "start": 88,
+            "end": 96,
+            "label": "铲出落差"
+          },
+          {
+            "start": 98,
+            "end": 107,
+            "label": "沿岸排墙"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-muri-wildwoods",
+    "title": "Muri: Wildwoods",
+    "titleEn": "Muri: Wildwoods",
+    "year": 2026,
+    "yearNote": "2026 年 12 月 7 日在 Steam 发售。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3284200/Muri_Wildwoods/",
+    "genres": [
+      "休闲",
+      "平台跳跃",
+      "模拟经营"
+    ],
+    "tags": [
+      "Muri Wildwoods",
+      "Muri",
+      "野林",
+      "Pelle",
+      "清洁",
+      "高压水枪",
+      "清洗",
+      "冲洗",
+      "喷头",
+      "净化",
+      "探索",
+      "小动物",
+      "解压",
+      "岛屿复苏",
+      "Speldosa Interactive",
+      "十二月新游精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "切换喷头",
+      "清洗复色",
+      "探索收集"
+    ],
+    "core": "背着水枪登上受污染的岛。调喷头冲掉石头和动物身上的污渍，踩着平台去够远处的角落。清完一片地方，草木重新冒芽，小动物也有了精神。走远一点，还能找到藏在岛上的小精灵，收集旅途中的速写。",
+    "lesson": "水柱划过，立刻就有一小块地方恢复原色。清完整片区域，周围的景物也动了起来。玩家既能享受这一笔擦干净的满足，也有理由停下来，回头看看刚才走过的路。",
+    "sourceLabel": "Speldosa Interactive · 水枪喷头、环境复苏与速写收集",
+    "sourceUrl": "https://store.steampowered.com/app/3284200/Muri_Wildwoods/",
+    "url": "https://store.steampowered.com/app/3284200/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header.jpg?t=1797679192",
+    "criticNote": {
+      "label": "Phenixx Gaming · Mike Reitemeier",
+      "url": "https://web.phenixxgaming.com/2026/12/14/muri-wildwoods-pc-review/",
+      "text": "Mike Reitemeier 喜欢动物洗干净后重新活跃的样子。他在新区域也会短暂迷路，顺着自己玩冒险游戏的老习惯去瀑布后面瞧瞧，还真找到了东西。"
+    },
+    "designNote": {
+      "title": "污渍洗掉以后，玩家还想留下来看什么？",
+      "sections": [
+        {
+          "heading": "一堵墙值得换几次喷头？",
+          "text": "试着沿一条宽石阶横扫，再去洗旁边细长的石柱。宽窄不同的表面会让你主动把水柱从横向转成纵向。给同一种清洗动作换点地形，玩家就有了试工具的理由。",
+          "sources": [
+            {
+              "label": "Phenixx Gaming · 喷头方向与射程",
+              "url": "https://web.phenixxgaming.com/2026/12/14/muri-wildwoods-pc-review/"
+            }
+          ]
+        },
+        {
+          "heading": "获救的小动物还能做什么？",
+          "text": "清洗后可以摸摸小动物，有些还会跟你走一小段。这让人愿意再多陪它一会儿。给动物留出从原地起身、朝玩家靠近的空间，下一步要去哪里就可以稍后再想。",
+          "sources": [
+            {
+              "label": "LadiesGamers · 与岛上动物相处",
+              "url": "https://ladiesgamers.com/muri-wildwoods-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "给画框洗个澡",
+        "days": 1,
+        "keep": "同一支水枪，换个方向就能贴合不同形状。",
+        "change": "四条画框都糊满了泥，冲到中间的水彩画就会晕开一块颜色。",
+        "build": "一屏摆两幅长宽不同的画。按住鼠标冲洗，空格切换横竖两种扁喷嘴。清完显示用了多久、画芯沾了多少水。",
+        "playtest": "第二幅画转九十度。看看玩家会不会在到达转角前就换方向。再试一版圆形喷头，比较完成时间和误伤面积。"
+      },
+      {
+        "title": "回家的脚印",
+        "days": 2,
+        "keep": "把清洗后的变化变成下一步行动的线索。",
+        "change": "洗醒一只小鸟，它会沿着干净的地砖回巢，却在脏砖前停下来。水只够清理半个庭院。",
+        "build": "俯视画 8×8 格庭院、两个鸟巢和三只小鸟。每洗一格扣一滴水，小鸟沿已洗好的最短路往家走。水用完可以重来。",
+        "playtest": "第一轮让鸟原地等待，第二轮沿路先走到最远的干净格。比较玩家多久能发现两只鸟可以共用一段路。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "只剩一点污渍时，怎样让人轻松找到漏洗的地方？",
+      "impact": "喷出的水花可能盖住污渍，转角背面又容易藏下一小片。找最后一点泥的时间一长，刚才轻松的扫洗就变成了来回搜寻。",
+      "test": "把最后三处泥点固定在墙角、台阶和树根。两版都显示总进度，第二版还让附近没舒展开的叶片轻轻抖动。记录从九成到洗完的用时，再问玩家是靠什么找到的。"
+    },
+    "releaseDate": "2026-12-07",
+    "pick": {
+      "order": 8,
+      "group": "放松解压"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1aNC8zYEB3",
+      "url": "https://www.bilibili.com/video/BV1aNC8zYEB3/",
+      "creator": "后羿Sunshine",
+      "title": "一块污渍，先冲中间还是沿边缘走？",
+      "segment": {
+        "start": 754,
+        "end": 784,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "从粉色水面旁的救生圈看起，记住地上还剩哪几块深色污迹。约 12:46，镜头拉近，水柱顺着分叉往上走。看深色斑块什么时候变浅，又在哪里冒起一小团泡沫。",
+        "moments": [
+          {
+            "start": 755,
+            "end": 764,
+            "label": "救生圈旁清污"
+          },
+          {
+            "start": 765,
+            "end": 774,
+            "label": "抬枪追污迹"
+          },
+          {
+            "start": 775,
+            "end": 784,
+            "label": "露出底色"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-scrapscrap",
+    "title": "哐哐拆",
+    "titleEn": "SCRAPSCRAP",
+    "year": 2026,
+    "yearNote": "2026 年 12 月 1 日在 Steam 发售。",
+    "yearSourceUrl": "https://store.steampowered.com/app/5279840/SCRAPSCRAP/",
+    "genres": [
+      "模拟经营",
+      "休闲",
+      "社交协作"
+    ],
+    "tags": [
+      "Scrap Scrap",
+      "废品回收",
+      "垃圾回收",
+      "增量游戏",
+      "拆解",
+      "破坏",
+      "物理沙盒",
+      "压块",
+      "垃圾塔",
+      "废品站",
+      "磁铁",
+      "磁力",
+      "自动化",
+      "机器人",
+      "三人合作",
+      "联机",
+      "解压",
+      "Maison Bap",
+      "十二月新游精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "拆解回收",
+      "压块堆塔",
+      "机器人分工"
+    ],
+    "core": "操控小机器人，把旧车、炉子和电视机拆成碎料，喂进压机做成方块，再一块块堆高垃圾塔。用攒下的材料升级搬运能力，解锁冲击波、大磁铁和帮忙干活的机器人。可以自己拆，也能叫上两位朋友。",
+    "lesson": "想知道自己变强了多少，回头去拆一堆开局见过的废铁就行。从贴着一件旧电器慢慢敲，到隔着几步扫开一大片，连玩家选的站位都变了。地面越来越空，远处的塔却越来越高。",
+    "sourceLabel": "Maison Bap · 废品压块、升级与多人协作",
+    "sourceUrl": "https://store.steampowered.com/app/5279840/SCRAPSCRAP/",
+    "url": "https://store.steampowered.com/app/5279840/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797610452",
+    "criticNote": {
+      "label": "二柄热游 · B 站试玩",
+      "url": "https://www.bilibili.com/video/BV1MACczGEt4/",
+      "text": "二柄的试玩特别提到，后期还有一大片废品留给装备齐全的玩家尽情拆。清理过的地方逐渐长出草和花，开技能时扬起来的尘土也换成了花瓣。"
+    },
+    "designNote": {
+      "title": "拿到最后一个升级，还剩什么可拆？",
+      "sections": [
+        {
+          "heading": "让同一堆垃圾承担两次任务",
+          "text": "开局在路边放一排旧电视，玩家会走近一台台敲。解锁范围攻击后，在新区域再放一排同样的电视。有人会停在队列侧面，先找能一口气扫到最多目标的角度。",
+          "sources": [
+            {
+              "label": "开发者 · 拆解工具与冲击波",
+              "url": "https://store.steampowered.com/app/5279840/SCRAPSCRAP/"
+            }
+          ]
+        },
+        {
+          "heading": "自动化之后，玩家接手什么？",
+          "text": "把搬运交给小机器人后，玩家可以腾手去找下一批材料。做原型时，留意帮手开始工作后的十秒。如果玩家只盯着它来回跑，不妨在远处露出一件新工具，让人有地方想去。",
+          "sources": [
+            {
+              "label": "二柄热游 · 探索新区域与升级材料",
+              "url": "https://www.bilibili.com/video/BV1MACczGEt4/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一拳清货架",
+        "days": 1,
+        "keep": "同一批物件，升级后能一击拆掉更多。",
+        "change": "冲击波沿直线传递，只有倒下的箱子碰到下一个箱子，力量才会继续向前传。",
+        "build": "俯视摆三排纸箱。点击边缘选一个方向出拳。前两拳只推一箱，接下来解锁连推，箱子之间隔一格就会断。每拳显示清了几箱。",
+        "playtest": "首轮把最大的箱阵放在升级前，次轮留到升级后。比较玩家有没有开始绕到侧面瞄整排，以及打完后想不想再来一局。"
+      },
+      {
+        "title": "废纸换桥",
+        "days": 2,
+        "keep": "回收一件废物，就让眼前的世界变一点。",
+        "change": "每三捆废纸压成一块桥板。先铺近路可以自己过河，也可以先替搬运车接通另一座仓库。",
+        "build": "一屏小河，两处缺口，岸上各放一摞纸。点纸堆收集，点缺口铺板。小车只走已接通的路，每趟带回一捆。六十秒后看接通了几个仓库。",
+        "playtest": "先让小车从空地出发，再让它一开始就满载着停在断桥边。看哪一版更容易让玩家把第一块桥板让给小车。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "解锁范围攻击后，还能看出这一堆废铁是怎么碎的吗？",
+      "impact": "几十个物件同时碎开，碎片和尘土会挡住下一批目标。威力大了，玩家却分不出是自己瞄准得好，还是站哪儿打都一样。",
+      "test": "固定十六个箱子和同样的击退距离。一版同时碎开，另一版从落点向外每排晚 40 毫秒碎开。播放一次后让人指出攻击起点和仍完整的箱子，比较答对数。"
+    },
+    "releaseDate": "2026-12-01",
+    "pick": {
+      "order": 9,
+      "group": "放松解压"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1MACczGEt4",
+      "url": "https://www.bilibili.com/video/BV1MACczGEt4/",
+      "creator": "二柄热游追踪",
+      "title": "面对一整座垃圾山，一次冲击能清多远？",
+      "segment": {
+        "start": 326,
+        "end": 356,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "选的是拿到冲击波以后的清场。先看废料离镜头有多近，约 5:31 碎块腾空，尘土散去后又能看到后面的废料。约 5:46 再看蓝光扫过，这次能看清多远？留意最后露出两只亮眼睛的小机器人。",
+        "moments": [
+          {
+            "start": 327,
+            "end": 335,
+            "label": "碎块腾空"
+          },
+          {
+            "start": 336,
+            "end": 343,
+            "label": "看清废料堆"
+          },
+          {
+            "start": 343,
+            "end": 356,
+            "label": "冲击波扫过"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-abyssal-lapidary",
+    "title": "地渊珠宝匠",
+    "titleEn": "Abyssal Lapidary",
+    "year": 2026,
+    "yearNote": "2026 年 12 月 9 日在 Steam 发售。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3797790/Abyssal_Lapidary/",
+    "genres": [
+      "模拟经营",
+      "叙事冒险"
+    ],
+    "tags": [
+      "地淵珠寶匠",
+      "珠宝店",
+      "宝石加工",
+      "珠宝制作",
+      "原石",
+      "鉴定",
+      "开窗",
+      "切割",
+      "切磨",
+      "刻面",
+      "镶嵌",
+      "矿石",
+      "怪谈",
+      "哥特",
+      "恐怖",
+      "店铺经营",
+      "Light Worm",
+      "十二月新游精选"
+    ],
+    "mechanics": [
+      "凿开原石",
+      "打磨刻面",
+      "来客委托"
+    ],
+    "core": "在地下城接手一家衰落的珠宝店。先鉴定原石，凿去裹在外面的废岩，再打磨切面、镶成首饰，交给客人。名声越大，登门的客人越古怪。有些矿石甚至会在工具底下呼吸。",
+    "lesson": "第一层石皮下露出一点亮色，手上的动作就会慢下来。刚才还想尽快敲开一块石头，现在怕多磨掉一点就伤了宝石。等看惯了正常矿物的纹理，一条突然跳动的红色矿脉就格外显眼。",
+    "sourceLabel": "Light Worm · 矿石鉴定、珠宝制作与地下城怪谈",
+    "sourceUrl": "https://store.steampowered.com/app/3797790/Abyssal_Lapidary/",
+    "url": "https://store.steampowered.com/app/3797790/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797836689",
+    "criticNote": {
+      "label": "PC Gamer · Elie Gould 试玩版体验",
+      "url": "https://www.pcgamer.com/games/sim/abyssal-lapidary-is-making-the-social-media-rounds-and-i-can-confirm-cutting-gemstones-is-just-as-satisfying-as-it-looks/",
+      "text": "Elie Gould 在试玩版里攒够声望，申请银级执照，终于能用刻面台。她发现留给完美切面的余量很窄，多磨或少磨都会影响售价。手头缺钱时，停手的时机格外让人在意。"
+    },
+    "designNote": {
+      "title": "为什么一开始敢敲，后来却舍不得下手？",
+      "sections": [
+        {
+          "heading": "让工具改变玩家的注意力",
+          "text": "凿开粗石时，玩家在找里面藏了什么。上了刻面台，答案已经拿在手里，注意力转到边缘还剩多少。做练习时用同一个鼠标键完成两步，观察玩家会在哪一刻从长按换成轻点。",
+          "sources": [
+            {
+              "label": "PC Gamer · 从凿石到刻面",
+              "url": "https://www.pcgamer.com/games/sim/abyssal-lapidary-is-making-the-social-media-rounds-and-i-can-confirm-cutting-gemstones-is-just-as-satisfying-as-it-looks/"
+            }
+          ]
+        },
+        {
+          "heading": "把怪事藏进最熟悉的工序",
+          "text": "让人连续加工几块正常石头，先记住反光和纹路应该怎么动。下一块只改一件事，比如工具已经停下，矿脉却仍在收缩。玩家为判断价值而仔细查看的习惯，也会帮他发现异常。",
+          "sources": [
+            {
+              "label": "开发者 · 感知变化与异常矿物",
+              "url": "https://store.steampowered.com/app/3797790/Abyssal_Lapidary/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后半毫米",
+        "days": 1,
+        "keep": "越接近成品，手上的动作越轻。",
+        "change": "切割一枚蜡印，蜡越热削得越快，松手后刀还会向前滑一点。",
+        "build": "画一个带目标轮廓的圆。按住鼠标从外圈往内削，松开后减速停止。每局给三枚印章，比较轮廓误差。",
+        "playtest": "一版立刻停刀，一版有短暂余滑并用颜色显示温度。记录第三枚时还会不会一刀削过线，玩家是否改用短按。"
+      },
+      {
+        "title": "会眨眼的玉",
+        "days": 2,
+        "keep": "让工匠在熟悉材料后自己认出异常。",
+        "change": "顾客送来六块玉。正常的反光跟着灯走，其中两块的反光会在灯停下后悄悄移开。",
+        "build": "用鼠标左右拖灯，圆形玉料上画一个亮斑。先给两块正常样品，再把六块玉打乱。玩家逐块选择镶嵌或封存，最后揭晓。",
+        "playtest": "一组先看正常样品，另一组直接接单。比较发现异常的次数，并记录第一次有人刻意停灯观察用了几秒。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "玩家怎么知道现在松手，磨轮还会吃掉多少料？",
+      "impact": "快贴到目标边缘时，只要标线被火花盖住，或松手后还在磨，损失就很容易被归咎于操作不灵。",
+      "test": "保持磨速和停下来的时间一致。一版只标目标线，一版加上松手后预计停下的细线。每人做五次，对照后两次的误差和提前松手的次数。"
+    },
+    "releaseDate": "2026-12-09",
+    "pick": {
+      "order": 10,
+      "group": "意外发现"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "zLVQ_xFBxRA",
+      "url": "https://www.youtube.com/watch?v=zLVQ_xFBxRA",
+      "creator": "Oualgene",
+      "title": "进度条还在涨，什么时候该停手？",
+      "segment": {
+        "start": 2420,
+        "end": 2449,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "看黄色线框怎样预告切面。浅蓝色宝石上机后，试着同时盯住右侧很窄的绿色区间和不断上涨的百分比。约 40:44 跳出 Flawless，进度归零，接着就轮到下一个面。",
+        "moments": [
+          {
+            "start": 2421,
+            "end": 2428,
+            "label": "预览切面"
+          },
+          {
+            "start": 2431,
+            "end": 2440,
+            "label": "对准绿区"
+          },
+          {
+            "start": 2441,
+            "end": 2449,
+            "label": "单面完成"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-drunken-goddess-reflux",
+    "title": "酒鬼女神的酒诡",
+    "titleEn": "Drunken Goddess Reflux",
+    "year": 2026,
+    "yearNote": "Steam 商店记录的发行日为 2026 年 12 月 8 日。",
+    "yearSourceUrl": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/?l=schinese",
+    "genres": [
+      "策略",
+      "卡牌",
+      "叙事冒险"
+    ],
+    "tags": [
+      "酒鬼女神",
+      "酒诡",
+      "酒鬼女神的酒鬼",
+      "酒鬼女神的酒詭",
+      "梵·醺儿",
+      "恶魔",
+      "Femme Soule",
+      "Pukey Goddess Shot Trick",
+      "酒杯",
+      "三选一",
+      "心理博弈",
+      "隐藏信息",
+      "风险管理",
+      "多结局",
+      "局外成长",
+      "黑色幽默",
+      "十二月新游精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "三杯选一",
+      "看牌改规则",
+      "跨局成长"
+    ],
+    "core": "游戏含成人向内容、醉酒和呕吐画面。桌上摆着三小杯，杯里的酒精度各不相同。玩家先挑，和对面的恶魔比谁先撑不住。手里的牌能帮你看清某一杯的度数，或让对方多喝一杯。对手也会改动杯里的度数。",
+    "lesson": "看牌之前，三杯几乎没差别。只看清其中一杯，玩家就能做个有根据的决定。挑这杯稳稳度过眼前一轮，还是留下它，设法让对手喝掉？局势越紧张，一条确切消息就越值钱。",
+    "sourceLabel": "Alliance Arts、WHO YOU · 对局规则与内容提示",
+    "sourceUrl": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/?l=schinese",
+    "url": "https://store.steampowered.com/app/4150720/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1797536596",
+    "criticNote": {
+      "label": "Noisy Pixel · Brendan Bailey",
+      "url": "https://noisypixel.net/drunken-goddess-reflux-review/",
+      "text": "Brendan Bailey 觉得开头几轮有点靠运气，等手里攒下几种能看度数、改变喝法的招数，才开始有了盘算的余地。他也提到后期对手酒量变大，同样的选择得做太多遍，反倒冲淡了紧张感。"
+    },
+    "designNote": {
+      "title": "三只杯子，知道一只就够了吗？",
+      "sections": [
+        {
+          "heading": "情报的价值随局势变",
+          "text": "如果这一杯不会让你出局，确认它的度数也许不值一张牌。只差一点就到上限时，同一张牌突然能救命。看玩家打出它以前，先看看双方各自还剩多少余量。",
+          "sources": [
+            {
+              "label": "Noisy Pixel · 看度数和改变选杯结果",
+              "url": "https://noisypixel.net/drunken-goddess-reflux-review/"
+            }
+          ]
+        },
+        {
+          "heading": "再来一局，能多留一个选择吗？",
+          "text": "跨局成长既能提高上限，也能增加手牌容量。前者让人多承担一次失误，后者让人可以先把眼下用不上的一招留下。只观察第一次有意存牌，就能看出玩家有没有开始计划下一轮。",
+          "sources": [
+            {
+              "label": "Noisy Pixel · 跨局保留的成长",
+              "url": "https://noisypixel.net/drunken-goddess-reflux-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "三只暖手袋",
+        "days": 1,
+        "keep": "先知道一个选项的确切结果，再决定冒多大风险。",
+        "change": "三只袋子分别升温一、三、五格，顺序每轮重洗。冬夜要让小屋保持温暖。炉温太低会结冰，太高又会让雪屋融化。",
+        "build": "画温度计和三只袋子。每轮预告降温幅度，先选一只加热再降温，结算时保持在一至六格就过关。六轮里只有两次机会能偷看一只袋子的数值。",
+        "playtest": "固定六轮天气，让两名玩家分别在有无偷看功能时各玩一轮。问他们哪一次偷看真的改变了选择，记下当时离危险线还有几格。"
+      },
+      {
+        "title": "最后一件行李",
+        "days": 2,
+        "keep": "把一个已知的麻烦留给下一位，或用一张牌改掉顺序。",
+        "change": "两台货梯轮流从同一排箱子里取一件。都能看见每一排的总重，但只有一只箱子标了重量。每台货梯能拒收一次，拒收的箱子会留到下一轮。",
+        "build": "画两根承重条，每轮三只箱子，点箱装货，下一位改由另一台先挑。电脑优先拿已知且不超重的箱子。六轮后比较安全运达的总重，超重的货梯停运。",
+        "playtest": "一版拒收直接移除，另一版把它摆回下一轮并标上重量。统计玩家有多少次刚才拒收，下一轮却主动拿回那一箱。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "怎样让人看清自己输在运气，还是漏看了一条已经变化的规则？",
+      "impact": "若看过的数值被改了，旧提示还亮着，玩家会以为刚刚拿到的情报是假的。接下来就算手里有牌，也懒得再算。",
+      "test": "先让玩家看清一只杯子的数值，再让对手改动它。一版只播放对手动作，另一版同时划去旧数字、给那只杯子留一个变动标记。出手前请玩家指出哪条情报还能信。"
+    },
+    "releaseDate": "2026-12-08",
+    "pick": {
+      "order": 11,
+      "group": "意外发现"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV16ZCYz9EXN",
+      "url": "https://www.bilibili.com/video/BV16ZCYz9EXN/",
+      "creator": "陈三岁恐怖游戏",
+      "title": "三只问号杯，哪一方会多拿一杯？",
+      "segment": {
+        "start": 216,
+        "end": 246,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "原片含成人向内容和呕吐画面，选段只看桌上这一轮。先记住右侧的 33 和 17，再看问号杯怎样分到双方手上。约 3:55，数字变成 38 和 19。下一轮开始前，你会想知道哪只杯子里的信息？",
+        "moments": [
+          {
+            "start": 217,
+            "end": 224,
+            "label": "三只问号杯"
+          },
+          {
+            "start": 225,
+            "end": 232,
+            "label": "两杯在手"
+          },
+          {
+            "start": 234,
+            "end": 245,
+            "label": "对照点数"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-no-such-person",
+    "title": "查无此人",
+    "titleEn": "No Such Person",
+    "year": 2026,
+    "yearNote": "Steam 商店标注的发售日为 2026 年 12 月 3 日。",
+    "yearSourceUrl": "https://store.steampowered.com/app/4922070/",
+    "genres": [
+      "解谜",
+      "叙事冒险"
+    ],
+    "tags": [
+      "查無此人",
+      "族谱",
+      "家谱",
+      "档案推理",
+      "历史悬案",
+      "检索",
+      "侦探",
+      "推理",
+      "上海",
+      "民国",
+      "清末",
+      "盛公馆",
+      "老照片",
+      "关键词",
+      "分屏笔记",
+      "文字解谜",
+      "CopyCat.Studio",
+      "十二月新游精选",
+      "B站实机"
+    ],
+    "mechanics": [
+      "辨认旧照",
+      "交叉检索",
+      "补全三代族谱"
+    ],
+    "core": "上海一座老宅翻修时，墙里发现了无名遗骸。你从一张 1891 年的合影查起，在终端里检索人名、商号和地名，把家书里的称呼和账单上的记录对起来。给照片配上姓名，补出亲属关系和生卒年份，新的卷宗会陆续打开。",
+    "lesson": "一个名字填对了，几小时前读过的一句家常话也跟着变了意思。试着回头看那封最早的信。现在你知道写信人和收信人是什么关系，还会把那句嘱咐理解成同一件事吗？",
+    "sourceLabel": "CopyCat.Studio · 合影、族谱与档案终端",
+    "sourceUrl": "https://store.steampowered.com/app/4922070/",
+    "url": "https://store.steampowered.com/app/4922070/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/85a55c39c81189cdc68696c2039d33da83a4719b/header.jpg?t=1797774788",
+    "criticNote": {
+      "label": "Bangumi 玩家 · 理之超越、時雨楚良",
+      "url": "https://bangumi.tv/subject/736920",
+      "text": "玩家「理之超越」觉得追查线索的方向受到不少限制，但故事因此推进得顺畅。「時雨楚良」尤其记得家族里那些只求度日的普通人。把两条感受放在一起，可以想想什么时候该放手让人乱查，什么时候该送来下一封信。"
+    },
+    "designNote": {
+      "title": "一张合影，能不能读上两遍？",
+      "sections": [
+        {
+          "heading": "让玩家替一条记录起两个名字",
+          "text": "家书里叫乳名，铺子里可能只记了一个称谓。单看任何一张纸都没法填表，放在一起才有机会认出同一个人。动手写谜题时，可以先给角色安排两个场合，再分别想想在场的人会怎样称呼他。",
+          "sources": [
+            {
+              "label": "开发者 · 不同档案中的称谓",
+              "url": "https://store.steampowered.com/app/4922070/"
+            }
+          ]
+        },
+        {
+          "heading": "把证据放到手边，给判断留出力气",
+          "text": "查到一个可疑称谓时，可以先摘进分屏笔记，再去检索商号。试着数一数，确认一位亲属要在原文和族谱间往返几次。如果大半时间都花在翻回旧页，最先该改的可能是笔记的位置。",
+          "sources": [
+            {
+              "label": "开发者 · 划词检索与分屏摘录",
+              "url": "https://store.steampowered.com/app/4922070/"
+            }
+          ]
+        }
+      ]
+    },
+    "prototypeIdeas": [
+      {
+        "title": "合照里少了谁",
+        "days": 1,
+        "keep": "用两份资料里的不同叫法认出同一个人。",
+        "change": "小剧团的海报用艺名，订餐单上全是绰号。要找出四人的对应关系，再把没领走的盒饭送回去。",
+        "build": "画四张头像、两份名单和三段便签。便签只提各自的乐器、座位和忌口。拖动名字贴到头像下，四人排好后一次提交。",
+        "playtest": "请试玩者指给你看，最后一个名字是靠哪两句话认出的。若有人只靠排除法猜中，把最后两条线索的位置对调再试。"
+      },
+      {
+        "title": "开往昨日的夜班车",
+        "days": 2,
+        "keep": "一条新证据会让人重新解释先前的记录。",
+        "change": "同一路公交在十年里改过两次站名。玩家要找出三张旧车票各自对应的今天的站点。",
+        "build": "画一条五站线路，做两版旧地图、三张票和四条更名通知。点击站名可以钉住一条记录。确认第一张票后，开放一张拍到老招牌的照片。",
+        "playtest": "一版开局就给照片，另一版在第一张票对上以后再给。记下玩家有没有主动回看旧票，问哪条线索让他改了主意。"
+      }
+    ],
+    "designChallenge": {
+      "focus": "同一个人有好几个称呼，怎样分清玩家推错了，还是只差一个没搜到的词？",
+      "impact": "明明已经认出了亲属，输入别名却只得到一张空白页，玩家就会开始穷举词语。若直接把所有别名自动并到一起，又把最有意思的一步替玩家做完了。",
+      "test": "做六份短档案，给同一个人安排三种叫法。一次只允许精确搜索，一次在无结果时列出最近读过的称谓，保留身份判断给玩家。记录连续空搜次数，再让玩家指出认定两种称呼同属一人的证据。"
+    },
+    "releaseDate": "2026-12-03",
+    "pick": {
+      "order": 12,
+      "group": "意外发现"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV11Uk4zkEWc",
+      "url": "https://www.bilibili.com/video/BV11Uk4zkEWc/",
+      "creator": "_七七七月_",
+      "title": "先别看名字，哪两张脸又出现了？",
+      "segment": {
+        "start": 56,
+        "end": 86,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "选的是开场相册，原片后续有剧透。先记住老照片里的人，再看约 1:08 放大的黑白三人照。证件照和彩色全家福出现时，试着认出同一个人。哪一处细节让你改了主意？",
+        "moments": [
+          {
+            "start": 57,
+            "end": 63,
+            "label": "翻看旧照"
+          },
+          {
+            "start": 64,
+            "end": 73,
+            "label": "放大三人照"
+          },
+          {
+            "start": 74,
+            "end": 85,
+            "label": "证件与合影"
+          }
+        ]
+      }
+    },
+    "awards": []
   }
 ]

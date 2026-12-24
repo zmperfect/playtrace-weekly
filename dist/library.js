@@ -9,6 +9,7 @@ const deckbuildingGenre = "牌组构筑";
 const quickGenre = "短平快";
 const csCompareHash = "#compare/cs";
 const designSelection = "六组玩法精选";
+const decemberPicks = "十二月新游精选";
 const designTopics = new Map([
   ["打击感与连招", {
     cue: "第一下打完，第二下还够得着吗？",
@@ -333,6 +334,10 @@ function genreNavigation(weekly) {
   guide.href = "#genres";
   guide.append(icon("book"));
   guides.append(guide);
+  const latest = element("a", "award-entry", "12 月新游 · 12 款");
+  latest.href = libraryUrl({ q: decemberPicks });
+  latest.append(icon("arrow"));
+  guides.append(latest);
   if (weekly) {
     const awards = element("a", "award-entry", "奖项选游");
     awards.href = libraryUrl({ award: "all" });
@@ -388,7 +393,7 @@ function showGenreOptions(section, filters, games) {
   const topics = [...designTopics.keys()].filter(name => available.has(name));
   if (topics.length) {
     const divider = element("span", "topic-divider", "玩法专题");
-    const picks = element("a", "award-entry", "看本次新收的 15 款");
+    const picks = element("a", "award-entry", "六组精选 · 15 款");
     picks.href = libraryUrl({ q: designSelection });
     picks.append(icon("arrow"));
     divider.append(picks);
@@ -412,6 +417,11 @@ function genreLinks(game) {
 }
 
 function yearText(game) {
+  const date = game.reference?.releaseDate || game.releaseDate;
+  if (date && /^\d{4}-\d{2}-\d{2}$/.test(date)) {
+    const [y, m, d] = date.split("-").map(Number);
+    return `${y} 年 ${m} 月 ${d} 日`;
+  }
   const year = releaseYear(game);
   return year ? `${year} 年发行` : "发行年份未知";
 }
@@ -731,7 +741,8 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
   const head = element("div", "library-card-head");
   const names = element("div");
   const meta = element("p", "library-card-meta", yearText(game));
-  meta.append(element("span", "", game.issueId ? "周刊选游" : game.referenceLabel || "历年参考"));
+  const group = game.reference?.pick?.group;
+  meta.append(element("span", "", group || (game.issueId ? "周刊选游" : game.referenceLabel || "历年参考")));
   if (selection) {
     const genre = genresOf(game).find(name => designTopics.has(name));
     if (genre) {
@@ -857,15 +868,18 @@ function refreshLibraryResults() {
   const filters = libraryFilters();
   const topic = studyTopics.get(filters.genre);
   const studyView = Boolean(topic);
-  const selection = !filters.genre && filters.q === designSelection;
-  const genreTitle = selection ? designSelection : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
+  const designPicks = !filters.genre && filters.q === designSelection;
+  const newGames = !filters.genre && filters.q === decemberPicks;
+  const selection = designPicks || newGames;
+  const genreTitle = selection ? filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const heading = filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   const intro = document.getElementById("library-intro");
   intro.textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
-  if (selection) intro.textContent = "新收 15 款，每段实机约半分钟。选一个专题，可以把两款放在一起看。六个专题还收进了 6 款旧作，方便对照。";
+  if (designPicks) intro.textContent = "精选 15 款，每段实机约半分钟。选一个专题，可以把两款放在一起看。六个专题还收进了 6 款旧作，方便对照。";
+  if (newGames) intro.textContent = "12 月上半月发售的 12 款游戏，含《雷曼：传奇再叙》重制版。点封面看半分钟实机，点时间重看关键动作。";
   const nav = document.getElementById("topic-nav");
-  nav.hidden = !selection && !designTopics.has(filters.genre);
+  nav.hidden = !designPicks && !designTopics.has(filters.genre);
   for (const link of nav.children) {
     if (link.dataset.genre === filters.genre) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -914,7 +928,10 @@ function refreshLibraryResults() {
   }
   notice.hidden = !notice.childNodes.length;
   if (games.length) {
-    if (selection) {
+    if (newGames) {
+      const rank = game => game.reference?.pick?.order ?? Infinity;
+      games.sort((a, b) => rank(a) - rank(b));
+    } else if (designPicks) {
       const order = [...designTopics.values()].flatMap(item => Object.keys(item.focus));
       const rank = game => order.indexOf(game.reference?.id || game.id);
       games.sort((a, b) => rank(a) - rank(b));
@@ -958,7 +975,7 @@ function libraryView() {
   nav.id = "topic-nav";
   nav.setAttribute("aria-label", "切换玩法专题");
   for (const genre of ["", ...designTopics.keys()]) {
-    const link = element("a", "genre-option", genre || "新收 15 款");
+    const link = element("a", "genre-option", genre || "六组精选 · 15 款");
     link.href = libraryUrl(genre ? { genre } : { q: designSelection });
     link.dataset.genre = genre;
     nav.append(link);
