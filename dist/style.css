@@ -345,6 +345,8 @@ dialog h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.055em;line-height:1.13
 .library-card-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 7px;font-size:11px;font-weight:700;color:#647255}
 .library-card-meta span{font-weight:500}
 .library-card-meta span::before{content:"·";margin-right:7px}
+.release-badge{display:inline-block;padding:2px 7px;border-radius:4px;background:#e7f3cb;color:#344d17;font-size:12px;line-height:1.5}
+.release-badge.preview{background:#ffedce;color:#80400f}
 .library-card h3{margin-top:2px;font-size:21px;font-weight:800;line-height:1.25;letter-spacing:-.04em}
 .library-card h3 button{padding:0;font:inherit;letter-spacing:inherit;text-align:left}
 .library-card h3 button:hover{text-decoration:underline;text-underline-offset:3px}

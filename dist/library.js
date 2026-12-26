@@ -2,6 +2,7 @@
 
 const feelTag = "动作手感";
 const animeActionTag = "二次元动作";
+const animePicks = "二次元新游";
 const fpsTag = "FPS 手感";
 const mobaGenre = "多人在线战术竞技";
 const slgGenre = "模拟策略";
@@ -85,7 +86,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = ["动作", feelTag, animeActionTag, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = ["动作", feelTag, animeActionTag, animePicks, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
@@ -408,7 +409,7 @@ function genreLinks(game) {
   for (const genre of genresOf(game)) {
     const label = genreLabels.get(genre) || genre;
     const link = element("a", "genre-link", label);
-    link.href = libraryUrl({ ...(inLibrary() && !studyTopics.has(genre) ? libraryFilters() : {}), genre });
+    link.href = libraryUrl({ ...(inLibrary() && !studyTopics.has(genre) && genre !== animePicks ? libraryFilters() : {}), genre });
     link.setAttribute("aria-label", `在游戏库查看${label}游戏`);
     link.addEventListener("click", () => { if (detail.open) detail.close(); });
     box.append(link);
@@ -417,6 +418,8 @@ function genreLinks(game) {
 }
 
 function yearText(game) {
+  const status = game.reference?.releaseStatus || game.releaseStatus;
+  if (status && !releaseYear(game)) return status;
   const date = game.reference?.releaseDate || game.releaseDate;
   if (date && /^\d{4}-\d{2}-\d{2}$/.test(date)) {
     const [y, m, d] = date.split("-").map(Number);
@@ -432,7 +435,8 @@ function yearEvidence(game) {
   const url = safeUrl(game.yearSourceUrl);
   const references = [game.sourceUrl || game.signalUrl, game.reference?.sourceUrl].map(value => safeUrl(value));
   if (url && !references.includes(url)) {
-    note.append(watchLink(url, "发行依据", `查看《${game.title}》的发行年份依据`));
+    const label = !releaseYear(game) && game.releaseStatus ? "测试公告" : "发行依据";
+    note.append(watchLink(url, label, `查看《${game.title}》的${label}`));
   }
   return note.childNodes.length ? note : null;
 }
@@ -724,7 +728,9 @@ function topicComparison(games, results, topic) {
     } else {
       const titles = pair.map(game => game.title);
       const match = combatPairs.find(([a, b]) => titles.includes(a) && titles.includes(b));
-      prompt.textContent = match?.[2] || "各看一次敌人起手、角色回应和下一次攻击。谁先动了？";
+      prompt.textContent = match?.[2] || pair.map(game =>
+        `《${game.title}》${game.reference?.video?.title || game.video?.title || "留意角色何时行动。"}`
+      ).join("  ");
     }
     selects.forEach((select, i) => { select.value = pair[i].id; });
     const ordered = pair.concat(games.filter(game => !pair.includes(game)));
@@ -741,6 +747,12 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
   const head = element("div", "library-card-head");
   const names = element("div");
   const meta = element("p", "library-card-meta", yearText(game));
+  const status = game.reference?.releaseStatus || game.releaseStatus;
+  if (status && !releaseYear(game)) {
+    meta.replaceChildren(element("strong", "release-badge preview", status));
+  } else if (status) {
+    meta.prepend(element("strong", "release-badge", status));
+  }
   const group = game.reference?.pick?.group;
   meta.append(element("span", "", group || (game.issueId ? "周刊选游" : game.referenceLabel || "历年参考")));
   if (selection) {
@@ -870,14 +882,24 @@ function refreshLibraryResults() {
   const studyView = Boolean(topic);
   const designPicks = !filters.genre && filters.q === designSelection;
   const newGames = !filters.genre && filters.q === decemberPicks;
-  const selection = designPicks || newGames;
-  const genreTitle = selection ? filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
+  const anime = filters.genre === animePicks;
+  const selection = designPicks || newGames || anime;
+  const genreTitle = selection ? filters.genre || filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const heading = filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   const intro = document.getElementById("library-intro");
   intro.textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
   if (designPicks) intro.textContent = "精选 15 款，每段实机约半分钟。选一个专题，可以把两款放在一起看。六个专题还收进了 6 款旧作，方便对照。";
   if (newGames) intro.textContent = "12 月上半月发售的 12 款游戏，含《雷曼：传奇再叙》重制版。点封面看半分钟实机，点时间重看关键动作。";
+  if (anime) intro.textContent = "点封面看半分钟实机，点时间回看关键操作。开放状态截至 2026 年 12 月 26 日，测试画面可能与正式版不同。";
+  const animeNav = document.getElementById("anime-nav");
+  animeNav.hidden = !anime;
+  if (anime) {
+    for (const link of animeNav.children) {
+      if (link.dataset.query === filters.q) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    }
+  }
   const nav = document.getElementById("topic-nav");
   nav.hidden = !designPicks && !designTopics.has(filters.genre);
   for (const link of nav.children) {
@@ -928,7 +950,7 @@ function refreshLibraryResults() {
   }
   notice.hidden = !notice.childNodes.length;
   if (games.length) {
-    if (newGames) {
+    if (newGames || anime) {
       const rank = game => game.reference?.pick?.order ?? Infinity;
       games.sort((a, b) => rank(a) - rank(b));
     } else if (designPicks) {
@@ -981,6 +1003,16 @@ function libraryView() {
     nav.append(link);
   }
   head.append(nav);
+  const animeNav = element("nav", "topic-nav");
+  animeNav.id = "anime-nav";
+  animeNav.setAttribute("aria-label", "按开放状态查看二次元新游");
+  for (const query of ["", "可直接游玩", "测试前瞻"]) {
+    const link = element("a", "genre-option", query || "全部新游");
+    link.href = libraryUrl({ genre: animePicks, q: query });
+    link.dataset.query = query;
+    animeNav.append(link);
+  }
+  head.append(animeNav);
   const categories = genreNavigation(false);
   categories.addEventListener("click", event => {
     const link = event.target.closest("a.genre-option");

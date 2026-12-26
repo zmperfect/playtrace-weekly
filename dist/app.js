@@ -239,7 +239,8 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     const continuation = part && clip.provider === "bilibili" ? " · 到点后继续播放" : "";
     const basis = part?.basis === "visual" ? " · 画面已核对"
       : part?.method === "chapter" || part?.basis === "chapter" ? " · 按作者章节选取" : "";
-    credit.replaceChildren(platform, document.createTextNode(` · ${clip.creator || "未署名"}${basis}${sound}${continuation}`));
+    const format = clip.format ? " · " + clip.format : "";
+    credit.replaceChildren(platform, document.createTextNode(` · ${clip.creator || "未署名"}${format}${basis}${sound}${continuation}`));
   }
 
   function play(moment) {
