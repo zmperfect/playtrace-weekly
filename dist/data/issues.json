@@ -1,6 +1,376 @@
 {
   "issues": [
     {
+      "id": "2026-W53",
+      "date": "2026-12-28",
+      "games": [
+        {
+          "id": "steam-5099290",
+          "title": "Dub Night Live",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 67 名，较上周上升 48 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「Dub Night Live 会将短片原声静音，并把各个角色分配给你和最多8位好友」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/5099290/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5099290/7f14f313a6a5007a5894bb6025af5b38f08df82a/ss_7f14f313a6a5007a5894bb6025af5b38f08df82a.jpg?t=1798387871",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "社交聚会游戏",
+            "多人",
+            "欢乐"
+          ],
+          "genres": [
+            "休闲",
+            "社交协作"
+          ],
+          "video": {
+            "provider": "steam",
+            "src": "https://video.fastly.steamstatic.com/store_trailers/5099290/1861382592/623146f03a0d1109a796dcbc556c7b9067385703/1796820031/microtrailer.mp4",
+            "title": "官方实机短片",
+            "silent": true,
+            "creator": "Steam 商店",
+            "segment": {
+              "start": 0,
+              "end": 6,
+              "cue": "Steam 实机短片「Gameplay Trailer」",
+              "method": "official"
+            },
+            "url": "https://store.steampowered.com/app/5099290/"
+          },
+          "year": 2026,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/5099290/",
+          "review": {
+            "core": "This is just a cheap copy which just steals clicks and revenue from the original itch page.",
+            "appeal": "",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198806697624/recommended/5099290/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198806697624/recommended/5099290/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《Dub Night Live》的下一步",
+              "keep": "先做观察练习。从《Dub Night Live》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「This is just a cheap copy which just steals clic…」，取《Dub Night Live》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-3932890",
+          "title": "Escape from Tarkov",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 66 名，较上周上升 38 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「《逃离塔科夫》带来了最为纯粹的生存撤离射击游戏体验，每一次出击都是以命相搏的冒险之旅：为您的角色配置装备，投入战斗、历经鲜血磨难，怀揣宝贵的战利品从敌对 PMC 与 Scav 的无情围剿中杀出生天——最终能否撤离则决定了这场逃离是满载而归，还是前功尽弃」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/3932890/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/8295eb3e479f47509dbe3b9ad92ab4bb24f2a845/ss_8295eb3e479f47509dbe3b9ad92ab4bb24f2a845.jpg?t=1798297250",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "心理恐怖",
+            "撤离射击",
+            "枪械改装"
+          ],
+          "genres": [
+            "射击",
+            "生存建造",
+            "社交协作"
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "evdM7kGBqsg",
+            "title": "PC Ultrawide: Escape from Tarkov gameplay #1 [Shoreline enemy encounter]",
+            "creator": "TheTrain",
+            "url": "https://www.youtube.com/watch?v=evdM7kGBqsg",
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/3932890/1342260969/48cba9bf9660ebad07ca37fcf71515b75858d66c/1785777700/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 8,
+                "cue": "Steam 实机短片「Kord Breach」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/3932890/"
+            }
+          },
+          "year": 2025,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/3932890/",
+          "review": {
+            "core": "而顶着Bug深入体验后，你会发现毛子搞“硬核拟真”不仅态度坚决，而且手法清奇——没有呼吸回血，没有准星，没有地图，到这里的一切都还算是容易被接受的。",
+            "appeal": "wrapping my balls in copper wire and climbing onto a power line would be a more enjoyable experience than playing this game",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198166827709/recommended/3932890/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561198081837922/recommended/3932890/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198166827709/recommended/3932890/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561198081837922/recommended/3932890/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《Escape from Tarkov》的下一步",
+              "keep": "先做观察练习。从《Escape from Tarkov》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「而顶着Bug深入体验后，你会发现毛子搞“硬核拟真”不仅态度坚决，而且手法清奇——没有呼吸回血，没…」，取《Escape from Tarkov》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-3527290",
+          "title": "PEAK",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 56 名，较上周上升 16 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「和萍水相逢的朋友患难与共，无论是帮忙登上岩架，抑或是放置绳索岩钉为后来人开路，要想登上日日变换的高山，朋友们的援手是你唯一的依靠」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/3527290/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/aa39b41b105aac51f2312a92979a3b9cb9909a46/ss_aa39b41b105aac51f2312a92979a3b9cb9909a46.jpg?t=1797261619",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "多人",
+            "在线合作",
+            "合作"
+          ],
+          "genres": [
+            "社交协作",
+            "叙事冒险",
+            "动作"
+          ],
+          "video": {
+            "provider": "bilibili",
+            "id": "BV1d1tdzTEjH",
+            "title": "四人攀登沙漠方山",
+            "creator": "手残党老杰",
+            "url": "https://www.bilibili.com/video/BV1d1tdzTEjH/",
+            "segment": {
+              "start": 1798,
+              "end": 1818,
+              "cue": "绿色队友沿锁链先爬上去。跟着玩家的黄手看，视角从岩壁下方升到队友脚边，再转身往下看刚才的落脚点。",
+              "method": "editor"
+            },
+            "preview": {
+              "provider": "steam",
+              "src": "https://video.fastly.steamstatic.com/store_trailers/3527290/1585242327/11b9dd1a0e2f05f7ed3e22255990a2293bacb8b9/1786469033/microtrailer.mp4",
+              "title": "官方实机短片",
+              "silent": true,
+              "creator": "Steam 商店",
+              "segment": {
+                "start": 0,
+                "end": 8,
+                "cue": "Steam 实机短片「The Final Ascent Trailer」",
+                "method": "official"
+              },
+              "url": "https://store.steampowered.com/app/3527290/"
+            }
+          },
+          "year": 2025,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/3527290/",
+          "designChallenge": {
+            "focus": "岩沿上下的两个人视角不同，伸手的距离必须让下面的人也能判断是否够得着。",
+            "impact": "若伸手提示只对上方清楚，下面的人可能反复跳同一个够不到的位置，把仅剩的体力耗在试探上。",
+            "test": "搭两级错开的平台，固定够手距离。让一人站上沿、一人从下面接手，对比只显示上方伸手动作和接近可抓区时双方都亮起手掌两版，记空抓次数。"
+          },
+          "review": {
+            "core": "体力和背包重量决定能爬多远。先上岩沿的人可以继续探路，也可以放绳、伸手，把队友拉上来。",
+            "appeal": "PC Gamer 的队伍轮流探路和觅食。Game Informer 记住的却是朋友一脚踩空，惨叫声越落越远。一次失误就能把赶路变成全队的故事。",
+            "sources": [
+              {
+                "label": "PC Gamer · Elie Gould 实测",
+                "url": "https://www.pcgamer.com/games/adventure/peak-review/"
+              },
+              {
+                "label": "Game Informer · Alex Van Aken 评测",
+                "url": "https://gameinformer.com/review/peak/a-brilliant-co-op-climbing-adventure"
+              }
+            ]
+          },
+          "prototypeIdeas": [
+            {
+              "title": "最后一根绳",
+              "keep": "先爬上岩沿的人回头放绳，能让快没力气的队友也够到高处。",
+              "change": "整队只有一根绳，换到新的岩沿，旧岩沿上的绳就收走。",
+              "build": "画五个岩沿和一层缓慢上涨的雾。一个人用 Tab 切换前后两名登山者，方向键爬格子，空格挪绳。",
+              "playtest": "领头的人够到新岩沿时，玩家会马上收走旧绳，还是先切回落后的人让他爬上来？在哪一格改了主意？",
+              "days": 2
+            }
+          ]
+        },
+        {
+          "id": "steam-2807960",
+          "title": "战地风云™ 6",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 33 名，较上周上升 5 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「使用动觉战斗系统完全控制每一个动作和行动」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/2807960/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/1d5531516c4357004dd8056d0094bd68b5ff1aad/ss_1d5531516c4357004dd8056d0094bd68b5ff1aad.jpg?t=1796745552",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "多人",
+            "第一人称射击",
+            "军事"
+          ],
+          "genres": [
+            "射击",
+            "动作"
+          ],
+          "video": {
+            "provider": "steam",
+            "src": "https://video.fastly.steamstatic.com/store_trailers/2807960/1449789929/c88a234eddb1cbb4fcec438e364374109987d589/1759156269/microtrailer.mp4",
+            "title": "官方实机短片",
+            "silent": true,
+            "creator": "Steam 商店",
+            "segment": {
+              "start": 0,
+              "end": 8,
+              "cue": "Steam 实机短片「Gameplay MP Trailer 」",
+              "method": "official"
+            },
+            "url": "https://store.steampowered.com/app/2807960/"
+          },
+          "year": 2025,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/2807960/",
+          "review": {
+            "core": "不是推进，不是拉扯，不是占点博弈，也不是战术分工。",
+            "appeal": "",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561199112438102/recommended/2807960/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561199112438102/recommended/2807960/"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "猜《战地风云™ 6》的下一步",
+              "keep": "先做观察练习。从《战地风云™ 6》的实机里挑一次操作，仅记录输入前的局面和输入后看得见的变化。",
+              "change": "改成预测谜题。玩家先选哪一处会发生变化，再对照你观察到的结果；猜错可以回到前一幕找漏掉的提示。",
+              "build": "用自己的草图画两张状态图，把第一张设成两个可点区域。实现一次选择、原结果揭晓和重试。",
+              "playtest": "给没看过原片的人试玩，观察第二次是否能指出导致结果变化的那条线索。",
+              "days": 1
+            }
+          ],
+          "designChallenge": {
+            "focus": "结合这条描述「不是推进，不是拉扯，不是占点博弈，也不是战术分工。」，取《战地风云™ 6》实机中第一次可见的状态变化，检查玩家能否看出画面里哪一处会响应操作。",
+            "impact": "如果可操作的物体看起来和背景一样，试玩者会点遍画面，成功后也不知道刚才点中了什么。",
+            "test": "照着片段把变化前后各画一张，只保留两个可能响应的区域。先让人指选并预测结果，揭开第二张，再只给真正变化的区域加一处轮廓提示，换人重试并记录首次选对的次数。",
+            "automatic": true
+          }
+        },
+        {
+          "id": "steam-578080",
+          "title": "PUBG: BATTLEGROUNDS",
+          "source": "Steam",
+          "signal": "Steam 热玩榜第 2 名，较上周上升 1 位。",
+          "signalUrl": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+          "mechanic": "「《PUBG》，这款引领战术竞技热潮、紧张刺激的胜者为王射击游戏，现已开放免费游玩！」（摘自商店介绍）",
+          "prompt": "试玩时记下你最想再做一次的动作。如果只能做一关，你会怎样重现它？",
+          "url": "https://store.steampowered.com/app/578080/",
+          "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/82db9796dce882e8c290649e2ec83ff7c192807a/ss_82db9796dce882e8c290649e2ec83ff7c192807a.jpg?t=1796284799",
+          "action": "查看 Steam 商店",
+          "tags": [
+            "生存",
+            "射击",
+            "大逃杀"
+          ],
+          "genres": [
+            "生存建造",
+            "射击",
+            "动作"
+          ],
+          "video": {
+            "provider": "bilibili",
+            "id": "BV1tb411E7Sk",
+            "page": 9,
+            "cid": 81916586,
+            "url": "https://www.bilibili.com/video/BV1tb411E7Sk/?p=9",
+            "title": "《绝地求生》训练场开火声音素材 · 第 9 P M4_batch",
+            "creator": "像水花一般",
+            "segment": {
+              "method": "editor",
+              "start": 49,
+              "end": 79,
+              "cue": "0:56 到 1:01，开声音听两次分开的击发，弹数从 30 变成 29、28。1:07 起听它们怎样连成一串，顺着枪模的颠动看到 1:10，底部弹数已经变成红色的 0。"
+            }
+          },
+          "year": 2017,
+          "yearNote": "Steam 平台发行年份",
+          "yearSourceUrl": "https://store.steampowered.com/app/578080/",
+          "designChallenge": {
+            "focus": "单发声进入连续播放后，尾音会互相覆盖。难的是让每一声听着够饱满，停下那一刻又干净。",
+            "impact": "尾音拖得太长会糊成一整段，弹数归零后，玩家还以为装置又响了一下。",
+            "test": "用节拍器触发一段原创脉冲声，屏幕计数归零便停。保持起音和间隔相同，只换长短两种尾音。蒙住计数，请人于听到最后一下时按键，再与真正的归零时刻核对。"
+          },
+          "prototypeIdeas": [
+            {
+              "title": "给同一串脉冲换个尾音",
+              "keep": "相同的击发声既能单独辨认，也能随连续触发形成一串。",
+              "change": "给科幻脉冲器做两版音效。保留同一个起音、音量和发射间隔，只改变尾音消退所需的时间。",
+              "build": "画一个脉冲器和五格能量条。按一次播放同一段五连发，给两版配上相同的闪光和能量消耗。用合成短音即可。",
+              "playtest": "关掉能量条，各听一次。在你觉得最后一次脉冲结束时按键，比较两版在哪一刻让你觉得它停了。",
+              "days": 1
+            }
+          ],
+          "review": {
+            "core": "要将这把枪升级到满级（十级），你需要收集大量的“聚合物”（通过分解其他皮肤获得）和特定图纸（继续抽奖获得）。",
+            "appeal": "Overall it is still enjoyable if you like realistic shooters and dont mind a few problems.",
+            "sources": [
+              {
+                "label": "玩法原评",
+                "url": "https://steamcommunity.com/profiles/76561198840983411/recommended/578080/"
+              },
+              {
+                "label": "体验原评",
+                "url": "https://steamcommunity.com/profiles/76561199212880870/recommended/578080/"
+              }
+            ],
+            "mode": "excerpts",
+            "coreSourceUrl": "https://steamcommunity.com/profiles/76561198840983411/recommended/578080/",
+            "appealSourceUrl": "https://steamcommunity.com/profiles/76561199212880870/recommended/578080/"
+          }
+        }
+      ]
+    },
+    {
       "id": "2026-W52",
       "date": "2026-12-21",
       "seriesSelection": {
