@@ -47,7 +47,11 @@
 
 ## 十二月选读
 
-[棋牌与桌游](https://zmperfect.github.io/playtrace-weekly/#library?genre=棋牌与桌游) 按听牌与和牌、争夺出牌权、出牌与反制、牌型与倍率对照 9 款游戏。每款配一个 30 秒观察区间、三个回看点、制作难点和两个原型点子。B 站到点后仍可继续播放。《雀魂》用牌谱回放，《欢乐麻将全集》用红中血流集锦，《青天井》标有抢先体验。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=棋牌与桌游&view=art) 收有 36 张截图。新增条目放在 `dist/data/tabletop-studies.json`，《雀魂》和《小丑牌》保留在原来的历年参考条目里。
+[棋牌与桌游](https://zmperfect.github.io/playtrace-weekly/#library?genre=棋牌与桌游) 分五组对照 15 款游戏。听牌与和牌、争夺出牌权、出牌与反制、牌型与倍率四组看 9 款牌桌游戏，第五组看 6 款掷骰游戏。每款配半分钟观察区间、三个回看点、制作难点和两个原型点子。B 站到点后仍可继续播放。《雀魂》用牌谱回放，《欢乐麻将全集》用红中血流集锦，《青天井》标有抢先体验。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=棋牌与桌游&view=art) 支持叠加画风与发行年份。新条目在 `dist/data/tabletop-studies.json`，《雀魂》和《小丑牌》保留在原来的历年参考条目里。
+
+[掷骰与地图经营](https://zmperfect.github.io/playtrace-weekly/#library?genre=棋牌与桌游&q=掷骰与地图经营) 从《大富翁4》《大富翁11》看骰子数量和机关改道，对照《地产大亨 PLUS》的地契交易与《大富翁 GO！》的地标升级，再看《超级马力欧派对 空前盛会》抢星星和《桃太郎电铁》赶往目的地。[只看这 6 款的截图](https://zmperfect.github.io/playtrace-weekly/#library?genre=棋牌与桌游&view=art&q=掷骰与地图经营) 时，切回专题仍保留分组。收录这批游戏后，游戏库共 233 款。
+
+[试玩《暴富两分钟》](https://zmperfect.github.io/playtrace-weekly/#dice-town) 用一根手指掷骰。停在空地上，现金足够就自动买下。同色相邻地块连成街后一起升值，三个对手路过时交租。用指定骰、单骰掷出 6 或双骰掷出同点，付过沿途租金后现金够就能收购对手的地。最后 30 秒租金翻倍，120 秒结束后按总资产排名。用 `node tools/check_dice_town.js` 验证计时、地价、收购、连收和排名。
 
 [试玩《麻将爆分》](https://zmperfect.github.io/playtrace-weekly/#mahjong-rush) 用 12 张牌玩 90 秒。点三张同花色连号得 100 分，点三张相同的牌得 180 分。每次只补刚用掉的三个位置。5 秒内再成组，连击倍率加一，最高 8 倍。连续三组同花色，第三组再乘 3。第一张点下才计时，可以随时暂停或看提示。最高分和音效偏好保存在本机浏览器。开发时用 `node tools/check_mahjong_rush.js` 验证组合、补牌与计分。
 

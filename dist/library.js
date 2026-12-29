@@ -1,6 +1,7 @@
 "use strict";
 
 const tabletopTag = "棋牌与桌游";
+const diceGroup = "掷骰与地图经营";
 const stealthTag = "潜行与敌人 AI";
 const feelTag = "动作手感";
 const animeActionTag = "二次元动作";
@@ -926,7 +927,8 @@ const tabletopQuestions = new Map([
   ["听牌与和牌", "先看《雀魂》横放的牌，再看《麻雀一番街》结算时逐行亮起的役种。换到《欢乐麻将》，胡了一次，为什么还要接着看牌桌？"],
   ["争夺出牌权", "《欢乐斗地主》用一手大牌争取下一次先出，《UNO》用一张变色牌改变下一家能出的颜色。要赢下这一轮，哪张牌应该留到最后？"],
   ["出牌与反制", "《三国杀》里看谁接下这一张牌，《炉石传说》里看一张牌带动多少个随从。把每一步单独亮给玩家看，哪些步骤可以快进？"],
-  ["牌型与倍率", "《青天井》里多留一对北风，《小丑牌》里再找一组三条。下次想拿高分，应该先改变手牌、结算顺序，还是下一轮的构筑？"]
+  ["牌型与倍率", "《青天井》里多留一对北风，《小丑牌》里再找一组三条。下次想拿高分，应该先改变手牌、结算顺序，还是下一轮的构筑？"],
+  [diceGroup, "《大富翁4》里，少掷一颗骰子有机会停在自家门口。《超级马力欧派对 空前盛会》里，抢先赶到星星旁却可能没钱买。掷骰前先猜，这一轮你想走多远？"]
 ]);
 
 function collectionNavigation(nav, filters, field) {
@@ -944,7 +946,12 @@ function collectionNavigation(nav, filters, field) {
   const gallery = element("a", "race-launch", filters.view ? (tabletop ? "返回棋牌专题" : "返回潜行专题") : "查看专题画廊");
   gallery.href = libraryUrl({...filters, view:filters.view ? "" : "art", style:"", level:"", focus:""});
   nav.replaceChildren();
-  if (tabletop && !filters.view) nav.append(mahjongRushFeature());
+  if (tabletop && !filters.view) {
+    const games = element("div", "tabletop-games");
+    if (!filters.q || filters.q === "听牌与和牌" || filters.q === "牌型与倍率") games.append(mahjongRushFeature());
+    if (!filters.q || filters.q === diceGroup) games.append(diceTownFeature());
+    if (games.childElementCount) nav.append(games);
+  }
   nav.append(gallery);
   if (!tabletop) {
     const rising = element("a", "race-album", "崛起 · 试玩弹反 A/B");
@@ -1027,7 +1034,8 @@ function refreshLibraryResults() {
     document.getElementById("library-genres").hidden = true;
     results.classList.add("art-grid");
     intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
-      filters.genre === tabletopTag ? "九款游戏，四种出牌难题。先猜这一手该怎么打，再看三十秒实机。展开卡片，看测评、制作难点和原型点子。" :
+      filters.genre === tabletopTag && filters.q === diceGroup ? "掷骰与地图经营 · 6 款游戏。沿街买地、抢星星、赶火车，看看同一个点数落到不同的棋盘上，下一步会怎么选。" :
+      filters.genre === tabletopTag ? "15 款游戏，五组对照。从留哪张牌到买哪块地，先猜一步，再看半分钟实机。展开游戏卡片，读测评、制作难点和原型点子。" :
       "从《合金装备》初代到《食蛇者》重制版，每两款看一个问题。先看玩家露出了什么线索，再看守卫往哪走。最后用《崛起》对照正面交锋。";
     collectionNavigation(raceNav, filters, collection);
   }

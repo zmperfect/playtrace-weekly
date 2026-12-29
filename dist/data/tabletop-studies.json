@@ -1275,5 +1275,1088 @@
       "rule": "先别看总分，找出能打的一组和一对。把这对北风花掉后，下面还凑得出第二对吗？",
       "order": 8
     }
+  },
+  {
+    "id": "ref-richman-4",
+    "title": "大富翁4",
+    "titleEn": "Richman 4",
+    "year": 1998,
+    "releaseDate": "1998-10-15",
+    "yearNote": "按 1998 年 10 月的 PC 原版收录，Steam 版于 2022 年上架。",
+    "yearSourceUrl": "https://plaza.openmuseum.tw/muse/digi_object/21e5221d34024522cb025617013a49ec",
+    "genres": [
+      "棋牌",
+      "策略",
+      "模拟经营",
+      "休闲",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "大富翁系列",
+      "大富翁四",
+      "掷骰与地图经营",
+      "强手棋",
+      "买地",
+      "收租",
+      "骰子",
+      "连锁店",
+      "股票",
+      "本地多人"
+    ],
+    "mechanics": [
+      "选择骰子数量",
+      "购地加盖",
+      "跨街连锁",
+      "按月分红"
+    ],
+    "sourceLabel": "大宇资讯 · 交通工具与地产规则",
+    "sourceUrl": "https://store.steampowered.com/app/2059810/?l=schinese",
+    "url": "https://store.steampowered.com/app/2059810/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "掷骰前，先沿街数一数。下一格是自己的地，再走几格就是对手的高楼。停在自家地上能加盖，踩进别人的地盘却要付钱。骑上机车以后可以选掷一颗或两颗骰子，开车最多能掷三颗。想留下来盖楼，还是尽量冲过这段贵得吓人的街？",
+    "lesson": "试着把同一辆车开过同一条街两次。第一次想尽快通过，第二次你刚买下街口的地，希望停在那儿。棋盘没动，玩家对大点数的期待已经反过来了。给走过的地方留下能改变下次目标的东西，一条环路就值得多走几圈。",
+    "criticNote": {
+      "label": "触乐 · 从《Monopoly》到“大富翁”系列",
+      "url": "https://www.chuapp.com/?a=index&c=Article&id=156987",
+      "text": "触乐回顾系列时，把四代的魅力归给美术、音乐和回合制设计的共同发挥。可以挑一次收租来体会。账面上只发生了一次钱的转移，配上角色吃亏时的反应，同桌的人就有了能一起笑出声的瞬间。"
+    },
+    "designNote": {
+      "title": "一条街走两遍，为什么会盼着掷出不同的点数？",
+      "sections": [
+        {
+          "heading": "先看落点，再决定掷几颗",
+          "text": "假设前方没有岔路，第一格是想买的地，第七格是对手的旅馆。掷一颗有机会买地，肯定够不到旅馆。换成两颗，第一格直接走过头，七反倒是最容易掷出的总点数。换个目标，想去第七格的商店，原先最怕的那种掷法又变得可爱了。",
+          "sources": [
+            {
+              "label": "大宇资讯 · 交通工具与骰子切换",
+              "url": "https://store.steampowered.com/app/2059810/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "别人付的一笔钱，为什么值得你惦记到下个月？",
+          "text": "普通地产能加盖，也可以改成跨街相连的连锁店。公司又把等待收钱这件事拉得更长。玩家向公司付款会计入盈余，等每月十五日才向股东结算，亏了股东还得补钱。于是对手走到一家自己持股的公司时，就算那条街上没有自己的房，玩家也有理由抬头看这一回合。",
+          "sources": [
+            {
+              "label": "大宇资讯 · 地产、股票和公司盈余",
+              "url": "https://store.steampowered.com/app/2059810/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "在同一台电脑旁，谁刚吃亏要能听出来",
+          "text": "开放博物馆的藏品介绍特意提到角色配音留下的印象。做小原型时可以只试一笔过路费，先给付款方一个短促的惊呼，再让收款方的数字跳一下。让没有盯着地图的旁观者也能跟上谁赢了这一手。",
+          "sources": [
+            {
+              "label": "开放博物馆 · 大富翁4 藏品介绍",
+              "url": "https://plaza.openmuseum.tw/muse/digi_object/21e5221d34024522cb025617013a49ec"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让刚拿到车的玩家发现，少掷一颗骰子有时更划算？",
+      "impact": "如果按钮只显示更快的车，玩家容易一路选满骰。连续错过自家空地时，他很可能只怪运气，没发现某些落点早在掷骰前就被排除了。",
+      "test": "用两条相同的直街，一次把目标放在第一格，一次放在第七格。先只给骰子按钮，再试按住按钮就点亮可能落点的版本。看玩家会不会主动换骰，并能说出这样选避开了哪格。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "差一步到家",
+        "days": 1,
+        "keep": "少掷一颗有机会停在门前，多掷一颗可能跨过高租区。",
+        "change": "十二格环路上只有一家店。八次掷骰里每回店一次就升一级，对面的收费站也跟着涨价。最后比手里还剩多少钱。",
+        "build": "画一圈编号格，放一座店和两格收费站。两个按钮分别掷一颗和两颗骰子，落点自动加钱或扣钱，结算页列出每圈净收入。",
+        "playtest": "让玩家从离店一格和七格的地方各开局一次。看他会不会先数到店的距离，再改变用骰习惯。"
+      },
+      {
+        "title": "末班车分红",
+        "days": 2,
+        "keep": "对手走到哪家店，手里有股份的人也会关心。",
+        "change": "每晚只来三辆车。第一辆到站后，玩家可以花一枚硬币把股份换到另一站。末班车开走时，按自己持有那站一整晚的客流分红。",
+        "build": "用两座车站、三张有目的地提示的车票和一个换股按钮做六晚。屏幕上同时显示两站已到人数，结算时逐项列出车费和换股成本。",
+        "playtest": "安排两晚开头都由左站领先，第二晚让后两张票明显偏向右站。看玩家会不会为了尚未抵达的乘客提前换站。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#609653",
+        "#E3B962",
+        "#E87652",
+        "#578FC3"
+      ],
+      "composition": "斜着看一座玩具小城，房子占住街道两侧，连续的路格从中间穿过。顺着角色前方的路看过去，地块的归属颜色和建筑高低分别在提示谁收钱、哪一格值得提防。",
+      "motion": "留意走格时地图怎样跟着角色移动，停下后注意力又怎样回到眼前那块地。轮到别人时，试着只听角色反应猜一猜刚才谁付了钱。",
+      "solo": "先用斜排的菱形路砖拼一个街角，房屋只画平房和高楼两档。用地块底边标出主人，把颜色换成灰阶，检查楼高能不能提示风险。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2059810/?l=schinese",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2059810/ss_2884da44fcc1d0ff71700b8015c1dcfe4b6f4d8f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2059810/ss_a82776cf7f44c70d1e38704bf1e5882cdfb0e184.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2059810/ss_c17a80d8a3c09b0956a9dcede930dcdf78da81f8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2059810/ss_37911c5c808435b4dd9df9e42f3222092709af85.1920x1080.jpg"
+      ],
+      "styles": [
+        "复古艺术",
+        "卡通造型",
+        "微缩景观"
+      ],
+      "captions": [
+        "海岸线和右下角的全岛地图",
+        "建筑旁的岔道和剩余步数",
+        "空地前的购买提示",
+        "卡片商店里的选购清单"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2059810/ss_2884da44fcc1d0ff71700b8015c1dcfe4b6f4d8f.1920x1080.jpg",
+    "tabletopStudy": {
+      "group": "掷骰与地图经营",
+      "edition": "选址建造",
+      "rule": "同样是一块地，换一种建筑会让哪位对手改变路线？先数清岔路，再做选择。",
+      "order": 10
+    },
+    "video": {
+      "id": "BV13z4y1d7yc",
+      "url": "https://www.bilibili.com/video/BV13z4y1d7yc/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "丕睿宓vv",
+      "title": "走到路口，为什么要停下来选建筑？",
+      "format": "台湾地图 · 实机",
+      "segment": {
+        "start": 151,
+        "end": 181,
+        "cue": "先看另外几家如何快速走完。轮到海边这块地，留意鼠标在建筑类别之间移动时，你能不能同时看清相邻道路。烟雾散去后再看建筑落在了哪里。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 151,
+            "end": 163,
+            "label": "轮流走格"
+          },
+          {
+            "start": 163,
+            "end": 173,
+            "label": "比较建筑类别"
+          },
+          {
+            "start": 173,
+            "end": 181,
+            "label": "看建筑落成"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-richman-11",
+    "title": "大富翁11",
+    "titleEn": "Richman 11",
+    "year": 2022,
+    "releaseDate": "2022-10-19",
+    "yearNote": "按 Steam 商店显示的 2022 年 10 月 PC 版发行时间收录，支持本地同玩与在线对战。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2074800/_/?l=schinese",
+    "genres": [
+      "棋牌",
+      "策略",
+      "模拟经营",
+      "休闲",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "大富翁系列",
+      "大富翁十一",
+      "掷骰与地图经营",
+      "强手棋",
+      "机关格",
+      "收租",
+      "热斗地图",
+      "传统地图",
+      "组队",
+      "派对游戏"
+    ],
+    "mechanics": [
+      "同街购地",
+      "队友加盖",
+      "机关改道",
+      "攻击卡布置"
+    ],
+    "sourceLabel": "大宇资讯 · 传统地图、热斗地图与机关",
+    "sourceUrl": "https://store.steampowered.com/app/2074800/_/?l=schinese",
+    "url": "https://store.steampowered.com/app/2074800/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在传统地图上，掷骰走格，买下一条街上尽量多的地，再把房子一层层盖高，等对手来付租。路口的机关却可能把桥转向，让本来要经过你家门口的人去了另一条街。换到热斗地图，小地产让位给攻击卡，大家争着在对手可能经过的路上埋地雷。",
+    "lesson": "把手指放在棋盘上最贵的房子前，沿来路倒着找最近的岔口。假设桥转了九十度，还会有谁从这里经过？如果答案完全没变，桥转得再漂亮，下一回合你大概还会照旧买地。",
+    "criticNote": {
+      "label": "游民星空 ·《大富翁11》评测",
+      "url": "https://www.gamersky.com/review/202210/1528427.shtml",
+      "text": "游民星空的评测提到，有些机关改动的路段缺少值得争的地产或奖励，触发时又得等动画播完。看这一类演出，可以顺手检查它有没有让自己改变下一步的花钱计划。"
+    },
+    "designNote": {
+      "title": "一座转桥，能让哪条街的地租变得更值钱？",
+      "sections": [
+        {
+          "heading": "房子盖在原地，客人换了一批",
+          "text": "传统地图奖励同街购地和加盖。假设你已经占了同一条街的三块地，第四块自然很诱人。现在把来路上的桥切到另一侧，让两名对手绕过整条街。对比一下，加盖一层和在新路口买第一块地，哪笔钱更有机会先回来？",
+          "sources": [
+            {
+              "label": "大宇资讯 · 传统地图与房产投资",
+              "url": "https://store.steampowered.com/app/2074800/_/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "同一个丁字路口，在两张地图上各值多少钱",
+          "text": "在传统地图里，先数路口之后有几块地可以连起来收租。热斗地图把小地产格换成攻击卡格，路网也更加密集。再看一个丁字路口，值得数的就成了几条路会汇到同一颗地雷前。只换一类格子的用途，就能把玩家的视线从街道两侧拉回路面。",
+          "sources": [
+            {
+              "label": "大宇资讯 · 热斗地图与攻击卡",
+              "url": "https://store.steampowered.com/app/2074800/_/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "看完机关，还要有机会做点什么",
+          "text": "游民星空的评测还举过一个例子，玩家少掷骰子想停在自家地上，结果在路口随机转弯。做原型时可以保留机关造成的意外，试着提前一回合亮出桥的下一次转向，给双方一次挪动摊位的机会。这样一来，等桥转完的人已经在打算下一步。",
+          "sources": [
+            {
+              "label": "游民星空 · 机关演出与随机岔路体验",
+              "url": "https://www.gamersky.com/review/202210/1528427.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让机关改道足以改变投资，又让吃亏的一方来得及回应？",
+      "impact": "两条路都没什么值得争，转桥就成了等待。要是桥一转就永远封死整条商业街，玩家花了几圈盖起来的楼也会突然失去价值。",
+      "test": "先让两人各买一条街，用同一串骰点跑两轮。一版桥立即转向，另一版提前一轮标出新路线，两版都允许搬一次店。对照两次搬迁的时机，问玩家能否指出是谁抢走了哪批客人。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "抢在转桥前",
+        "days": 1,
+        "keep": "一座桥就能让旺铺和冷清的街角交换位置。",
+        "change": "每三辆车过桥，桥头就转一次。提前看见下三辆车从哪边来，全局只有两次搬摊机会。十二辆车通过后结算收入。",
+        "build": "画十字形河道和左右两个摊位，桥用一条能旋转的线表示。每辆车标出消费额，点另一侧摊位就搬家，过车时跳出本次收入。",
+        "playtest": "让一辆大客车紧跟在转桥之后。观察玩家会不会放弃眼前的小额生意，把最后一次搬摊机会留给它。"
+      },
+      {
+        "title": "路口截单",
+        "days": 2,
+        "keep": "猜两条路会在哪里汇合，提前把道具放在那里。",
+        "change": "把地雷换成只接一辆车的快递柜。两辆车各掷一颗骰子，点数先公开，分岔方向到路口才揭晓。六轮内用四只柜子接下尽量贵的订单。",
+        "build": "做一张两条支路汇回主街的八格地图。显示车辆、点数和货价，点格子放柜，再按出发。先来的车占柜，结算时画出两条行车轨迹。",
+        "playtest": "让便宜的订单先经过汇合口，贵的订单从旁边的小路驶来。看玩家会继续守着必经之路，还是愿意冒一次落空的险。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#78BC88",
+        "#69BDE3",
+        "#F4CF68",
+        "#EC7962"
+      ],
+      "composition": "立体街区像一张铺开的玩具桌。楼房、树冠和棋子都有体积，路面留出连续的浅色格子。把视线从人物移到岔路口，看看道路轮廓会不会被周围的屋顶打断。",
+      "motion": "先跟一名棋子走过路口，再看镜头停稳后能不能马上认出接下来会踩到的地块。遇到机关时，留意镜头离开棋子多久，回来时还有没有方向感。",
+      "solo": "先搭两排低矮的方块房子，路面统一浅色，岔口用一块能转向的桥板表示。缩到竖屏后，只给当前棋子和桥头加高对比描边。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2074800/_/?l=schinese",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2074800/ss_395361326ad83431a61b1f4dcbc5cf4a17d36fd8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2074800/ss_1db028265f837ee4fb72221f75d549ea90659273.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2074800/ss_4eab007ae49222960990b28acfed3b5407e5cd27.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2074800/ss_2329491807ee60e4e9f66fafa6aa400c2b311ef7.1920x1080.jpg"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型",
+        "微缩景观"
+      ],
+      "captions": [
+        "沙漠路口与下方的手牌",
+        "夜色里街边亮起的火光",
+        "用高度区分交错的路线",
+        "霓虹屋顶旁掷出六点"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2074800/ss_395361326ad83431a61b1f4dcbc5cf4a17d36fd8.1920x1080.jpg",
+    "tabletopStudy": {
+      "group": "掷骰与地图经营",
+      "edition": "控制落点",
+      "rule": "把手里的遥控骰子留给一块空地，还是留到不得不躲开高租金的时候？",
+      "order": 11
+    },
+    "video": {
+      "id": "BV1vG4y1J7kZ",
+      "url": "https://www.bilibili.com/video/BV1vG4y1J7kZ/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "Sherry龙小葵",
+      "title": "一张遥控骰子卡，能把一步变成什么？",
+      "format": "传统地图 · 实机",
+      "segment": {
+        "start": 226,
+        "end": 256,
+        "cue": "看卡牌弹出后选了几点。只走一步，路旁便出现标价 2,000 的空地。对照右侧现金的变化，再看下一家能走到哪些地块。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 226,
+            "end": 234,
+            "label": "用卡选一点"
+          },
+          {
+            "start": 234,
+            "end": 244,
+            "label": "空地弹出报价"
+          },
+          {
+            "start": 244,
+            "end": 256,
+            "label": "扣款后换手"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-monopoly-plus",
+    "title": "地产大亨 PLUS",
+    "titleEn": "MONOPOLY PLUS",
+    "year": 2014,
+    "releaseDate": "2014-11-26",
+    "yearNote": "育碧的数字桌游版，Xbox One 版于 2014 年 11 月 26 日推出，PC 版于 2017 年 9 月 7 日登陆 Steam，现已下架。这里看经典规则。",
+    "yearSourceUrl": "https://www.purexbox.com/games/xbox-one/monopoly_plus",
+    "genres": [
+      "棋牌",
+      "策略",
+      "模拟经营",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "地产大亨",
+      "大富翁",
+      "强手棋",
+      "Monopoly",
+      "掷骰与地图经营",
+      "地产交易",
+      "竞拍",
+      "同色地块",
+      "收租",
+      "现金流",
+      "育碧"
+    ],
+    "mechanics": [
+      "掷骰绕行",
+      "买地或公开竞拍",
+      "协商交换地契",
+      "同色成套建房"
+    ],
+    "sourceLabel": "UltraBoardGames · 经典版竞拍、租金与建房规则",
+    "sourceUrl": "https://www.ultraboardgames.com/monopoly/game-rules.php",
+    "url": "https://store.steampowered.com/app/562810/MONOPOLY_PLUS/",
+    "action": "查看 Steam 资料页",
+    "awards": [],
+    "core": "掷骰走到一块空地，按标价买下，或者交给全桌竞拍。邻座握着你凑齐一色所缺的最后一张地契，你手上也有他想要的地。要不要交换，再补多少现金？集齐同色能提高空地租金，还能盖房。要是把钱全花在成交上，下个回合也许连停在别人家的租金都付不起。",
+    "lesson": "把两个人的地契摊在一起看。你们一换就都能盖房，可你的棋子正要经过他的街区，他的棋子却刚走过你的地盘。一笔看起来对等的交换，光靠两枚棋子的位置就能改变你愿意接受的价格。",
+    "criticNote": {
+      "label": "Pure Xbox · Ken Barnes 评 Xbox One 版",
+      "url": "https://www.purexbox.com/reviews/xbox-one/monopoly_plus",
+      "text": "Ken Barnes 发现，普通难度的电脑有时愿意照着地契面价谈，哪怕成交会让对手凑齐一套。提高难度后，这种便宜就很难捡到。他也更喜欢经典棋盘的节奏，动态城市在电脑回合里反复播放开发动画，会拖慢整桌进度。"
+    },
+    "designNote": {
+      "title": "对方为什么愿意多付钱，买你最便宜的那张地契？",
+      "sections": [
+        {
+          "heading": "说不买，仍然能举手出价",
+          "text": "按经典规则，放弃原价购买会触发拍卖，刚才放弃的人也能出价。要是其他人都缺现金，你或许能低价买回。要是有人正好缺这一块，放弃买断等于给了对方补齐一套的机会。空地的一次落点，让整桌都要掂量钱包。",
+          "sources": [
+            {
+              "label": "UltraBoardGames · 经典版竞拍、租金与建房规则",
+              "url": "https://www.ultraboardgames.com/monopoly/game-rules.php"
+            }
+          ]
+        },
+        {
+          "heading": "成交前，先把双方的整条街再算一次",
+          "text": "同色集齐后，未建房地块的租金翻倍，还可以沿整组地块均衡盖房。试着先遮住面价，只看谁能成套、付完差价还盖得起几栋、下一个经过的人是谁。再掀开面价，你就知道为什么按标价相加的电脑容易吃亏。",
+          "sources": [
+            {
+              "label": "UltraBoardGames · 经典版竞拍、租金与建房规则",
+              "url": "https://www.ultraboardgames.com/monopoly/game-rules.php"
+            },
+            {
+              "label": "Monopoly Land · 交易规则与议价策略",
+              "url": "https://www.monopolyland.com/monopoly-trading-rules-strategies/"
+            },
+            {
+              "label": "Pure Xbox · Ken Barnes 评 Xbox One 版",
+              "url": "https://www.purexbox.com/reviews/xbox-one/monopoly_plus"
+            }
+          ]
+        },
+        {
+          "heading": "城市长高的那一刻值得等多久？",
+          "text": "买下最后一块、第一次盖房，都能借城市变化强调威胁。等到同一街区再添一栋，其他玩家关心的是租金涨到了多少。可以拿动态棋盘和经典棋盘对看，记录从对手按下建造到自己能操作，哪几秒内还出现了新信息。",
+          "sources": [
+            {
+              "label": "Pure Xbox · Ken Barnes 评 Xbox One 版",
+              "url": "https://www.purexbox.com/reviews/xbox-one/monopoly_plus"
+            },
+            {
+              "label": "Steam · 育碧动态棋盘介绍",
+              "url": "https://store.steampowered.com/app/562810/MONOPOLY_PLUS/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让电脑看懂一张地契对双方的不同价值，同时让玩家明白它为什么拒绝？",
+      "impact": "只比面价，电脑可能白送整条街。见到对手能成套就一律拒绝，双方各取所需的交易也会消失。",
+      "test": "固定一份报价，依次换成买方尚缺两块、买方只差一块、双方都能凑齐的局面。让电脑分别还价，先请试玩者预测哪次最贵，再揭示成套与现金余量，检查他能否解释价差。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "夜市最后一摊",
+        "days": 1,
+        "keep": "一块普通地能同时改变两家的整套收益。",
+        "change": "两人各管三处摊位，开市前只能交换一次。相邻同类摊位会相互招客，交易时可以搭上几枚零钱。",
+        "build": "画六个摊位和三种招牌，排好两拨客人的路线。玩家点两块摊位再选补差价，电脑比较成交前后的收入决定是否同意。",
+        "playtest": "把客流方向反过来，保留相同的摊位和钱包。观察玩家会不会重选想换的摊位，或要求对方补钱。"
+      },
+      {
+        "title": "终点站竞拍",
+        "days": 2,
+        "keep": "拒绝一口价后，还能回来和别人竞价。",
+        "change": "每站只有一个行李柜。客流最多的末站即将开放，前两站花掉的零钱会限制你最后一次出价。",
+        "build": "做三站、两名乘客和一个电脑对手。依次显示买断价、预计客流和双方余额，拍卖只留加一与退出，每站结清收入。",
+        "playtest": "同样的三站玩两轮，第二轮提前展示末站客流。看玩家是否会在第一站改选拍卖，并给最后一站留钱。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "palette": [
+        "#214F63",
+        "#9ED8C1",
+        "#F6EED8",
+        "#DF3D33"
+      ],
+      "composition": "外圈的浅色地块和窄色条用来认地契，中央城市用楼房的高度表现发展进度。先看棋子停在哪里，再沿色条找到同组地块。",
+      "motion": "跟着镜头看一次转角和一次落地。等建筑升起、视角拉远时，试试能不能立即认出刚才变化的那一格。",
+      "solo": "沿棋盘边缘排十二张双色小卡，成套时让同组色条一起亮起。每次只在变化的格子上添一个立方体，比较远景和近景能不能读清归属。",
+      "source": "https://store.steampowered.com/app/562810/MONOPOLY_PLUS/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/562810/ss_c564c785f13bb0ba6157b41b8628de11f0935ce6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/562810/ss_41ab18ebf00e2d47e1fbb445b191647c7f7c4829.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/562810/ss_4200138adf62fae8319f8181302addcb67b2a861.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/562810/ss_ca414681d6a0d2a64ec8ec12ec280f808e4cdd2e.1920x1080.jpg"
+      ],
+      "captions": [
+        "棋子与下方四家资产栏",
+        "车站模型和右侧租金表",
+        "牢房从角落的格子上升起",
+        "路过铁路与机会格的街景"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/562810/ss_c564c785f13bb0ba6157b41b8628de11f0935ce6.1920x1080.jpg",
+    "tabletopStudy": {
+      "group": "掷骰与地图经营",
+      "edition": "地契与租金",
+      "rule": "把土地买到手只是第一步。看看租金表里哪两行跳得最远，再想想，为了凑齐一色值得给对方让利多少。",
+      "order": 12
+    },
+    "video": {
+      "id": "BV114411a7VQ",
+      "url": "https://www.bilibili.com/video/BV114411a7VQ/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "铃椛",
+      "title": "骰出八点，为什么镜头要推到街边？",
+      "format": "立体棋盘 · 实机",
+      "segment": {
+        "start": 129,
+        "end": 159,
+        "cue": "两颗骰子停下后跟着小狗数八格。街道被拉近时，先认地契的颜色，再沿右侧的租金表往下读。你愿意为了最后几行的高租金，在这里压多少现金？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 129,
+            "end": 139,
+            "label": "双骰掷出八点"
+          },
+          {
+            "start": 139,
+            "end": 149,
+            "label": "小狗沿街移动"
+          },
+          {
+            "start": 149,
+            "end": 159,
+            "label": "读地契租金表"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-monopoly-go",
+    "title": "大富翁 GO！",
+    "titleEn": "MONOPOLY GO!",
+    "year": 2023,
+    "releaseDate": "2023-04-12",
+    "yearNote": "Scopely 于 2023 年 4 月 12 日宣布 iOS 与 Android 手游全球上线。",
+    "yearSourceUrl": "https://www.scopely.com/en/news/its-time-to-take-that-chance-monopoly-go-is-here",
+    "genres": [
+      "棋牌",
+      "休闲",
+      "模拟经营",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "Monopoly GO",
+      "地产大亨 GO",
+      "大富翁GO",
+      "掷骰与地图经营",
+      "手游",
+      "倍率",
+      "城市地标",
+      "突袭",
+      "护盾",
+      "异步互动"
+    ],
+    "mechanics": [
+      "倍率掷骰",
+      "铁路格事件",
+      "异步攻防",
+      "升级地标换地图"
+    ],
+    "sourceLabel": "Scopely · 地图与地标",
+    "sourceUrl": "https://support.monopolygo.com/article/b1dbf528-14cf-4e95-abbb-4d28312f57f9",
+    "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo",
+    "action": "查看 Google Play",
+    "awards": [],
+    "core": "选一个倍率，按下 GO，棋子沿外圈走一段，停在哪格就结算对应事件。钱攒够了就去升级城市的五座地标，全部建完再换下一张地图。停在铁路格还可能闯进别人的银行，翻开金库门凑三个相同的宝物，或去敲对方的建筑，碰上护盾就会被挡住。",
+    "lesson": "把《地产大亨 PLUS》里等别人回应的那段时间拿掉，另一名玩家还能留下什么？你点下一座想敲的建筑，护盾突然弹出来。对方此刻可以在睡觉，上次路过护盾格的收益却刚好在你面前兑现。",
+    "criticNote": {
+      "label": "Android Central · Rachel Mogan 手游评测",
+      "url": "https://www.androidcentral.com/gaming/android-games/monopoly-go-review",
+      "text": "Rachel Mogan 试玩一个月后，觉得走格时的轻敲声、砸中地标时的冲击声和成堆现金把短回合做得很带劲。她也指出，玩家许多时候只能看奖励接连出现，期待桌游式谈判的人会失望，频繁的付费弹窗也会打断节奏。"
+    },
+    "designNote": {
+      "title": "同样十次掷骰，为什么有人两下就用完？",
+      "sections": [
+        {
+          "heading": "倍率压缩的是尝试次数",
+          "text": "假设手里还有十次，且能开五倍。选一倍能走十次，连续选五倍只够走两次。倍率会放大适用的收益，落到特定格子的机会却不会因此提高。观察玩家愿意在什么时候把五次机会押到一次落点上，再看落空后是否立刻调低。",
+          "sources": [
+            {
+              "label": "Scopely · 掷骰次数与倍率",
+              "url": "https://support.monopolygo.com/article/cd011724-2189-402a-b311-0c9e708e9d72"
+            },
+            {
+              "label": "Android Central · Rachel Mogan 手游评测",
+              "url": "https://www.androidcentral.com/gaming/android-games/monopoly-go-review"
+            }
+          ]
+        },
+        {
+          "heading": "同一套走格动作，突然换成翻门",
+          "text": "铁路格触发银行劫案后，玩家要点开金库门，找到三个同类宝物。第一个图案只告诉你门后有什么，第二个相同图案出现后，下一次手指点下去已经有了明确盼头。测试时可数一数，玩家何时开始念叨自己想翻出的东西。",
+          "sources": [
+            {
+              "label": "Scopely · 银行劫案与金库配对",
+              "url": "https://support.monopolygo.com/article/fb78e3fe-eecd-4aee-9af9-a726ad364a0f"
+            }
+          ]
+        },
+        {
+          "heading": "现金和地标，哪一种更适合过夜？",
+          "text": "把钱留在银行，别人的劫案可能带走一部分。把钱花在地标上，进度看得见，但地标也可能遭到攻击。护盾替你挡下一击后会消耗。留钱、开工、补盾这几件事，让一次短暂上线能有一个收尾决定。",
+          "sources": [
+            {
+              "label": "Scopely · 地图与地标",
+              "url": "https://support.monopolygo.com/article/b1dbf528-14cf-4e95-abbb-4d28312f57f9"
+            },
+            {
+              "label": "Scopely · 银行劫案与金库配对",
+              "url": "https://support.monopolygo.com/article/fb78e3fe-eecd-4aee-9af9-a726ad364a0f"
+            },
+            {
+              "label": "Scopely · 护盾与防御",
+              "url": "https://support.monopolygo.com/article/d7d0604c-2850-4ff6-8a84-ce89f5060f8f"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家在一屏金币飞完后，仍然说得出这一掷消耗了几次机会、又离下一座地标近了多少？",
+      "impact": "倍率和入账数字很醒目，掷骰余额与建造门槛却容易被盖住。连续点两次之后才发现机会耗尽，玩家很难判断自己这次冒险是否值得。",
+      "test": "给两组人相同的十次余额和五倍开局。第一组只看金币飞入钱包，第二组在按钮旁同时看到消耗和距开工还差的钱。掷一次就遮住界面，让他们报出还够掷几次、能否开工，再问下一掷选几倍。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "十格电池",
+        "days": 1,
+        "keep": "用掉更多次数，让一次结算更大。",
+        "change": "小电车只带十格电。出发前点一下切换一格或三格耗电，路程照旧随机，抵达货站能把运量放大到三倍，空站则白耗电。",
+        "build": "做一圈十二站，前进一到三格，固定两个货站和一个补电站。只画电量、货箱与发车按钮，送够八箱就过关。",
+        "playtest": "保持起点和点数序列一致，把货站前移一格。看玩家第一次加大耗电的位置是否跟着变，还是从头到尾都开三倍。"
+      },
+      {
+        "title": "屋顶接雨",
+        "days": 2,
+        "keep": "离开时留下的防护，下一场风雨才会兑现。",
+        "change": "每绕一圈暴雨来一次。捡到的木板能给一座仓库加盖屋顶，也能拆成两段去扩建。下次会淋湿哪一排在半圈前公布。",
+        "build": "用六个格子、三座仓库和三轮固定天气。点仓库切换加盖与扩建，暴雨到来时屋顶挡一次，无遮盖的仓库损失一箱货。",
+        "playtest": "一轮提前半圈给预报，另一轮只在雨前一格提示。比较玩家在哪一格停止扩建，能否指出那块木板救下了几箱货。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "palette": [
+        "#3474CB",
+        "#B5E6D2",
+        "#E9413F",
+        "#FFCC42"
+      ],
+      "composition": "竖屏中，浅色棋盘被环形格子围住，红色 GO 按钮压在下方。切到建造视图，玩具般的地标分散在地图上，价格靠近各自的建筑。",
+      "motion": "先追踪银色棋子逐格挪动，再看收款数字飞向哪里。换到地标页面，留意同一笔钱如何变成建筑的轮廓变化。",
+      "solo": "先做竖屏棋盘和三座剪影建筑。按钮留在拇指够得到的位置，入账时只让一个数字飞向余额，钱够了就点亮一处屋顶。",
+      "source": "https://app.gamedia.jp/game/5190/",
+      "shots": [
+        "https://app.gamedia.jp/m/5190/s-2-24584.webp",
+        "https://app.gamedia.jp/m/5190/s-3-24585.webp",
+        "https://app.gamedia.jp/m/5190/s-4-24586.webp",
+        "https://app.gamedia.jp/m/5190/s-5-24587.webp"
+      ],
+      "captions": [
+        "竖屏棋盘与拇指旁的 GO 键",
+        "到另一座城市挑选袭击目标",
+        "底部地标菜单和对应的楼群",
+        "从棋盘进入好友邀请界面"
+      ],
+      "portrait": true
+    },
+    "image": "https://app.gamedia.jp/m/5190/s-2-24584.webp",
+    "tabletopStudy": {
+      "group": "掷骰与地图经营",
+      "edition": "连掷与事件",
+      "rule": "盯着 GO 键，数一数连续几次掷骰才需要把拇指移到别处。下一次点按为什么要换目标？",
+      "order": 13
+    },
+    "video": {
+      "id": "BV1q94y1c7SG",
+      "url": "https://www.bilibili.com/video/BV1q94y1c7SG/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "赤脚采桑人",
+      "title": "什么时候手指才会离开 GO 键？",
+      "format": "手机竖屏 · 实机",
+      "segment": {
+        "start": 108,
+        "end": 138,
+        "cue": "前半段只盯底部按钮，比较它变暗和重新亮起的间隔。火车进场后，画面从走格切到银行行动，这时手指终于要离开原位，自己挑一扇门。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 108,
+            "end": 119,
+            "label": "连掷和收钱"
+          },
+          {
+            "start": 119,
+            "end": 129,
+            "label": "火车打断连掷"
+          },
+          {
+            "start": 129,
+            "end": 138,
+            "label": "翻开金库门"
+          }
+        ]
+      },
+      "portrait": true
+    }
+  },
+  {
+    "id": "ref-super-mario-party-jamboree",
+    "title": "超级马力欧派对 空前盛会",
+    "titleEn": "Super Mario Party Jamboree",
+    "year": 2024,
+    "releaseDate": "2024-10-17",
+    "yearNote": "收录 2024 年 10 月 17 日推出的 Nintendo Switch 原版，重点看双陆游戏岛。",
+    "yearSourceUrl": "https://www.nintendo.com/tw/switch/a7hla/products/soft.html",
+    "genres": [
+      "棋牌",
+      "休闲",
+      "策略",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "超级马里奥派对",
+      "马力欧派对",
+      "空前盛会",
+      "双陆游戏岛",
+      "聚会游戏",
+      "掷骰与地图经营",
+      "栗宝宝岛",
+      "购物中心",
+      "金币换星星",
+      "四人同乐",
+      "马里奥派对"
+    ],
+    "mechanics": [
+      "掷骰选路",
+      "小游戏赚金币",
+      "星星争夺",
+      "潮汐改道",
+      "伙伴双倍事件"
+    ],
+    "sourceLabel": "任天堂 · 双陆游戏岛规则与道具",
+    "sourceUrl": "https://www.nintendo.com/tw/switch/a7hla/sugoroku/index.html",
+    "url": "https://www.nintendo.com/tw/switch/a7hla/index.html",
+    "action": "查看任天堂官网",
+    "awards": [],
+    "core": "在双陆游戏岛上，四人依次掷骰、走格、触发事件。一轮走完，大家再用小游戏争金币。通常攒够 20 枚就能在星星处换一颗星，终局比谁的星星多。麻烦在于，站在岔口时你可能只有 18 枚。现在抄近路会不会白跑？绕去赚两枚，别人会不会先把星星买走？",
+    "lesson": "把小游戏的奖品放回地图上想。第三名赢来的几枚金币，对已经够钱的人只是余款，对差两枚就能买星星的玩家却会改变下一步。做派对游戏时，先安排一个差一点就够得着的目标，再决定小游戏各名次给多少钱。",
+    "criticNote": {
+      "label": "Nintendo Life · PJ O’Reilly 评测",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch/super-mario-party-jamboree",
+      "text": "PJ O’Reilly 和家里两个孩子一起玩过五张棋盘。他喜欢潮汐、火山和赛道弹射这些局部变化。家人只要学会争星星，换图后就能试着利用新机关，不必重新学一整套规则。"
+    },
+    "designNote": {
+      "title": "差两枚金币时，你还愿意走近路吗？",
+      "sections": [
+        {
+          "heading": "先看金币能买到什么，再看小游戏名次",
+          "text": "假设你和对手都在星星前，手里分别有 18 和 30 枚金币。如果一场小游戏各给你们 3 枚，两人收入相同，你却第一次有了抢星的资格。回到棋盘时把刚够买星的玩家标出来，观众马上就能预判下一轮谁会抢跑。",
+          "sources": [
+            {
+              "label": "任天堂 · 双陆游戏岛规则与道具",
+              "url": "https://www.nintendo.com/tw/switch/a7hla/sugoroku/index.html"
+            }
+          ]
+        },
+        {
+          "heading": "让玩家看得懂路为什么变了",
+          "text": "栗宝宝岛涨潮会淹掉低处的道路，滑索又提供了跨水的机会。把同一个岔口在涨潮前后各看一遍，数数通向星星的出口还剩几个。换到购物中心，路还在，但限时特卖会改变你想在哪一轮到达。前者改了能走的路，后者改了赶路的时机。",
+          "sources": [
+            {
+              "label": "Nintendo Life · 七张棋盘的机关",
+              "url": "https://www.nintendolife.com/guides/super-mario-party-jamboree-all-boards-list-and-how-to-unlock"
+            },
+            {
+              "label": "任天堂 · 双陆游戏岛规则与道具",
+              "url": "https://www.nintendo.com/tw/switch/a7hla/sugoroku/index.html"
+            }
+          ]
+        },
+        {
+          "heading": "一个人的绕路，给四个人一场争夺",
+          "text": "有人先走到伙伴身边，就会触发全员参加的小游戏。先到的人开局占优，最终获胜者才能带走伙伴。伙伴能让你一次买两颗星，也会让不利事件发生两次。这使其他人有理由关注你的绕路，也给领先者留下一个需要权衡的风险。",
+          "sources": [
+            {
+              "label": "任天堂 · 双陆游戏岛规则与道具",
+              "url": "https://www.nintendo.com/tw/switch/a7hla/sugoroku/index.html"
+            },
+            {
+              "label": "Nintendo Life · PJ O’Reilly 评测",
+              "url": "https://www.nintendolife.com/reviews/nintendo-switch/super-mario-party-jamboree"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "机关改变通路时，怎样让人觉得自己能提前选路？",
+      "impact": "玩家走进岔路才发现涨潮封路，很容易把整轮失利归给骰子。若直接替他标出最优路线，又没人愿意自己看地图。",
+      "test": "让两组玩家用相同点数走两轮。第一组只看当前水面，第二组在低地旁还能看到下次涨潮的轮数。落子前请他们指一下下回合想走的出口，记录有多少人能预判封路、主动绕行。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "潮来前的最后一单",
+        "days": 1,
+        "keep": "近路会消失，玩家要提前为下一步选路。",
+        "change": "每两回合涨落潮一次。抄滩涂近两格，留在滩涂过夜就被冲回码头。每轮给两颗小骰，只能挑一颗走，八轮内比送到几单。",
+        "build": "用十个圆点画出海堤与滩涂两条路。点骰预览落脚点，再点一次确认。用一块半透明蓝色矩形标出下一轮会淹的格子。",
+        "playtest": "给出走三格恰好上岸、走四格反而停在下片滩涂的局面。看玩家第二次遇到它时会不会主动拿小点数。"
+      },
+      {
+        "title": "两枚钱的夜市",
+        "days": 2,
+        "keep": "一小笔小游戏奖金足以改变下轮的目的地。",
+        "change": "玩家与一名摊贩抢购 10 元一份的稀有食材。走近路直达摊位，绕路能玩一次接硬币，最多赚 3 元。食材卖出后摊位换到另一端。",
+        "build": "画一条有两处岔路的环线和一根摆动指针。点按一次按指针落区给钱，对手每轮固定走两格，六轮结算。",
+        "playtest": "用相同路线分别给 7、9、12 元开局。看玩家在哪一次选择绕路，以及赚够 10 元时是否立即转向摊位。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#3BBFEA",
+        "#FFCF3F",
+        "#F45B52",
+        "#77BC45"
+      ],
+      "composition": "低机位看人物头顶的骰子，把点数当成下一步的主角。镜头拉高后，沿着彩色圆格找岔路。赛车道有护栏，购物中心有楼层，同样的圆格把两种空间都变成容易读的棋盘。",
+      "motion": "留意骰子停下后，点数怎样跟上移动的棋子。视线先落在角色身上，再顺着格子移到前面的岔口。倒数到几时，你已经能判断会停在哪儿？",
+      "solo": "把圆格排成一条带岔口的环线。掷骰时放大点数，起步后缩成跟在棋子上方的小数字。手机上试走九格，看数字会不会遮住下一个路标。",
+      "difficulty": "适中",
+      "source": "https://www.nintendo.com/tw/switch/a7hla/sugoroku/index.html",
+      "shots": [
+        "https://www.nintendo.com/tw/switch/a7hla/assets/img/sugoroku/poster_battle.webp",
+        "https://www.nintendo.com/tw/switch/a7hla/assets/img/sugoroku/poster_friend_2.webp",
+        "https://www.nintendo.com/tw/switch/a7hla/assets/img/sugoroku/poster_area_2.webp",
+        "https://www.nintendo.com/tw/switch/a7hla/assets/img/sugoroku/poster_area_4.webp"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "captions": [
+        "掷骰前先看棋子所在的格子",
+        "骰出九步，沿路预判落点",
+        "骰子快速道路的环形赛道",
+        "购物中心里的多层路线"
+      ]
+    },
+    "image": "https://www.nintendo.com/tw/switch/a7hla/assets/img/sugoroku/poster_battle.webp",
+    "tabletopStudy": {
+      "group": "掷骰与地图经营",
+      "edition": "金币换星",
+      "rule": "星星还差几格，手里的金币够不够？把这两个问题叠在一起，最短的路未必最划算。",
+      "order": 14
+    },
+    "video": {
+      "id": "BV1po4uzJEGi",
+      "url": "https://www.bilibili.com/video/BV1po4uzJEGi/?p=4",
+      "page": 4,
+      "provider": "bilibili",
+      "creator": "我爱马里奥兄弟01",
+      "title": "同一趟移动，为什么要数两次？",
+      "format": "购物中心 · 第 4 集 · 实机",
+      "segment": {
+        "start": 263,
+        "end": 293,
+        "cue": "跟着路易吉跑，头顶的数字表示本次还可走的步数，左上角则是离星星的距离。看他停在蓝格后金币怎么变，再看下一位从哪里起步。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 263,
+            "end": 271,
+            "label": "看掷骰结果"
+          },
+          {
+            "start": 271,
+            "end": 281,
+            "label": "比较两组步数"
+          },
+          {
+            "start": 281,
+            "end": 293,
+            "label": "蓝格加钱换人"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-momotaro-dentetsu-asia",
+    "title": "桃太郎电铁 ～昭和 平成 令和也是定番！～ Asia Edition",
+    "titleEn": "Momotaro Dentetsu: Showa, Heisei, Reiwa mo Teiban! Asia Edition",
+    "year": 2024,
+    "releaseDate": "2024-12-12",
+    "yearNote": "日本原版于 2020 年发售，这里收录 2024 年 12 月 12 日推出的 Nintendo Switch 亚洲中文版。",
+    "yearSourceUrl": "https://www.konami.com/games/momotetsu/teiban/asia/zh-cn/",
+    "genres": [
+      "棋牌",
+      "策略",
+      "模拟经营",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "桃铁",
+      "桃太郎電鐵",
+      "桃太郎电铁",
+      "铁路经营",
+      "双陆游戏",
+      "掷骰与地图经营",
+      "贫穷神",
+      "穷神",
+      "年度决算",
+      "房产投资",
+      "亚洲版"
+    ],
+    "mechanics": [
+      "掷骰换线",
+      "目的地竞速",
+      "车站垄断",
+      "年度分红",
+      "转移贫穷神"
+    ],
+    "sourceLabel": "KONAMI · 车站、房产和贫穷神",
+    "sourceUrl": "https://www.konami.com/games/momotetsu/teiban/asia/zh-cn/play/",
+    "url": "https://www.konami.com/games/momotetsu/teiban/asia/zh-cn/",
+    "action": "查看 KONAMI 中文官网",
+    "awards": [],
+    "core": "每人经营一家电铁公司，每轮是一个月。掷骰沿铁路赶往同一个目的地，最先抵达的人拿补助金，离得最远的人招来贫穷神。沿途买下的店铺每年三月底按收益率分红，买齐同一站的房产还能让该站收益翻倍。最后比现金加房产的总资产。为了补齐最后一家店，你愿意背离终点走几站？",
+    "lesson": "有人快到站时，地图上最值得看的往往是后两名。哪怕两人都拿不到补助金，只要落后者能超过另一个人，贫穷神就会换人跟。用同一个终点给领先者一场夺奖赛，也给落后者一场避险赛。",
+    "criticNote": {
+      "label": "A9VG · Septem 中文版试玩",
+      "url": "https://www.a9vg.com/article/229210",
+      "text": "Septem 试玩中文版时注意到，别人停在你买下的房产站，无须付过路费。竞争依然激烈，因为一人到站就会决定谁招来穷神。沿途小店收益率高却可能因负债被卖掉，农林水产类资产收益较低，反而更稳。"
+    },
+    "designNote": {
+      "title": "不靠收过路费，怎么让四列车彼此牵挂？",
+      "sections": [
+        {
+          "heading": "第三名的车，就是第四名眼前的终点",
+          "text": "只要有人率先抵达，离目的地最远的玩家就会被贫穷神缠上。设想第一名下轮就能到站，你和第三名还差十几站。手里的加速卡不够你争第一，却可能让你摆脱垫底。被缠上后，和别人擦身而过或停在同一站还能转嫁麻烦。这时别人的位置甚至比目的地更值得追。",
+          "sources": [
+            {
+              "label": "KONAMI · 亚洲版发车与结算",
+              "url": "https://www.konami.com/games/momotetsu/teiban/asia/zh-cn/"
+            },
+            {
+              "label": "KONAMI · 车站、房产和贫穷神",
+              "url": "https://www.konami.com/games/momotetsu/teiban/asia/zh-cn/play/"
+            }
+          ]
+        },
+        {
+          "heading": "最后一间小店值多少钱？",
+          "text": "按官网的决算规则试算。你在某站的铺子合计年赚 60 万，最后一家店只能年赚 10 万。买齐后整站年收益变成 140 万，这次收购实际多带来 80 万。现在再看地图，绕路的价值取决于你在这座城已经买了什么。",
+          "sources": [
+            {
+              "label": "KONAMI · 车站、房产和贫穷神",
+              "url": "https://www.konami.com/games/momotetsu/teiban/asia/zh-cn/play/"
+            },
+            {
+              "label": "A9VG · Septem 中文版试玩",
+              "url": "https://www.a9vg.com/article/229210"
+            }
+          ]
+        },
+        {
+          "heading": "同一格，夏天和冬天开出不同条件",
+          "text": "蓝色加钱站夏天给得多，冬天给得少，红色扣钱站在冬天更危险。每人走完一次就过一个月，三月底还要决算。给试玩者同一张岔路图，先把月份盖住，再分别揭开七月和一月，看他会不会改选另一条线。",
+          "sources": [
+            {
+              "label": "KONAMI · 车站、房产和贫穷神",
+              "url": "https://www.konami.com/games/momotetsu/teiban/asia/zh-cn/play/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "几十个站都能投资，怎么让玩家在掷骰后看懂绕路的代价？",
+      "impact": "只列价格和收益率，玩家很容易漏算买齐全站带来的额外分红。只显示投资回报，又会忘记另一辆车马上就要到站。",
+      "test": "固定同一副地图和骰子。一版只列房价与收益率，另一版多显示买下后全站每年多赚多少、绕路后自己距终点多远。让玩家预判下一次分红和谁会被贫穷神缠上，比较答对率和选路耗时。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "赶不上头班车",
+        "days": 1,
+        "keep": "别人快冲线时，最后两名也有理由拼命追。",
+        "change": "三辆车共用一条直线。首车进站得 3 分，末车扣 2 分。每人整局只有一张加速票，三次到站后才结算总分。",
+        "build": "用十二个站点、三个色块和两条预排的电脑路线。每轮亮出基础步数，玩家点普通前进或多走三站，同轮到站按超出格数排名。",
+        "playtest": "第一场让玩家确定追不上第一，却能靠加速反超末位。看他肯不肯用掉唯一的票，再改成末车不扣分对照。"
+      },
+      {
+        "title": "还差一家铺",
+        "days": 2,
+        "keep": "补齐最后一间店，整条街的分红都会变。",
+        "change": "三条街各有三间商铺。每轮只能在当前街买一家，或花一轮转街。第四轮和第八轮发钱，买齐一条街就让该街分红翻倍。",
+        "build": "九张店牌写明成本和每次分红，点牌预览本街总分红变化。用八格日历推进，末轮按现金加铺面原价结算。",
+        "playtest": "让低分红店恰好能补齐一条街，隔壁有一家单店分红更高。把结算日提前一轮，观察玩家是否还会换街。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#79BA50",
+        "#439FDA",
+        "#F6D858",
+        "#DC524D"
+      ],
+      "composition": "先循铁路线找下一处分岔，再用站点颜色辨认得钱、扣钱或拿卡。地图把各地特产画成夸张的小地标，停车买房时则把店名、价格、收益率排成可以逐行比较的清单。",
+      "motion": "从骰子切到列车移动时，先跟着车头数站。停在房产站后把视线移到金额和预估收益，留意地图与购买窗口怎样分担信息。",
+      "solo": "画一条双分岔铁路，每种车站用一种颜色加一个符号区分。停车后只弹出三行商铺，同时保留角落里的距终点站数。",
+      "difficulty": "适中",
+      "source": "https://www.konami.com/games/momotetsu/teiban/asia/zh-cn/",
+      "shots": [
+        "https://www.konami.com/games/momotetsu/teiban/asia/s/img/top/ss/system_basic_dice_zh-cn.jpg",
+        "https://www.konami.com/games/momotetsu/teiban/asia/s/img/top/ss/system_basic_goal_1_zh-cn.jpg",
+        "https://www.konami.com/games/momotetsu/teiban/asia/s/img/play/ss/sec02_02_zh-cn.jpg",
+        "https://www.konami.com/games/momotetsu/teiban/asia/s/img/play/ss/king_02_zh-cn.jpg"
+      ],
+      "styles": [
+        "卡通造型",
+        "手绘插画"
+      ],
+      "captions": [
+        "掷骰决定列车的前进步数",
+        "列车抢先抵达目的地",
+        "在房产站挑选要买的物件",
+        "巨穷神在铁路地图上现身"
+      ]
+    },
+    "image": "https://www.konami.com/games/momotetsu/teiban/asia/s/img/top/ss/system_basic_dice_zh-cn.jpg",
+    "tabletopStudy": {
+      "group": "掷骰与地图经营",
+      "edition": "沿线投资",
+      "rule": "只够买一家店时，你会先买收益率高的小店，还是攒钱独占一整站？算一算还有几个三月能拿分红。",
+      "order": 15
+    },
+    "video": {
+      "id": "BV1zzzyYaEVf",
+      "url": "https://www.bilibili.com/video/BV1zzzyYaEVf/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "A9VG",
+      "title": "同一站的店铺，要挑着买还是全买？",
+      "format": "中文版试玩 · 实机",
+      "segment": {
+        "start": 49,
+        "end": 79,
+        "cue": "先看五项房产一起变色，认出拥有者的名字。换到下一站，把价格乘上右侧收益率，再对照下方预计收益。最后看看一次买齐要占用多少现金。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 49,
+            "end": 59,
+            "label": "一口气买下五项"
+          },
+          {
+            "start": 59,
+            "end": 71,
+            "label": "对照价格和年收益"
+          },
+          {
+            "start": 71,
+            "end": 79,
+            "label": "算整站买入成本"
+          }
+        ]
+      }
+    }
   }
 ]

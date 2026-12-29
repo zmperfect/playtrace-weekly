@@ -79,6 +79,9 @@ h1{font-size:clamp(35px,4vw,64px);line-height:1.12;letter-spacing:-.075em;font-w
 .weekly-readings a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .weekly-readings a .icon{width:16px;height:16px;margin-left:5px}
 .weekly-readings p,.game-design-note p{font-size:14px;line-height:1.65}
+.tabletop-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.weekly-tabletop .tabletop-links .race-launch{justify-content:center;margin:0;padding:9px 4px;text-align:center}
+.tabletop-games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));width:100%;gap:12px}
 .game-design-note{margin-top:12px;padding:12px 0;border-top:1px solid var(--rule)}
 .game-design-note p{max-width:76ch;margin:6px 0}
 details.game-design-note>summary{cursor:pointer;color:#384c2d;padding:4px 0}

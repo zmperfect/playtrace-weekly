@@ -808,15 +808,24 @@ function weekly() {
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));
-    if (note === tabletop || note === stealth) {
+    if (note === tabletop) {
+      const links = element("div", "tabletop-links");
+      for (const [text, href] of [
+        [diceGroup, libraryUrl({genre:note.genre, q:diceGroup})],
+        ["查看专题画廊", libraryUrl({genre:note.genre, view:"art"})],
+        ["试玩《麻将爆分》", "#mahjong-rush"],
+        ["试玩《暴富两分钟》", "#dice-town"]
+      ]) {
+        const action = element("a", "race-launch", text);
+        action.href = href;
+        links.append(action);
+      }
+      section.append(links);
+    }
+    if (note === stealth) {
       const album = element("a","race-launch","查看专题画廊");
       album.href = libraryUrl({genre:note.genre, view:"art"});
       section.append(album);
-    }
-    if (note === tabletop) {
-      const play = element("a", "race-launch", "试玩《麻将爆分》");
-      play.href = "#mahjong-rush";
-      section.append(play);
     }
     if (note === simulation) section.append(vehicleHubLink());
     if (note === racingSelection) section.append(racingLabLink());
@@ -883,7 +892,7 @@ function inCsComparison() {
 }
 
 function updateNavigation() {
-  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush", "#dice-town"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -899,6 +908,7 @@ function render() {
   const lab = simulationRoute();
   if (!lab || main.firstElementChild?.dataset.sim !== lab) window.stopSimLab?.();
   if (location.hash !== "#mahjong-rush") window.stopMahjongRush?.();
+  if (location.hash !== "#dice-town") window.stopDiceTown?.();
   if (location.hash === "#mud-jump") {
     stopVideo();
     if (main.firstElementChild?.id !== "mud-jump") main.replaceChildren(mudJumpGame());
@@ -906,6 +916,12 @@ function render() {
     return;
   }
   window.stopMudJump?.();
+  if (location.hash === "#dice-town") {
+    stopVideo();
+    if (main.firstElementChild?.id !== "dice-town") main.replaceChildren(diceTown());
+    document.title = "暴富两分钟 · 游感周刊";
+    return;
+  }
   if (location.hash === "#mahjong-rush") {
     stopVideo();
     if (main.firstElementChild?.id !== "mahjong-rush") main.replaceChildren(mahjongRush());
