@@ -47,7 +47,11 @@
 
 ## 十二月选读
 
-[自走棋与自动战斗](https://zmperfect.github.io/playtrace-weekly/#library?genre=自走棋与自动战斗) 按三个问题选了 9 款游戏。先从《刀塔自走棋》《多多自走棋》《刀塔霸业》看棋盘与羁绊，再用《云顶之弈》《金铲铲之战》《炉石传说·酒馆战棋》研究招募与转型。最后看《超级自动宠物》《背包乱斗》《钢铁指挥官》怎样让站位触发连锁反应。每款附 30 秒实机和三个观察点，B 站播放器到点后可继续播放。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=自走棋与自动战斗&view=art) 共 36 张截图。条目位于 `dist/data/auto-studies.json`。本次更新后，游戏库共 242 款。
+[卡牌对战](https://zmperfect.github.io/playtrace-weekly/#library?genre=卡牌对战) 新增 9 款游戏，加上《炉石传说》传统对战，共 10 款。两款《游戏王》和初代《影之诗》看连锁与反制。《炉石传说》《万智牌竞技场》《巫师之昆特牌》《符文之地传说》看资源与节奏。《漫威终极逆转》《宝可梦集换式卡牌游戏口袋版》《皇室战争》看短局与预判。每款有 30 秒实机、三个回看点和两个原型点子。[画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=卡牌对战&view=art) 收录 40 张实机画面。9 款新增条目在 `dist/data/card-studies.json`，炉石沿用 `tabletop-studies.json` 的记录。游戏库合计 251 款。
+
+[试玩《三路对决》](https://zmperfect.github.io/playtrace-weekly/#lane-duel) 先点一张牌，再点一路。对手在你选牌前锁定行动，侦察会排除一路。六轮后领先路线多的一方获胜，路数相同才看总分。每轮 12 秒，点「回看出牌」会暂停计时。运行 `node tools/check_lane_duel.js` 检查技能、判胜、对手决策与整局模拟。
+
+[自走棋与自动战斗](https://zmperfect.github.io/playtrace-weekly/#library?genre=自走棋与自动战斗) 按三个问题选了 9 款游戏。先从《刀塔自走棋》《多多自走棋》《刀塔霸业》看棋盘与羁绊，再用《云顶之弈》《金铲铲之战》《炉石传说·酒馆战棋》研究招募与转型。最后看《超级自动宠物》《背包乱斗》《钢铁指挥官》怎样让站位触发连锁反应。每款附 30 秒实机和三个观察点，B 站播放器到点后可继续播放。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=自走棋与自动战斗&view=art) 共 36 张截图。条目位于 `dist/data/auto-studies.json`。自走棋专题上线时，游戏库共 242 款。
 
 [试玩《两分钟自走棋》](https://zmperfect.github.io/playtrace-weekly/#auto-arena) 每轮用 10 秒买棋、换位，接着看 5 秒自动对战。点棋库中的棋子再点己方位置即可换人，同时上场的棋子最多三枚。同名累计 3 枚合成二星，9 枚合成三星。8 轮拿下 5 胜即达标。首次消费或开战开始计时，点「立即开战」可跳过剩余备战时间。用 `node tools/check_auto_arena.js` 检查招募、升星、技能、回合时序和不同策略的结果。
 

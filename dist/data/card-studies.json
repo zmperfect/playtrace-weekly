@@ -1,0 +1,1664 @@
+[
+  {
+    "id": "ref-yugioh-master-duel",
+    "title": "游戏王：大师决斗",
+    "titleEn": "Yu-Gi-Oh! Master Duel",
+    "year": 2022,
+    "releaseDate": "2022-01-19",
+    "yearNote": "按 KONAMI 公布的主机和 PC 版全球上线日收录。片段来自 2022 年 8 月的决斗者杯，观察大师规则下的连锁。",
+    "yearSourceUrl": "https://www.konami.com/games/us/en/topics/1888/",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "游戏王",
+      "游戏王大师决斗",
+      "遊戲王",
+      "遊戯王",
+      "Master Duel",
+      "MD",
+      "YGO",
+      "YuGiOh",
+      "集换式卡牌",
+      "TCG",
+      "CCG",
+      "连锁",
+      "手坑",
+      "灰流丽",
+      "墓穴的指名者",
+      "决斗者杯"
+    ],
+    "mechanics": [
+      "抽牌与召唤",
+      "从手牌发动效果",
+      "连锁逆序处理",
+      "战斗后重新布置"
+    ],
+    "sourceLabel": "KONAMI · 连锁如何逐个处理",
+    "sourceUrl": "https://img.yugioh-card.com/eu/wp-content/uploads/2022/07/Rulebook_v9_en.pdf#page=46",
+    "url": "https://www.konami.com/yugioh/masterduel/asia/zh-tw/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "双方用预先组好的牌组决斗，召唤怪兽，配合魔法和陷阱突破对手的场面，通常靠攻击把对方的生命值打到零。你发动效果后，对方可能从手里打出回应，你也可能再接一张。双方都停手后，从最后发动的效果开始，沿着连锁倒着处理。",
+    "lesson": "把画面停在灰流丽出现的一瞬。你知道对手想拦哪一步吗？等锁链退去，再看原本要拿到手或站到场上的那张牌去了哪里。最值得拆的是对方明明没轮到自己的回合，为什么仍愿意一直看着你的手。",
+    "criticNote": {
+      "label": "PC Gamer ·《游戏王：大师决斗》评测",
+      "url": "https://www.pcgamer.com/yu-gi-oh-master-duel-review/",
+      "text": "PC Gamer 的评测提到，落牌时的金属撞击声、王牌登场和锁链动画都让出手更有分量。作者也感到这些演出会拉长本就漫长的回合，却仍然舍不得关掉。可以试着只保留双方首次互相打断的那段完整演出。"
+    },
+    "designNote": {
+      "title": "明明倒着结算，玩家怎么知道谁拦住了谁？",
+      "sections": [
+        {
+          "heading": "先让双方都能看见牌的先后",
+          "text": "如果场上同时出现三张卡面，只看大小很难说清是哪一张先出手。先沿着锁链看编号从小排到大，等双方都不再追加效果，再跟着编号从大往小读。玩家需要两次读懂同一串牌，第一次为了决定接不接，第二次为了确认还剩什么。",
+          "sources": [
+            {
+              "label": "KONAMI · 规则书中的四段连锁图解",
+              "url": "https://img.yugioh-card.com/eu/wp-content/uploads/2022/07/Rulebook_v9_en.pdf#page=46"
+            }
+          ]
+        },
+        {
+          "heading": "试着给灰流丽再接一张牌",
+          "text": "假设我发动从牌组取一张牌到手里的效果。对方把灰流丽从手中丢进墓地，想让这次取牌无效。我再用墓穴的指名者选中墓地里的灰流丽。若没人继续响应，指名者先把它除外并封住效果，灰流丽没能拦下取牌，我才拿到那张牌。少了最后一步，结果就会倒过来。",
+          "sources": [
+            {
+              "label": "官方卡片数据库 · 灰流丽",
+              "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=12950&ope=2&request_locale=en"
+            },
+            {
+              "label": "官方卡片数据库 · 墓穴的指名者",
+              "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=13619&ope=2&request_locale=en"
+            }
+          ]
+        },
+        {
+          "heading": "战斗结束，手牌还留着用途",
+          "text": "选段最后看阶段标记。进入第二主要阶段后，玩家能根据刚才的战果继续布置，例如盖一张陷阱留给下回合。再对照《决斗链接》的高速决斗，那里少了这一次战后布置的机会。要不要把最后一张牌盖下去，得更早想好。",
+          "sources": [
+            {
+              "label": "KONAMI · 主机与 PC 版采用大师规则",
+              "url": "https://www.konami.com/games/us/en/topics/1888/"
+            },
+            {
+              "label": "VIZ · 高速决斗取消第二主要阶段",
+              "url": "https://www.viz.com/blog/posts/yu-gi-oh-duel-links"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家看到第 3 张卡亮起时，能分清它在回应谁，以及哪张牌最终没生效吗？",
+      "impact": "如果每张牌都只在中央放大一次，最后没抽到牌的人可能会以为操作没成功。反过来，把整串动画强制播两遍，对局的大半时间又会耗在等结果上。",
+      "test": "固定一组取牌、阻止、解除阻止的三张牌。第一版只放大当前卡，第二版让前三张缩到一条带编号的锁链上，倒序熄灭，无效的那一张留下斜杠。让玩家复述哪张牌被谁挡住，再记录第二局开始主动跳过动画的时刻。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后一道闸",
+        "days": 1,
+        "keep": "后放的命令先执行，能救回第一步。",
+        "change": "你派小车冲过闸门。对手可以关闸，你能切断开关让它关不上，对手却还有一次备用供电。每局三趟车，你只有两次断电，送到两趟就赢。",
+        "build": "一条轨道、一扇门和三个按钮。电脑从三种顺序里挑一种安排备用供电，开局给一条线索。点停手后，命令从右到左逐个翻面执行。",
+        "playtest": "先让备用电源的指示灯在出车前亮起，下一局改成只报大致时段。观察玩家会不会根据前两轮的用电记录反推最后一轮。"
+      },
+      {
+        "title": "听见再敲",
+        "days": 2,
+        "keep": "轮到别人行动时，自己仍有一次有价值的插手机会。",
+        "change": "机器连续敲四下，蓝锤复制上一击，红锤加三分。你每轮只有一枚消音片，目标是让整串声音的分数刚好落在安全区。",
+        "build": "只做六组预排的敲击，用图形表示每一下。按下消音片就取消下一击，复制锤只寻找上次实际发声的锤子。",
+        "playtest": "让同一组红锤和蓝锤交换顺序。观察玩家有没有从见红就按，变成先看下一击是否复制。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#486236",
+        "#BCAA78",
+        "#2DD8EB",
+        "#FCAD37"
+      ],
+      "composition": "苔石地面划出固定的格位，卡面上方和两角留给数值。连锁时棋盘压暗，铁链把原本分散的小牌串到眼前，发光的数字比卡名更早被看到。",
+      "motion": "先追一条锁链上的数字，等大卡退场，回到下方手牌和原来的格子。战斗时换看攻击箭头，判断特效散开后哪一格会空出来。",
+      "solo": "画两排纸片，用一条折线串三张大卡。加入时写编号，处理时只放大当前数字，失效的效果划一道短线。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1449850/",
+      "styles": [
+        "手绘插画",
+        "风格化 3D"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449850/ss_6501d1b0e2dc14a5e1031d5e02456d9b72912a0b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449850/ss_f4e2257edc1cb8093f1f0b40d7daf96211405f90.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449850/ss_e568cc7bd1896039e2383f48488a262d873fbf20.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449850/ss_3c0f0434fcbbe2f552f3f7978754e980d26cb686.1920x1080.jpg"
+      ],
+      "captions": [
+        "第 4 张牌在最前，锁链连回第 3 和第 2 张",
+        "石板中央的伤害数字与两角生命值",
+        "召唤特写压暗棋盘，底边保留攻守数值",
+        "主牌组、额外牌组和右侧候选卡分栏"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449850/ss_6501d1b0e2dc14a5e1031d5e02456d9b72912a0b.1920x1080.jpg",
+    "cardStudy": {
+      "group": "连锁与反制",
+      "order": 1,
+      "edition": "大师规则 · 决斗者杯",
+      "rule": "从攻击力 500 的怪兽看起。灰流丽在谁的回合插了进来？连锁结束后顺着箭头找攻击目标，再看战斗后为什么还能继续布置。"
+    },
+    "video": {
+      "id": "BV1Td4y1X7Yw",
+      "url": "https://www.bilibili.com/video/BV1Td4y1X7Yw/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "伊卡璐斯iKaRus",
+      "title": "灰流丽为什么在这时才出现？",
+      "format": "DC 杯回放 · 实机",
+      "segment": {
+        "start": 93,
+        "end": 123,
+        "cue": "先看上方用两只怪兽换出新怪兽。锁链横跨两张卡时记住数字 1 和 2，再看哪一张先消失。进战斗阶段后，蓝箭头最终指向谁？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 93,
+            "end": 105,
+            "label": "素材离场，新怪兽登场"
+          },
+          {
+            "start": 105,
+            "end": 114,
+            "label": "灰流丽接上连锁"
+          },
+          {
+            "start": 114,
+            "end": 123,
+            "label": "攻击指向左边的怪兽"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-yugioh-duel-links",
+    "title": "游戏王：决斗链接",
+    "titleEn": "Yu-Gi-Oh! Duel Links",
+    "year": 2016,
+    "releaseDate": "2016-11-17",
+    "yearNote": "按日本移动版首发日收录。这里研究国际服的高速决斗（Speed Duel），片段为 2021 年 KC 杯白龙对黑龙，画廊展示 PC 版界面。",
+    "yearSourceUrl": "https://www.konami.com/games/asia/en/topics/555/",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "游戏王",
+      "遊戲王",
+      "遊戯王",
+      "游戏王决斗链接",
+      "决斗联盟",
+      "決鬥聯盟",
+      "Duel Links",
+      "YuGiOh",
+      "YGO",
+      "DL",
+      "KC杯",
+      "集换式卡牌",
+      "TCG",
+      "CCG",
+      "高速决斗",
+      "角色技能",
+      "青眼白龙",
+      "真红眼黑龙"
+    ],
+    "mechanics": [
+      "小牌组构筑",
+      "角色技能",
+      "缩小战场",
+      "预埋陷阱",
+      "战斗前布置"
+    ],
+    "sourceLabel": "VIZ · 高速决斗的回合与角色技能",
+    "sourceUrl": "https://www.viz.com/blog/posts/yu-gi-oh-duel-links",
+    "url": "https://www.konami.com/yugioh/duel_links/en/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "高速决斗中，双方通常各有 4000 点生命，用 20 至 30 张主牌组搭配角色技能。每边有三个主要怪兽区和三个魔法与陷阱区。召唤、盖牌、攻击依然熟悉，战斗之后却直接进入结束阶段。一张等对方攻过来才翻开的陷阱，可能让对方连重新布防都来不及。",
+    "lesson": "场面最吓人时，先看手里的最后一张牌。假如对面只剩 200 点生命，场上却还有盖牌，眼前这只大怪兽要不要直接攻过去？把熟悉的第二主要阶段拿掉，玩家自然会在第一下攻击前多停一拍。",
+    "criticNote": {
+      "label": "Pocket Gamer · Sophia Aubrey Drake 评《决斗链接》",
+      "url": "https://www.pocketgamer.com/yu-gi-oh-duel-links/review/",
+      "text": "Sophia Aubrey Drake 在早期评测里把短局和愿意再来一局联系起来，也特别肯定角色演出的吸引力。仔细看，玩家省下的是连续布置的时间，王牌登场和反击那一刻仍然值得多给几个镜头。"
+    },
+    "designNote": {
+      "title": "少一个阶段，为什么反而更怕那张盖牌？",
+      "sections": [
+        {
+          "heading": "先决定要留什么，再按攻击",
+          "text": "在通常的大师规则下，还可以等怪兽打完再盖下防守牌。高速决斗把战斗阶段和结束阶段接在一起。假如对方只等你宣告攻击，翻开一张能改变战局的牌，你能不能撑到下一轮，就看出手前有没有留后路。",
+          "sources": [
+            {
+              "label": "VIZ · 两种对局的阶段差别",
+              "url": "https://www.viz.com/blog/posts/yu-gi-oh-duel-links"
+            }
+          ]
+        },
+        {
+          "heading": "看一眼三格，立刻知道哪里拥挤",
+          "text": "前排已经有两只怪兽，再放一只会占满三个主要怪兽区。若下一步还想从手里叫出帮手，得先想办法让出空位。把场面压到手机宽度时，留白本身就在提醒玩家，下一步还能把牌放在哪里。",
+          "sources": [
+            {
+              "label": "VIZ · 三个主要怪兽区和三个后场格",
+              "url": "https://www.viz.com/blog/posts/yu-gi-oh-duel-links"
+            }
+          ]
+        },
+        {
+          "heading": "开局露出角色，留下一条猜牌线索",
+          "text": "早期技能中，海马会让场上预先出现山，给龙族等怪兽提供加成。即便还没看到对方第一张怪兽，场地就已经透露了他可能想打的方向。给小原型做角色差异时，可以先试着只改开局的一件东西，让对手也能提前看见。",
+          "sources": [
+            {
+              "label": "VIZ · 初始场地技能示例",
+              "url": "https://www.viz.com/blog/posts/yu-gi-oh-duel-links"
+            },
+            {
+              "label": "KONAMI · 角色、卡组和对局回放",
+              "url": "https://www.konami.com/yugioh/duel_links/en/game/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样把本回合最后一次布防机会说清楚，又让熟手能一口气完成进攻？",
+      "impact": "从大师规则过来的玩家可能预期打完再盖牌。等画面切到对手回合，他才发现已错过窗口。若每次攻击都弹窗确认，短局就会被反复打断。",
+      "test": "给玩家一张当回合可以盖下的陷阱和一次看似能赢的进攻。第一版按钮只写进入战斗，第二版把战斗和结束两格紧挨着画出来。观察第一次失误后，第二局是否主动先盖牌，以及从整理完场面到出手多用了多久。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "打完就关门",
+        "days": 1,
+        "keep": "进攻之后不能再给自己补防守。",
+        "change": "玩家守一辆运货车，每轮抽两张工具牌，可把一张装到车头撞障碍，另一张留作护盾。点击出发后锁住所有装备，连续跑四段，剩余货物越多分越高。",
+        "build": "画车头和车尾两个格。钉板挡石头、软垫挡碰撞，前方显示第一道障碍和第二道的轮廓。只用点击装配和一个出发键。",
+        "playtest": "一版出发后允许换一次装备，一版完全锁死。看玩家是否会在锁死版主动研究第二道轮廓，还是只觉得输在看不清。"
+      },
+      {
+        "title": "最后一块跳板",
+        "days": 2,
+        "keep": "生命值很低的一方仍可靠盖住的信息逆转。",
+        "change": "双方各剩三步退路，每轮选一块暗板放在脚边。普通板能多向前一步，弹簧板能把冲过来的对手弹回两步，但对方不冲就白铺了。",
+        "build": "一条七格直线，每人各有两块普通板和一块弹簧板。先盖板，再同时选走或冲，电脑只看已揭开的记录。",
+        "playtest": "记下玩家何时第一次故意只走一步诱出弹簧板。第二局把用过的板摆在脚边，看这一策略是否更早出现。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#091535",
+        "#145CCA",
+        "#46D6FF",
+        "#F9D438"
+      ],
+      "composition": "PC 版沿用竖向战场。蓝色网格向远处收窄，左栏放大当前牌，右栏逐条记录动作，角色头像把生命值固定在战场的两个对角。",
+      "motion": "王牌出现时，中间的场地让给角色特写，左右栏仍然留在原处。等镜头收回，先从记录栏最后一行找出哪张牌改变了战局。",
+      "solo": "只做一个竖屏棋盘。角落用斜切头像框和大数字标出生命，翻开陷阱时短暂拉出卡图，收回到原格后再显示伤害。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/601510/",
+      "styles": [
+        "漫画风格",
+        "二次元渲染"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601510/ss_b3919714fbe1369b37daefa187171acde0a63211.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601510/ss_3376e710fc290597e5d4d587c3a37574a66cb288.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601510/ss_28cb35e136f88a8986eb4a9380ee38071fb899fd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601510/ss_9176ea906223d635d1211df03237c09536ba148d.1920x1080.jpg"
+      ],
+      "captions": [
+        "斜视战场两边分别是卡片说明与决斗记录",
+        "黑魔术师登场时，右侧保留召唤经过",
+        "青眼白龙特写旁，记录栏用编号标识连锁",
+        "卡组编辑器里，主牌组下方还有额外牌组"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601510/ss_b3919714fbe1369b37daefa187171acde0a63211.1920x1080.jpg",
+    "cardStudy": {
+      "group": "连锁与反制",
+      "order": 2,
+      "edition": "高速决斗 · KC 杯",
+      "rule": "上方有攻击力 2800 的融合怪兽，另一边只剩 200 点生命。等陷阱卡翻开，再看蓝色箭头指向谁。那 200 点生命最后守住了吗？"
+    },
+    "video": {
+      "id": "BV1ev411w7Ab",
+      "url": "https://www.bilibili.com/video/BV1ev411w7Ab/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "兵兵少年",
+      "title": "只剩 200 点生命，盖牌还能改写战斗吗？",
+      "format": "国际服 KC 杯 · 竖屏 · 实机",
+      "segment": {
+        "start": 181,
+        "end": 211,
+        "cue": "先盯上方攻击力 2800 的融合怪兽，再看陷阱卡和连锁数字。下方只剩 200 点生命，结算后却能向上发起攻击。找出战斗前消失的那只怪兽。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 181,
+            "end": 187,
+            "label": "融合怪兽落地"
+          },
+          {
+            "start": 187,
+            "end": 199,
+            "label": "翻开陷阱，观察连锁"
+          },
+          {
+            "start": 199,
+            "end": 211,
+            "label": "攻击箭头换了方向"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-shadowverse",
+    "title": "影之诗",
+    "titleEn": "Shadowverse CCG",
+    "year": 2016,
+    "releaseDate": "2016-06-17",
+    "releaseStatus": "原作国际服已停运",
+    "yearNote": "按 Cygames 于 2016 年 6 月 17 日发布的原版移动端收录。该作国际服于 2026 年 7 月 1 日（日本时间）停服。实机为 2023 年原作无限制模式，画廊使用原作早期画面。续作《Shadowverse: Worlds Beyond》另有规则。",
+    "yearSourceUrl": "https://www.cygames.co.jp/news/id-15492/",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "影之诗原版",
+      "影之詩",
+      "闇影詩章",
+      "シャドウバース",
+      "Shadowverse",
+      "SV",
+      "集换式卡牌",
+      "CCG",
+      "TCG",
+      "进化鬼",
+      "吸血鬼",
+      "进化点",
+      "随从进化",
+      "PP",
+      "EP",
+      "无限制"
+    ],
+    "mechanics": [
+      "使用点出牌",
+      "先后手补偿",
+      "随从进化",
+      "进化后攻击随从",
+      "突破守护"
+    ],
+    "sourceLabel": "gamebiz · 原作停服时间与后续作品",
+    "sourceUrl": "https://gamebiz.jp/news/423183",
+    "url": "https://www.cygames.co.jp/news/id-15492/",
+    "action": "查看原作发行资料",
+    "awards": [],
+    "core": "双方轮流花费每回合补充的使用点（PP）召唤随从、施放法术，设法把对方主战者的体力降到零。中盘开始，可以花有限的进化点（EP）让一名随从变强。通常刚上场的随从要等下一回合才能攻击，进化后却可以当场去撞对方的随从，给原来的队友腾出进攻机会。",
+    "lesson": "试着只盯住对方那名带守护的随从。你有一只上回合留下的主力，又刚打出一只小随从。此时让新兵进化去撞守护，老兵的攻击就能留给主战者。同一个进化点还可能悄悄改变另外两张牌的去向。",
+    "criticNote": {
+      "label": "KeenGamer · 2016 年《影之诗》评测",
+      "url": "https://www.keengamer.com/articles/reviews/shadowverse-review/",
+      "text": "KeenGamer 提到，进化让落后的一方也能找回主动，进化时卡画还会随之变化。重看一次交锋，试着把注意力从卡画移回场上，找出刚刚多出来的那次有效攻击。"
+    },
+    "designNote": {
+      "title": "进化给了谁一次额外的出手机会？",
+      "sections": [
+        {
+          "heading": "两种资源各管一个问题",
+          "text": "使用点决定这回合能把谁摆上桌。进化点则让已经上桌的某一位立刻改变作用。手里有大牌却暂时付不起费用时，一个刚刚够费的小随从加上一次进化，可能就能保住上一轮的主力。",
+          "sources": [
+            {
+              "label": "KeenGamer · 使用点、进化和攻守选择",
+              "url": "https://www.keengamer.com/articles/reviews/shadowverse-review/"
+            }
+          ]
+        },
+        {
+          "heading": "后手能提前一个回合回答",
+          "text": "原作的基础规则给先手两点进化点，从自己的第五回合开始用。后手有三点，从第四回合就能用。于是在后手即将拿到第一次进化机会时，先手多铺一名小随从还是只留一个大目标，风险就不一样了。",
+          "sources": [
+            {
+              "label": "YouthfulLaughter · 先后手的初始点数与进化时机",
+              "url": "https://youthfullaughter.wordpress.com/2016/08/12/games-shadowverse-evolving-and-building-your-first-deck/"
+            }
+          ]
+        },
+        {
+          "heading": "先清掉一面盾，另外八点就有去处",
+          "text": "看画廊第一张。对面有一名 4/5 的守护随从，下方有已经进化的 5/5，以及攻击力为 6 和 2 的队友。若用 5/5 突破守护，余下两名就能把对方主战者从 14 点打到 6 点。把进化值算清楚后，还得回头看看队友原本打不到谁。",
+          "sources": [
+            {
+              "label": "4Gamer · 早期 2Pick 模式的皇家护卫局面",
+              "url": "https://document.4gamer.net/games/321/G032147/20160905031/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "新随从进化后可以立刻交战，却通常不能立刻打对方主战者。怎么让玩家在花掉进化点前就明白？",
+      "impact": "如果只用一圈通用亮光表示可攻击，玩家容易把高攻击力当成本回合必定打出的伤害。拖向主战者时才被退回，会觉得刚刚的进化白花了。",
+      "test": "给玩家一个能行动的老随从、一张刚打出的新随从和最后一点进化点。第一版只预览进化后的数值，第二版同时描亮合法目标。记录玩家第一次进化给了谁，是否试图拖向不合法目标，以及能否解释另一张牌为何能直接进攻。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "新兵先开门",
+        "days": 1,
+        "keep": "给新单位提前行动的权利，老单位才有机会冲过防线。",
+        "change": "每轮增援一名搬运工，新人要休息一轮才能送货。仅有两枚哨子能让新人当场搬开路障，却不能直接送货。四轮内争取多送包裹。",
+        "build": "三格队伍、一个障碍数和一个送达计数。每人头顶只写力气，点一下哨子再点新人。用过的工人当轮变灰。",
+        "playtest": "把最后一轮的障碍强度提前显示。看玩家会不会宁可少送一件，也要留一枚哨子给最后一轮。"
+      },
+      {
+        "title": "红灯提前亮",
+        "days": 2,
+        "keep": "用一次更早的机会补偿后行动的一方。",
+        "change": "两名赛车手轮流打速度牌。每人都有一次加速，能把一张牌的速度翻倍。先开的人第三轮才能用，后开的人第二轮就能用。每轮领先者拿旗，五轮后旗多者赢。",
+        "build": "双方各有 1 至 5 五张牌，每张只用一次。电脑按三种预设顺序出牌。画两条短跑道和五面小旗，平手无人拿旗。",
+        "playtest": "让同一位玩家换边各跑一局，再让双方同时解锁加速。比较提前一轮是否真的让后手拿回一面旗，还是只改变了出牌顺序。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#171922",
+        "#A78A50",
+        "#3A74C7",
+        "#C63E40"
+      ],
+      "composition": "扇形手牌摊在下方，随从上场后缩成椭圆头像，蓝色攻击与红色体力分别压住左右两角。主战者旁边的金色小点和右侧绿色费用条分开摆放，便于区分两种资源。",
+      "motion": "盯着一名随从进化前后的两角数字，看新卡画缩回阵列的哪一个位置。再找守护边框什么时候消失，余下的队友立刻能打谁。",
+      "solo": "用同一张头像做暗色和高亮两个版本，进化时短暂放大再缩回原格。攻击和体力分放左右，单独用一排菱形记录有限的进化点。",
+      "difficulty": "适中",
+      "source": "https://document.4gamer.net/games/321/G032147/20160905031/",
+      "sourceLabel": "图 1 · 4Gamer 竞技场实战",
+      "shotSources": [
+        {
+          "label": "图 2、4 · 4Gamer 原作试玩",
+          "url": "https://www.4gamer.net/games/321/G032147/20160628069/"
+        },
+        {
+          "label": "图 3 · 4Gamer 早期卡组分析",
+          "url": "https://www.4gamer.net/games/321/G032147/20160624162/"
+        }
+      ],
+      "styles": [
+        "手绘插画",
+        "二次元渲染"
+      ],
+      "shots": [
+        "https://document.4gamer.net/games/321/G032147/20160905031/SS/034.jpg",
+        "https://www.4gamer.net/games/321/G032147/20160628069/SS/010.jpg",
+        "https://www.4gamer.net/games/321/G032147/20160624162/SS/003.jpg",
+        "https://www.4gamer.net/games/321/G032147/20160628069/SS/004.jpg"
+      ],
+      "captions": [
+        "对面仅有一面盾，下方哪只随从适合去撞？",
+        "开局换牌时，叉号标出要交回去的两张",
+        "四费随从进化前后的数值与额外召唤效果",
+        "战场中央的伤害数字和右侧剩余使用点"
+      ]
+    },
+    "image": "https://document.4gamer.net/games/321/G032147/20160905031/SS/034.jpg",
+    "cardStudy": {
+      "group": "连锁与反制",
+      "order": 3,
+      "edition": "原作 · 无限制进化鬼",
+      "rule": "先记住上方的 12 点体力，再分开看两件事。左侧随从何时进化成 4/4？右边的使用点又是何时从 5 降到 3 的？哪几次伤害把对方压到 2 点？下方还剩几个空位？"
+    },
+    "video": {
+      "id": "BV1zX4y1Y7kF",
+      "url": "https://www.bilibili.com/video/BV1zX4y1Y7kF/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "黑雪Games",
+      "title": "五个位置都满了，进化能再挤出多少伤害？",
+      "format": "初代 · 进化鬼 · 实机",
+      "segment": {
+        "start": 183,
+        "end": 213,
+        "cue": "上方主战者还剩 12 点体力。第五回合一开始，留意左端随从的攻防、右下的剩余费用和上方跳出的伤害数字。轮到对面前还剩几点？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 183,
+            "end": 193,
+            "label": "交接到己方第五回合"
+          },
+          {
+            "start": 193,
+            "end": 201,
+            "label": "左端随从变成 4/4"
+          },
+          {
+            "start": 201,
+            "end": 213,
+            "label": "逐笔结算，体力落到 2"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-mtg-arena",
+    "title": "万智牌竞技场",
+    "titleEn": "Magic: The Gathering Arena",
+    "year": 2019,
+    "releaseDate": "2019-09-26",
+    "yearNote": "按威世智宣布 PC 版结束公测的日期收录。这里讨论竞技场中的双人对局，和实体《万智牌》分开计年。",
+    "yearSourceUrl": "https://www.prnewswire.com/news-releases/magic-the-gathering-arena-completes-successful-open-beta-300925958.html",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "万智牌",
+      "万智牌：竞技场",
+      "MTGA",
+      "MTG Arena",
+      "Magic The Gathering",
+      "地牌",
+      "横置",
+      "留费",
+      "瞬间",
+      "优先权",
+      "堆叠",
+      "战斗诡计",
+      "集换式卡牌",
+      "CCG",
+      "TCG",
+      "PvP"
+    ],
+    "mechanics": [
+      "每回合下地",
+      "横置地牌支付法术力",
+      "防守方指定阻挡",
+      "瞬间响应与堆叠"
+    ],
+    "sourceLabel": "威世智 · 下地、施放咒语和战斗步骤",
+    "sourceUrl": "https://magic.wizards.com/en/how-to-play",
+    "url": "https://magic.wizards.com/en/mtgarena",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "双方从各自的套牌里抓起七张牌，每个自己的回合通常能放一张地。横置地牌产生法术力，花掉它召唤生物或施放其他咒语。进攻方挑选攻击者，防守方分配阻挡者，双方还可能在交战前施放瞬间。最常见的赢法是把对手的生命压到零。",
+    "lesson": "你的 2/2 冲向对面的 3/3，怎么看都是亏。可如果你有一块还没横置的树林，对手就得猜，手里是不是还有一张能把它变成 5/5 的牌？一个公开的资源状态，让一张藏在手里的牌有了威慑力。",
+    "criticNote": {
+      "label": "PC Gamer ·《万智牌竞技场》评测",
+      "url": "https://www.pcgamer.com/magic-the-gathering-arena-review/",
+      "text": "PC Gamer 提到，现实里一个眼神就能略过的响应机会，搬到屏幕上常要反复点击确认。再看一次对局，试着区分哪次停下来是真的想改主意，哪次只是等按钮亮。"
+    },
+    "designNote": {
+      "title": "把自己的 1/1 炸掉，怎样换来决定比赛的一击？",
+      "sections": [
+        {
+          "heading": "能翻到什么，组牌时就可以安排",
+          "text": "《无畏创新》能消灭自己的小生物。每成功消灭一个目标，它的操控者就从牌库顶往下翻，直到翻出一张神器或生物牌，再按咒语说明把它放上战场。设想用法术造出小兵，把牌库里的生物位置只留给大怪。小兵再弱，也能成为这次交换的起点。",
+          "sources": [
+            {
+              "label": "威世智 ·《无畏创新》牌面与裁定",
+              "url": "https://magic.wizards.com/en/news/feature/outlaws-of-thunder-junction-release-notes"
+            }
+          ]
+        },
+        {
+          "heading": "冲出去以后，选择权先交给对手",
+          "text": "换个小场面。你让普通的 2/2 进攻，对手若不挡，临时强化可以留给下次战斗。对手若让 3/3 挡住它，你才需要决定值不值得救。让两张牌先连上线、再扣血，给这个决定留出时间。",
+          "sources": [
+            {
+              "label": "威世智 · 从指定阻挡到战斗伤害",
+              "url": "https://magic.wizards.com/en/how-to-play"
+            }
+          ]
+        },
+        {
+          "heading": "谁最后出手，谁的效果先发生",
+          "text": "你给 2/2 施放临时加三点力量、三点防御力的咒语。对手趁它还没生效，补上两点伤害。双方都不再响应，后出的伤害先结算，2/2 死去，原来的强化也就失去了唯一目标。重放时试一次先等对手打伤害，再用强化回应。",
+          "sources": [
+            {
+              "label": "威世智 · 堆叠的结算顺序",
+              "url": "https://magic.wizards.com/en/news/feature/stack-and-its-tricks-2017-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "自动略过空档时，怎样保留玩家在伤害结算前出手的最后一次机会？",
+      "impact": "每一步都问要不要响应会拖慢战斗。若直接快进到扣血，玩家刚看清阻挡关系，就已经来不及救自己的生物。",
+      "test": "安排同一场三次进攻，只给玩家一张保护牌。第一版每个阶段都问，第二版在指定阻挡后突出可用的保护牌，并允许预先指定停顿步骤。记录无效确认次数，再问玩家有没有错过原本打算出手的时刻。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "桥头那盏灯",
+        "days": 1,
+        "keep": "让对手看见你还有一次出手的机会。",
+        "change": "两名跑者争过桥。亮着的信号灯既能提前换两步路，也能留到守桥人决定拦谁后再冲刺。灯亮时，守桥人不知道你手里有没有冲刺。",
+        "build": "画两条五格短桥，给玩家一盏灯、两张随机行动牌。电脑只读位置和灯的状态，倾向回避还有反击机会的路线。公开它选的路，再让玩家决定要不要点灯。",
+        "playtest": "用相同手牌重试一次，把灯对电脑隐藏。看看没有抽到冲刺时，玩家是否仍会刻意保留这盏灯。"
+      },
+      {
+        "title": "最后一把伞",
+        "days": 2,
+        "keep": "最后回应的动作先结算。",
+        "change": "三盆花要过一场暴雨。风会吹走已经撑开的伞，雨会打坏没伞的花。每次翻开一张天气牌，玩家都能在下一张揭晓前插入一次撑伞动作。",
+        "build": "画三盆各有两点耐久的花，给两把伞。每轮先翻一张雨牌，再翻一张风牌或晴牌。玩家可以在两次翻牌后任选一次撑伞。将动作与天气牌叠放，再从顶上逐张结算。",
+        "playtest": "同一场先雨后风的残局里，先放的伞会在风刮过后才撑开。把伞挪到最后，结果会怎样？看看玩家能否在结算前猜对。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#34424B",
+        "#C5AE89",
+        "#52ACF7",
+        "#F28A37"
+      ],
+      "composition": "头像固定在长桌两头，地牌贴近各自的头像，生物靠近中央。画面最忙时仍能借地牌的倾斜角度，迅速估出哪一边还有余力。",
+      "motion": "先看右侧放大的咒语，再沿着亮弧找它指向的位置。下一次进攻时，换成看生物前方的箭头和对手跟上的阻挡线。",
+      "solo": "一排地牌只画矩形和颜色符号。让被用过的牌明显倾斜，再用一根弧线连接咒语和目标。关掉数字提示，试试看还能不能认出剩下哪种颜色。",
+      "difficulty": "适中",
+      "source": "https://www.pcgamer.com/magic-the-gathering-arena-review/",
+      "styles": [
+        "手绘插画",
+        "风格化 3D"
+      ],
+      "shots": [
+        "https://cdn.mos.cms.futurecdn.net/jFDm4pRa4qLVPd6CDHSZA3.jpg",
+        "https://cdn.mos.cms.futurecdn.net/3LJUFAYYgmCVcRiQHBGT.jpg",
+        "https://cdn.mos.cms.futurecdn.net/zcCBhfnPAaDg59avTP6Gx4.jpg",
+        "https://cdn.mos.cms.futurecdn.net/CYrcRqDzifyjfMR6GdX7a5.jpg"
+      ],
+      "captions": [
+        "右侧咒语与蓝色目标弧线",
+        "七张起手牌里的三张山脉",
+        "攻击箭头与前排阻挡关系",
+        "牌库筛选和下方的费用分布"
+      ]
+    },
+    "image": "https://cdn.mos.cms.futurecdn.net/jFDm4pRa4qLVPd6CDHSZA3.jpg",
+    "cardStudy": {
+      "group": "资源与节奏",
+      "edition": "史迹 · 纯红无畏创新",
+      "rule": "先认准下方的 1/1。它成了己方《无畏创新》的目标，接替它的 10/10 随即进攻。看看上方两只小生物的位置，再追上方生命从 19 到 9 的变化。",
+      "order": 5
+    },
+    "video": {
+      "id": "BV1ri4y1L7Mt",
+      "url": "https://www.bilibili.com/video/BV1ri4y1L7Mt/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "寻水鹿丶大公",
+      "title": "一个 1/1 怎样变成 10/10 的攻击手？",
+      "format": "史迹 · 纯红无畏创新 · 实机",
+      "segment": {
+        "start": 489,
+        "end": 519,
+        "cue": "双方各有两个 1/1。等下方的红色法术放大，数一数横过来的地，再找那个被替换的小生物。看 10/10 斜过来进攻，上方的 19 点生命变成多少？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 489,
+            "end": 498,
+            "label": "双方铺出小生物"
+          },
+          {
+            "start": 498,
+            "end": 508,
+            "label": "无畏创新换出 10/10"
+          },
+          {
+            "start": 508,
+            "end": 519,
+            "label": "宣告进攻，19 变成 9"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-gwent",
+    "title": "巫师之昆特牌",
+    "titleEn": "GWENT: The Witcher Card Game",
+    "year": 2018,
+    "releaseDate": "2018-10-23",
+    "yearNote": "按 PC 独立版于 2018 年 10 月 23 日结束公测计年。这里分析的是独立版的双排对战，与《巫师 3》内置小游戏分开。",
+    "yearSourceUrl": "https://www.cdprojekt.com/en/media/news/gwent-comes-out-of-beta-official-launch-version-now-available-for-pc/",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "昆特牌",
+      "昆特",
+      "巫师：昆特牌",
+      "GWENT",
+      "昆特牌独立版",
+      "三局两胜",
+      "让过",
+      "牌差",
+      "点数",
+      "围攻北",
+      "北方领域",
+      "近战排",
+      "远程排",
+      "集换式卡牌",
+      "CCG",
+      "TCG",
+      "PvP"
+    ],
+    "mechanics": [
+      "近战与远程双排",
+      "战力比点",
+      "主动停手",
+      "跨小局保留手牌"
+    ],
+    "sourceLabel": "CD PROJEKT RED · 两排布阵与三局两胜",
+    "sourceUrl": "https://www.playgwent.com/en/join",
+    "url": "https://www.playgwent.com/en/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "双方轮流把单位放到近战排或远程排，也可以用特殊牌改变战况。两排的战力相加就是当前分数。玩家可以主动停手，这一小局就不能再出牌，但对方还能继续。双方都停手后比总分，先拿下两小局的一方获胜。没用掉的手牌随你进入下一小局。",
+    "lesson": "对方领先八点，已经停手。你手里恰好有一张九点和两张五点。花九点牌能省张数，花两张五点能把最强单牌藏到最后。若这是第一小局，还可以干脆认输。把同一题挪到决胜局，第三条路自然就消失了。",
+    "criticNote": {
+      "label": "Game Informer · Suriel Vazquez 评《巫师之昆特牌》",
+      "url": "https://gameinformer.com/review/gwent-the-witcher-card-game/from-diversion-to-main-attraction",
+      "text": "Vazquez 写到，先扔出一张大牌再停手，有机会逼对面多花一张去追，却也可能被一张解牌轻松化解。即使分差很大，他看到最后一次出牌前也不敢放松。"
+    },
+    "designNote": {
+      "title": "赢了分数，为什么还想早点停手？",
+      "sections": [
+        {
+          "heading": "先把两排加起来，再找出分差从哪来",
+          "text": "某个八点单位从场上消失，你没多放一张牌，双方分差已经向你这边挪了八点。看实机时先追对方总分的变化，再看己方这一步加了几点。把两件事拆开播，玩家更容易看清一次出牌的全部价值。",
+          "sources": [
+            {
+              "label": "CD PROJEKT RED · 两排战力与胜负",
+              "url": "https://www.playgwent.com/en/join"
+            }
+          ]
+        },
+        {
+          "heading": "主动停手，把下一道题留给对手",
+          "text": "领先五点时停手，对面只需一张六点就能反超。如果你又花一张四点，领先九点，对面可能得交两张。两种方案里，算一算自己和对方最后各剩几张。多逼出一张的同时，自己也付了一张。",
+          "sources": [
+            {
+              "label": "官方入门指南 · 停手后对方仍可继续出牌",
+              "url": "https://www.playgwent.com/en/news/19701/a-beginners-guide-to-gwent"
+            },
+            {
+              "label": "Game Informer · 提前收手的风险",
+              "url": "https://gameinformer.com/review/gwent-the-witcher-card-game/from-diversion-to-main-attraction"
+            }
+          ]
+        },
+        {
+          "heading": "留太多，下一次补牌也可能少拿",
+          "text": "按正式版更新后的规则，第二、三小局开局最多各补三张，手牌上限十张。留七张进下一局和留八张进下一局，都可能补到十张。多留一张有时只能换来多一次调度机会。看手牌优势时，顺手算算补完后的差距。",
+          "sources": [
+            {
+              "label": "CD PROJEKT RED · 新小局补牌与换牌上限",
+              "url": "https://www.playgwent.com/en/news/25285/mulligan-update-is-live"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让新玩家知道「停手」只放弃本小局之后的出牌机会，而整场比赛还会继续？",
+      "impact": "按钮像普通的结束回合，玩家会以为对手打完一张就轮回自己。按钮像投降，玩家又可能把所有强牌打光也不愿按。",
+      "test": "准备同一局领先六点、手里各剩四张的局面。第一版按钮只写「停手」，第二版长按时展示自己封住的手牌、对方还能继续和下一局预计手牌数。松手前让玩家预测双方接下来能做什么。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "花车巡游",
+        "days": 1,
+        "keep": "赢一场表演和保留压轴演员共用同一手牌。",
+        "change": "三条街各评一次人气，每名演员只登场一次。你和电脑轮流加人，喊收队后对方还能继续。先拿两条街就赢。",
+        "build": "各发五名人气为二、三、四、六、九的演员，每条街指定一种服色额外加两分。电脑领先三分就收队，落后时尽量用最小的牌追过。同分则先收队的一方获胜。",
+        "playtest": "固定第三街的服色，让九分演员正好能吃到加成。看玩家会不会在第一街少赢一点，甚至主动弃掉。"
+      },
+      {
+        "title": "多赢一分",
+        "days": 2,
+        "keep": "盯着分差，逼对方多花一步。",
+        "change": "两家面包店抢三笔订单。双方轮流加面包，先收手的一家锁定数量。多供货的拿单，超出对方一件以上的部分都算浪费。三单打完先比拿单数，再比浪费量。",
+        "build": "给两家各发一、二、四、五、七件装的面包各一箱，三轮共用库存。屏幕上放两个货架和一把差值尺，结算时把多余的面包掉进回收筐。",
+        "playtest": "同一份库存试两局。先隐藏差值尺，再显示「多一件就能反超」的位置，看玩家会不会开始留小箱子。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#212826",
+        "#795A3D",
+        "#C5A260",
+        "#70A583"
+      ],
+      "composition": "两条战线贴着中线铺开，营火、石板和两侧的领袖围成一圈暗框。每排的战力小计靠右排列，大号总分紧挨中央，满场牌也能先看懂谁在赢。",
+      "motion": "沿着火球看它落在哪一排，再把视线移到右边的数字。对比冰刺横扫一整排和单个单位的金色边框，两种效果各自圈出了多大的作用范围？",
+      "solo": "用四条灰褐色底板承托插画剪影，右侧分列小计和总计。只给刚刚改变战力的单位补一圈亮边，看玩家能不能倒推出分差为什么变了。",
+      "difficulty": "适中",
+      "source": "https://gameinformer.com/review/gwent-the-witcher-card-game/from-diversion-to-main-attraction",
+      "styles": [
+        "手绘插画",
+        "风格化 3D"
+      ],
+      "shots": [
+        "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/2018/11/01/530eafbb/GwentReview2.jpg.webp",
+        "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/2018/11/01/530eafbb/GwentReview4.jpg.webp",
+        "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/2018/11/01/530eafbb/GwentReview3.jpg.webp",
+        "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/2018/11/01/530eafbb/Gwentreview1.jpg.webp"
+      ],
+      "captions": [
+        "近战排连片金框与右侧总分",
+        "离开后排的火球越过中线",
+        "冰刺沿着一整排展开",
+        "蓝色浪头覆盖上下两排"
+      ]
+    },
+    "image": "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/2018/11/01/530eafbb/GwentReview2.jpg.webp",
+    "cardStudy": {
+      "group": "资源与节奏",
+      "edition": "围攻北对阵同化帝",
+      "rule": "从下方 14 比上方 7 开始看。上方先降到 5 点，补了一张八点牌后回到 13 点。等它离场，上方只剩 5。再看下方怎样涨到 28，哪一次变化最值得对手再花一张牌去追？",
+      "order": 6
+    },
+    "video": {
+      "id": "BV1NP4y1M7kh",
+      "url": "https://www.bilibili.com/video/BV1NP4y1M7kh/?p=2",
+      "page": 2,
+      "provider": "bilibili",
+      "creator": "月报组",
+      "title": "对手刚补了 8 点，为什么转眼又没了？",
+      "format": "围攻北方对同化帝国 · 第 2 P · 实机",
+      "segment": {
+        "start": 319,
+        "end": 349,
+        "cue": "从右侧的 7 比 14 开始看。下方先拉开分差，对面追加一张 8 点牌。等这张牌离场，再看右下方的总分和下方还剩几张手牌。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 319,
+            "end": 331,
+            "label": "先看右侧总分变化"
+          },
+          {
+            "start": 331,
+            "end": 338,
+            "label": "对方补上 8 点单位"
+          },
+          {
+            "start": 338,
+            "end": 349,
+            "label": "移走目标，分差再次拉开"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-legends-of-runeterra",
+    "title": "符文之地传说",
+    "titleEn": "Legends of Runeterra",
+    "year": 2020,
+    "releaseDate": "2020-04-30",
+    "yearNote": "按拳头公布的正式上线日计，PC 端 1.0 补丁于 4 月 28 日先行推出。这里观察玩家对玩家的构筑对战，和单人「英雄之路」分开。",
+    "yearSourceUrl": "https://playruneterra.com/en-us/news/launch-announcement-faq/",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "符文之地传奇",
+      "符文大地传说",
+      "符文大地傳說",
+      "LoR",
+      "英雄联盟卡牌",
+      "英雄联盟",
+      "法术法力",
+      "攻击指令",
+      "进攻权",
+      "阻挡",
+      "人马",
+      "集换式卡牌",
+      "CCG",
+      "TCG",
+      "PvP"
+    ],
+    "mechanics": [
+      "攻防权轮换",
+      "交替行动",
+      "储存法术法力",
+      "逐个分配阻挡者"
+    ],
+    "sourceLabel": "拳头游戏 · 对局中的进攻、阻挡与行动顺序",
+    "sourceUrl": "https://support.riotgames.com/en-us/legends-of-runeterra/gameplay/round-faq/",
+    "url": "https://playruneterra.com/en-us/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "双方在同一轮里交替行动，通常每轮轮换一次进攻权。有攻击标记的一方能把单位推到前线，对方再派单位逐个阻挡，还能用法术改变结果。双方接连让过，才进入下一轮。最多三点没花完的法力可以留下，之后专供法术使用。把敌方主堡生命打到零即可获胜。",
+    "lesson": "对面空场，你有一个三攻单位和一个两攻援军。先打能立刻威胁三点。先下援军，看似能打五点，却给了对手一个召唤阻挡者的机会。只换一下召唤和进攻的顺序，场上的最优解就可能变了。",
+    "criticNote": {
+      "label": "PC Gamer ·《符文之地传说》评测",
+      "url": "https://www.pcgamer.com/legends-of-runeterra-review/",
+      "text": "PC Gamer 认为，法术法力既能把昂贵法术的登场时间提前，也让起手不顺时少受一点惩罚。评测还提到，交互太复杂时可以借助预览功能，看一眼当下的攻防和法术结算后会留下什么。"
+    },
+    "designNote": {
+      "title": "轮到你进攻，为什么不先多下一名援军？",
+      "sections": [
+        {
+          "heading": "一次召唤，给双方各添了一个机会",
+          "text": "攻击标记刚到手时，先看对方后排有没有能挡的人。直接宣告攻击，防守方通常只能从已在场的单位里挑人阻挡，再设法用法术补救。你若先召唤一名普通单位，行动权就到了对手手上，他有机会赶在开战前补兵。",
+          "sources": [
+            {
+              "label": "拳头游戏 · 何时立刻进攻",
+              "url": "https://support.riotgames.com/en-us/legends-of-runeterra/gameplay/round-faq/"
+            }
+          ]
+        },
+        {
+          "heading": "两种蓝点，能买到的东西不同",
+          "text": "假设本轮有四点普通法力，之前存了两点法术法力。你可以用三点召唤一个单位，再拿剩下的一点和存下的两点施放三费法术。直接改成两名三费单位就不行了。把两种点数分开排，玩家一眼就能估出还可防哪一手。",
+          "sources": [
+            {
+              "label": "拳头游戏 · 法术法力如何储存和消耗",
+              "url": "https://support.riotgames.com/en-us/legends-of-runeterra/gameplay/let-s-talk-about-mana"
+            }
+          ]
+        },
+        {
+          "heading": "挡住之后，空格也能留下一点信息",
+          "text": "一个普通攻击者已经被确认阻挡。哪怕拦路者随后被法术移走，原位留下的蓝框仍提示这次进攻已经被挡住。带有冲击效果的攻击者则有例外。保留这个空框，能解释为什么眼前明明没人，主堡却没再扣血。",
+          "sources": [
+            {
+              "label": "拳头游戏 · 阻挡确认后的空位与 Overwhelm 例外",
+              "url": "https://support.riotgames.com/en-us/legends-of-runeterra/gameplay/round-faq/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家刚完成一次阻挡，怎样让他看出还有谁能出牌，以及哪次结算可能改变刚才的结果？",
+      "impact": "对手施放法术时，原有的攻防数值可能失效。预览若没及时重算，玩家会把旧数值当成最终伤害，或以为自己的阻挡被取消了。",
+      "test": "摆两组攻防，电脑在阻挡后固定给一个单位加两攻。一版只更新单位数字，另一版同时保留对位线并更新预计主堡损失。分别在法术前后让玩家指出哪路会漏伤害、预计漏几点。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "抢跑接力",
+        "days": 1,
+        "keep": "先补人就给对方一次准备的机会。",
+        "change": "三名跑者冲闸。你能立刻起跑，也能多叫一名跑者，但每次叫人，守门人就有机会多关一扇门。三次比赛累计冲线分。",
+        "build": "画三条短道和一排待命跑者，把每轮守门人下一步要关的门亮出来。点人加入或直接点发令枪，跑过的选手按胸前数字计分。",
+        "playtest": "安排一关立刻起跑得三分、补人反而只得两分。观察玩家在第二次遇到同一局面时会不会提前发令。"
+      },
+      {
+        "title": "夜班电池",
+        "days": 2,
+        "keep": "本轮没用的资源下轮仍有用处，但用途受限。",
+        "change": "四轮接送旅客，普通电量能发车，也能给车辆加速。剩电最多存两格，存下来的电只能加速，不能再发一辆车。",
+        "build": "画三站和六名带末班期限的乘客。每轮给三格电，发车耗两格，每加速一站耗一格。把剩电移到小电池，优先供下一轮加速。",
+        "playtest": "给第一轮一个近客、第二轮一个远客。去掉小电池再跑一局，看玩家会不会为了保留加速机会而主动少跑一站。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#235A46",
+        "#BB995C",
+        "#318BE2",
+        "#C64640"
+      ],
+      "composition": "草地中央留给交战的横牌，后排单位保持直立。左侧两颗水晶显示主堡生命，右侧的圆形按钮和蓝点提示现在轮到谁，以及还付得起什么。",
+      "motion": "看后排单位移向中线时怎样从竖版变成宽幅。确认阻挡后再观察两张牌上下对齐，法术插入时追踪目标，直到左边水晶上的数字停稳。",
+      "solo": "先画两排小头像和一条空战线。让奔赴前线的牌扩宽，给每对攻防牌同一条中轴，按钮上同时写明动作和操作者。",
+      "difficulty": "适中",
+      "source": "https://www.pcgamer.com/legends-of-runeterra-review/",
+      "styles": [
+        "手绘插画",
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "shots": [
+        "https://cdn.mos.cms.futurecdn.net/zKMzDoLbcRx5vVVvT6tD3-1280-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/922wkL5ji4yoeLPahYZrT-1280-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/vkJa9NHGVokPQ57LMLY2a3-1280-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/HqWMcSg3ZmYPbBGESdPz9W.jpg"
+      ],
+      "captions": [
+        "六名攻击者压上，右侧可选择跳过阻挡",
+        "六名攻击者面前，只有三处排上阻挡",
+        "一道亮光连起两边的单位",
+        "教学对局里单独一组攻防的上下对位"
+      ],
+      "shotSources": [
+        {
+          "label": "图 4 · PC Gamer 教学对局",
+          "url": "https://www.pcgamer.com/legends-of-runeterra-ephemeral-tutorial-guide/"
+        }
+      ]
+    },
+    "image": "https://cdn.mos.cms.futurecdn.net/zKMzDoLbcRx5vVVvT6tD3-1280-80.jpg",
+    "cardStudy": {
+      "group": "资源与节奏",
+      "edition": "双人构筑 · 对战",
+      "rule": "上方把 0/4 和 2/2 推上前线，下方派出 2/1。先猜会漏几滴血，再看法术指向哪一张牌。结算后下方从 20 降到 16，哪一步改变了原先的计算？",
+      "order": 7
+    },
+    "video": {
+      "id": "BV16RhXz5EuU",
+      "url": "https://www.bilibili.com/video/BV16RhXz5EuU/?p=2",
+      "page": 2,
+      "provider": "bilibili",
+      "creator": "时墨雨空",
+      "title": "格挡人选定了，为什么还会多掉血？",
+      "format": "玩家对战 · 第 2 P · 实机",
+      "segment": {
+        "start": 65,
+        "end": 95,
+        "cue": "上方先把 0/4 推到中间，2/2 跟上。留意下方的 2/1 移到哪一列，以及中央法术的蓝线指向谁。最后看左侧蓝色主堡从 20 降到 16。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 65,
+            "end": 75,
+            "label": "上方增加一个单位"
+          },
+          {
+            "start": 75,
+            "end": 84,
+            "label": "攻方排队，防方安排格挡"
+          },
+          {
+            "start": 84,
+            "end": 95,
+            "label": "法术改变战斗结果"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-marvel-snap",
+    "title": "漫威终极逆转",
+    "titleEn": "MARVEL SNAP",
+    "year": 2022,
+    "releaseDate": "2022-10-18",
+    "yearNote": "按国际版 2022 年 10 月 18 日全球上线记。这里看普通对战，画廊同时展示电脑和手机布局。",
+    "yearSourceUrl": "https://marvelsnap.com/goodbye-beta-hello-future/",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "漫威",
+      "Marvel Snap",
+      "终极逆转",
+      "集换式卡牌",
+      "CCG",
+      "三路争夺",
+      "同时出牌",
+      "地形",
+      "揭示",
+      "先手",
+      "撤退",
+      "预判"
+    ],
+    "mechanics": [
+      "十二张牌组",
+      "六回合抢占两区",
+      "同时选牌、依次揭示",
+      "区域规则变化",
+      "加倍与撤退"
+    ],
+    "sourceLabel": "Blizzard Watch · 区域计分和翻牌顺序",
+    "sourceUrl": "https://blizzardwatch.com/2022/10/18/getting-started-marvel-snap/",
+    "url": "https://marvelsnap.com/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "带十二张牌上场，通常打六回合。双方各自花能量，把牌扣在三个区域里，等两人都确认才依次翻开。每个区域有自己的规则，双方各有四个位置。结束时，战力更高的一方拿下这一区，拿下两区就赢。你还可以加倍，或者提前撤退，少丢一些魔方。",
+    "lesson": "最后一回合，你左路领先九点，中路落后两点，右路落后三点。手里只够打出一张四点牌。中、右两路补哪边都能暂时翻盘，问题是对手准备守哪边？先猜他会把最后一张放在哪里，再翻牌验算。",
+    "criticNote": {
+      "label": "GamesRadar+ · Josh West 评《MARVEL SNAP》",
+      "url": "https://www.gamesradar.com/marvel-snap-review/",
+      "text": "Josh West 喜欢这种很快就能尝到自己算准了的感觉。他特别提到，区域规则会改变同一张牌的价值，加倍又给了弱势方虚张声势的机会。值得留意的是，哪怕对手最后选择撤退，你也未必知道这回究竟猜对了没有。"
+    },
+    "designNote": {
+      "title": "明明赢了二十点，为什么还怕对面那张小牌？",
+      "sections": [
+        {
+          "heading": "算完一个区域，先别把三个分数加起来",
+          "text": "结算时，下方左路二十一比十九，中路十五比负八，右路九比十五。盖住中间那列，光看两侧还找不出赢家。揭开后才看出关键是拿下第二个区域。若中路刚好打平，两侧又各赢一处，才要回头比较总战力。",
+          "sources": [
+            {
+              "label": "Blizzard Watch · 两区获胜与平局比较",
+              "url": "https://blizzardwatch.com/2022/10/18/getting-started-marvel-snap/"
+            }
+          ]
+        },
+        {
+          "heading": "猜中位置，还得看谁先翻牌",
+          "text": "对面这回合要下一张低费牌，你有一个能消灭同区已翻开低费牌的效果。双方都选中了右边，如果你的效果先结算，目标可能还扣着。出牌前看一下哪一方的名字发亮，再判断这一手是否来得及。",
+          "sources": [
+            {
+              "label": "Blizzard Watch · 用两张低费牌演示揭示先后",
+              "url": "https://blizzardwatch.com/2022/10/18/getting-started-marvel-snap/"
+            }
+          ]
+        },
+        {
+          "heading": "多给对手一次选择，提前制造悬念",
+          "text": "一方加倍后，另一方要拿自己的手牌和眼下的场面去判断还值不值得跟。试着在一局视频里遮住底部手牌，只看落点猜他为什么此时加倍。等下一张牌翻开，看看它是否解释了刚才的决定。",
+          "sources": [
+            {
+              "label": "GamesRadar+ · 加倍、撤退与虚张声势",
+              "url": "https://www.gamesradar.com/marvel-snap-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "当一张牌同时改变三个区域的战力，怎样让玩家一眼看懂是哪一路翻盘了？",
+      "impact": "若揭示、减分和胜负标记同时跳完，玩家往往只记得最大的爆炸。下一局遇到同样的牌，还是猜不准该把它放在哪里。",
+      "test": "固定一次能改变两区归属的结算。甲版三路同时更新，乙版按来源牌、受影响目标、区域易主依次点亮，保持总时长相同。请人复述原先领先的两路和最后失掉的那一路，比较答对率。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "散场调度",
+        "days": 1,
+        "keep": "同时做决定，赢在资源刚好落在需要的位置。",
+        "change": "两位调度员各有四辆容量不同的车。四轮里每人暗选一辆车去三个出口之一，两车同到会堵住，容量小的先走，大车下轮才清客。散场时接走更多人获胜。",
+        "build": "画三条人数不同的队列，做四枚容量按钮和一个简单的对手。点车再点出口，揭晓后用一条进度条展示滞留车辆。",
+        "playtest": "安排一处明显最长的队伍。看看玩家第二局会不会主动让开它，先拿另外两个出口的乘客。"
+      },
+      {
+        "title": "逆风接力",
+        "days": 2,
+        "keep": "出手顺序会改变同一张牌的效果。",
+        "change": "两人各有一名跑者和三种动作。冲刺前进三格，跟跑复制对手刚跑的距离，设障让随后经过的人停一步。每轮领先者先动，六轮后比距离。",
+        "build": "只画两条跑道和一个先手灯。双方暗选动作，依次播放，跟跑落空时保留一秒脚印说明原因。",
+        "playtest": "给新玩家看两次相同的动作组合，只交换先手。等第三轮，看他会不会先看灯再点跟跑。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#17132D",
+        "#6247B9",
+        "#26A4EF",
+        "#F2AA3E",
+        "#DA385A"
+      ],
+      "composition": "三块六边形地标横着排在桌面中央，双方的分数紧贴地标上下边。电脑画面把头像和能量移到两侧，手机画面把手牌压到最下方，视线始终可以沿同一列对比双方。",
+      "motion": "盯住一张翻开的牌，再追踪它送到别处的光束。特效最亮时先记下目标，光散后看紧贴地标的数字，确认哪一路换了领先方。",
+      "solo": "画三块六边形和六个总分框。翻牌时让卡片横向压扁再展开，只给改变归属的分数框描一圈亮边。",
+      "difficulty": "适中",
+      "styles": [
+        "漫画风格",
+        "手绘插画",
+        "霓虹光效"
+      ],
+      "source": "https://store.steampowered.com/app/1997040/Marvel_Snap/",
+      "sourceLabel": "图源 1、2 · Steam",
+      "shotSources": [
+        {
+          "label": "图源 3、4 · GamesRadar+",
+          "url": "https://www.gamesradar.com/marvel-snap-review/"
+        }
+      ],
+      "shots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997040/19ca9629dd7846507d6fe0f8374fda8f290d19d8/ss_19ca9629dd7846507d6fe0f8374fda8f290d19d8.1920x1080.jpg?t=1782145280",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997040/7f1670ed0cc90cb56894f0652c7185b2f87d18a5/ss_7f1670ed0cc90cb56894f0652c7185b2f87d18a5.1920x1080.jpg?t=1782145280",
+        "https://cdn.mos.cms.futurecdn.net/eiQZgy7rWaFZv5Ne2DyugU.jpg",
+        "https://cdn.mos.cms.futurecdn.net/gYyCSTPudCceyPiVUSbAqU.jpg"
+      ],
+      "captions": [
+        "终局三路战力与光束目标",
+        "绿色效果从中路向两侧扩散",
+        "竖屏手牌和横穿棋盘的盾牌",
+        "中路结算特效与相邻分数"
+      ]
+    },
+    "cardStudy": {
+      "group": "短局与预判",
+      "edition": "奥丁揭示",
+      "rule": "盯住中路那张负八点的恶鬼。奥丁揭示后，它从哪一边飞到哪一边？右路只拿到九点，为什么这一局依旧赢了？",
+      "order": 8
+    },
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997040/19ca9629dd7846507d6fe0f8374fda8f290d19d8/ss_19ca9629dd7846507d6fe0f8374fda8f290d19d8.1920x1080.jpg?t=1782145280",
+    "video": {
+      "id": "BV1RT1SYnEii",
+      "url": "https://www.bilibili.com/video/BV1RT1SYnEii/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "奥米霸",
+      "title": "为什么一张负 8 的牌反而帮了忙？",
+      "format": "奥丁揭示 · 竖屏 · 实机",
+      "segment": {
+        "start": 2,
+        "end": 32,
+        "cue": "右路下方只有 9 点，对面有 15 点。先别急着补右边，盯住负 8 的恶鬼。它飞回上半场后，看左路的 21 比 19 和中路的 15 比负 8，哪两路决定了胜负？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 2,
+            "end": 13,
+            "label": "先判断三路领先方"
+          },
+          {
+            "start": 13,
+            "end": 21,
+            "label": "揭示再触发，恶鬼换边"
+          },
+          {
+            "start": 21,
+            "end": 32,
+            "label": "重算中路，核对两路胜负"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-pokemon-tcg-pocket",
+    "title": "宝可梦集换式卡牌游戏口袋版",
+    "titleEn": "Pokémon Trading Card Game Pocket",
+    "year": 2024,
+    "releaseDate": "2024-10-30",
+    "yearSourceUrl": "https://dena.com/intl/news/4743/",
+    "yearNote": "按 DeNA 公布的 2024 年 10 月 30 日正式上线日期收录。这里看手机口袋版的玩家对战，选段使用拥有一百八十点生命的暴鲤龙 ex。",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "宝可梦",
+      "宝可梦卡牌",
+      "宝可梦集换式卡牌游戏",
+      "寶可夢集換式卡牌遊戲口袋版",
+      "Pokémon TCG Pocket",
+      "Pokemon TCG Pocket",
+      "PTCGP",
+      "PTCG Pocket",
+      "TCG",
+      "能量区",
+      "进化",
+      "备战区",
+      "暴鲤龙ex",
+      "鲤鱼王"
+    ],
+    "mechanics": [
+      "二十张牌组",
+      "能量分配",
+      "战斗区与备战区轮换",
+      "叠牌进化",
+      "先得三分"
+    ],
+    "sourceLabel": "Serebii · 牌组、能量区和得分规则",
+    "sourceUrl": "https://www.serebii.net/tcgpocket/battles.shtml",
+    "url": "https://tcgpocket.pokemon.com/en-us/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "用二十张牌组一副牌，前面一只宝可梦出战，后面最多三只备战。能量区通常每回合提供一枚能量，可以给前排，也可以提前给后排。集齐招式需要的能量才可攻击，攻击后轮到对方。击倒普通宝可梦得一分，片中的暴鲤龙 ex 被击倒会送出两分，先得三分就赢。",
+    "lesson": "看见一只三十点生命的鲤鱼王，先别只算它还能挨几下。数数它身上的能量，再看对手的手牌有几张。只要有机会进化并凑齐四枚合适的能量，下一次攻击就可能打出一百四十点伤害。最弱的前排有时是最该立刻处理的目标。",
+    "criticNote": {
+      "label": "Big Red Barrel · Jamie 评《Pokémon TCG Pocket》",
+      "url": "https://www.bigredbarrel.com/2024/11/05/pokemon-trading-card-game-pocket-review/",
+      "text": "Jamie 举了两张训练家牌的例子。博士的研究让你多抽两张，娜姿让对手把战斗中的宝可梦换下去。当对手后排还没准备好时，迫使他换人的价值可能高过自己再抽两张。小牌组也能留下值得犹豫的选择。"
+    },
+    "designNote": {
+      "title": "只有三十点生命的前排，怎么撑到进化那一刻？",
+      "sections": [
+        {
+          "heading": "能量给前面，还是给下一只？",
+          "text": "能量区里的能量留到下回合，并不会自动攒出两枚。当前排已经能用招式，多出来的这一枚就能交给后排。观察对手最后一次分配，往往比猜他摸到什么牌更容易判断下一只主力。",
+          "sources": [
+            {
+              "label": "Serebii · 能量的生成与弃置",
+              "url": "https://www.serebii.net/tcgpocket/battles.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "把进化前后的两张牌连着看",
+          "text": "片中前排从三十点生命变成一百八十点。暴鲤龙 ex 的招式要求三个水能量和一个任意属性的能量，伤害达到一百四十。画面上进化只花了一瞬间，能立刻出招的条件却得提前准备。回放时，记下进化前就在牌上的能量。",
+          "sources": [
+            {
+              "label": "Serebii · 暴鲤龙 ex 的生命值与招式费用",
+              "url": "https://www.serebii.net/tcgpocket/mythicalisland/018.shtml"
+            },
+            {
+              "label": "Card Gamer · 进化、攻击和撤退",
+              "url": "https://cardgamer.com/guides/battle-and-build-decks-in-pokemon-tcg-pocket/"
+            }
+          ]
+        },
+        {
+          "heading": "多拿一分，会改变换人的时机",
+          "text": "假设对方已经拿了一分。你的普通前排倒下，对手会升到两分，后排还有机会上场。若让受伤的暴鲤龙 ex 继续扛，一旦倒下，对方就凑齐三分。此时，哪怕要弃掉一些能量，撤退也可能是划算的。",
+          "sources": [
+            {
+              "label": "Serebii · 三分制与宝可梦 ex 的风险",
+              "url": "https://www.serebii.net/tcgpocket/preview/"
+            },
+            {
+              "label": "Serebii · 暴鲤龙 ex 被击倒的分值",
+              "url": "https://www.serebii.net/tcgpocket/mythicalisland/018.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让玩家在进化之前，就能看出一个暂时很弱的目标蓄了多少力？",
+      "impact": "只给进化后的大招做强烈反馈，输家容易以为对手纯靠神抽。若准备过程能被看见，玩家就有理由提早换人、抢攻或者保住下一位主力。",
+      "test": "用同一手牌录制两段对战。甲版只显示生命和已有能量，乙版在每次附能时额外放大能量图标，并保留原位置。进化前暂停，让看过规则的人挑下回合最危险的一张牌，记录他能不能说出还差几枚能量。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "维修站接力",
+        "days": 1,
+        "keep": "当下能用的资源也能提前交给下一位队员。",
+        "change": "两台机器人轮流清障，前台每轮发热，后台慢慢散热。每轮只有一枚电池，给前台马上清一格，给后台攒满三枚，换到前台时自动清五格。六轮内清完八格就过关。",
+        "build": "画一条八格轨道和两台机器，每轮先点一台充电，再决定是否换班。前台连续工作三轮就要强制休息一轮。",
+        "playtest": "看玩家会不会在第一台机器过热前就主动换班。再取消下一轮热度预告，比较漏掉几次充电机会。"
+      },
+      {
+        "title": "小艇变巨轮",
+        "days": 2,
+        "keep": "进化前后的价值和风险一起变大。",
+        "change": "两艘小艇轮流出海，每轮可送一箱货或留在港内装一块船板。装满两块变大船，一次送三箱，撞礁却要赔两箱。五轮后看总交付量。",
+        "build": "用五张预排的天气牌，公开本轮和下轮的浪高。每轮点选一艘船，再点出港或改装，小艇能越过大船过不去的浅滩。",
+        "playtest": "让同一片浅滩分别出现在第二和第四轮，看看熟悉规则的人会提前改装，还是刻意留下一艘小艇。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#E9F2F7",
+        "#77D1F4",
+        "#5269A8",
+        "#F8D542",
+        "#F26A39"
+      ],
+      "composition": "两张出战卡在屏幕中央竖着相对，备战位退到更靠近手牌的地方。浅色桌面让插画和生命值更显眼，能量区留在右下角，拇指从那里出发就能点到队员。",
+      "motion": "先看能量图标从右下角移向哪张牌。发动招式时，卡面抬起、放大，招式名斜着掠过，再回到桌上看对面剩余的生命。",
+      "solo": "用两张竖卡和一排空框表示前后排。把能量画成小圆点，附上后吸到卡片下沿，进化时保留这些圆点，单独替换卡面。",
+      "difficulty": "友好",
+      "styles": [
+        "手绘插画",
+        "卡通造型"
+      ],
+      "source": "https://www.serebii.net/tcgpocket/battles.shtml",
+      "sourceLabel": "图源 1 · Serebii",
+      "shotSources": [
+        {
+          "label": "图源 2 · Card Gamer",
+          "url": "https://cardgamer.com/guides/battle-and-build-decks-in-pokemon-tcg-pocket/"
+        },
+        {
+          "label": "图源 3、4 · Serebii",
+          "url": "https://www.serebii.net/tcgpocket/preview/"
+        }
+      ],
+      "shots": [
+        "https://www.serebii.net/tcgpocket/battlemechanics.jpg",
+        "https://cardgamer.com/wp-content/uploads/2024/10/pokemon-tcg-battling-1024x576.jpg",
+        "https://www.serebii.net/tcgpocket/preview/energy.jpg",
+        "https://www.serebii.net/tcgpocket/preview/battles.jpg"
+      ],
+      "captions": [
+        "喷火龙 ex 与雷丘的战斗位置",
+        "出战卡、备战卡与手牌在桌上的关系",
+        "右下角能量区及下一枚能量的提示",
+        "发动招式时放大的卡面和斜切标题"
+      ]
+    },
+    "cardStudy": {
+      "group": "短局与预判",
+      "edition": "暴鲤龙 ex",
+      "rule": "先盯住前排三十点生命的小卡。进化到一百八十点后，为什么它马上就能打出一百四十点伤害？回头看进化前已经附在卡上的能量。",
+      "order": 9
+    },
+    "image": "https://www.serebii.net/tcgpocket/battlemechanics.jpg",
+    "video": {
+      "id": "BV1hbdYYtEz6",
+      "url": "https://www.bilibili.com/video/BV1hbdYYtEz6/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "BaileyD",
+      "title": "30 点体力的前排，为什么敢留在场上？",
+      "format": "暴鲤龙 ex 对假面喵 · 竖屏 · 实机",
+      "segment": {
+        "start": 346,
+        "end": 376,
+        "cue": "看中间的手机画面。下方战斗位从 30 点体力变成 180 点，再留意玩家看过哪些手牌，攻击命中时跳出的 140 和对面空出来的战斗位。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 346,
+            "end": 354,
+            "label": "确认战斗位和备战区"
+          },
+          {
+            "start": 354,
+            "end": 367,
+            "label": "暴鲤龙 ex 进化登场"
+          },
+          {
+            "start": 367,
+            "end": 376,
+            "label": "打出 140，击倒前排"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-clash-royale",
+    "title": "皇室战争",
+    "titleEn": "Clash Royale",
+    "year": 2016,
+    "releaseDate": "2016-03-02",
+    "yearSourceUrl": "https://supercell.com/en/games/clashroyale/blog/release-notes/season-9/",
+    "yearNote": "按 Supercell 公布的 2016 年 3 月 2 日全球上线记。这里观察常规一对一的两路攻防，截图来自早期版本，选段是 2023 年的速猪卡组。",
+    "genres": [
+      "卡牌",
+      "策略",
+      "卡牌对战"
+    ],
+    "tags": [
+      "部落冲突：皇室战争",
+      "部落冲突皇室战争",
+      "CR",
+      "Clash Royale",
+      "即时策略",
+      "塔防",
+      "攻防转换",
+      "双线",
+      "桥头",
+      "圣水",
+      "速猪",
+      "野猪骑士",
+      "加农炮",
+      "火枪手"
+    ],
+    "mechanics": [
+      "八张卡循环",
+      "圣水实时回复",
+      "双桥分兵",
+      "建筑拉扯",
+      "防守反击"
+    ],
+    "sourceLabel": "Supercell · 一对一与圣水交换",
+    "sourceUrl": "https://support.supercell.com/clash-royale/en/articles/1v1-battle-2.html",
+    "url": "https://supercell.com/en/games/clashroyale/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "带八张卡进场，手里同时有四张。圣水随时间恢复，花掉它就能放部队、建筑或法术。部队落地后自动找目标，双方随时都能出手。常规时间结束时拆塔多的一方获胜，摧毁国王塔则直接拿下整局。看似只要点一下，点在哪边、等对手走到哪里再点，都会改变攻防结果。",
+    "lesson": "先看一座加农炮能让敌人多走几步，再数这段路上己方塔多打了几下。若桥头这波守完还有一名火枪手活着，她已经在走向下一场战斗。上一张牌能帮下一张省多少圣水，往往取决于你刚刚点的那一格。",
+    "criticNote": {
+      "label": "Pocket Gamer · Harry Slater 评《Clash Royale》",
+      "url": "https://www.pocketgamer.com/clash-royale/review/",
+      "text": "Harry Slater 形容最后一分钟尤其紧张。圣水加快回复，双方能接连派兵，前两分钟一点点磨出来的优势可能就在这时被抹掉。可以对比两次相同的过桥进攻，看看第二次防守方来不来得及再下一个单位。"
+    },
+    "designNote": {
+      "title": "加农炮离塔远一点，怎么反而更容易守住？",
+      "sections": [
+        {
+          "heading": "守塔之前，先决定敌人下一步朝哪边走",
+          "text": "有些单位只盯建筑。把防御建筑放到路线侧面，来敌进入它的吸引范围后就可能绕开原来的直线。这个弯让守方多了输出时间。暂停在加农炮落地的一刻，试着用手指从桥头画出下一段路线。",
+          "sources": [
+            {
+              "label": "Wayward Strategy · 单位目标、部署延迟与站位",
+              "url": "https://waywardstrategy.com/2016/12/27/some-thoughts-about-clash-royale/"
+            }
+          ]
+        },
+        {
+          "heading": "便宜一费，下一次进攻就能早一点",
+          "text": "官方举过用两费滚木处理三费飞桶的例子。若塔几乎没掉血，你便能比对手多留一费。把眼睛从爆炸移回紫色圣水条，看下一张进攻牌亮起时，对手上一波花出去的费用补回来了没有。",
+          "sources": [
+            {
+              "label": "Supercell · 怎样判断一次圣水交换是否划算",
+              "url": "https://support.supercell.com/clash-royale/en/articles/1v1-battle-2.html"
+            }
+          ]
+        },
+        {
+          "heading": "一场战斗，用两种速度考同一个决定",
+          "text": "常规规则下，前两分钟以正常速度回复，第三分钟和加时第一分钟是两倍。进入加时的那一刻，场上的部队仍在前进。若手里刚好只有昂贵的牌，能否及时轮回便宜的建筑，可能比存满圣水更急。",
+          "sources": [
+            {
+              "label": "Supercell · 常规和加时的圣水回复速度",
+              "url": "https://support.supercell.com/clash-royale/en/articles/elixir.html"
+            },
+            {
+              "label": "Pocket Gamer · 从消耗战到最后一分钟的攻防",
+              "url": "https://www.pocketgamer.com/clash-royale/review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "落点仅差一格时，怎样让人看懂来敌为什么改道，或者为什么根本没有理会建筑？",
+      "impact": "若自动选敌的范围很难估计，玩家会把本可以靠站位解决的问题归结为单位不够强。反过来，若直接画出所有未来路线，临场判断又容易变成照着提示摆。",
+      "test": "固定一波只打建筑的敌人，让人连续摆三次防御塔。甲版只标可放区域，乙版选中塔时同时显示吸引范围，落地才亮出敌人的新目标。比较第二次能否主动修正一格，以及放塔前愿意花多久观察。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "多绕两步",
+        "days": 1,
+        "keep": "一个落点改变来敌的路线，让自动攻击多打几次。",
+        "change": "两队小怪沿两条路冲向果园。玩家只有一只会响的铃铛，每五秒能换一次位置，附近的小怪先跑到那里再回原路。守住四十五秒，看看还剩几颗果子。",
+        "build": "画两座桥和五个铃铛落点。每队小怪只响应一次铃声，果园自动发射石子。铃铛落地后，用脚印标出谁绕了路。",
+        "playtest": "先把铃铛放在正前方，再放到两路中间。观察玩家会不会从小怪多挨的几发石子推断下一次落点。"
+      },
+      {
+        "title": "顺风快递",
+        "days": 2,
+        "keep": "一名幸存的防守者可以立刻带动下一次进攻。",
+        "change": "两条街上同时有迎面而来的空车和包裹。派出一名搬运工，先拦住空车，再借车把包裹推到街口。工人体力越多，借到车后跑得越远。",
+        "build": "一张双车道地图，两种工人和一个随时间回复的体力池。点任一车道派工，空车越过仓库扣一分，送达包裹加一分。最后十五秒加快来车。",
+        "playtest": "把同一波空车分别放在一条街和两条街上，看看玩家是否愿意为马上要借到车的工人多留一点体力。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#A5BE65",
+        "#427CC2",
+        "#E45454",
+        "#A948B5",
+        "#D59E62"
+      ],
+      "composition": "河道切开敌我半场，两座窄桥把移动路线收成两个点。左右塔的血量留在塔顶，圣水和四张手牌固定在底边。图中回放还显示了对方手牌与圣水，适合对看两边的投入。",
+      "motion": "盯住第一名过桥的单位，看建筑落下后它是否扭头。小兵挤在一起时，先跟着塔的弹道找目标，等队伍散开，再看残兵往哪一边走。",
+      "solo": "画六座小塔、两块桥板和两种大小的圆点。用塔顶朝向表示当前目标，只有改道时才让圆点拖出半秒脚印。",
+      "difficulty": "适中",
+      "styles": [
+        "风格化 3D",
+        "微缩景观",
+        "卡通造型"
+      ],
+      "source": "https://waywardstrategy.com/2016/12/27/some-thoughts-about-clash-royale/",
+      "shots": [
+        "https://waywardstrategy.com/wp-content/uploads/2016/12/screenshot_2016-11-17-07-46-09.png?w=780",
+        "https://waywardstrategy.com/wp-content/uploads/2016/12/screenshot_2016-12-04-11-05-42.png?w=780",
+        "https://waywardstrategy.com/wp-content/uploads/2016/12/screenshot_2016-12-04-11-06-22.png?w=780",
+        "https://waywardstrategy.com/wp-content/uploads/2016/12/screenshot_2016-12-21-20-21-58.png?w=780"
+      ],
+      "captions": [
+        "两条路线同时出现攻防",
+        "右桥交火与塔侧增援",
+        "桥头围攻和两侧塔的剩余生命",
+        "两座边塔倒下后的中路交火"
+      ]
+    },
+    "cardStudy": {
+      "group": "短局与预判",
+      "edition": "速猪对电车",
+      "rule": "两边同时过河时，先找中间那座加农炮，再看右侧火枪手站在哪里。进入加时前，哪一张牌改变了来敌的路线，哪一张补上伤害？",
+      "order": 10
+    },
+    "image": "https://waywardstrategy.com/wp-content/uploads/2016/12/screenshot_2016-11-17-07-46-09.png?w=780",
+    "video": {
+      "id": "BV1kz4y1K7DJ",
+      "url": "https://www.bilibili.com/video/BV1kz4y1K7DJ/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "猿圆袁",
+      "title": "两边都快过桥了，加农炮放在哪边？",
+      "format": "速猪对电车 · 竖屏 · 实机",
+      "segment": {
+        "start": 102,
+        "end": 132,
+        "cue": "先看右桥的小单位，再看两边的红方部队靠近河道。注意白色射程圈、加农炮的落点和右后方补上的火枪手。倒计时走完，哪些兵改了路线？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 102,
+            "end": 113,
+            "label": "右桥先试探"
+          },
+          {
+            "start": 113,
+            "end": 121,
+            "label": "在两座塔之间放下加农炮"
+          },
+          {
+            "start": 121,
+            "end": 132,
+            "label": "两路兵线向中间靠拢"
+          }
+        ]
+      }
+    }
+  }
+]

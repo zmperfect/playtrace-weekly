@@ -301,11 +301,11 @@ function artPictures(game, media) {
   return box;
 }
 
-function artCard(game) {
+function artCard(game, collection) {
   const article = element("article", "library-card art-card");
   const brief = game.artBrief;
   const race = game.raceStudy;
-  const study = game.autoStudy || game.tabletopStudy || game.stealthStudy;
+  const study = game[collection] || game.autoStudy || game.tabletopStudy || game.cardStudy || game.stealthStudy;
   const video = race?.video || game.video;
   const header = element("div", "library-card-head");
   const names = element("div");
@@ -314,7 +314,7 @@ function artCard(game) {
   names.append(title);
   const year = releaseYear(game);
   const genres = genresOf(game).filter(g => g !== artTag).slice(0,3);
-  names.append(element("p", "art-year", [year, race?.group || study?.group, race?.edition || study?.edition, (game.autoStudy || game.tabletopStudy) && game.releaseStatus, ...genres.filter(g => g !== tabletopTag && g !== autoTag)].filter(Boolean).join(" · ")));
+  names.append(element("p", "art-year", [year, race?.group || study?.group, race?.edition || study?.edition, (game.autoStudy || game.tabletopStudy || game.cardStudy) && game.releaseStatus, ...genres.filter(g => g !== tabletopTag && g !== autoTag && g !== cardTag)].filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
   article.append(artPictures(game, media));
@@ -353,7 +353,7 @@ function artCard(game) {
   }
   if (study) {
     article.append(element("h4", "study-title", video.title), watch,
-      element("p", game.autoStudy || game.tabletopStudy ? "stealth-rule tabletop-rule" : "stealth-rule", study.rule));
+      element("p", game.autoStudy || game.tabletopStudy || game.cardStudy ? "stealth-rule tabletop-rule" : "stealth-rule", study.rule));
     if (game.feelStudy) {
       const trial = element("a","guide-back","进入动作手感 · 试玩弹反 A/B");
       trial.href = libraryUrl({genre:feelTag,q:game.title});
@@ -399,5 +399,5 @@ function renderArtGallery(results, games) {
   const rank = g => g.artBrief?.order ?? Infinity;
   games.sort((a, b) => rank(a) - rank(b));
   // Keep positions stable when returning from a detail view. Images load on approach.
-  results.replaceChildren(...games.map(artCard));
+  results.replaceChildren(...games.map(game => artCard(game)));
 }

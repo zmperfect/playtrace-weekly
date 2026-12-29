@@ -938,14 +938,23 @@
     "year": 2014,
     "releaseDate": "2014-03-11",
     "yearNote": "2014 年 3 月 11 日结束公测，正式上线。这里观察传统英雄对战。",
+    "cardStudy": {
+      "group": "资源与节奏",
+      "edition": "传统对战 · 机械法",
+      "rule": "先找出负责触发伤害的随从，再数还剩多少张低费机械。把一张零费机械提前打掉，看似没浪费水晶，却少了一次触发机会。",
+      "order": 4
+    },
     "yearSourceUrl": "https://hearthstone.blizzard.com/en-gb/news/13154923/welcome-to-the-hearthstone-launch-11-03-2014",
     "genres": [
       "卡牌",
       "策略",
       "棋牌",
-      "棋牌与桌游"
+      "棋牌与桌游",
+      "卡牌对战"
     ],
     "tags": [
+      "传统对战",
+      "机械法",
       "炉石",
       "炉石战记",
       "爐石戰記",
