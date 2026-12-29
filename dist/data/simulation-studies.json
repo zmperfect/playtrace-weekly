@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "ref-microsoft-flight-simulator-2024",
+    "title": "微软模拟飞行 2024",
+    "titleEn": "Microsoft Flight Simulator 2024",
+    "year": 2024,
+    "releaseDate": "2024-11-19",
+    "yearNote": "2024 年 11 月 19 日在 PC 和 Xbox Series X|S 首发。",
+    "yearSourceUrl": "https://news.xbox.com/en-us/2024/11/19/microsoft-flight-simulator-2024-is-available-today/",
+    "genres": [
+      "模拟驾驶",
+      "载具手感"
+    ],
+    "tags": [
+      "微软模拟飞行2024",
+      "MSFS2024",
+      "MFS2024",
+      "模拟飞行",
+      "着陆挑战",
+      "驾驶舱",
+      "横向偏移",
+      "操控辅助",
+      "载具手感",
+      "微软飞行模拟2024",
+      "MSFS2024"
+    ],
+    "mechanics": [
+      "选择飞行任务",
+      "根据舷窗外景调整方向",
+      "重复挑战着陆位置"
+    ],
+    "core": "在自由飞行里挑地点和机型，也可以单独挑战精准着陆。最后一段最适合反复看，远处跑道从一条细线变成占满窗外的宽带，先前很小的横向偏差逐渐变得明显。",
+    "lesson": "落在目标区里和沿着中线落下是两件事。把同一小段再玩一次，玩家能看见一次微调到底改变了落点，还是只改变了机头指向。",
+    "sourceLabel": "Xbox Wire · 生涯、精准着陆和低空挑战",
+    "sourceUrl": "https://news.xbox.com/en-us/2024/11/19/microsoft-flight-simulator-2024-is-available-today/",
+    "url": "https://store.steampowered.com/app/2537590/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "TechRadar 的 Phil Iwaniuk · 辅助设置和着陆挑战",
+      "url": "https://www.techradar.com/gaming/microsoft-flight-simulator-2024-review",
+      "text": "Phil Iwaniuk 在 2024 年首发版评测中提到，有时他分不清是自己的输入没起作用，还是游戏辅助正在介入。他希望教学能让玩家直接试一次开关辅助的差别。"
+    },
+    "designNote": {
+      "title": "坐在驾驶舱里，怎样看出自己还在向一侧偏？",
+      "sections": [
+        {
+          "heading": "用固定窗框对照移动的跑道",
+          "text": "先把视线留在仪表台上沿，再看跑道两边在窗框里张开的速度。两侧越来越宽是距离在缩短，中线持续向同一侧挪才是画面里的横向偏移。两种变化同时发生，最后几秒尤其明显。",
+          "sources": [
+            {
+              "label": "Xbox Wire · 生涯、精准着陆和低空挑战",
+              "url": "https://news.xbox.com/en-us/2024/11/19/microsoft-flight-simulator-2024-is-available-today/"
+            },
+            {
+              "label": "Microsoft 与 Asobo · 游戏活动、地面反馈和环境模拟",
+              "url": "https://store.steampowered.com/app/2537590/Microsoft_Flight_Simulator_2024/"
+            }
+          ]
+        },
+        {
+          "heading": "让玩家分清哪些修正来自自己",
+          "text": "游戏能替玩家承担一部分操作。做同一段挑战的对照时，保留相同初始位置和天气，只切换一项辅助。若手上动作几乎一样，最后的轨迹却不同，最好能从回放里指出辅助介入的那一刻。",
+          "sources": [
+            {
+              "label": "TechRadar 的 Phil Iwaniuk · 辅助设置和着陆挑战",
+              "url": "https://www.techradar.com/gaming/microsoft-flight-simulator-2024-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "跑道迅速放大时，怎样让玩家分清镜头摆动、横向偏移和辅助修正？",
+      "impact": "三种变化都会让中线在画面里移动。玩家看不出是哪一种，就容易一次次往反方向补，最后觉得操作总在和自己较劲。",
+      "test": "录一趟固定输入的短挑战。第一遍只放驾驶舱画面，第二遍补上俯视轨迹和辅助介入标记。让试玩者指出第一次偏离目标的时刻，再看重试时左右来回修正的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "穿过光门",
+        "days": 1,
+        "keep": "远处很小的横向偏差，会在接近目标时放大。",
+        "change": "玩家坐在自动前进的滑车里，左右键只改变侧向速度。最后三道光门逐渐收窄，碰框扣分。",
+        "build": "画固定窗框、三层会放大的矩形门和一条地面虚线。每局二十秒，记录过门时离中心有多远。",
+        "playtest": "交替隐藏和显示窗框，看玩家能否更早察觉自己仍在向右滑。"
+      },
+      {
+        "title": "谁在扶方向",
+        "days": 2,
+        "keep": "同一串操作可以拿来比较辅助开关的效果。",
+        "change": "巡游气球会被横风推离彩带。玩家点按左右键给一次推力，自动辅助开启时还会慢慢拉回中心。",
+        "build": "画一条滚动彩带、三段固定横风和一个气球。保存第一局的按键时刻，结算时并排重放有无辅助的轨迹。",
+        "playtest": "先不显示辅助标记，让玩家猜哪一段有人帮忙。再亮出标记，看看下一局还会不会用力过头。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#93BDD6",
+        "#E7D4AD",
+        "#677856",
+        "#273340"
+      ],
+      "composition": "深色仪表台占住画面下缘，窗外的天空、田野和跑道形成大块明暗。远处建筑很小，天际线和跑道边线仍是清晰的参照。",
+      "motion": "地面纹理从前方逐渐散向两侧，近处的线条移得尤其快。对照不动的窗框，容易同时感到前进速度和左右偏移。",
+      "solo": "用深色窗框、一块透视梯形和重复短线做接近目标的小样。先让远近线条放大得顺滑，仪表只留一个方向指示。",
+      "difficulty": "适中",
+      "source": "https://www.techradar.com/gaming/microsoft-flight-simulator-2024-review",
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "shots": [
+        "https://cdn.mos.cms.futurecdn.net/EWcPEr8VUMa26D2BiQFNnR.jpg",
+        "https://cdn.mos.cms.futurecdn.net/FG27FaB7WwXibuCQ2JtJjG.jpg",
+        "https://cdn.mos.cms.futurecdn.net/dV5XCsLJCDvhPMQLM3bFmL.jpg",
+        "https://cdn.mos.cms.futurecdn.net/wijrMBEMvZCLnK3LrjrNBk.jpg"
+      ],
+      "captions": [
+        "驾驶舱近景",
+        "飞越田野和林地",
+        "哈德逊河上空",
+        "吉萨金字塔上空"
+      ]
+    },
+    "awards": [],
+    "image": "https://cdn.mos.cms.futurecdn.net/EWcPEr8VUMa26D2BiQFNnR.jpg",
+    "video": {
+      "id": "BV1t1PRevE7R",
+      "url": "https://www.bilibili.com/video/BV1t1PRevE7R/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "一架躺在南苑的154M",
+      "title": "隔着风挡，怎么判断飞机还有多高？",
+      "format": "A330 · 驾驶舱 · 实机",
+      "segment": {
+        "start": 486,
+        "end": 516,
+        "cue": "先看远处跑道中线在风挡里的位置。越过入口白条和「34」后，近处标线掠过得越来越快，最后看机头和中线怎样重新对齐。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 486,
+            "end": 495,
+            "label": "对正跑道"
+          },
+          {
+            "start": 495,
+            "end": 507,
+            "label": "越过入口"
+          },
+          {
+            "start": 507,
+            "end": 516,
+            "label": "沿中线滑跑"
+          }
+        ]
+      }
+    },
+    "raceStudy": {
+      "group": "飞行与降落",
+      "order": 1,
+      "lab": "flight"
+    }
+  },
+  {
+    "id": "ref-x-plane-12",
+    "title": "X-Plane 12",
+    "titleEn": "X-Plane 12",
+    "year": 2022,
+    "releaseDate": "2022-12-17",
+    "yearNote": "按 Steam 记载的正式发行日 2022 年 12 月 17 日收录。Laminar Research 于 12 月 19 日发布正式版公告。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2014780/XPlane_12/",
+    "genres": [
+      "模拟驾驶",
+      "载具手感"
+    ],
+    "tags": [
+      "XPlane12",
+      "XP12",
+      "模拟飞行",
+      "飞行模型",
+      "摇杆响应",
+      "驾驶舱",
+      "A330",
+      "接地反馈",
+      "载具手感"
+    ],
+    "mechanics": [
+      "切换机型与环境",
+      "自定义摇杆响应",
+      "对比空中与地面运动"
+    ],
+    "core": "选择机型、地点和天气，用同一段飞行反复试操控。游戏会分别计算机身各部分受到的力。观察重点可以放在一次很小的输入之后，视野怎样开始倾斜，又要过多久才重新稳定。",
+    "lesson": "摇杆已经回到中间，眼前的景物可能还在动。试两条不同的摇杆响应曲线，同一架飞机在小幅修正时就会显出区别。",
+    "sourceLabel": "Laminar Research · X-Plane 12 飞行模型开发报告",
+    "sourceUrl": "https://developer.x-plane.com/article/x-plane-12-flight-model-report/",
+    "url": "https://store.steampowered.com/app/2014780/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "Stormbirds · X-Plane 12 抢先体验版与默认 A330",
+      "url": "https://stormbirds.blog/2022/09/26/x-plane-12-early-access-review/",
+      "text": "Stormbirds 在 2022 年的抢先体验评测中，特别肯定了飞机从地面滑行、离地到重新接地时的连续手感。作者也提醒，默认 A330 的部分系统经过简化。要观察这种手感，可以专门看轮子碰到地面的前后几秒。"
+    },
+    "designNote": {
+      "title": "松手之后还在动，怎样分清惯性和输入迟钝？",
+      "sections": [
+        {
+          "heading": "把按键响应和机身运动分开看",
+          "text": "摇杆曲线决定手上这点位移会变成多大的控制量。飞行模型再根据飞机所受的力更新姿态。看回放时可以分别标出动作开始、画面开始倾斜和倾斜停止三个时刻。只看最后一个，很容易把惯性当成延迟。",
+          "sources": [
+            {
+              "label": "X-Plane 12 桌面版手册 · 摇杆灵敏度和各轴响应曲线",
+              "url": "https://www.x-plane.com/manuals/desktop/"
+            },
+            {
+              "label": "Laminar Research · X-Plane 12 飞行模型开发报告",
+              "url": "https://developer.x-plane.com/article/x-plane-12-flight-model-report/"
+            }
+          ]
+        },
+        {
+          "heading": "同一块仪表台，前后两种运动",
+          "text": "观察轮子接地前后，先盯窗框里的远方地平线，再留意近处地面标线怎样掠过。远处的倾斜和近处短促的颠簸并不总在同一刻消失。这段过渡比一次强烈的镜头震动更容易让人感到重量。",
+          "sources": [
+            {
+              "label": "Stormbirds · X-Plane 12 抢先体验版与默认 A330",
+              "url": "https://stormbirds.blog/2022/09/26/x-plane-12-early-access-review/"
+            },
+            {
+              "label": "Laminar Research · 飞行模型与受力计算",
+              "url": "https://developer.x-plane.com/article/x-plane-12-flight-model-report/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "如何让玩家一碰摇杆就知道输入已经生效，同时保留重物逐渐改变姿态的过程？",
+      "impact": "如果手上的动作完全看不见，缓慢转动就容易被误判为没收到输入。若让整个画面跟着摇杆瞬间转过去，松手后的余势又消失了。",
+      "test": "让两版共用一套旋转惯性，其中一版额外显示实时输入的小圆点。让玩家把倾斜的横线停回水平，记录首次松手的时刻和越过水平线的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "平衡天窗",
+        "days": 1,
+        "keep": "手上的动作立刻可见，重物却需要时间才能停稳。",
+        "change": "左右拖动滑块让悬挂的天窗转动。松手后它会继续摆动，连续两秒把星星留在窗心才得分。",
+        "build": "一根横梁、一个滑块和一颗星。用转动速度和衰减做余摆，提供线性和中心较缓两种输入曲线。",
+        "playtest": "随机切换两种曲线，统计玩家在目标两侧反复越线的次数。"
+      },
+      {
+        "title": "落在软垫上",
+        "days": 2,
+        "keep": "接触地面以后，画面里的运动方式发生改变。",
+        "change": "小平台自动下落，玩家左右移动配重。先碰到垫子的一角会回弹，货箱掉下去就重来。",
+        "build": "用一条横板、两端各一个弹簧和一只箱子。画出软垫压缩量，落稳后按箱子离中心的距离给分。",
+        "playtest": "关闭震屏，问玩家能否仅凭软垫形变指出哪一侧先接触地面。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#E9C388",
+        "#986644",
+        "#443C3D",
+        "#8DA9BB"
+      ],
+      "composition": "对照两种视角。驾驶舱里深色的仪表台把天空切成几块，视线顺着窗框找地平线。机外视角里，机轮后方斜长的影子把高度变化投到地面上。",
+      "motion": "转动时，仪表台仍在原位，窗外地平线改变角度。临近地面时，远景缓慢偏转，近处标线却移得很快，两者分别提示姿态和速度。",
+      "solo": "画一个固定窗框和可旋转的地平线，旁边加实时输入点。给背景单独保留转动惯性，就能测试松手后的余摆。",
+      "difficulty": "友好",
+      "source": "https://www.gamebro.cz/recenze-x-plane-12-skutecny-simulator-letani/",
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "shots": [
+        "https://www.gamebro.cz/wp-content/uploads/2023/05/x-plane-12-pc-3-600x375.jpg",
+        "https://www.gamebro.cz/wp-content/uploads/2023/05/x-plane-12-pc-4-600x361.jpg",
+        "https://www.gamebro.cz/wp-content/uploads/2023/05/x-plane-12-pc-7-600x366.jpg",
+        "https://www.gamebro.cz/wp-content/uploads/2023/05/x-plane-12-pc-2-600x338.jpg"
+      ],
+      "captions": [
+        "低角度看机轮和影子",
+        "窗框中的地平线",
+        "穿过云层",
+        "地表上空的转向"
+      ]
+    },
+    "awards": [],
+    "image": "https://www.gamebro.cz/wp-content/uploads/2023/05/x-plane-12-pc-3-600x375.jpg",
+    "video": {
+      "id": "BV1tGWPzPEHu",
+      "url": "https://www.bilibili.com/video/BV1tGWPzPEHu/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "曼莎疗肤馆",
+      "title": "主轮和前轮之间，隔了几拍？",
+      "format": "A330 · 机外 · 实机",
+      "segment": {
+        "start": 72,
+        "end": 102,
+        "cue": "先看机身和地面的缝隙。主轮接地时机头还略微抬起，接着前轮落下，湿跑道上的水雾和灯光倒影让滑跑速度变得好读。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 72,
+            "end": 83,
+            "label": "掠过入口"
+          },
+          {
+            "start": 83,
+            "end": 90,
+            "label": "主轮接地"
+          },
+          {
+            "start": 90,
+            "end": 102,
+            "label": "放下前轮"
+          }
+        ]
+      }
+    },
+    "raceStudy": {
+      "group": "飞行与降落",
+      "order": 2,
+      "lab": "flight"
+    }
+  },
+  {
+    "id": "ref-train-sim-world-5",
+    "title": "模拟火车世界 5",
+    "titleEn": "Train Sim World 5",
+    "year": 2024,
+    "releaseDate": "2024-09-17",
+    "yearNote": "2024 年 9 月 17 日正式发行。这里收录第五代的列车驾驶玩法，具体可驾驶线路取决于版本和附加内容。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2967990/Train_Sim_World_5/",
+    "genres": [
+      "模拟驾驶",
+      "载具手感"
+    ],
+    "tags": [
+      "火车模拟世界5",
+      "模拟火车世界5",
+      "TSW5",
+      "模拟铁路",
+      "列车驾驶",
+      "进站制动",
+      "停车标记",
+      "时刻表",
+      "载具手感"
+    ],
+    "mechanics": [
+      "按时刻表行车",
+      "调整制动力度",
+      "对齐站台停车标记"
+    ],
+    "core": "选一趟客运班次，在驾驶室里完成从出发到下一站的任务。接近站台时，车速、剩余距离和到站时间一起变化。玩家调整制动后，还要等上一会儿才能看清列车最后会停在哪里。",
+    "lesson": "把速度降到零不难，难的是恰好停在那块标记旁，还能准点。停早了再一点点往前挪，或是眼看标志从窗边滑过，都让人想重跑最后这几十秒。",
+    "sourceLabel": "Dovetail Games · 《模拟火车世界 5》路线与驾驶模式",
+    "sourceUrl": "https://store.steampowered.com/app/2967990/Train_Sim_World_5/",
+    "url": "https://store.steampowered.com/app/2967990/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "Game-Guide 的 Onidra · 站台停车和制动延迟",
+      "url": "https://game-guide.fr/336356-train-sim-world-5-en-voiture/",
+      "text": "Onidra 体验《模拟火车世界 5》时，有几次停得太早，只好一米一米向标记挪。另一些时候列车又直接越过目标。她提到，车速变化有延迟，坡度也会改变上一刻还管用的判断。"
+    },
+    "designNote": {
+      "title": "停车前最后几米，玩家靠什么感到一列车的重量？",
+      "sections": [
+        {
+          "heading": "手柄先动，站台还在往后滑",
+          "text": "看驾驶台的控制位置或界面里的制动显示，再看速度数字。两者开始变化的时间不同。近处一根根掠过的站台柱提供了第三个参照，间隔慢慢变长，才能看出整列车正在减速。",
+          "sources": [
+            {
+              "label": "Game-Guide 的 Onidra · 站台停车和制动延迟",
+              "url": "https://game-guide.fr/336356-train-sim-world-5-en-voiture/"
+            },
+            {
+              "label": "Dovetail Games · 《模拟火车世界 5》路线与驾驶模式",
+              "url": "https://store.steampowered.com/app/2967990/Train_Sim_World_5/"
+            }
+          ]
+        },
+        {
+          "heading": "站台上要有比终点更近的参照物",
+          "text": "沿线的站牌、灯柱和站台边线可以帮助玩家估计剩下的滑行距离。看进站片段时，试着暂时挡住距离数字，只按下一根柱子移出窗框的快慢猜停车点。不同线路可以重复这个观察。",
+          "sources": [
+            {
+              "label": "To The Trains · Mildmay 线终点进站与沿线细节",
+              "url": "https://tothetrains.uk/tsw5-mildmay-line-review/"
+            },
+            {
+              "label": "Dovetail Games · TSW5 贝克卢线附加内容",
+              "url": "https://store.steampowered.com/app/2970120/"
+            },
+            {
+              "label": "Dovetail Games · TSW5 兹沃勒至格罗宁根附加线路",
+              "url": "https://store.steampowered.com/app/2971270/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "制动已经生效、列车还在滑行，怎样让玩家看出这段延迟来自车辆惯性？",
+      "impact": "如果只有速度数字缓慢减少，初次试玩的人很容易连续加重制动，停在站台前面。再向前补一小段，往往反而错过到站时间。",
+      "test": "固定初速和站台长度。一版只显示速度，另一版再显示制动手柄位置和实际制动力的变化。比较每局来回改动档位的次数、最终停车误差和是否准点。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后五根灯柱",
+        "days": 1,
+        "keep": "从路旁物体经过的间隔预判停车点。",
+        "change": "一辆矿车自动进站，按住制动会逐渐加力，松开后制动力慢慢退去。只允许按两次。",
+        "build": "画一条横向轨道、五根灯柱和一块停靠区。每局随机初速，停稳后显示离站牌还有多远。",
+        "playtest": "先显示速度，再隐藏数字。看玩家能否凭灯柱后移的快慢连续三次停进框内。"
+      },
+      {
+        "title": "软货专线",
+        "days": 2,
+        "keep": "停准、准时和减速平顺需要同时权衡。",
+        "change": "车厢里吊着玻璃球，猛刹会让它撞壁。到站前既要停进框里，又要等球摆回安全区。",
+        "build": "侧视小车配一根摆绳，设轻重两档制动。三座站台逐渐缩短，结算停车距离、超时和碰壁次数。",
+        "playtest": "让玩家分别看一次停车误差和摆动轨迹，观察第二趟是否愿意更早使用轻档。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#A5BAC3",
+        "#C3BEB2",
+        "#39444A",
+        "#D4AE52"
+      ],
+      "composition": "两条钢轨向远处汇拢，驾驶台压在画面下方。站台边缘的长线和一排排立柱，让短距离的前进也有了固定刻度。",
+      "motion": "制动时近处立柱先后划过侧窗，间隔越来越长。离停车标记只剩一点时，窗框和站牌之间的细小变化最容易暴露余速。",
+      "solo": "用两条收拢的轨道线和一排等距立柱搭一座站台。把控制手柄和速度针分开画，让玩家看清两者的时间差。",
+      "difficulty": "友好",
+      "source": "https://game-guide.fr/336356-train-sim-world-5-en-voiture/",
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "shots": [
+        "https://game-guide.fr/wp-content/uploads/2024/09/TrainSimWorld5_12-1024x576.jpg",
+        "https://game-guide.fr/wp-content/uploads/2024/09/TrainSimWorld5_10-1024x576.jpg",
+        "https://game-guide.fr/wp-content/uploads/2024/09/TrainSimWorld5_23-1-1024x576.jpg"
+      ],
+      "captions": [
+        "从驾驶台看前方线路",
+        "俯看列车与道岔",
+        "林间高架桥"
+      ]
+    },
+    "awards": [],
+    "image": "https://game-guide.fr/wp-content/uploads/2024/09/TrainSimWorld5_12-1024x576.jpg",
+    "video": {
+      "id": "BV1yJiQYmEPn",
+      "url": "https://www.bilibili.com/video/BV1yJiQYmEPn/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "有个鱼儿要吃猫",
+      "title": "停车点就在眼前，手柄要提前多久收？",
+      "format": "伦敦地铁 · 实机",
+      "segment": {
+        "start": 164,
+        "end": 194,
+        "cue": "对照右下角的速度和前方蓝色标记。车速从零升到个位数，手柄一动，轨道还在往后滑。等读数归零，再看驾驶台上的下一步操作。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 164,
+            "end": 173,
+            "label": "低速起步"
+          },
+          {
+            "start": 173,
+            "end": 182,
+            "label": "接近停车点"
+          },
+          {
+            "start": 182,
+            "end": 194,
+            "label": "制动停稳"
+          }
+        ]
+      }
+    },
+    "raceStudy": {
+      "group": "铁路驾驶",
+      "order": 8
+    }
+  },
+  {
+    "id": "ref-euro-truck-simulator",
+    "title": "欧洲卡车模拟 1",
+    "titleEn": "Euro Truck Simulator",
+    "year": 2008,
+    "releaseDate": "2008-08-06",
+    "yearNote": "2008 年原作，原名 Euro Truck Simulator，标题里的「1」用于区分续作。日期按 SCS 的 Steam 商店页记录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/232010/Euro_Truck_Simulator/",
+    "url": "https://store.steampowered.com/app/232010/Euro_Truck_Simulator/",
+    "action": "查看 Steam 商店",
+    "genres": [
+      "模拟驾驶",
+      "载具手感"
+    ],
+    "tags": [
+      "欧卡1",
+      "欧卡一代",
+      "欧洲卡车模拟器1",
+      "欧洲卡车模拟初代",
+      "ETS1",
+      "欧洲货运",
+      "驾驶室",
+      "公路巡航",
+      "载具手感"
+    ],
+    "mechanics": [
+      "接单送货",
+      "看仪表和路牌选道",
+      "用运费扩展运输范围"
+    ],
+    "core": "从一个国家起步，挑一单货、挂上拖车，沿欧洲公路把货送到指定城市。途中要认出口、看仪表、留意路口信号，违规会扣掉一部分运费。赚到的钱能用来扩大接单范围，或取得危险品运输资格。",
+    "lesson": "高速公路上有一段时间只需微调方向。等地名出现在路牌上，视线就从仪表移到远处，再落回脚下的分道线。一次平稳驶出匝道，给这段安静的行程画了个小句号。",
+    "sourceLabel": "SCS Software · 初代欧卡的货运、仪表和驾驶室视角",
+    "sourceUrl": "https://store.steampowered.com/app/232010/Euro_Truck_Simulator/",
+    "criticNote": {
+      "label": "Jeuxvideo.com · dharn 评初代的驾驶室、城市与运费",
+      "url": "https://www.jeuxvideo.com/articles/0001/00010366-euro-truck-simulator-test.htm",
+      "text": "dharn 觉得初代驾驶室很有说服力，巴黎的地标和波尔多一带的葡萄园也让长途有了看头。他同时指出刹车偏利落，挂车也太稳。车内细节丰富，未必就能让人从操作里感到货有多重。"
+    },
+    "designNote": {
+      "title": "长直路上，什么东西能让人察觉自己开偏了？",
+      "sections": [
+        {
+          "heading": "给公路找一条固定的参照",
+          "text": "在驾驶室里试着盯住挡风玻璃下沿，再看白线从哪里滑出画面。远处的路看着没怎么变，近处白线与仪表台的相对位置却在变。很小的横向偏移也因此容易被发现。",
+          "sources": [
+            {
+              "label": "SCS Software · 初代欧卡的货运、仪表和驾驶室视角",
+              "url": "https://store.steampowered.com/app/232010/Euro_Truck_Simulator/"
+            },
+            {
+              "label": "Jeuxvideo.com · dharn 评初代的驾驶室、城市与运费",
+              "url": "https://www.jeuxvideo.com/articles/0001/00010366-euro-truck-simulator-test.htm"
+            }
+          ]
+        },
+        {
+          "heading": "让下一座城市先以名字出现",
+          "text": "地名先出现在高处的路牌上，接着路线在地面分开，到城里才见到建筑和路口信号。回看一次进城，留意自己在哪个时刻开始为出口留位置。",
+          "sources": [
+            {
+              "label": "Jeuxvideo.com · dharn 评初代的驾驶室、城市与运费",
+              "url": "https://www.jeuxvideo.com/articles/0001/00010366-euro-truck-simulator-test.htm"
+            },
+            {
+              "label": "SCS Software · 初代欧卡的货运、仪表和驾驶室视角",
+              "url": "https://store.steampowered.com/app/232010/Euro_Truck_Simulator/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "直路很长时，轻点方向怎样做到有反应，又不让车来回摆？",
+      "impact": "按键一碰就明显变道，玩家只好不停反向补救。输入被抹得太平，车又像在自己走，连压线的原因也说不清。",
+      "test": "固定车速与路宽，安排同样的轻微侧风。比较转向立即到位和逐渐加大两版，统计十秒内反向修正的次数与离开车道的时长。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "风里的白线",
+        "days": 1,
+        "keep": "靠近处边线感知小幅横移。",
+        "change": "邮车在桥上自动前进，阵风只从远处旗子的偏转方向预告。玩家只负责把车留在两条白线之间。",
+        "build": "画梯形桥面、两根前窗立柱和三面旗。左右键缓慢改变横向速度，三十秒内压线不足两秒就算送达。",
+        "playtest": "隐藏车辆中心标记，看玩家会不会主动把白线和窗框对齐。"
+      },
+      {
+        "title": "下一站哪儿",
+        "days": 2,
+        "keep": "看远处的路牌，提前为近处的岔口选道。",
+        "change": "一辆巡回售货车要按订单颜色依次到三座小镇。岔路只出现一次预告，错过要多跑一段回环。",
+        "build": "两条车道、四个分流口，方向键发起一次有时长的换道。用图形和颜色同时标记订单，记录总里程。",
+        "playtest": "第二局只把预告牌提早一秒，比较玩家提前换道和临时连按的次数。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#9DC2D8",
+        "#78884F",
+        "#797C78",
+        "#31373A"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "composition": "深灰仪表台占住画面下方，浅蓝天和草坡把公路夹在中间。高处的指路牌、近处的白线和手边的仪表各有位置。",
+      "motion": "窗框始终不动，路肩和护栏向两边展开。比较白线从玻璃底边穿过的位置，轻微偏航也会变得明显。",
+      "solo": "先画静止的驾驶室边框，再用逐渐变宽的白线和几片绿坡做公路。让路牌从远处放大，省下整座城市的建模。",
+      "source": "https://www.gamestar.de/galerien/euro_truck_simulator%2C80570.html",
+      "shots": [
+        "https://images.cgames.de/images/gamestar/287/euro-truck-simulator-58_1836139.jpg",
+        "https://images.cgames.de/images/gamestar/287/euro-truck-simulator-26_1836107.jpg",
+        "https://images.cgames.de/images/gamestar/287/euro-truck-simulator-116_1836197.jpg",
+        "https://images.cgames.de/images/gamestar/287/euro-truck-simulator-96_1836177.jpg"
+      ],
+      "captions": [
+        "驾驶室内看弯道",
+        "路牌与出口",
+        "市区路口",
+        "货场里的油罐车"
+      ]
+    },
+    "awards": [],
+    "image": "https://images.cgames.de/images/gamestar/287/euro-truck-simulator-58_1836139.jpg",
+    "video": {
+      "id": "BV1ir4y117pu",
+      "url": "https://www.bilibili.com/video/BV1ir4y117pu/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "朝云暮雨罗情仇",
+      "title": "车头拐上匝道，车尾跟上了吗？",
+      "format": "实机",
+      "segment": {
+        "start": 436,
+        "end": 466,
+        "cue": "蓝色路牌擦过右窗后，看分流线如何从风挡下方消失。入弯时对照左镜和右侧白线，出匝道再看方向盘何时回正。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 436,
+            "end": 446,
+            "label": "识别出口"
+          },
+          {
+            "start": 446,
+            "end": 457,
+            "label": "转上匝道"
+          },
+          {
+            "start": 457,
+            "end": 466,
+            "label": "并回主路"
+          }
+        ]
+      }
+    },
+    "raceStudy": {
+      "group": "公路货运",
+      "order": 3,
+      "lab": "truck"
+    }
+  },
+  {
+    "id": "ref-euro-truck-simulator-2",
+    "title": "欧洲卡车模拟 2",
+    "titleEn": "Euro Truck Simulator 2",
+    "year": 2012,
+    "releaseDate": "2012-10-18",
+    "yearNote": "2012 年 10 月 18 日推出本篇。带练习关卡和回放的「驾驶学院」于 2024 年 10 月 16 日免费加入。",
+    "yearSourceUrl": "https://blog.scssoft.com/2012/10/the-time-is-now.html",
+    "url": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/",
+    "action": "查看 Steam 商店",
+    "genres": [
+      "模拟驾驶",
+      "载具手感"
+    ],
+    "tags": [
+      "欧卡2",
+      "欧卡二代",
+      "欧洲卡车模拟器2",
+      "ETS2",
+      "驾驶学院",
+      "半挂车",
+      "倒车入库",
+      "后视镜",
+      "载具手感"
+    ],
+    "mechanics": [
+      "接单经营车队",
+      "用后视镜估计挂车角度",
+      "反向修正完成入位"
+    ],
+    "core": "先替货运公司跑单，再买车、开车库、雇司机。到了货场，可以自己把挂车倒进卸货区换取额外经验。镜子里车尾已经朝向车位时，还得转回方向，让牵引车追上挂车的角度。",
+    "lesson": "车尾眼看就要对准，手却得先往回转。等两节车身在镜里逐渐排成一条线，才知道几秒前那次修正有没有做对。短短一段停车比整趟高速更值得回放。",
+    "sourceLabel": "SCS Software · 驾驶学院的图示训练与回放",
+    "sourceUrl": "https://blog.scssoft.com/2024/10/driving-academy-release.html?m=0",
+    "criticNote": {
+      "label": "Saving Content · Scott Ellison II 谈手动倒车的回报",
+      "url": "https://www.savingcontent.com/2013/01/15/euro-truck-simulator-2-review/",
+      "text": "Scott Ellison II 提到，交货时完全可以跳过停车。他仍建议练习倒着把挂车送进车位，除了额外经验，把这件事做成本身就让人满足。"
+    },
+    "designNote": {
+      "title": "倒车时，为什么车尾还没进框就要开始回方向？",
+      "sections": [
+        {
+          "heading": "在镜子里找两个角度",
+          "text": "先看挂车侧边与车位线的夹角，再看挂车侧面在镜子里露出多少。前者告诉你车尾朝哪儿走，后者能帮你判断车头和挂车折了多少。只盯车尾到了哪里，很容易修正得太晚。",
+          "sources": [
+            {
+              "label": "Gamepressure · 挂车转向、拉直与入位图解",
+              "url": "https://www.gamepressure.com/eurotrucksimulator2/park-the-trailer/zb4610"
+            },
+            {
+              "label": "SCS Software · 驾驶学院的图示训练与回放",
+              "url": "https://blog.scssoft.com/2024/10/driving-academy-release.html?m=0"
+            }
+          ]
+        },
+        {
+          "heading": "把一次倒库拆成两次输入",
+          "text": "第一次转向让车尾进入目标方向，第二次往回打，让车头与挂车逐渐拉直。用驾驶学院的回放对照驾驶室和外侧视角，找出方向盘已经回转、车尾却仍在横移的那一小段。",
+          "sources": [
+            {
+              "label": "SCS Software · 驾驶学院的图示训练与回放",
+              "url": "https://blog.scssoft.com/2024/10/driving-academy-release.html?m=0"
+            },
+            {
+              "label": "Gamepressure · 挂车转向、拉直与入位图解",
+              "url": "https://www.gamepressure.com/eurotrucksimulator2/park-the-trailer/zb4610"
+            },
+            {
+              "label": "Saving Content · Scott Ellison II 谈手动倒车的回报",
+              "url": "https://www.savingcontent.com/2013/01/15/euro-truck-simulator-2-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "镜面里只有一小截车厢，怎么分辨挂车正在折得更深，还是已经开始拉直？",
+      "impact": "挂车边缘刚好被镜框裁掉时，两次方向相反的修正看起来可能很像。玩家只好退出驾驶室，靠俯视画面猜操作。",
+      "test": "同一个斜车位，一版只保留车厢侧板，另一版在后角加一条竖向反光条并保留车位线。比较第一次回方向的时机和切外部视角的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "两面小镜子",
+        "days": 2,
+        "keep": "通过后视镜判断两节车身的夹角。",
+        "change": "拖车送一块画板进展位。画面只显示左右两扇小窗，玩家看不到俯视图，结束后才揭晓路线。",
+        "build": "俯视模拟两块铰接长方形，把车身两侧裁成小窗。按住下键倒退、左右转向，画板停进框里两秒即完成。",
+        "playtest": "保留一组能切换俯视的对照局，观察镜子里哪条边消失时，玩家最想切视角。"
+      },
+      {
+        "title": "只许回一次",
+        "days": 1,
+        "keep": "车尾还在横移时，就要预判回正时机。",
+        "change": "小拖车匀速倒退，首次点击开始折向，第二次点击开始拉直。途中不能反复修正。",
+        "build": "画两个俯视车厢和三个斜车位。每局只变初始横向距离，停稳后按车尾离中心的距离和偏角计分。",
+        "playtest": "把第一次和第三次的点击位置叠在一起，看玩家能否主动提早第二次点击。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#8599A8",
+        "#7F8379",
+        "#ECE7D7",
+        "#34393A"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "difficulty": "适中",
+      "composition": "车厢边缘、货场围墙和地面白框构成三组直线。车身贴近车位时，最有用的是白框与挂车侧边之间那条渐窄的灰地。",
+      "motion": "视角跟随车头转，挂车的长边却还在慢慢扫过地面。盯住尾角离白线的距离，再看两条线什么时候开始平行。",
+      "solo": "俯视画两块铰接车身和一组车位线，镜子只取两条窄画面。把反光条留在挂车尾角，先测试能不能看清夹角。",
+      "source": "https://www.gamepressure.com/eurotrucksimulator2/park-the-trailer/zb4610",
+      "shots": [
+        "https://www.gamepressure.com/eurotrucksimulator2/gfx/word/537724343.jpg",
+        "https://www.gamepressure.com/eurotrucksimulator2/gfx/word/537724359.jpg",
+        "https://www.gamepressure.com/eurotrucksimulator2/gfx/word/537724390.jpg"
+      ],
+      "captions": [
+        "倒库时同时看两侧后视镜",
+        "从车外看挂车折角",
+        "狭窄货场里的牵引车"
+      ]
+    },
+    "awards": [],
+    "image": "https://www.gamepressure.com/eurotrucksimulator2/gfx/word/537724343.jpg",
+    "video": {
+      "id": "BV1LayGY1EaN",
+      "url": "https://www.bilibili.com/video/BV1LayGY1EaN/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "可靠的SCANIA",
+      "title": "倒车时，先转的是方向盘还是挂车？",
+      "format": "驾驶学院 · 实机",
+      "segment": {
+        "start": 134,
+        "end": 164,
+        "cue": "盯住左下角后视镜里的白色挂车。方向盘先转，挂车的侧面才逐渐铺满镜子。视线扫向另一侧时，再看红白路障离车头有多近。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 134,
+            "end": 142,
+            "label": "留出空间"
+          },
+          {
+            "start": 142,
+            "end": 153,
+            "label": "看挂车折角"
+          },
+          {
+            "start": 153,
+            "end": 164,
+            "label": "换侧看余量"
+          }
+        ]
+      }
+    },
+    "raceStudy": {
+      "group": "公路货运",
+      "order": 4,
+      "lab": "truck"
+    }
+  },
+  {
+    "id": "ref-american-truck-simulator",
+    "title": "美国卡车模拟",
+    "titleEn": "American Truck Simulator",
+    "year": 2016,
+    "releaseDate": "2016-02-02",
+    "yearNote": "按 Steam 的 2016 年 2 月 2 日发售日期收录。商店中文介绍也称《美洲卡车模拟》。首发地图含加州和内华达州，其他州陆续扩展。",
+    "yearSourceUrl": "https://store.steampowered.com/app/270880/American_Truck_Simulator/",
+    "url": "https://store.steampowered.com/app/270880/American_Truck_Simulator/",
+    "action": "查看 Steam 商店",
+    "genres": [
+      "模拟驾驶",
+      "载具手感"
+    ],
+    "tags": [
+      "美卡",
+      "美洲卡车模拟",
+      "美国卡车模拟器",
+      "ATS",
+      "长头卡车",
+      "长挂车",
+      "内轮差",
+      "城市转弯",
+      "载具手感"
+    ],
+    "mechanics": [
+      "按挂车长度选路线",
+      "预留转弯空间",
+      "观察挂车内侧轮迹"
+    ],
+    "core": "接下货单，开着长头卡车从州际公路进城，最后把挂车送进货场。车头绕开路口，挂车后轮却会沿更靠里的路线经过。遇上长达 53 英尺的挂车，绕一条宽路有时比走最近的窄街更快。",
+    "lesson": "车头转进新街道，心里那口气还不能松。等镜子里的挂车后轮也过了路沿，才算完成这次转弯。换一副更长的挂车，同一个路口就有了新难度。",
+    "sourceLabel": "SCS Software · 挂车长度与轮轴位置怎样改变过弯",
+    "sourceUrl": "https://blog.scssoft.com/2015/10/tractor-trailer-challenges.html?m=0",
+    "criticNote": {
+      "label": "PC Gamer · Andy Kelly 评沙漠公路的节奏",
+      "url": "https://www.pcgamer.com/american-truck-simulator-review/",
+      "text": "Andy Kelly 写过一次夜穿沙漠的经历。公路空了很久，车灯里突然出现一个影子，他急忙刹车，才发现是风滚草。他喜欢这种漫长安静之后，一件小事也足以让人记住整段旅程的节奏。"
+    },
+    "designNote": {
+      "title": "车头已经过去了，挂车为什么还会蹭到内侧？",
+      "sections": [
+        {
+          "heading": "画两条轨迹看一个弯",
+          "text": "先追踪车头走过的外弧，再看挂车后轮从哪里经过。SCS 设计长挂车时专门提到，车轴的位置也会改变操控。重跑同一路口，只换挂车长度，就能看出车尾离路沿还剩多少余量。",
+          "sources": [
+            {
+              "label": "SCS Software · 挂车长度与轮轴位置怎样改变过弯",
+              "url": "https://blog.scssoft.com/2015/10/tractor-trailer-challenges.html?m=0"
+            },
+            {
+              "label": "Gamepressure · 美卡的长挂车与城市路口",
+              "url": "https://www.gamepressure.com/americantrucksimulator/driving-the-truck-steering/z483c6"
+            }
+          ]
+        },
+        {
+          "heading": "让路线选择在进城时就有意义",
+          "text": "同一个交货点，短挂车可以轻松拐进去，长挂车却可能要停下调整好几次。比较一条短窄街和一条远一点的主路，把倒车修正花掉的时间也算进去，再看哪条先到。",
+          "sources": [
+            {
+              "label": "SCS Software · 挂车长度与轮轴位置怎样改变过弯",
+              "url": "https://blog.scssoft.com/2015/10/tractor-trailer-challenges.html?m=0"
+            },
+            {
+              "label": "SCS Software · 长达 53 英尺的挂车与制动选项",
+              "url": "https://store.steampowered.com/app/270880/American_Truck_Simulator/"
+            },
+            {
+              "label": "PC Gamer · Andy Kelly 评沙漠公路的节奏",
+              "url": "https://www.pcgamer.com/american-truck-simulator-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "碰撞发生在镜头后面，怎样让玩家知道蹭到路沿的是哪一节？",
+      "impact": "只有一声碰撞和一笔损伤，玩家可能把车头再向外移，却没察觉真正的问题是挂车后轮走得太靠里。",
+      "test": "同一路口分别拖短、长两种挂车。一个版本只报损伤，另一个在回放里叠出车头与挂车后轮轨迹。比较第二趟最小间距和重复碰撞次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "长尾过街",
+        "days": 1,
+        "keep": "前后车轮走过不同的弧线。",
+        "change": "牵引车按固定速度穿过街角，只能选择从哪里开始转弯。后轮碰倒路锥扣分，车头也不能越过外墙。",
+        "build": "俯视搭一个直角街口、两节车身和三种挂车长度。按键开始转向，结束时分别用实线和虚线画出两条轮迹。",
+        "playtest": "换成长挂车后，记录玩家能否根据上局轮迹调整转弯起点。"
+      },
+      {
+        "title": "绕路也准时",
+        "days": 2,
+        "keep": "车长决定一条近路值不值得走。",
+        "change": "送展品的拖车每趟长度随机。近路多两个窄弯，远路只多一段直道，倒车调整也算进计时。",
+        "build": "做一个分岔、两条汇合路线和可前进倒退的铰接车。交货后同时显示里程、总用时和倒车秒数。",
+        "playtest": "让玩家连续送一短一长两件展品，看第二趟会不会因车长改变路线。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#A0C6DA",
+        "#CCAC7B",
+        "#666B6C",
+        "#32383C"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "difficulty": "适中",
+      "composition": "开阔天空和浅色地面衬出深灰路面。进城后，路沿、灯杆和停靠车辆都挤到近处，路口留给车身的空隙变得容易比较。",
+      "motion": "拐弯时，前窗里的新街道已经展开，侧镜里旧街的路沿却仍在贴近挂车。等两处景物都稳定下来，整列车才算过弯。",
+      "solo": "一块街角铺地、几根立柱就能做转弯小样。用两种颜色分别画出前后轮迹，精力留给挂车内侧离路沿最近的一刻。",
+      "source": "https://www.gamepressure.com/americantrucksimulator/driving-the-truck-steering/z483c6",
+      "shots": [
+        "https://www.gamepressure.com/americantrucksimulator/gfx/word/89679311.png",
+        "https://www.gamepressure.com/americantrucksimulator/gfx/word/89679327.png",
+        "https://www.gamepressure.com/americantrucksimulator/gfx/word/89679343.png",
+        "https://www.gamepressure.com/americantrucksimulator/gfx/word/89679358.png"
+      ],
+      "captions": [
+        "驾驶室与电塔",
+        "穿过公路弯道",
+        "油罐车转弯",
+        "从车头看挂车轨迹"
+      ]
+    },
+    "awards": [],
+    "image": "https://www.gamepressure.com/americantrucksimulator/gfx/word/89679311.png",
+    "video": {
+      "id": "BV188htzsEw6",
+      "url": "https://www.bilibili.com/video/BV188htzsEw6/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "EVA莉雅丝",
+      "title": "路口转弯，为什么要多看一眼侧镜？",
+      "format": "含地图扩展 · 实机",
+      "segment": {
+        "start": 2340,
+        "end": 2370,
+        "cue": "先从右窗看路口，再看前车和停牌。转弯时视野移到左镜，蓝色挂车还斜着。回到前挡风玻璃后，注意车身和黄色中线何时趋于平行。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 2340,
+            "end": 2348,
+            "label": "看清路口"
+          },
+          {
+            "start": 2348,
+            "end": 2357,
+            "label": "侧镜追车尾"
+          },
+          {
+            "start": 2357,
+            "end": 2370,
+            "label": "回正提速"
+          }
+        ]
+      }
+    },
+    "raceStudy": {
+      "group": "公路货运",
+      "order": 5,
+      "lab": "truck"
+    }
+  },
+  {
+    "id": "ref-snowrunner",
+    "title": "雪地奔驰",
+    "titleEn": "SnowRunner",
+    "year": 2020,
+    "releaseDate": "2020-04-28",
+    "yearNote": "2020 年 4 月 28 日在 PS4、Xbox One 和 PC 的 Epic 游戏商城首发。Steam 版于 2021 年 5 月 17 日推出。",
+    "yearSourceUrl": "https://www.focus-entmt.com/en/news/snowrunner-releases-today-with-thrilling-launch-trailer",
+    "url": "https://store.steampowered.com/app/1465360/SnowRunner/",
+    "action": "查看 Steam 商店",
+    "genres": [
+      "模拟驾驶",
+      "载具手感"
+    ],
+    "tags": [
+      "雪地奔驰",
+      "SnowRunner",
+      "卡车",
+      "越野",
+      "泥地",
+      "涉水",
+      "低速挡",
+      "四驱",
+      "差速锁",
+      "绞盘",
+      "救援",
+      "运输",
+      "载具手感"
+    ],
+    "mechanics": [
+      "勘路运货",
+      "低挡脱困",
+      "绞盘牵引",
+      "换车救援"
+    ],
+    "core": "接下送货、修桥或救援任务，先挑车和轮胎，再找一条能把货送到的路。陷进泥里，试着挂低挡、轻给油，视车型启用四驱或差速锁。还出不来，就把绞盘挂到树上，或者从车库开另一辆车来救。",
+    "lesson": "发动机越响，轮子越快，车门旁那棵树却一动不动。松一点油门，前轮终于爬上车辙边缘，树干开始往后退。平时几乎留意不到的半个车身，在这里足以让人松口气。",
+    "sourceLabel": "Saber 制作人 Evgeniy Sorokin · 低挡、差速锁与绞盘",
+    "sourceUrl": "https://blog.playstation.com/2020/04/23/8-tips-to-master-the-machines-of-snowrunner-out-april-28/",
+    "criticNote": {
+      "label": "PC Gamer · Andy Kelly 的《雪地奔驰》评测",
+      "url": "https://www.pcgamer.com/snowrunner-review/",
+      "text": "Andy Kelly 写到自己陷在半山腰，最近的树偏偏在绞盘范围外。前后折腾好一阵才从泥里挪出来。让他愿意继续开下去的，正是这种好不容易脱困后的痛快。"
+    },
+    "designNote": {
+      "title": "车轮明明转得飞快，卡车为什么还停在原地？",
+      "sections": [
+        {
+          "heading": "用树干判断到底前进了多少",
+          "text": "看轮胎花纹转动的速度，再选车门旁一根树干当参照。轮子越转越快，车门却没越过树干，说明动力大多用在了空转上。挂低挡后再看，什么时候泥浆溅得少了，车反而开始走了？",
+          "sources": [
+            {
+              "label": "Saber 制作人 Evgeniy Sorokin · 低挡、差速锁与绞盘",
+              "url": "https://blog.playstation.com/2020/04/23/8-tips-to-master-the-machines-of-snowrunner-out-april-28/"
+            },
+            {
+              "label": "PC Gamer · Andy Kelly 的《雪地奔驰》评测",
+              "url": "https://www.pcgamer.com/snowrunner-review/"
+            }
+          ]
+        },
+        {
+          "heading": "过坑前先找一处能挂绞盘的地方",
+          "text": "准备走进烂泥时，先沿路边找结实的树，再看绞盘能不能够到。把车靠向林边，走的路也许更长，陷住时却多了一种自救办法。要是附近没有挂点，下一辆救援车该从哪边接近？",
+          "sources": [
+            {
+              "label": "Digitec · Simon Balissat 记录绞盘救援与冰面驾驶",
+              "url": "https://www.digitec.ch/en/page/snowrunner-huge-trucks-lots-of-mud-and-only-the-winch-can-save-us-16260"
+            },
+            {
+              "label": "PC Gamer · Andy Kelly 的《雪地奔驰》评测",
+              "url": "https://www.pcgamer.com/snowrunner-review/"
+            },
+            {
+              "label": "Steam · PC 版发行时间与地形介绍",
+              "url": "https://store.steampowered.com/app/1465360/SnowRunner/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "车停在泥里时，玩家怎样分清动力不够、轮胎空转和底盘被架住？",
+      "impact": "如果三种情况都只有车速变慢，玩家很容易一直按住油门，误以为车辆升级没用，甚至怀疑操作没有生效。",
+      "test": "让同一辆车依次爬坡、陷泥和压上土脊。第一版只显示速度，第二版同步表现轮胎转速、泥点飞溅和轮胎离地。暂停问玩家下一步会加油、松油还是换线，再让他验证。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一车鲜果",
+        "days": 1,
+        "keep": "轮子转得更快，车反而可能走得更慢。",
+        "change": "小拖车送一筐鲜果，连续空转会把果子颠掉。松油能恢复抓地力，但市场四十秒后关门。",
+        "build": "侧面画一段土路、两处泥坑和十个果子。按住键提高轮速，超过各段抓地上限后车速下降并开始甩泥。到终点按剩余果子计分。",
+        "playtest": "第二轮关掉速度表，调换深浅两处泥坑，看玩家能否只靠车轮和篱笆的相对移动及时松油。"
+      },
+      {
+        "title": "只带一根绳",
+        "days": 2,
+        "keep": "选路时就要考虑陷住以后能抓住什么。",
+        "change": "在淤泥上拖一只木箱，绳子只能换两次挂点。直线更短，绕去岸边却有更多木桩。",
+        "build": "俯视放五根桩和两片深泥，方向键推箱子，点击附近木桩挂绳，按住空格向桩收绳。把箱子拖到终点，用时越少越好。",
+        "playtest": "把中间那根桩向外挪一点，看看玩家会不会在进入第一片深泥前就靠向岸边。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#889283",
+        "#50482F",
+        "#8A603E",
+        "#D1DCE1"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "difficulty": "适中",
+      "composition": "森林路段里，深褐的泥槽压在两道较浅的路肩之间，浅色积水映出天空。树干沿路竖起，能和车门、车轮互相对照。",
+      "motion": "陷车时轮胎花纹不断转动，泥点飞得很远，路边树干却几乎不动。抓地恢复后，车头缓缓抬起，路肩才开始朝后滑。",
+      "solo": "做一段侧视泥路，车轮旋转与车身位移分开计算。用几粒褐色泥点、逐渐加深的车辙和固定篱笆代替流体模拟。",
+      "source": "https://www.pcgamer.com/snowrunner-review/",
+      "shots": [
+        "https://cdn.mos.cms.futurecdn.net/93hQbVNnxvjE75PDnu3dok.jpg",
+        "https://cdn.mos.cms.futurecdn.net/Dcaf9vaaHHkHGbCbq6B5hG.jpg",
+        "https://cdn.mos.cms.futurecdn.net/4aTJAQ6xxeNHogCAsi7rSY.jpg"
+      ],
+      "captions": [
+        "泥水中的救援",
+        "雪地里的车辙",
+        "靠近水岸"
+      ]
+    },
+    "awards": [],
+    "image": "https://cdn.mos.cms.futurecdn.net/93hQbVNnxvjE75PDnu3dok.jpg",
+    "video": {
+      "id": "BV12v411i7JR",
+      "url": "https://www.bilibili.com/video/BV12v411i7JR/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "Ace-MAC_",
+      "title": "油罐车走车辙，重量感从哪里来？",
+      "format": "CAT 745C · 实机",
+      "segment": {
+        "start": 300,
+        "end": 330,
+        "cue": "用路边的电线杆做参照，看车身在车辙里缓慢向前挪。后轮过坑，罐顶跟着左右摆。最后往岔路一拐，前后两截车身有个明显的夹角。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 300,
+            "end": 308,
+            "label": "压进车辙"
+          },
+          {
+            "start": 308,
+            "end": 322,
+            "label": "看罐顶摆动"
+          },
+          {
+            "start": 322,
+            "end": 330,
+            "label": "折向岔路"
+          }
+        ]
+      }
+    },
+    "raceStudy": {
+      "group": "泥地越野",
+      "order": 6,
+      "lab": "mud"
+    }
+  },
+  {
+    "id": "ref-beamng-drive",
+    "title": "BeamNG.drive",
+    "titleEn": "BeamNG.drive",
+    "year": 2013,
+    "releaseDate": "2013-08-03",
+    "yearNote": "2013 年 8 月 3 日首次公开 Alpha 版。2015 年 5 月 29 日登陆 Steam，当前 PC 版仍标注为抢先体验。本篇按最早公开试玩的年份收录。",
+    "yearSourceUrl": "https://www.beamng.com/game/news/patch/5th-year-anniversary-hotfix-thank-you/",
+    "releaseStatus": "抢先体验",
+    "url": "https://store.steampowered.com/app/284160/BeamNGdrive/",
+    "action": "查看 Steam 商店",
+    "genres": [
+      "模拟驾驶",
+      "载具手感"
+    ],
+    "tags": [
+      "BeamNG",
+      "BeamNG.drive",
+      "车祸模拟器",
+      "软体物理",
+      "车身形变",
+      "悬架",
+      "路面起伏",
+      "碰撞损伤",
+      "自由驾驶",
+      "载具手感",
+      "抢先体验"
+    ],
+    "mechanics": [
+      "自由试车",
+      "观察悬架",
+      "碰撞形变",
+      "重置对照"
+    ],
+    "core": "挑一辆车，在公路、砂石路或试验场里自由驾驶，给自己定个小目标。比如让四个轮子贴着地越过一排起伏。车身、车轮和悬架都会受到冲击，碰坏部件后，车开起来也可能变样。随时重置，只改一个条件再跑。",
+    "lesson": "同一段路，慢一点能看见轮子各自上下起伏，快一点整辆车就弹了起来。你会想再跑一回，弄清是哪里先离了地，还是上个弯擦到护栏时就出了问题。",
+    "sourceLabel": "BeamNG 官方 · 车辆结构、弹性和永久形变",
+    "sourceUrl": "https://beamng.com/game/about/physics/",
+    "criticNote": {
+      "label": "PC Gamer · Tom Marks 的 Steam 抢先体验试玩",
+      "url": "https://www.pcgamer.com/beamngdrive-hands-on-the-realistic-driving-game-with-glorious-crashes/",
+      "text": "Tom Marks 起初很困惑，几条普通减速带怎么就把车弄坏了？再看速度才发现，自己开到了每小时 60 英里以上。他换车后也能明显感觉到轻重和发动机动力的差别。"
+    },
+    "designNote": {
+      "title": "撞完还能往前开，为什么车已经不像刚才那辆了？",
+      "sections": [
+        {
+          "heading": "分清回弹和变形",
+          "text": "盯住轮胎上沿和轮拱之间的空隙。驶过起伏后，悬架压缩再伸开，空隙会逐渐恢复。若撞击后某个轮子一直歪在一边，就该观察接下来的直线里，车是不是开始向一侧偏。",
+          "sources": [
+            {
+              "label": "BeamNG 官方 · 车辆结构、弹性和永久形变",
+              "url": "https://beamng.com/game/about/physics/"
+            },
+            {
+              "label": "PC Gamer · Tom Marks 的 Steam 抢先体验试玩",
+              "url": "https://www.pcgamer.com/beamngdrive-hands-on-the-realistic-driving-game-with-glorious-crashes/"
+            }
+          ]
+        },
+        {
+          "heading": "在游戏里重跑一次，只换一个条件",
+          "text": "在自由驾驶中把车重置到同一处，先只改经过颠簸路面的速度。第二次可以换车再走同一路线。对比轮子离地的时刻、落地后回摆了几次，以及碰撞后哪个部件先失去作用。",
+          "sources": [
+            {
+              "label": "KINTO 汽车杂志 · 游戏内发动机布局与采石场路况对比",
+              "url": "https://noruwaaaaaaaay.kinto-jp.com/post/ycqonvtltm38/"
+            },
+            {
+              "label": "MotorTrend · 自由驾驶、碰撞回放与慢动作观察",
+              "url": "https://www.motortrend.com/features/beamng-drive-video-game-review-crash-test"
+            },
+            {
+              "label": "Steam · PC 版抢先体验状态与发行时间",
+              "url": "https://store.steampowered.com/app/284160/BeamNGdrive/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "撞击过去以后，怎样让玩家从方向变化判断哪个轮子受了损？",
+      "impact": "画面一震、车身一凹，只能说明刚才撞得重。要是下一次转向时没有对应的偏差，玩家就没法从这次损伤学到该怎么调整。",
+      "test": "给同一辆小车安排左轮和右轮两种偏斜。第一版只让车持续跑偏，第二版把轮胎朝向和拖痕也画出来。关掉损伤面板，看试玩者能否指出受损侧，并在下一个弯前把车稳住。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "歪轮小推车",
+        "days": 1,
+        "keep": "碰坏哪边，就得在接下来的操作里照顾哪边。",
+        "change": "手推车碰到门框后，挨撞的前轮会卡在歪斜角度。途中只有一个修理点，停下来修车要花三秒。",
+        "build": "俯视画一条仓库走道和四道窄门，方向键控制左右。撞门让前轮偏转并持续改变行进方向，到修理点按空格复位，按送达时间计分。",
+        "playtest": "交换第一处障碍的位置，看玩家能否从车轮角度判断该往哪边修正，并决定值不值得停车。"
+      },
+      {
+        "title": "送汤过坎",
+        "days": 2,
+        "keep": "前后轮先后越过凸起，车身上一次的回摆会影响下一次落地。",
+        "change": "送餐车要运一锅汤，轮子离地本身不扣分，但车身倾斜太大会洒汤。玩家要兼顾速度与剩余份量。",
+        "build": "侧视画两个轮子和一块车板，前后各接一根带阻尼的弹簧。按住加速，松开减速，二十五秒内越过五道高低坎，按剩汤量计分。",
+        "playtest": "保持坎的高度不变，只拉开中间两道的间距，看玩家会不会换一个松油时机，让回摆先停下来。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#91ACB7",
+        "#C9AF88",
+        "#666C70",
+        "#204873"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "difficulty": "适中",
+      "composition": "平直路沿和远处地平线能衬出车身的倾角。再看近处轮胎与轮拱的间隙，即便没有弹出数字，也有机会看见哪边被压低。",
+      "motion": "过坎时先看轮子怎样抬起，再看车身什么时候跟上。等回弹结束，留意左右轮的朝向有没有恢复对称，分辨短暂颠簸和持续损伤。",
+      "solo": "把车壳和四只轮子拆开画，碰撞后只改受损轮的角度和拖痕。用回弹后能否复位区分正常颠簸和轮轴损伤。",
+      "source": "https://www.univers-simu.com/en/News/beamng-drive-free-driving-to-enjoy-the-decor-4879/",
+      "shots": [
+        "https://www.univers-simu.com/wp-content/uploads/2019/05/beamng-drive-conduite-libre-0003-720x405.jpg",
+        "https://www.univers-simu.com/wp-content/uploads/2019/05/beamng-drive-conduite-libre-0005-720x405.jpg",
+        "https://www.univers-simu.com/wp-content/uploads/2019/05/beamng-drive-conduite-libre-0001-720x405.jpg",
+        "https://www.univers-simu.com/wp-content/uploads/2019/05/beamng-drive-conduite-libre-0006-720x405.jpg"
+      ],
+      "captions": [
+        "林间窄路",
+        "城市路口",
+        "山坡翻滚",
+        "海滩上的车身损伤"
+      ]
+    },
+    "awards": [],
+    "image": "https://www.univers-simu.com/wp-content/uploads/2019/05/beamng-drive-conduite-libre-0003-720x405.jpg",
+    "video": {
+      "id": "BV1iVug62EMz",
+      "url": "https://www.bilibili.com/video/BV1iVug62EMz/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "爱爱爱爱吃鸡翅",
+      "title": "崖边连续弯，车尾什么时候跟上车头？",
+      "format": "键盘操作 · 抢先体验 · 实机",
+      "segment": {
+        "start": 37,
+        "end": 67,
+        "cue": "右下角时速从三位数降到四十多。看蓝车在左弯里斜过来又摆正，出弯提速后贴近山壁，再对照下一次转向的幅度。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 37,
+            "end": 44,
+            "label": "贴护栏减速"
+          },
+          {
+            "start": 44,
+            "end": 51,
+            "label": "入弯收车尾"
+          },
+          {
+            "start": 51,
+            "end": 67,
+            "label": "出弯再加速"
+          }
+        ]
+      }
+    },
+    "raceStudy": {
+      "group": "山路操控",
+      "order": 7,
+      "edition": "抢先体验"
+    }
+  }
+]

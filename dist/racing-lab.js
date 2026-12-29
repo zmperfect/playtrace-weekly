@@ -7,10 +7,9 @@ function racingLabLink() {
   return link;
 }
 
-function renderRacingNav(nav, filters) {
+function racingGroups(filters, groups = ["公路跑山", "街头追逐", "赛道与拉力", "漂移与喷气", "另类竞速"]) {
   const group = element("div", "race-groups");
   const pool = filteredLibrary({ ...filters, q: "" });
-  const groups = ["公路跑山", "街头追逐", "赛道与拉力", "漂移与喷气", "另类竞速"];
   for (const name of ["", ...groups]) {
     const count = pool.filter(g => !name || g.raceStudy?.group === name).length;
     if (name && !count && name !== filters.q) continue;
@@ -19,9 +18,7 @@ function renderRacingNav(nav, filters) {
     if (filters.q === name) link.setAttribute("aria-current", "page");
     group.append(link);
   }
-  const album = element("a", "race-album", filters.view ? "返回专题" : "进入画廊交叉筛选");
-  album.href = libraryUrl({ genre: racingTag, q: filters.q, view: filters.view ? "" : "art" });
-  nav.replaceChildren(racingLabLink(), album, group);
+  return group;
 }
 
 // One fixed-step simulation feeds both cameras. Projection and vibration never
@@ -284,7 +281,9 @@ function renderRacingNav(nav, filters) {
     const modeHelp=element("p"), pathHelp=element("p");
     settings.append(modeHelp);path.append(pathHelp);controls.append(settings,path);
     const keysHelp=element("p","race-keys","空格开始或暂停，按 1 / 2 / 3 切换 A、B、同屏。震动敏感时可只试动态视野。");
-    root.append(back,title,intro,stage,controls,keysHelp);
+    const tabs = element("div","sim-tabs");
+    tabs.append(back,...Object.keys(simModes).map(simLink));
+    root.append(tabs,title,intro,stage,controls,keysHelp);
 
     function paint() {
       const scaled=clamp((s.v-65)/150,0,1);

@@ -313,7 +313,7 @@ function artCard(game) {
   names.append(title);
   const year = releaseYear(game);
   const genres = genresOf(game).filter(g => g !== artTag).slice(0,3);
-  names.append(element("p", "art-year", [year, race?.group, ...genres].filter(Boolean).join(" · ")));
+  names.append(element("p", "art-year", [year, race?.group, race?.edition, ...genres].filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
   article.append(artPictures(game, media));
@@ -348,6 +348,7 @@ function artCard(game) {
     article.append(source);
   }
   if (brief?.order || race) {
+    if (race?.lab) article.append(simLink(race.lab));
     if (race && !video) article.append(element("p", "race-stills", "截图观察 · 暂无已核实的实机片段"));
     article.append(element("h4", "study-title", video?.title || game.gallery?.title), watch, artNotes(game));
     const more = element("details", "combat-more");

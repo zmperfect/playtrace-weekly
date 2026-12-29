@@ -47,6 +47,16 @@
 
 ## 十二月选读
 
+[载具手感](https://zmperfect.github.io/playtrace-weekly/#library?genre=载具手感) 汇总 8 款模拟驾驶和 16 款赛车。[模拟驾驶](https://zmperfect.github.io/playtrace-weekly/#library?genre=模拟驾驶) 里每款都配了 30 秒实机、三个回看点和两个小原型点子。B 站播放器会从选段起点播放，到点后仍可继续看。[模拟驾驶画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=模拟驾驶&view=art) 共 29 张截图，条目在 `dist/data/simulation-studies.json`。
+
+三个 A/B 试玩都能用方向键或屏幕按钮同步操控两侧，也可以看固定操作的演示。它们用简化参数模拟游戏手感，数值只适合在试玩内比较。
+
+- [重型卡车](https://zmperfect.github.io/playtrace-weekly/#sim-lab/truck) 先变道再刹车，比较空载和满载的转向延迟与制动距离。
+- [飞机降落](https://zmperfect.github.io/playtrace-weekly/#sim-lab/flight) 让飞机自动下降，左右修正无风与侧风下的落点。
+- [泥地脱困](https://zmperfect.github.io/playtrace-weekly/#sim-lab/mud) 换用轻油和大油，比较抓地力对打滑与通行时间的影响。
+
+在仓库根目录运行 `node tools/check_sim_labs.js` 可检查三组演示及手动输入的对照结果。
+
 画廊中的横图可点缩略图切换，竖图并排展示。点开大图后，可点击按钮、按左右方向键或在手机上左右滑动。每张卡片附截图出处。Steam 图片按需加载预览，放大时才请求大图。《Admin》和《Riba》使用本刊实录帧，《Seam》目前只有一张已核实的作者截图。后续 Steam 周刊条目会保留原有接口返回的最多四张商店截图，标注「商店自动选图」，手选图集优先。
 
 [赛车手感](https://zmperfect.github.io/playtrace-weekly/#library?genre=赛车手感) 把 12 款新选和原有 4 款按驾驶方式放在一起。[赛车画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=赛车手感&view=art) 支持叠加画风和难度。14 段实机均有半分钟观察范围和三个回看点，B 站到点后仍可继续播放。《Hotshot Rider》和《Dastardly Night Rally》只有截图观察。新条目在 `dist/data/racing-studies.json`，原条目的专题信息在各自的 `raceStudy`，原入选视频保留。

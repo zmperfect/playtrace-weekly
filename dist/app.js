@@ -785,8 +785,10 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
+  const simulation = issue.simulation || (issue === issues[0] && issues.find(entry => entry.simulation)?.simulation);
   const racingSelection = issue.racingSelection || (issue === issues[0] && issues.find(entry => entry.racingSelection)?.racingSelection);
   for (const [note, label, className] of [
+    [simulation, "载具手感", "weekly-simulation"],
     [racingSelection, "驾驶专题", "weekly-racing"],
     [artSelection, "画风专题", "weekly-art-selection"],
     [issue.extraSelection, "本期加选", "weekly-extra-selection"],
@@ -802,6 +804,7 @@ function weekly() {
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));
+    if (note === simulation) section.append(vehicleHubLink());
     if (note === racingSelection) section.append(racingLabLink());
     readings.append(section);
   }
@@ -866,7 +869,7 @@ function inCsComparison() {
 }
 
 function updateNavigation() {
-  const activeId = inLibrary() || ["#genres", "#popcorn", "#racing-lab"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -879,6 +882,14 @@ function updateNavigation() {
 function render() {
   updateNavigation();
   if (location.hash !== "#racing-lab") window.stopRacingLab?.();
+  const lab = simulationRoute();
+  if (!lab || main.firstElementChild?.dataset.sim !== lab) window.stopSimLab?.();
+  if (lab) {
+    stopVideo();
+    if (main.firstElementChild?.dataset.sim !== lab) main.replaceChildren(simulationLab(lab));
+    document.title = simModes[lab].title + " · 游感周刊";
+    return;
+  }
   if (location.hash === "#racing-lab") {
     stopVideo();
     if (main.firstElementChild?.id !== "racing-lab") main.replaceChildren(racingLab());
