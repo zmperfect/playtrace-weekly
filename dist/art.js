@@ -65,7 +65,7 @@ function refreshArtFilters(filters, results, intro, options) {
   featured.href = libraryUrl({ genre: artTag });
   all.href = libraryUrl(gallery && !filters.focus ? { view:"art" } : { ...filters, view:"art", focus:"" });
   list.href = filters.genre === picksTag ? "#library" : libraryUrl({ ...filters, view:"", focus:"" });
-  list.hidden = !gallery;
+  list.hidden = !gallery || filters.genre === picksTag;
   const scope = filters.focus === "real" ? real : filters.focus ? featured : all;
   for (const link of [featured, real, all]) {
     if (gallery && link === scope && !(link === all && (filters.genre || filters.q || filters.style || filters.level))) link.setAttribute("aria-current", "page");

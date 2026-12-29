@@ -2084,7 +2084,7 @@
       "group": "恐怖与心理",
       "order": 11,
       "edition": "背后盲区 · 昼夜守屋",
-      "rule": "记住两个入口，再看角色转身。每确认一边的情况，另一边有多少时间不在视野里？"
+      "rule": "把视线留在草地上一点。角色转身以后，你还能分清哪里没人、哪里只是暂时看不见吗？"
     },
     "reception": {
       "label": "特别好评",
@@ -2465,7 +2465,7 @@
       "group": "工厂与编程",
       "order": 13,
       "edition": "第一人称布线",
-      "rule": "盯住一条满载的带子，顺着货走到下一台机器。先猜它缺什么，再检查另一处进料口。"
+      "rule": "沿刚接好的弯道追一块金属板。你会站在带子旁边还是跳到上方，判断它有没有送到该去的机器？"
     },
     "reception": {
       "label": "好评如潮",
@@ -2659,7 +2659,7 @@
       "group": "工厂与编程",
       "order": 14,
       "edition": "跨星球供货",
-      "rule": "挑一个缺货的站点。假如所有运输船立即停飞，它靠现有库存还能坚持多久？"
+      "rule": "在物流站的五行物料里挑一种。假如所有运输船立即停飞，你会看哪两项数字判断它还能用多久？"
     },
     "reception": {
       "label": "好评如潮",
@@ -3053,7 +3053,7 @@
       "group": "城市与聚落",
       "order": 16,
       "edition": "分工与意外",
-      "rule": "选一名忙着奔走的居民，先猜他下一站要去哪里。假如他被叫走，哪份工作会先积压？"
+      "rule": "记住一项居民技能。镜头转到田地时，你还得确认哪条作物要求，才能放心让这名居民去干活？"
     },
     "reception": {
       "label": "好评如潮",
@@ -3256,7 +3256,7 @@
       "group": "城市与聚落",
       "order": 17,
       "edition": "供暖与承诺",
-      "rule": "先看一眼煤和食物，再看希望与不满。找一个能让其中一项变好、却会拖累另一项的决定。"
+      "rule": "现在只剩最后一个可以调动的人。你会让他直接去煤堆，还是留下来研究？用雪地里踩出的路线解释一下。"
     },
     "reception": {
       "label": "特别好评",
@@ -3606,7 +3606,7 @@
         "playtest": "第二次放灯时，看看玩家会不会主动把灯往自己上轮刚通过的位置靠一点。"
       },
       {
-        "title": "末班渡船",
+        "title": "最后一片浮叶",
         "days": 2,
         "keep": "把上局实际走过的路变成下一轮关卡。",
         "change": "三名旅客依次踩浮叶过河，每人出发前只能挪一片。踩过的叶片承重会减一，最后一个人能到岸，河面上仍然完整的浮叶就变成共享奖金。",
@@ -3988,7 +3988,7 @@
       "group": "派对与整蛊",
       "order": 21,
       "edition": "赢一局小游戏，抢下一步先手",
-      "rule": "小游戏开始前，先猜棋盘上谁最需要抢先走。回到棋盘时，再看他有没有真的把先手换成优势。"
+      "rule": "暂停在冰面分岔处。要是后面还有人紧跟着，你会走宽一点的路，还是抢先跳上最靠近岸边的那一块？"
     },
     "reception": {
       "label": "特别好评",
@@ -4212,7 +4212,7 @@
       "group": "沟通与协作",
       "order": 22,
       "edition": "看食材在哪儿排队",
-      "rule": "只跟一份订单，从第一刀看到装盘。食材等了谁，谁又空跑了一趟？如果能隔空递一样东西，你会递什么？"
+      "rule": "在两位厨师挤到蒸笼边时停一下。如果能提前传一次菜，谁就可以少走一趟？"
     },
     "reception": {
       "label": "特别好评",
@@ -4438,7 +4438,7 @@
       "group": "沟通与协作",
       "order": 23,
       "edition": "给陌生符号起名字",
-      "rule": "记录一次玩家怎样形容一个陌生图形。对方第一次追问的是它的形状、方向，还是位置？"
+      "rule": "先试着只用一句话报出两个圆圈的位置。对方已经找到图了，还差哪一条信息才知道往哪边走？"
     },
     "reception": {
       "label": "好评如潮",
@@ -4727,7 +4727,7 @@
       "group": "沟通与协作",
       "order": 24,
       "edition": "看队友那半边屏幕",
-      "rule": "找一次两人接力，把视线移到暂时没动的那半边屏幕。对方做完动作后，哪里多出了一条路？"
+      "rule": "试着挡住右半边，只看左边跑一次。想象队友只能喊一个方向，你最希望他在哪一刻开口？"
     },
     "reception": {
       "label": "好评如潮",
@@ -5309,7 +5309,7 @@
       "group": "弹幕与街机",
       "order": 27,
       "edition": "先看翻滚落点",
-      "rule": "在第一排弹快碰到角色时暂停，标出自己想滚去的位置。继续看第二排弹经过时，那个位置还安全吗？"
+      "rule": "进门前挑一处掩体，进门后再看一遍。贴墙走和留在桌子旁，哪条路能让你边开火边往外撤？"
     },
     "reception": {
       "label": "好评如潮",
@@ -5905,7 +5905,7 @@
       "group": "格斗与对抗",
       "order": 30,
       "edition": "等敌人弹回来再接一拳",
-      "rule": "看一次把敌人送到画面边缘的攻击。找他离墙后下落的方向，再判断谁有机会补上下一击。"
+      "rule": "如果把桥上的木桶拿掉，连击最可能在哪里断？想想还有什么东西可以让人一路打到下一拨敌人面前。"
     },
     "reception": {
       "label": "特别好评",
@@ -6128,7 +6128,7 @@
       "group": "物理与破坏",
       "order": 31,
       "edition": "拼装与失衡",
-      "rule": "按下启动前，先猜整台装置哪处会最先晃。试车后只许挪走一块，你会选哪里？"
+      "rule": "先只看转轴和连杆，猜长臂会沿什么方向收起。要是伸着长臂就转向，车轮哪一侧最容易离地？"
     },
     "reception": {
       "label": "好评如潮",
@@ -6338,7 +6338,7 @@
       "group": "物理与破坏",
       "order": 32,
       "edition": "可改造的限时路线",
-      "rule": "先把场景当成普通赛道。玩家改动环境后，再数一遍从这里到目标要拐几个弯。"
+      "rule": "第一锤落下后先找一条能看穿屋子的视线。要把它变成能让人穿过的近路，下一锤该敲高一点还是低一点？"
     },
     "reception": {
       "label": "好评如潮",
@@ -7189,7 +7189,7 @@
       "group": "海洋与远航",
       "order": 36,
       "edition": "从抛钩到移动之家",
-      "rule": "挑一块漂来的木板，先猜钩子最合适落在哪儿，再看看这块板能换来多少活动空间。"
+      "rule": "盯着远处的桶，先猜钩子该落在它前面还是后面。如果要多捡一块手边的材料，你还有几秒能等？"
     },
     "reception": {
       "label": "特别好评",
@@ -7380,7 +7380,7 @@
       "group": "荒野与生存",
       "order": 37,
       "edition": "一根树枝的两种用法",
-      "rule": "把画面停在黄昏，找出背包里能做光源的材料。现在还能耗掉几根树枝去做工具？"
+      "rule": "找到小路时先暂停。看一眼背包，你愿意多走几步去捡哪种材料，还是就沿路跑，尽量多探开一点地图？"
     },
     "reception": {
       "label": "好评如潮",
@@ -7575,7 +7575,7 @@
       "group": "荒野与生存",
       "order": 38,
       "edition": "回程消失在风雪里",
-      "rule": "出发前选一个远处地标，等天气或视角变了，再试着靠它指出来时的方向。"
+      "rule": "停下翻找行李之前，先记住火把照到的范围。周围还有哪些地方没看清？你会先花时间搜索，还是继续赶路？"
     },
     "reception": {
       "label": "特别好评",
@@ -7800,7 +7800,7 @@
       "group": "荒野与生存",
       "order": 39,
       "edition": "出发前配餐，返程时运矿",
-      "rule": "先想想出门时最需要生命还是耐力，再换成带矿回家的视角，看原路上哪段坡最麻烦。"
+      "rule": "把炉子贴着另一座炉子放下，想象自己再跑一次从箱子到炉子的路线。你会给哪一侧多留一条过道？"
     },
     "reception": {
       "label": "特别好评",
@@ -8019,7 +8019,7 @@
       "group": "温馨日常",
       "order": 40,
       "edition": "绕路换来一次起飞",
-      "rule": "随便挑一处高地，想想徒步上去要拐几个弯。起飞后再看，一次滑翔能省掉哪几段路？"
+      "rule": "开箱前看看羽毛还剩几根。要是再来一次，多出的那根羽毛能让你少绕过哪一段山路？"
     },
     "reception": {
       "label": "好评如潮",
@@ -8231,7 +8231,7 @@
       "group": "温馨日常",
       "order": 41,
       "edition": "画条路，墙上就有门",
-      "rule": "只盯一处墙与路的交点，猜一猜把路画宽、把墙压低，会分别多出或少掉什么。"
+      "rule": "先只看岸边屋顶的高度，再猜伸向湖心的桥该接在哪里。换个角度，哪一段拱洞才看得清？"
     },
     "reception": {
       "label": "好评如潮",
@@ -8807,7 +8807,7 @@
       "group": "空间与错觉",
       "order": 44,
       "edition": "重力转向 · 坠落抄近路",
-      "rule": "找一处脚下的空隙，先在下一层认出同一组建筑。假如现在掉下去，你会从哪个方向靠近目标？"
+      "rule": "穿过亮框前，指一指你认为的地面。画面转过来时，哪一个参照物最能帮你找回方向？"
     },
     "reception": {
       "label": "好评如潮",
@@ -9003,7 +9003,7 @@
       "group": "空间与错觉",
       "order": 45,
       "edition": "折返与凝视 · 路线重排",
-      "rule": "过门前选一条墙上的线作记号。退回原位时再看一遍，它还通向刚才的地方吗？"
+      "rule": "暂停在绿色方块到达尽头的瞬间。红线、墙缝和色块，哪一个最早让你猜到门会从中间打开？"
     },
     "reception": {
       "label": "好评如潮",
@@ -9447,7 +9447,7 @@
       "group": "时间与循环",
       "order": 47,
       "edition": "重过一天 · 托人代办",
-      "rule": "记下一个只有玩家知道、居民还不知道的事实。重来时留意它能让哪段路省掉，或者让哪句对话提前出现。"
+      "rule": "听见劝阻时先记住一个细节。想象再回到这次谈话之前，只准说一句话，怎样才能让对方相信你知道后面会发生什么？"
     },
     "reception": {
       "label": "好评如潮",
@@ -9629,7 +9629,7 @@
       "group": "时间与循环",
       "order": 48,
       "edition": "险境重试 · 多看一眼",
-      "rule": "第一次遇险先记住一件没来得及碰的东西。时间退回去时，玩家第一个动作有没有因此改变？"
+      "rule": "第一次尝试失败时先遮住字幕。只看容器和气泡，你能猜到哪里做错了吗？再读一句独白，找出它补上的信息。"
     },
     "reception": {
       "label": "好评如潮",
@@ -10092,7 +10092,7 @@
       "group": "互动叙事",
       "order": 50,
       "edition": "动作短篇 · 体验走神",
-      "rule": "等一个动作熟练以后，再看画面的另一边。你第一次忘了盯着手上的工作时，手有没有停？"
+      "rule": "试着跟着双脚一起打拍子。摆得越来越高以后，字幕在哪个位置最容易读完？换成固定字幕会有什么不同？"
     },
     "reception": {
       "label": "好评如潮",
@@ -10703,7 +10703,7 @@
       "group": "地图与探索",
       "order": 52,
       "edition": "捡到残页 · 重读旧路",
-      "rule": "从书页上找一个你已经路过的地标。合上说明书后，试着指出当时可能漏看了哪一个方向。"
+      "rule": "先不读字，找出纸页上能认出来的三个图案。带着这些线索再去门前，你会先试哪个选项？"
     },
     "reception": {
       "label": "特别好评",
@@ -10901,7 +10901,7 @@
       "group": "地图与探索",
       "order": 53,
       "edition": "格挡蓄气 · 回访高台",
-      "rule": "先看格挡后隔了几拍才贴符，再回想前一个房间。刚才用来调整距离的移动动作，也能拿去越过哪道缺口？"
+      "rule": "从接住横扫到贴符，数一数中间等了几拍。如果早贴一拍，来得及躲开对手的下一次动作吗？"
     },
     "reception": {
       "label": "特别好评",
@@ -11103,7 +11103,7 @@
       "group": "地图与探索",
       "order": 54,
       "edition": "读岩壁 · 找落脚点",
-      "rule": "拉远时先选下一个歇脚处。镜头贴近后留意第一次手脚发抖，看看为稳住身体，角色先动的是哪一处支点。"
+      "rule": "把背包当作身体重心的标记。伸手之前，先猜脚要挪到哪里，才能让背包留在支点之间。"
     },
     "reception": {
       "label": "特别好评",
@@ -11268,7 +11268,7 @@
       "group": "放置与增量",
       "order": 55,
       "edition": "从亲手点到自动烤",
-      "rule": "记住买第一台自动设备前后各十秒的产量。哪次升级让你第一次愿意把手离开鼠标？"
+      "rule": "记下消费前后的每秒产量。再看金色效果出现时，你是更愿意等着数字涨，还是忍不住多点几下？"
     },
     "reception": {
       "label": "好评如潮",
@@ -11456,7 +11456,7 @@
       "group": "放置与增量",
       "order": 56,
       "edition": "看小机器人来回跑",
-      "rule": "追一趟从水源到农田的往返。哪一段路重走得最多，能不能只挪一个设施就把它缩短？"
+      "rule": "从田里出现标记的那一刻开始，只跟着一个机器人。它走到哪儿时，你才知道刚才交代的活已经有人接手了？"
     },
     "reception": {
       "label": "好评如潮",
@@ -11640,7 +11640,7 @@
       "group": "放置与增量",
       "order": 57,
       "edition": "少等一次脉冲",
-      "rule": "数一团红色方块要几下才消失。升级后再数一次，注意准星何时开始提前移向下一团。"
+      "rule": "蓝框离开上一团方块之前，先替它选好下一个目标。生命再少一半，你还会去追边上零散的方块吗？"
     },
     "reception": {
       "label": "好评如潮",
@@ -12021,7 +12021,7 @@
       "group": "物品与整理",
       "order": 59,
       "edition": "把爱外放的乘客安排好",
-      "rule": "选一名乘客，想象把他的座位换到隔壁。先猜哪位邻居会第一个不高兴，再看对方提出的要求。"
+      "rule": "选一个人，想象把他的座位换到隔壁。先猜哪位邻居会第一个不高兴，再看对方提出的要求。"
     },
     "reception": {
       "label": "好评如潮",
@@ -12402,7 +12402,7 @@
       "group": "单键与鼠标",
       "order": 61,
       "edition": "找到必须松手的那一跳",
-      "rule": "找一排连续跳跃，先猜按住能过几次。再分辨下一次改变轨迹，是踩到弹垫还是玩家在空中又按了一下。"
+      "rule": "从方块变成飞行器时，试着只跟着按键的长短打拍子。变回来以后，哪一下最容易因为习惯按得太久？"
     },
     "reception": {
       "label": "特别好评",
@@ -12804,7 +12804,7 @@
       "group": "单键与鼠标",
       "order": 63,
       "edition": "先看哪只手敢松开",
-      "rule": "挑一段换手，看两只手有没有同时抓牢的一刻。换到会打滑的岩面，停顿时间变了多少？"
+      "rule": "比较失手前和重新上岸后的两次伸手。等身体荡到手正下方再换手，和还在往外荡时换手，差在哪儿？"
     },
     "reception": {
       "label": "特别好评",
@@ -13608,7 +13608,7 @@
       "group": "角色与抉择",
       "order": 67,
       "edition": "技能开路 · 各方记账",
-      "rule": "看一段有人求援的对话。把“我有没有这项本事”和“我愿不愿意替他做”分开回答，找出两种答案第一次发生分歧的地方。"
+      "rule": "进店之前只想着买东西，看到哪一句话时你会改变主意，想多问问店里刚才发生的事？"
     },
     "reception": {
       "label": "好评如潮",
@@ -13815,7 +13815,7 @@
       "group": "角色与抉择",
       "order": 68,
       "edition": "换人交涉 · 地形接力",
-      "rule": "挑一处障碍，想出一个靠队友身份、一个靠环境变化的办法。再看第一种办法留下了什么可供下一位队友利用的条件。"
+      "rule": "从头像顺序里找下一个能动的人。再看栈桥和火焰的位置，你愿意留给下一位队友的是一条通路，还是一片能延烧的地面？"
     },
     "reception": {
       "label": "好评如潮",
@@ -14025,7 +14025,7 @@
       "group": "角色与抉择",
       "order": 69,
       "edition": "改写经历 · 重排一天",
-      "rule": "听完分身的一项请求，先猜下一次出门要多找什么。回到基地剖面后，找出这份承诺会占用谁的时间。"
+      "rule": "先遮住说话人的名字，只凭两个人讲述的往事分辨谁是谁。哪一句话让你第一次确定他们经历过不同的人生？"
     },
     "reception": {
       "label": "特别好评",
@@ -14421,7 +14421,7 @@
       "group": "日式冒险",
       "order": 71,
       "edition": "回合走位 · 借物合击",
-      "rule": "选一名对手，先找他背后能撞到的东西，再看攻击者最后两步往哪儿走。只换站位，结果会差几次碰撞？"
+      "rule": "留意两次攻击之间桐生跑了多远。假如这段觉醒时间只够再打一人，你会选最近的，还是多走几步去找另一位？"
     },
     "reception": {
       "label": "特别好评",
@@ -14869,7 +14869,7 @@
       "group": "视觉小说",
       "order": 73,
       "edition": "接听或忽略 · 选词回信",
-      "rule": "手机出现时先别猜结局。找出继续阅读、接听和挑词回复分别会把注意力交给谁。"
+      "rule": "选中一个蓝色词语以后，假如手机自动收起来，你还会想看哪一条消息？留意玩家为什么又翻回收件箱。"
     },
     "reception": {
       "label": "好评如潮",
@@ -15475,7 +15475,7 @@
       "group": "电影化叙事",
       "order": 76,
       "edition": "拼出现场 · 换来一句话",
-      "rule": "听到一项谈判选项时，倒推它依赖哪条线索。若跳过刚才的调查，剩下的说法里还有合适的吗？"
+      "rule": "看完录像，先替接下来的谈判想一句开场白。要是没有点开平板，你就少了哪个可以叫出口的名字？"
     },
     "reception": {
       "label": "好评如潮",
@@ -15724,7 +15724,7 @@
       "group": "电影化叙事",
       "order": 77,
       "edition": "回到上一句 · 留下后果",
-      "rule": "第一次对话结束时，记下新知道的一件事。回去再试时，找出由这件事打开的新选项，以及仍然没法预知的结果。"
+      "rule": "相机回到桌上时暂停。桌面、老师和主角各自回到了哪一刻？哪一件只有你知道的事能让下一次做法不同？"
     },
     "reception": {
       "label": "好评如潮",
@@ -16102,7 +16102,7 @@
       "group": "农场与养成",
       "order": 79,
       "edition": "把收成送给一个人",
-      "rule": "选一份今天拿到的东西。除了卖钱和制作，你会想到把它留给谁？这个念头来自哪次交谈？"
+      "rule": "把工具栏遮住。只看地面，你能分清没锄过、锄过但没播种、已经种好的三块地吗？"
     },
     "reception": {
       "label": "好评如潮",
@@ -16313,7 +16313,7 @@
       "group": "农场与养成",
       "order": 80,
       "edition": "一吸一放就能养一群",
-      "rule": "跟着一颗食物，从枪口看到它落进谁嘴里。哪一个动作最先告诉你，这一口喂对了？"
+      "rule": "先给枪里两种东西各选一个目的地。明明都是把东西喷出去，围栏和价目板怎么让你知道该喷哪一种？"
     },
     "reception": {
       "label": "好评如潮",
@@ -16505,7 +16505,7 @@
       "group": "农场与养成",
       "order": 81,
       "edition": "机器开工，自己出门",
-      "rule": "从早上定下一份委托开始，找出哪些事能交给机器，哪些事需要玩家自己出门去做。"
+      "rule": "选中一种想加工的东西。若要在机器工作的时候再出门一趟，你会先检查水箱、材料还是另一台设备？"
     },
     "reception": {
       "label": "特别好评",
@@ -16691,7 +16691,7 @@
       "group": "职业模拟",
       "order": 82,
       "edition": "一扇门，一声清响",
-      "rule": "只盯住一个部件，从第一笔扫过到它亮起，看看清洗轨迹和完成提示各自让你想做哪一步。"
+      "rule": "从宽水柱换成窄水柱之前，先指出一块你觉得很干净的地方。对照进度，还有哪条细缝值得专门回去扫一下？"
     },
     "reception": {
       "label": "好评如潮",
@@ -17072,7 +17072,7 @@
       "group": "职业模拟",
       "order": 84,
       "edition": "一刀松开一整块",
-      "rule": "先猜哪块板会先飘开，再看它离开时有没有碰到旁边的结构。你会把下一刀放在哪里？"
+      "rule": "让舱口边缘留在视野里。松开工具之后，什么东西还在动？想把它从舱口带出去，你会从哪一侧再拉一次？"
     },
     "reception": {
       "label": "特别好评",
@@ -17465,7 +17465,7 @@
       "group": "经营与服务",
       "order": 86,
       "edition": "最后一包，卖还是拆",
-      "rule": "看店主拿起一包卡的瞬间，想想你会整包卖掉、拆开卖单卡，还是留着补图鉴。哪个画面最影响你的决定？"
+      "rule": "如果收完这笔钱，下一位客人还没来，你会留在柜台等，还是去补货？试着找一个能同时看见柜台和货架的位置。"
     },
     "reception": {
       "label": "好评如潮",
@@ -17671,7 +17671,7 @@
       "group": "经营与服务",
       "order": 87,
       "edition": "一件展品能留人多久",
-      "rule": "挑一位游客，从他看见第一件展品开始追踪。哪一步让他停下？下一件吸引他的东西放在什么方向？"
+      "rule": "在派人出发前先挑一块展厅空地。看到行程和人员要求以后，你还想让这块地一直空到探险队回来吗？"
     },
     "reception": {
       "label": "好评如潮",
@@ -18260,7 +18260,7 @@
       "group": "太空与星球",
       "order": 90,
       "edition": "改一个条件再看一次",
-      "rule": "先遮住接触后的画面，猜两颗天体会相撞还是错开。若想让结果反过来，你准备先改哪一个条件？"
+      "rule": "在镜头拉远、轨迹还很短时，先猜一颗星下一秒会往哪边走。等弧线延伸出来，你想改动哪个条件再试一次？"
     },
     "reception": {
       "label": "好评如潮",
@@ -18620,7 +18620,7 @@
       "group": "近战与腾挪",
       "order": 92,
       "edition": "拿到圣剑再走旧路",
-      "rule": "找一处隔着沟壑就能看见的落点。先沿地形猜一条步行路线，再看用几次空中冲刺能把弯路截掉。"
+      "rule": "等骷髅从石阶前走过来，在你觉得能打中时暂停。棍子从画面边缘挥过去以后，你刚才估的距离是远了还是近了？"
     },
     "reception": {
       "label": "好评如潮",
@@ -19003,7 +19003,7 @@
       "group": "地牢与构筑",
       "order": 94,
       "edition": "把手牌打成一串连击",
-      "rule": "先数连击里相邻两张牌的费用差，再找一次同费分岔。把这一步的倍率留给防御，后面还能照原顺序打完吗？"
+      "rule": "在连击开始前先替这几张牌排一次队。把第一张和最后一张交换，蓝色数字归零前还能接上第四张吗？"
     },
     "reception": {
       "label": "好评如潮",
@@ -19482,7 +19482,7 @@
       "group": "地牢与构筑",
       "order": 96,
       "edition": "怪群追上前先占神龛",
-      "rule": "看角色什么时候停止绕大圈，转到一小块区域里反复走位。是为了等强化生效，还是在争取拾取掉落物的机会？"
+      "rule": "红圈逼近时注意角色往哪边拐。假如直接跑远，自动飞出的骨头还能打中刚才挤在一起的目标吗？"
     },
     "reception": {
       "label": "特别好评",
@@ -21097,7 +21097,7 @@
       "group": "取景与观察",
       "order": 104,
       "edition": "修复栖息地 · 等待来客",
-      "rule": "选一处看似空荡的地方。记录收拾完以后第一个让你想回头的细节，再看动物真正出现时你是否已经举起了手机。"
+      "rule": "在第一次把鸟放进画面时暂停。要让它被认出来，你会靠近、拉近镜头，还是先往旁边挪开遮挡？"
     },
     "reception": {
       "label": "好评如潮",
@@ -21461,7 +21461,7 @@
       "group": "小镇与布置",
       "order": 106,
       "edition": "增删一格 · 围出花园",
-      "rule": "找一个还差一格就封闭的院落。补上再拆掉那一格，看哪些变化能稳定重现，哪些只给这座院子留了一点个性。"
+      "rule": "先在弯曲的网格里替房子选好收尾的一格。圈合上后，换到侧面看，你预想的水路还能从哪里穿过去？"
     },
     "reception": {
       "label": "好评如潮",
@@ -21473,34 +21473,34 @@
       "date": "2026-12-30"
     },
     "video": {
-      "id": "BV1Xy4y127CB",
+      "id": "BV1NS4y1H7E4",
       "page": 1,
-      "url": "https://www.bilibili.com/video/BV1Xy4y127CB/",
+      "url": "https://www.bilibili.com/video/BV1NS4y1H7E4/",
       "provider": "bilibili",
-      "creator": "像素熊猫",
-      "title": "小房子连成片，哪些地方会自己变化？",
-      "format": "建造实机剪辑 · 海岛 · 实机",
+      "creator": "云疏-浅淡",
+      "title": "方格歪歪扭扭，能盖出一圈圆房子吗？",
+      "format": "搭建演示 · 浮空花园 · 实机",
       "segment": {
-        "start": 11,
-        "end": 41,
-        "cue": "这段把几种造型剪在一起。先看底层留空的拱门，再看高塔边的低屋怎么收顶。最后从上往下看，弯弯曲曲的屋顶圈起绿地，同一套积木也能有不同的街道。",
+        "start": 92,
+        "end": 122,
+        "cue": "先看水面上弯曲的网格。沿着同一条弧线往前加，等首尾相接，换成侧视角再看。刚才像一根线的轮廓有了桥洞，还能继续向上长出一座窄塔。",
         "basis": "visual",
         "method": "editor",
         "moments": [
           {
-            "start": 11,
-            "end": 21,
-            "label": "观察拱门的空位"
+            "start": 92,
+            "end": 104,
+            "label": "认出网格的走向"
           },
           {
-            "start": 21,
-            "end": 34,
-            "label": "比较高塔和低屋"
+            "start": 104,
+            "end": 114,
+            "label": "逐格沿圆弧接起来"
           },
           {
-            "start": 34,
-            "end": 41,
-            "label": "俯视围合后的绿地"
+            "start": 114,
+            "end": 122,
+            "label": "闭合后换角度向上盖"
           }
         ]
       }
@@ -21644,7 +21644,7 @@
       "group": "小镇与布置",
       "order": 107,
       "edition": "摆件招客 · 现货荐书",
-      "rule": "先看柜台上放了什么，猜一类会被吸引来的读者。等有人请你荐书时，再检查店面承诺和现货是否一致。"
+      "rule": "最后一层只留一个空格。遮住右边的数量，只看中间的书脊，能猜出哪类书已经带够了吗？"
     },
     "reception": {
       "label": "好评如潮",
@@ -21846,29 +21846,29 @@
       "url": "https://www.bilibili.com/video/BV1onCdBtEMv/",
       "provider": "bilibili",
       "creator": "MJS375",
-      "title": "进别人家之前，要先读懂哪条布置规则？",
-      "format": "搬家 · 房间切换 · 实机",
+      "title": "最后一小块空位，要留给什么东西？",
+      "format": "浴室 · 拆箱归位 · 实机",
       "segment": {
-        "start": 382,
-        "end": 412,
-        "cue": "从空房间墙上的搁板看起。委托提示刚结束，画面切回摆满东西的家，接着又出现一只等着拆的箱子。对比两个空间，想想哪样东西放错了会最显眼。",
+        "start": 568,
+        "end": 598,
+        "cue": "先看窗下洗手池、右边的洗衣机和中间的纸箱。注意手形光标怎样在小空间里来回，物件归位之后，纸箱消失，地板才完全露出来。回到客厅时再找下一处变化。",
         "basis": "visual",
         "method": "editor",
         "moments": [
           {
-            "start": 382,
-            "end": 396,
-            "label": "扫一眼房间和搁板"
+            "start": 568,
+            "end": 577,
+            "label": "扫一眼浴室空位"
           },
           {
-            "start": 396,
-            "end": 404,
-            "label": "留意委托清单"
+            "start": 577,
+            "end": 589,
+            "label": "从箱子里取出物品"
           },
           {
-            "start": 404,
-            "end": 412,
-            "label": "从住处切到待整理的房间"
+            "start": 589,
+            "end": 598,
+            "label": "纸箱消失后回到客厅"
           }
         ]
       }
@@ -22133,7 +22133,7 @@
       "group": "夸张与喜剧",
       "order": 109,
       "edition": "连接想法 · 飞向下一站",
-      "rule": "看见浮空念头时，先猜能飞到哪里，再猜把两个词连起来会多出什么。留意画面怎样先后回答这两个问题。"
+      "rule": "第一次看见牙齿时，先替主角选一个落脚点。等绿色提示出现后，看看你还想不想按刚才的路线走。"
     },
     "reception": {
       "label": "好评如潮",
@@ -22319,7 +22319,7 @@
       "group": "夸张与喜剧",
       "order": 110,
       "edition": "卷走杂物 · 吞下障碍",
-      "rule": "开局先挑一件最碍事的家具当标尺。等球滚大以后再回来看它，哪一次接触让绕行变成了直走？"
+      "rule": "选一件现在还绕着走的东西当标尺。直径跳到十三厘米后，你最想回头试着粘起哪一件？"
     },
     "reception": {
       "label": "特别好评",
@@ -22571,7 +22571,7 @@
       "group": "夸张与喜剧",
       "order": 111,
       "edition": "拍一下 · 等笑话回来",
-      "rule": "记住第一次路过某个街口时谁在看谁。第二次来到这里，先找出唯一变了的东西，再按一下看它如何接上前一次反应。"
+      "rule": "在喷泉前挑一样最想拍一下的东西。它的摆放、轮廓和旁边的人，哪一个最先让你觉得碰它会有反应？"
     },
     "reception": {
       "label": "好评如潮",
@@ -22981,7 +22981,7 @@
       "group": "无言的旅途",
       "order": 113,
       "edition": "舱内忙碌 · 顺风看景",
-      "rule": "留意角色从投料口回到刹车旁用了多久。等顺风升帆，数一数几秒不用再碰任何按钮，这一段窗外出现了什么？"
+      "rule": "在车身外壳隐去时暂停。刚才车外看不见的哪项信息，能帮你决定上木坡之前要不要先停一下？"
     },
     "reception": {
       "label": "好评如潮",
@@ -23172,7 +23172,7 @@
       "group": "无言的旅途",
       "order": 114,
       "edition": "借坡腾空 · 乘浪再跳",
-      "rule": "选一处能起跳的斜坡，先猜沙地上会落在哪里。海水回来后，注意开始加速的瞬间，和下一处新够得着的落点。"
+      "rule": "只盯住脚下的尾迹感受一次加速，再看两侧岩壁。要是拿掉其中一个提示，你还能选对转进峡谷的时机吗？"
     },
     "reception": {
       "label": "特别好评",
@@ -23212,6 +23212,3307 @@
             "start": 300,
             "end": 308,
             "label": "加速冲出狭口"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-gta-v-legacy",
+    "title": "侠盗猎车手 V",
+    "titleEn": "Grand Theft Auto V Legacy",
+    "year": 2013,
+    "releaseDate": "2013-09-17",
+    "yearNote": "原作于 2013 年 9 月 17 日首发。本条看单人故事，口碑和画廊取自 Steam 的 GTA V Legacy 页面，未合并增强版评价。",
+    "yearSourceUrl": "https://www.rockstargames.com/newswire/article/o349k552518949/grand-theft-auto-v-now-available.html",
+    "genres": [
+      "动作",
+      "射击",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "开放世界与支线",
+      "GTA",
+      "GTA5",
+      "GTA V",
+      "侠盗猎车手5",
+      "给他爱",
+      "洛圣都",
+      "开放世界",
+      "三主角",
+      "角色切换",
+      "驾驶",
+      "剧情模式"
+    ],
+    "mechanics": [
+      "三人视角切换",
+      "场景接力",
+      "行动分工",
+      "个人支线"
+    ],
+    "sourceLabel": "Rockstar Games · 原版上市与三人视角",
+    "sourceUrl": "https://www.rockstargames.com/newswire/article/o349k552518949/grand-theft-auto-v-now-available.html",
+    "url": "https://store.steampowered.com/app/271590/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "GDCA",
+        "year": 2014,
+        "category": "Best Technology",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2014/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2014,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2014/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2014,
+        "category": "Best Audio",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2014/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2014,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2014/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Game Design",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "British Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Multiplayer",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Best Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Action And Adventure",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Audio Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Game Innovation",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Story",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      }
+    ],
+    "core": "在洛圣都及周边切换麦克、富兰克林和崔佛，分别开车、接触身边的人、处理自己的麻烦。三人卷进同一场行动时，玩家可以把控制权从地面交给高处或车里早已就位的另一人。",
+    "lesson": "切换一下，镜头落在另一个主角正在做的事上。他可能在家里，也可能已经在半路上。自由活动时它像撞见一段生活，到了多人分工的任务里，同一个动作又能把人直接送到下一处最忙的地方。",
+    "criticNote": {
+      "label": "Game Informer ·《Grand Theft Auto V》原版评测",
+      "url": "https://gameinformer.com/games/grand_theft_auto_v/b/ps3/archive/2013/09/16/grand-theft-auto-v-review",
+      "text": "作者喜欢团队行动里换人的节奏。图标闪动、提示音响起，切过去的人已经站在需要他的位置，省下了重复赶路的过程。离开任务后，每个人不同的朋友和麻烦又给了支线独立的理由。"
+    },
+    "designNote": {
+      "title": "下一位主角已经在忙，镜头什么时候切过去？",
+      "sections": [
+        {
+          "heading": "给换人一个具体的理由",
+          "text": "三个人有不同的住处、朋友和日常。想知道另一位角色后来怎么样了，玩家就会主动打开切换界面。地图上的远近在这一刻变成了人物之间的牵挂。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Grand Theft Auto V》原版评测",
+              "url": "https://gameinformer.com/games/grand_theft_auto_v/b/ps3/archive/2013/09/16/grand-theft-auto-v-review"
+            },
+            {
+              "label": "Rockstar Games · 原版上市与三人视角",
+              "url": "https://www.rockstargames.com/newswire/article/o349k552518949/grand-theft-auto-v-now-available.html"
+            }
+          ]
+        },
+        {
+          "heading": "让接手的人先做到一半",
+          "text": "自由切换时，新角色经常正走在路上或忙着自己的事。玩家能从他的动作和身边的环境猜到这段生活，再决定接下来干什么。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Grand Theft Auto V》原版评测",
+              "url": "https://gameinformer.com/games/grand_theft_auto_v/b/ps3/archive/2013/09/16/grand-theft-auto-v-review"
+            }
+          ]
+        },
+        {
+          "heading": "在同一件事里交出控制权",
+          "text": "某些任务中，上一位角色刚忙完，下一位已经在别处准备好。画面和声音提示换人，切过去就能接下一步。省掉一段赶路，也能让人感到几件事正同时发生。",
+          "sources": [
+            {
+              "label": "Steam ·《侠盗猎车手 V》",
+              "url": "https://store.steampowered.com/app/271590/"
+            },
+            {
+              "label": "Game Informer ·《Grand Theft Auto V》原版评测",
+              "url": "https://gameinformer.com/games/grand_theft_auto_v/b/ps3/archive/2013/09/16/grand-theft-auto-v-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "镜头跨过半座城，玩家要多久才知道现在该往哪儿看？",
+      "impact": "换人后如果立刻要求精确操作，玩家可能还在找自己的位置。镜头停得太久，队友之间互相接力的速度感又会断掉。",
+      "test": "用三张俯视街景做送货接力。对照切过去立即交出控制，和先让新角色沿目标方向自动走半秒两版，记录第一次转向是否正确、多久才开始行动。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "三站冰淇淋",
+        "days": 1,
+        "keep": "同一件事在三个地方同时进行，点一下就能换人接手。",
+        "change": "码头卸水果，店里搅拌，广场送货。离开的岗位会继续当前动作，做完就停。你得赶在冰淇淋化掉前切回最需要人的地方。",
+        "build": "画三个并排小窗口，每处只有一项长按操作和一条进度。点窗口放大，另一处完成时闪一下。九十秒看能送几份。",
+        "playtest": "只让已经完工的位置亮灯，再试一版提前半秒提示。比较两版里切过去后干等和货物融化的次数。"
+      },
+      {
+        "title": "小镇合影",
+        "days": 2,
+        "keep": "切换到不同人物时，他们早已拥有自己的路线。",
+        "change": "三位朋友在小镇散步，玩家一次只能叫一个人停步或换道。趁烟花升空前，让三个人从不同街口同时路过照相馆。",
+        "build": "做三条循环路径、两个岔口和一个自动快门。点头像切换，按住暂停当前角色，松手继续走。",
+        "playtest": "让一位朋友过桥时自动慢下来。观察玩家会提前安排另外两人，还是临近拍照才频繁切换。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#203B56",
+        "#C28B5A",
+        "#B8C9D2",
+        "#D45A2F"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "自然写实"
+      ],
+      "composition": "人物近景用衣着、手里拿的东西和周围光线交代处境，俯瞰城市时则靠道路、楼群和地平线定位。把三个近景和一张城市全貌放在一起，能看见同一座城里几段截然不同的生活。",
+      "motion": "切换角色时留意镜头何时离开上一位人物，又在什么时候重新看清街道与朝向。落到新角色肩后，周围还在进行的动作能帮人接上节奏。",
+      "solo": "三张街角小图共享一个显眼的钟楼。切换时先缩到能看见钟楼，再推进下一个人物，落地后让他保留半秒原来的动作。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/271590/",
+      "sourceLabel": "Steam ·《侠盗猎车手 V》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/ss_04c349fc07c4f6244f4426ea0b49e31c8581a97d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/ss_320f7bf17d387eddb1c7153e2bf8de8e14bc4d39.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/ss_ea78dfa1d7d81c3781287cab165f64ca70f1f2ea.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/ss_4627498ce6ec1516512468eecfb9f90b7fdf438b.1920x1080.jpg"
+      ],
+      "captions": [
+        "麦克在夜里接电话，近处的人物被灯光从街景里分离出来",
+        "富兰克林手里拿着球棒，姿势和道具先交代了眼前的处境",
+        "崔佛身后燃起火焰，大片暖光把人影推到前景",
+        "从直升机俯瞰城市，三位人物的近景一下换成道路和街区的尺度"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/ss_04c349fc07c4f6244f4426ea0b49e31c8581a97d.1920x1080.jpg",
+    "pickStudy": {
+      "group": "开放世界与支线",
+      "order": 115,
+      "edition": "切过去，队友已经就位",
+      "rule": "换人前先猜另一位主角在做什么。切过去后，哪件道具、哪个动作或哪段声音最先帮你接上手？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 88.1,
+      "count": 1909531,
+      "positive": 1682314,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/271590/"
+    },
+    "video": {
+      "id": "BV1M2421w7hP",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1M2421w7hP/",
+      "provider": "bilibili",
+      "creator": "残影33丶",
+      "title": "从街边切到高处，怎么知道自己还在同一场遭遇里？",
+      "format": "故事模式 · 闪电突击 · 实机",
+      "segment": {
+        "start": 1142,
+        "end": 1172,
+        "cue": "看路障边的人物和画面色调。画面切换后，视线从街面转到远处屋顶，再回到街边。留意队友头像和熟悉的地标，看看自己用了多久才明白新位置能看见什么。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1142,
+            "end": 1153,
+            "label": "记住路障和街道朝向"
+          },
+          {
+            "start": 1153,
+            "end": 1166,
+            "label": "切向另一位主角的视野"
+          },
+          {
+            "start": 1166,
+            "end": 1172,
+            "label": "从头像和环境找回方位"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-skyrim-special-edition",
+    "title": "上古卷轴 V：天际 特别版",
+    "titleEn": "The Elder Scrolls V: Skyrim Special Edition",
+    "year": 2011,
+    "releaseDate": "2011-11-11",
+    "yearNote": "原作于 2011 年 11 月 11 日首发。Steam 口碑和画廊采用 2016 年推出的特别版，奖项对应原作。",
+    "yearSourceUrl": "https://elderscrolls.bethesda.net/en-US/news/5esC91g2ABY1jQ97uq39zW/skyrim-anniversary-edition-faq",
+    "genres": [
+      "角色扮演",
+      "动作角色扮演",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "开放世界与支线",
+      "上古卷轴5",
+      "老滚5",
+      "老滚五",
+      "天际",
+      "Skyrim",
+      "TES5",
+      "开放世界",
+      "第一人称",
+      "奇幻",
+      "自由探索",
+      "罗盘",
+      "地下城"
+    ],
+    "mechanics": [
+      "罗盘指路",
+      "沿途发现",
+      "技能随使用成长",
+      "负重取舍"
+    ],
+    "sourceLabel": "GameSpew ·《Skyrim Special Edition》评测",
+    "sourceUrl": "https://www.gamespew.com/2016/11/the-elder-scrolls-v-skyrim-special-edition-review/",
+    "url": "https://store.steampowered.com/app/489830/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Game of the Year",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Best Technology",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Best Visual Arts",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Best Audio",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Best Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Design",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Story",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Original Music",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "GAME Award of 2011",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      }
+    ],
+    "core": "去下一座城的路上，罗盘先露出一个没去过的地点。拐进山谷，可能找到营地、洞穴和一段支线。用哪种武器、法术或潜行方式通过，就会练到相应的技能，慢慢长成自己习惯的角色。",
+    "lesson": "出发时只想赶到城里，最后却在山洞里挑哪件战利品值得带走。比起把所有地点摊在眼前，罗盘只在靠近时多露一个方向，玩家还有机会自己决定今天要不要晚一点到。",
+    "criticNote": {
+      "label": "GameSpew ·《Skyrim Special Edition》评测",
+      "url": "https://www.gamespew.com/2016/11/the-elder-scrolls-v-skyrim-special-edition-review/",
+      "text": "作者最喜欢旅途中的临时发现。远处出现营地时，他会先观察那里的人是否友善。即使对近战和负重限制颇有怨言，沿路遇见的人和事还是让他愿意花几个小时探索。"
+    },
+    "designNote": {
+      "title": "怎样让人主动从大路拐进山谷？",
+      "sections": [
+        {
+          "heading": "在赶路时多给一个方向",
+          "text": "罗盘上既有任务方向，也会出现附近尚未发现的地点。玩家可以把它和眼前的山脊、村舍对起来，再决定要不要先花一分钟爬到坡顶。",
+          "sources": [
+            {
+              "label": "Steam ·《上古卷轴 V：天际 特别版》",
+              "url": "https://store.steampowered.com/app/489830/"
+            },
+            {
+              "label": "Bethesda · 原作手册中的罗盘与技能",
+              "url": "https://assets.ctfassets.net/rporu91m20dc/17w9hLUnNMOKesmAI4Yke/8e78ca50889a04e1831f8eb8c5e42313/manual_skyrim-le_x360_en-us.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "heading": "把角色成长放在这条岔路上",
+          "text": "练习开锁、潜行或施法，这些技能就会逐渐提高。一趟临时进洞的收获既有带走的东西，也有刚才反复动手练出来的本领。",
+          "sources": [
+            {
+              "label": "Steam ·《上古卷轴 V：天际 特别版》",
+              "url": "https://store.steampowered.com/app/489830/"
+            },
+            {
+              "label": "Bethesda · 原作手册中的罗盘与技能",
+              "url": "https://assets.ctfassets.net/rporu91m20dc/17w9hLUnNMOKesmAI4Yke/8e78ca50889a04e1831f8eb8c5e42313/manual_skyrim-le_x360_en-us.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "heading": "让背包决定回城的时刻",
+          "text": "多拿一件盔甲可能就超过负重。要当场丢掉一件旧物，还是带着这一趟的收获回城？背包开始装不下时，出发时的目的地重新变得有吸引力。",
+          "sources": [
+            {
+              "label": "GameSpew ·《Skyrim Special Edition》评测",
+              "url": "https://www.gamespew.com/2016/11/the-elder-scrolls-v-skyrim-special-edition-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "支路提示什么时候出现，才像玩家亲眼发现的线索？",
+      "impact": "太早就把周围图标塞满，玩家会一直看着罗盘清点目标。等走过岔口才亮起图标，又会让人频繁调头。",
+      "test": "做一条穿过山口的短路，山坡后藏一间小屋。对照全程显示图标、看见烟柱才亮图标两版。问走过岔路的人先注意到什么，再让他指出回主路的方向。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "邮差的偏航",
+        "days": 1,
+        "keep": "赶路途中偶然发现的去处，会让人主动拐弯。",
+        "change": "骑车送信，路上只有风把远处的声音带来时，罗盘才会短暂指向小市集。绕过去能给信封补一枚地方邮戳，但日落前必须投递。",
+        "build": "三处岔路、一条主路和四种邮戳。用飘来的小图标同步提示声音方向，点路口选路，每局九十秒。",
+        "playtest": "把最稀有的邮戳放在第二个路口，观察有人会不会第一次经过就主动放弃前一个近点，给绕远留时间。"
+      },
+      {
+        "title": "一筐山货",
+        "days": 2,
+        "keep": "背包快满时，才开始认真考虑回程。",
+        "change": "小篮子只能装五件山货，笨重的松果占两格，却能卡住坡上的小门，给回程开一条捷径。留下它会少带一件货。",
+        "build": "一张有两条山路的俯视地图，三种货和一扇会关的门。点按拾取，拖松果到门口，日落前回到集市结算。",
+        "playtest": "让一份稀有蘑菇只在远路尽头出现，看看第二局玩家会在什么时候决定拿松果换一条近路。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#384348",
+        "#8D9588",
+        "#D2D8D5",
+        "#95643D"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实",
+        "黑暗奇幻"
+      ],
+      "composition": "村舍、石砌遗迹和高处的城墙，在灰绿山体与浅色雪面上留下不同轮廓。近处的树和屋檐挡住一部分远景，顺着坡走几步才能看清后面的建筑。",
+      "motion": "赶路时看远处山峰保持方向，再看近处树干和屋角逐渐错开。一个地点从只露一角到入口完全出现，正好给人决定要不要靠近的时间。",
+      "solo": "画一条有两次转折的山路，在山后露出塔顶。让罗盘图标在玩家看见塔尖时才亮起，随后靠屋顶和篱笆引向入口。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/489830/",
+      "sourceLabel": "Steam ·《上古卷轴 V：天际 特别版》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_5d19c69d33abca6f6271d75f371d4241c0d6b2d1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_73c1a0bb7e1720c8a1847186c3ddd837d3ca7a8d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_8c7ecd394afb581b9b2137a3de04433f78fdf4ea.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_921ccea650df936a0b14ebd5dd4ecc73c1d2a12d.1920x1080.jpg"
+      ],
+      "captions": [
+        "村舍沿地势排开，可以先找屋顶之间通向远处的空隙",
+        "积雪衬出石砌遗迹的轮廓，留意哪些位置看起来像能走进去",
+        "山城顺着坡地往高处延伸，远看先认出最上层的建筑",
+        "进入交战时，视线从远景收回到对手与脚下能活动的范围"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/ss_5d19c69d33abca6f6271d75f371d4241c0d6b2d1.1920x1080.jpg",
+    "pickStudy": {
+      "group": "开放世界与支线",
+      "order": 116,
+      "edition": "主路旁多出一个方向",
+      "rule": "书和箱子，刚进屋时哪个更像奖励？读完书再看这间屋，哪个原本不起眼的角落也值得翻一翻？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.4,
+      "count": 227184,
+      "positive": 214399,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/489830/"
+    },
+    "video": {
+      "id": "BV1bh411i7pF",
+      "page": 6,
+      "url": "https://www.bilibili.com/video/BV1bh411i7pF/?p=6",
+      "provider": "bilibili",
+      "creator": "祥祥哥哥爱单机",
+      "title": "路边一间不起眼的屋子，能藏几件值得停步的事？",
+      "format": "特别版 · 室内探索 · 实机",
+      "segment": {
+        "start": 385,
+        "end": 415,
+        "cue": "从杂物旁边捡起一本书，轻甲技能随即提高。合上书再看旁边上锁的箱子。把这两件事连起来想，下一回经过相似的房间，你会不会更愿意翻看角落？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 385,
+            "end": 393,
+            "label": "留意角落里的物件"
+          },
+          {
+            "start": 393,
+            "end": 407,
+            "label": "读到轻甲技能提升"
+          },
+          {
+            "start": 407,
+            "end": 415,
+            "label": "回到场景打开箱子"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-the-witcher-3-wild-hunt",
+    "title": "巫师 3：狂猎",
+    "titleEn": "The Witcher 3: Wild Hunt — Remastered",
+    "year": 2015,
+    "releaseDate": "2015-05-19",
+    "yearNote": "按 CD PROJEKT 记载的 2015 年首发日归档。Steam 原条目在 2026 年 9 月获免费 Remastered 更新。画廊采用更新后的商店图，委托观察来自原作。",
+    "yearSourceUrl": "https://www.cdprojekt.com/en/capital-group/history/",
+    "genres": [
+      "角色扮演",
+      "动作角色扮演",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "开放世界与支线",
+      "巫师3",
+      "猎魔人",
+      "杰洛特",
+      "The Witcher 3",
+      "开放世界",
+      "调查",
+      "委托",
+      "怪物图鉴",
+      "法印",
+      "支线任务",
+      "狂猎",
+      "Remastered"
+    ],
+    "mechanics": [
+      "告示板委托",
+      "感官追踪",
+      "战前准备",
+      "支线选择"
+    ],
+    "sourceLabel": "PC Gamer ·《The Witcher 3》原版评测",
+    "sourceUrl": "https://www.pcgamer.com/the-witcher-3-review/",
+    "url": "https://store.steampowered.com/app/292030/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "category": "Game of the Year",
+        "event": "GDCA",
+        "year": 2016,
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2016/"
+      },
+      {
+        "category": "Best Technology",
+        "event": "GDCA",
+        "year": 2016,
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2016/"
+      },
+      {
+        "category": "Best Narrative",
+        "event": "GDCA",
+        "year": 2016,
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2016/"
+      },
+      {
+        "category": "Best Visual Arts",
+        "event": "GDCA",
+        "year": 2016,
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2016/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Audio Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Best Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Game Design",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Persistent Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Story",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Game of the Year",
+        "status": "winner",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Best Role Playing Game",
+        "status": "winner",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Best Art Direction",
+        "status": "nominee",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Best Score/Soundtrack",
+        "status": "nominee",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Best Performance",
+        "status": "nominee",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2016,
+        "category": "Outstanding Achievement in Game Design",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2016&idGameDeveloper=76"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2016,
+        "category": "Outstanding Achievement in Story",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2016&idGameDeveloper=76"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2016,
+        "category": "Outstanding Technical Achievement",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2016&idGameDeveloper=76"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2016,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2016&idGameDeveloper=76"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2016,
+        "category": "Outstanding Achievement in Original Music Composition",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2016&idGameDeveloper=76"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2016,
+        "category": "Outstanding Achievement in Game Direction",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2016&idGameDeveloper=76"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2016,
+        "category": "Role-Playing/Massively Multiplayer Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2016&idGameDeveloper=76"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2016,
+        "category": "Outstanding Achievement in Character - Geralt of Rivia",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2016&idGameDeveloper=76"
+      }
+    ],
+    "core": "在村里读告示，和委托人聊清楚麻烦出在哪里。去现场用猎魔人感官找足迹和遗物，拼出怪物出没的缘由，再用合适的法印和装备处理它。回去领赏时，你对这位村民和这片地方的看法可能已经变了。",
+    "lesson": "一张委托说的是井里有怪，到了村里才发现有人等着这口井的水。沿着痕迹找到的日记和旧物又讲起另一个人的生活。玩家手上始终有下一件具体的事可做，心里想问的问题却已经换了好几次。",
+    "criticNote": {
+      "label": "PC Gamer ·《The Witcher 3》原版评测",
+      "url": "https://www.pcgamer.com/the-witcher-3-review/",
+      "text": "作者在一座并不讨喜的小镇里迟迟没走，因为还想弄懂居民究竟遇到了什么。许多猎魔委托都有完整的调查过程和过场，主线、支线在叙事分量上很难一眼分开。"
+    },
+    "designNote": {
+      "title": "一张除怪委托，怎样走成一段村史？",
+      "sections": [
+        {
+          "heading": "先把危险说成一个人的需要",
+          "text": "以白果园的水井为例，委托人惦记着生病的女儿，去取水的路却被挡住了。地点、缘由和眼前要解决的事几句话就连在一起。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《The Witcher 3》原版评测",
+              "url": "https://www.pcgamer.com/the-witcher-3-review/"
+            },
+            {
+              "label": "Gamer Walkthroughs · 白果园水井委托流程",
+              "url": "https://gamerwalkthroughs.com/witcher-3-wild-hunt/white-orchard/devil-by-the-well/"
+            }
+          ]
+        },
+        {
+          "heading": "让上一条线索改变下一次搜索",
+          "text": "进村能翻到日记，循着地上的痕迹又会走回井边。知道丢失的东西可能在水下，这口刚刚看过的井就多了一个值得潜进去的理由。",
+          "sources": [
+            {
+              "label": "Gamer Walkthroughs · 白果园水井委托流程",
+              "url": "https://gamerwalkthroughs.com/witcher-3-wild-hunt/white-orchard/devil-by-the-well/"
+            }
+          ]
+        },
+        {
+          "heading": "让调查结果带进交手",
+          "text": "认出面对的是什么，接下来才知道该做什么准备。以井边的妖灵为例，选用能让它现形的法印，还要等它走进作用范围再出手。调查得到的知识因此落实成了战斗时机。",
+          "sources": [
+            {
+              "label": "Gamer Walkthroughs · 白果园水井委托流程",
+              "url": "https://gamerwalkthroughs.com/witcher-3-wild-hunt/white-orchard/devil-by-the-well/"
+            },
+            {
+              "label": "Neoseeker · 水井委托中的准备与法印",
+              "url": "https://www.neoseeker.com/the-witcher-3-wild-hunt/Devil_by_the_Well"
+            },
+            {
+              "label": "CD PROJEKT RED · Remastered 免费更新说明",
+              "url": "https://www.thewitcher.com/us/en/news/52054/the-witcher-3-the-wild-hunt-remastered-is-available-now"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "感官高亮帮玩家找到东西以后，还能留下多少推理？",
+      "impact": "所有线索都亮成一条直路，玩家容易只盯着颜色往前走。线索藏得太深，又会让人反复扫整个房间，错过人物和环境里真正有用的信息。",
+      "test": "给三间屋子各放一件遗物。第一版用亮线直连下一间，第二版只让遗物发亮，事物之间靠纸条和泥印联系。请试玩者在进最后一间前说出自己想找什么。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "失踪的晚钟",
+        "days": 1,
+        "keep": "先接到一个日常请求，沿途才读出事情的缘由。",
+        "change": "小镇的钟不响了。找回三块零件只能让它发声，读懂三户人家留下的作息纸条，才能决定今天该几点敲钟。",
+        "build": "三个房间、三张便条和一只可拨动的钟。点物件收集，最后选一个时刻，逐户显示窗灯怎样变化。",
+        "playtest": "把一张纸条挪到不起眼的饭桌上，看玩家是否因为前一户说过晚饭时间而主动去找。"
+      },
+      {
+        "title": "雾灯巡查员",
+        "days": 2,
+        "keep": "找到的线索要能改变最后十秒的操作。",
+        "change": "渔民说灯塔失灵，海边只留下反光碎片、潮线和一张船票。根据两件证物判断船来的方向和时刻，再手动转动一束雾灯接它回家。",
+        "build": "一张海湾小图、三处可点线索、一只旋钮和三种航线。船出现前只给海面反光，接近灯光后才显出轮廓。",
+        "playtest": "把证物组合换一下，观察第二轮玩家会提前把灯转到另一面，还是等船出现后才追。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#444E40",
+        "#91A86B",
+        "#9C6742",
+        "#AFBEC5"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实",
+        "黑暗奇幻"
+      ],
+      "composition": "远处的天光、林冠和水面撑起大块明暗，近处的皮革、草叶和街道小物再把尺度拉回人物身边。怪物的大轮廓和地面微小的痕迹分别要求抬头与低头。",
+      "motion": "赶路时镜头朝向远处地平线，调查时重新贴向地面，交手又需要看清对手全身。三种观察高度让同一个地点能容下赶路、搜寻和战斗。",
+      "solo": "先画一段通向井边的泥路，在远处留一棵歪树作方向标记。进入调查状态只改变线索边缘的亮度，让人还能认出刚才走过的路。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/292030/",
+      "sourceLabel": "Steam ·《巫师 3：狂猎》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/78ecbfb8bc64b8e9d4a372f4a8ffa5069e9325d0/ss_78ecbfb8bc64b8e9d4a372f4a8ffa5069e9325d0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0/ss_19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/9436c0e2632ea9e2db315fc3483d8f9ff3facc8d/ss_9436c0e2632ea9e2db315fc3483d8f9ff3facc8d.1920x1080.jpg"
+      ],
+      "captions": [
+        "空中的飞兽张开翅膀，宽大的轮廓先把视线从地面拉向天际",
+        "走进街道，屋檐、门窗和沿路的人物把视野切成更小的区域",
+        "海面上的船留出宽阔的前进方向，远近距离靠水面和天际线判断",
+        "绿林里迎上对手，看看深浅相近的草木之间怎样辨认动作"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg",
+    "pickStudy": {
+      "group": "开放世界与支线",
+      "order": 117,
+      "edition": "沿着委托找回一个故事",
+      "rule": "血迹消失时先沿路猜一个方向。开启感官后再看，哪一小块红色足以让你放弃大路，走进草丛？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.4,
+      "count": 860631,
+      "positive": 830043,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/292030/"
+    },
+    "video": {
+      "id": "BV1PA411Z7LQ",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1PA411Z7LQ/",
+      "provider": "bilibili",
+      "creator": "游戏小欣宝",
+      "title": "一条土路，怎么让人主动钻进树林？",
+      "format": "白果园 · 猎魔感官 · 实机",
+      "segment": {
+        "start": 11,
+        "end": 41,
+        "cue": "先看路边那片明显的血迹。检查完以后，右侧的草地看起来几乎没有路。开启感官，零星的红色印记从草里浮出来，玩家也跟着偏离了原来的方向。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 11,
+            "end": 19,
+            "label": "从断桥附近找痕迹"
+          },
+          {
+            "start": 19,
+            "end": 31,
+            "label": "检查路上的血迹"
+          },
+          {
+            "start": 31,
+            "end": 41,
+            "label": "循红色踪迹走入草地"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-portal-2",
+    "title": "传送门 2",
+    "titleEn": "Portal 2",
+    "year": 2011,
+    "releaseDate": "2011-04-18",
+    "yearNote": "按 Steam 的 PC 发行日期归档。本条专看续作的光桥、凝胶与独立双人合作关卡。",
+    "yearSourceUrl": "https://store.steampowered.com/app/620/",
+    "genres": [
+      "解谜",
+      "平台跳跃",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "空间与机关",
+      "传送门2",
+      "Portal2",
+      "空间解谜",
+      "第一人称",
+      "物理解谜",
+      "凝胶",
+      "激光",
+      "光桥",
+      "双人合作"
+    ],
+    "mechanics": [
+      "成对开门",
+      "改变光路",
+      "改变地表性质",
+      "双人标记与倒数"
+    ],
+    "sourceLabel": "PC Gamer ·《Portal 2》单人及双人评测",
+    "sourceUrl": "https://www.pcgamer.com/portal-2-review/",
+    "url": "https://store.steampowered.com/app/620/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Best Narrative",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Best Design",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Best Audio",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Innovation Award",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Best Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Design",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Story",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Action Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "GAME Award of 2011",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      }
+    ],
+    "core": "在可用表面开出相通的两道门，重新安排人和物体的路线。到了续作，人还没过去，光桥、激光或凝胶就能先穿过去。双人关里还要把两套门衔接起来，决定谁负责铺路、谁先动身。",
+    "lesson": "看见一条够不着的光桥，起初只想把自己送到桥上。等想到可以把桥本身送过来，整间屋子都换了用途。同一面墙，换一个出口就能多一条路、一块挡板或一处落脚点。",
+    "criticNote": {
+      "label": "PC Gamer ·《Portal 2》单人及双人评测",
+      "url": "https://www.pcgamer.com/portal-2-review/",
+      "text": "评测者刚开始觉得有些房间几乎无解，串起几件机关后又忍不住继续试下一间。在合作模式里，他们格外喜欢临时标记和共同倒数，终于能说清楚要动哪面墙、什么时候动。"
+    },
+    "designNote": {
+      "title": "第一代让人穿过门，第二代还有什么能先过去？",
+      "sections": [
+        {
+          "heading": "把注意力从人挪到光路",
+          "text": "先看激光发射点和接收装置，中间缺的那一弯可以交给折射方块或成对的门。玩家一步没走，房间里已经有一个开关被触发了。",
+          "sources": [
+            {
+              "label": "Steam ·《传送门 2》",
+              "url": "https://store.steampowered.com/app/620/"
+            },
+            {
+              "label": "PC Gamer ·《Portal 2》单人及双人评测",
+              "url": "https://www.pcgamer.com/portal-2-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把地表也变成解法的一部分",
+          "text": "橙色凝胶能让人加速，蓝色凝胶让人弹起。先把材料送到正确的地面上，才有了能跑起来的起点和能弹上去的终点。观察第一滴落在哪里，常比反复试跳更有用。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Portal 2》单人及双人评测",
+              "url": "https://www.pcgamer.com/portal-2-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让两个人指向同一面墙",
+          "text": "四道门让口头描述变得很绕。临时标记把讨论钉在某个位置，共享倒数又解决了谁先松手的问题。两人还可以查看彼此视角，确认对方到底看见了什么。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Portal 2》单人及双人评测",
+              "url": "https://www.pcgamer.com/portal-2-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家看得出自己刚才改动了哪一段路线？",
+      "impact": "门、桥和凝胶各自都能看懂，放在一起以后，一次改门可能同时改变两处落点。若旧路消失太快，很难说清到底是哪一步出错。",
+      "test": "先搭一个只含两面镜子和一条光路的房间。第二版旋转镜子后让旧光路保留半秒虚线。请试玩者指出下一秒机关会亮在哪里，比较两版第一次判断的正确率。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "借一截影子",
+        "days": 1,
+        "keep": "把本来用来看的东西变成脚下能走的路。",
+        "change": "傍晚的屋顶之间只允许踩影子。拖动一盏灯，晾衣杆和烟囱的影子就会接成桥。松手后信使自动走五步。",
+        "build": "俯视一条街，三个能转动的长条影子和两处屋顶。只做线段相交判断，显示下一步落脚点。",
+        "playtest": "第一关只需接通一处，第二关要让同一根影子连续跨两道缝。看有几人会先观察灯的位置再动手。"
+      },
+      {
+        "title": "对岸请举灯",
+        "days": 2,
+        "keep": "一人看见目标，另一人负责改变路线。",
+        "change": "同屏左右各有一座迷雾码头。左边能看见暗礁，右边能转动浮桥。两人不能说话，每轮只能在对方画面留一处三秒亮点。",
+        "build": "两张五乘五小地图共享一艘船。左边轻点标记，右边点桥旋转，同步倒数后船前进一格。",
+        "playtest": "第二局互换角色，观察他们会把标记留在危险处，还是标出下一步希望船去的地方。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#DCE0E1",
+        "#344755",
+        "#2DB7E3",
+        "#EB8D2F"
+      ],
+      "styles": [
+        "科幻工业",
+        "几何抽象",
+        "风格化 3D"
+      ],
+      "composition": "规整墙板和大片浅灰给机关留出清楚的轮廓。门框、激光、凝胶各有醒目的颜色，玩家远看先找路线，走近才需要认准落点。",
+      "motion": "让目光先沿着光束或凝胶走一遍。换掉其中一道门的瞬间，另一头的落点也跟着跳转。流动的材料能把这个空间关系直接演出来。",
+      "solo": "固定相机，画一条会拐弯的流动光带。让亮点从入口一路流向出口，改变方向时保留上一条路线一瞬，看看玩家能否跟上新的光路。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/620/",
+      "sourceLabel": "Steam ·《传送门 2》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/ss_6a4f5afdaa98402de9cf0b59fed27bab3256a6f4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/ss_3d13161104a04603a0524536770c5f74626db4c0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/ss_8a772608d29ffd56ac013d2ac7c4388b96e87a21.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/ss_358127df30a766a1516ad139083c2bcec3fe0975.1920x1080.jpg"
+      ],
+      "captions": [
+        "不同颜色的传送门出现在墙面上，先找成对的边框，再想会从哪里出来",
+        "激光跨过房间，沿亮线找出需要改方向的位置",
+        "出口留在视野中，倒过来想最后一步该站在哪里",
+        "凝胶给浅色表面涂上醒目的色块，能看清哪一段地面已经改变"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/ss_6a4f5afdaa98402de9cf0b59fed27bab3256a6f4.1920x1080.jpg",
+    "pickStudy": {
+      "group": "空间与机关",
+      "order": 118,
+      "edition": "让光和材料先过门",
+      "rule": "镜头第一次抬头时暂停。记住光束相对地面的高度，画面翻过去以后，你会先用什么来判断出口在哪一面？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 98.7,
+      "count": 395020,
+      "positive": 389981,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/620/"
+    },
+    "video": {
+      "id": "BV1n541157bB",
+      "page": 3,
+      "url": "https://www.bilibili.com/video/BV1n541157bB/?p=3",
+      "provider": "bilibili",
+      "creator": "海明哥",
+      "title": "盯着光束时，怎么会想到要抬头？",
+      "format": "第三章 · 激光与高低差 · 实机",
+      "segment": {
+        "start": 323,
+        "end": 353,
+        "cue": "先看一眼红色激光的来处，记住它和地面的相对高度。再跟着准星抬头找上方的墙面，等画面翻转时试着找回原来的地板，判断下一步要从哪儿出去。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 323,
+            "end": 331,
+            "label": "先记住光束的位置"
+          },
+          {
+            "start": 331,
+            "end": 345,
+            "label": "抬头找另一块墙面"
+          },
+          {
+            "start": 345,
+            "end": 353,
+            "label": "换高度后重新辨认地板"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-half-life-2",
+    "title": "半衰期 2",
+    "titleEn": "Half-Life 2",
+    "year": 2004,
+    "releaseDate": "2004-11-16",
+    "yearNote": "按 本篇 PC 发行日归档。作为物理互动的早期案例，观察的是《Half-Life 2》本篇。",
+    "yearSourceUrl": "https://store.steampowered.com/app/220/",
+    "genres": [
+      "射击",
+      "动作",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "空间与机关",
+      "半条命2",
+      "半衰期2",
+      "战栗时空2",
+      "HL2",
+      "FPS",
+      "第一人称射击",
+      "重力枪",
+      "物理互动",
+      "环境谜题",
+      "物件搬运",
+      "载具"
+    ],
+    "mechanics": [
+      "抓取与推开",
+      "临时掩护",
+      "物理解谜",
+      "步行与驾驶交替"
+    ],
+    "sourceLabel": "PC Gamer 英国版 ·《Half-Life 2》原评测重刊",
+    "sourceUrl": "https://www.pcgamer.com/games/fps/half-life-2-review-uk/",
+    "url": "https://store.steampowered.com/app/220/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2005,
+        "category": "Action Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2005"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2005,
+        "category": "Animation",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2005"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2005,
+        "category": "Art Direction",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2005"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2005,
+        "category": "Best Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2005"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2005,
+        "category": "Online Multiplayer",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2005"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2005,
+        "category": "PC",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2005"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2005,
+        "category": "Sunday Times Reader Award For Games",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2005"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2005,
+        "category": "Technical Direction",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2005"
+      },
+      {
+        "event": "GDCA",
+        "year": 2005,
+        "category": "Best Game",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2005/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2005,
+        "category": "Best Character Design",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2005/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2005,
+        "category": "Best Technology",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2005/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2005,
+        "category": "Best Writing",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2005/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2005,
+        "category": "Best Game Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2005/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2005,
+        "category": "Best Visual Art",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2005/"
+      }
+    ],
+    "core": "穿过 17 号城市和外围水道，步行、驾驶、交战，顺手借身边的东西开路。起初要自己搬箱子垫脚，拿到重力枪以后，能把远处的物件拉近、举起、放下或推走。",
+    "lesson": "一只木箱先是垫脚石，后来能举在眼前挡住来袭的火力，到了窄路又得把它推开。玩家只多学了一种拿东西的办法，此后进到每个房间，都会先扫一眼有什么东西可以借来用。",
+    "criticNote": {
+      "label": "PC Gamer 英国版 ·《Half-Life 2》原评测重刊",
+      "url": "https://www.pcgamer.com/games/fps/half-life-2-review-uk/",
+      "text": "作者回忆，最初只需搬箱子爬出去，后来的题目都能接上前面学过的动作。重力枪把这件事扩展到赶路和交战，既能挪开路障，也能帮忙把翻倒的小车扶正。"
+    },
+    "designNote": {
+      "title": "一个木箱怎样从布景变成工具？",
+      "sections": [
+        {
+          "heading": "先让玩家徒手搬一次",
+          "text": "在安静的地方先试着把箱子移到窗下。玩家看见它能垫高、会挡路、落地后占一块地方。稍后拿到新工具，刚才学过的判断仍然有效。",
+          "sources": [
+            {
+              "label": "Steam ·《半衰期 2》",
+              "url": "https://store.steampowered.com/app/220/"
+            },
+            {
+              "label": "PC Gamer 英国版 ·《Half-Life 2》原评测重刊",
+              "url": "https://www.pcgamer.com/games/fps/half-life-2-review-uk/"
+            }
+          ]
+        },
+        {
+          "heading": "扩大手能够到的范围",
+          "text": "重力枪能把远处的东西吸到身前，也能把它们推开。挡路的杂物、够不到的补给和临时需要的掩护，开始共用同一套操作。",
+          "sources": [
+            {
+              "label": "PC Gamer 英国版 ·《Half-Life 2》原评测重刊",
+              "url": "https://www.pcgamer.com/games/fps/half-life-2-review-uk/"
+            }
+          ]
+        },
+        {
+          "heading": "换场景再问一次同样的问题",
+          "text": "路被堵住时想的是能挪走什么，车辆翻倒时想的是哪边需要一推。目标变了，玩家却能靠相似的物理反应自己猜出可以继续试的办法。",
+          "sources": [
+            {
+              "label": "PC Gamer 英国版 ·《Half-Life 2》原评测重刊",
+              "url": "https://www.pcgamer.com/games/fps/half-life-2-review-uk/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "面对满屋杂物，玩家凭什么知道哪个可以拿？",
+      "impact": "如果相同的箱子有些是固定布景、有些可以抬起，前一间房学到的经验会失效。把所有可动物件都描亮边，又容易让人只追着提示走。",
+      "test": "在三间房重复使用同样的箱子。可移动的留一道底部阴影，固定的加明显支脚。先不放提示，看玩家第一次进第三间房时，能否直接指出最有用的那一个。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "搬家磁手套",
+        "days": 1,
+        "keep": "同一件东西能在不同场合承担不同用途。",
+        "change": "一块磁性垫板能垫高小车、压住开关，也能挡住横风。你只有一块，走到下一段前得回头把它吸回来。",
+        "build": "侧视三段短路和一辆自动前进的搬家车。点板吸回，拖到高亮地面松手放下，按住车可临时停步。",
+        "playtest": "第三段需要回收上一段压开关的板，观察玩家能否先让车通过门再松开它。"
+      },
+      {
+        "title": "码头轻推队",
+        "days": 2,
+        "keep": "学会推和拉以后，回到旧场地会发现新的走法。",
+        "change": "小船没有方向盘，只能用伸缩绳拉向浮标或把自己推开。漂浮木箱既能当临时支点，也能移到终点填平缺口。",
+        "build": "做一个俯视水池、三根固定桩和两个木箱。拖绳决定方向，短按推开，船体留一点滑行惯性。",
+        "playtest": "让第一关只需拉固定桩，第二关沿用原图但拿掉中间一根。看几人会把刚才一直躲着的箱子当成新支点。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#6A726E",
+        "#998B71",
+        "#3D5263",
+        "#E88934"
+      ],
+      "styles": [
+        "写实风格",
+        "科幻写实",
+        "末世写实"
+      ],
+      "composition": "旧楼、锈蚀金属和浑浊水面先给出熟悉的尺度，异样的机械和发光设备再打破它。第一人称前景留给手中工具，正中留出足够空间读物体之间的关系。",
+      "motion": "观察被拉近的物体怎样越变越大，停在眼前后又遮住多少视野。放手时物体重新落回场景，落点和碰撞声会告诉玩家它有没有待在预期位置。",
+      "solo": "给能搬动的物件留一圈接地阴影。吸起时阴影缩小，落地后轻轻晃一次，用这一小段动作表现物体离开地面又回来。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/220/",
+      "sourceLabel": "Steam ·《半衰期 2》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/ss_c400361f185800786ea984e795f2a0dd4afee990.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/ss_47b4105b396de408cb8b6b4f358c69e5e2a62dae.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/ss_b822a29b3804e05ab9517cac99a5d978d109a32b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/ss_412b0e9f8285d3695d0b39840da41c184dff591a.1920x1080.jpg"
+      ],
+      "captions": [
+        "重力枪占着画面前沿，中央视野仍留给可以抓取的场景物件",
+        "守卫和周围设施给街道定下尺度，人物的站位也划出了通道",
+        "换成水上载具，贴近水面的视角把前方路线拉长",
+        "机械敌人与周围建筑出现在一起，可以拿楼层和街宽比较体量"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/ss_c400361f185800786ea984e795f2a0dd4afee990.1920x1080.jpg",
+    "pickStudy": {
+      "group": "空间与机关",
+      "order": 119,
+      "edition": "把布景拿起来用",
+      "rule": "吸起第一片圆盘以后，试着再看一遍墙边。哪些刚刚还被你当成背景的东西，现在像是能带走的工具？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.7,
+      "count": 207154,
+      "positive": 202400,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/220/"
+    },
+    "video": {
+      "id": "BV1J64y1c7Tg",
+      "page": 6,
+      "url": "https://www.bilibili.com/video/BV1J64y1c7Tg/?p=6",
+      "provider": "bilibili",
+      "creator": "淡定的泡沫",
+      "title": "墙边的杂物什么时候变成了可用道具？",
+      "format": "莱温霍姆 · 重力枪，含血腥画面 · 实机",
+      "segment": {
+        "start": 48,
+        "end": 78,
+        "cue": "先看门框和墙边的圆片，再看橙色枪口前多了什么。跟着玩家穿过房间，沿途有不少相同形状的东西。学会一次吸取和放开以后，扫视墙壁也变得有了目的。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 48,
+            "end": 56,
+            "label": "从门口扫到墙边"
+          },
+          {
+            "start": 56,
+            "end": 70,
+            "label": "看圆片悬在枪口前"
+          },
+          {
+            "start": 70,
+            "end": 78,
+            "label": "寻找下一件可移动物品"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-tomb-raider-2013",
+    "title": "古墓丽影（2013）",
+    "titleEn": "Tomb Raider Game of the Year",
+    "year": 2013,
+    "releaseDate": "2013-03-04",
+    "yearNote": "按 Steam 所列 PC 发行日期归档。收录 2013 年重启作，商店条目现为年度版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/203160/",
+    "genres": [
+      "动作",
+      "叙事冒险",
+      "解谜",
+      "射击",
+      "口碑精选"
+    ],
+    "tags": [
+      "空间与机关",
+      "古墓丽影9",
+      "古墓丽影 2013",
+      "Tomb Raider 2013",
+      "劳拉",
+      "遗迹",
+      "绳箭",
+      "攀爬",
+      "滑索",
+      "冒险",
+      "重启三部曲"
+    ],
+    "mechanics": [
+      "攀爬与滑索",
+      "绳箭牵引",
+      "装备开启新路",
+      "可选古墓"
+    ],
+    "sourceLabel": "Game Informer ·《Tomb Raider》重启作评测",
+    "sourceUrl": "https://gameinformer.com/games/tomb_raider/b/ps3/archive/2013/02/25/tomb-raider-review",
+    "url": "https://store.steampowered.com/app/203160/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "GDCA",
+        "year": 2014,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2014/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2014,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2014/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2014,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2014/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Action And Adventure",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Audio Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2014,
+        "category": "Game Design",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2014"
+      }
+    ],
+    "core": "在遭遇海难的岛上攀爬岩壁、穿过遗迹，寻找同伴。拿到绳箭后，缠绳的木件可以拉动，两边的锚点还能连成滑索。再回营地换条路，一些先前看得见却够不着的地方就能去了。",
+    "lesson": "走过断崖时先看见对面的入口，明明只隔几米却走不过去。过一阵学会搭绳，旧地方忽然有了新路。最让人想折返的奖励，有时只是终于能走到上次对岸的那个角落。",
+    "criticNote": {
+      "label": "Game Informer ·《Tomb Raider》重启作评测",
+      "url": "https://gameinformer.com/games/tomb_raider/b/ps3/archive/2013/02/25/tomb-raider-review",
+      "text": "作者喜欢自己调节攀爬、解谜和交战的比例。主路方向很明确，想放慢时可以进可选古墓。换了新装备后再回到旧区域，又常能找到之前够不着的角落。"
+    },
+    "designNote": {
+      "title": "站在断崖边，怎样让人自己想到要搭一条绳？",
+      "sections": [
+        {
+          "heading": "先让人看见对岸",
+          "text": "旧路上能看见一个进不去的角落，等于给将来的装备留下一道问题。过后从营地折返，崖壁的形状和入口的位置能帮人想起当时想去哪里。",
+          "sources": [
+            {
+              "label": "Steam ·《古墓丽影（2013）》",
+              "url": "https://store.steampowered.com/app/203160/"
+            },
+            {
+              "label": "Game Informer ·《Tomb Raider》重启作评测",
+              "url": "https://gameinformer.com/games/tomb_raider/b/ps3/archive/2013/02/25/tomb-raider-review"
+            }
+          ]
+        },
+        {
+          "heading": "让材质提示动词",
+          "text": "一圈圈缠绕的绳子是可用绳箭的线索。对着可移动物体可以拉，找到合适的固定点则能架起滑索。先认出材料，再判断附近的空间允许哪种动作。",
+          "sources": [
+            {
+              "label": "Stella’s Tomb Raider Site · 绳箭与攀登装备",
+              "url": "https://tombraiders.net/stella/walks/TR9walk/upgrades.html"
+            }
+          ]
+        },
+        {
+          "heading": "把难一点的题留在支路",
+          "text": "主路上只要看懂基本动作就能继续赶路，想多试几次的人还可以进可选古墓。把复杂一点的机关放在旁边，赶剧情和喜欢拆机关的玩家就都有选择。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Tomb Raider》重启作评测",
+              "url": "https://gameinformer.com/games/tomb_raider/b/ps3/archive/2013/02/25/tomb-raider-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "提示用的绳结怎样融入环境，又让玩家看得见？",
+      "impact": "若所有可用物体都同样发亮，过关就变成逐个瞄准。若只有一小圈和木头同色的细绳，隔着断崖常常认不出来。",
+      "test": "布置一处需要拉动的木箱和一处能连线的木桩。第一版靠统一发光，第二版用粗绳纹理和不同底座。让玩家在松手前说出物体会被拉近还是留在原地。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "飞线晾衣日",
+        "days": 1,
+        "keep": "同一个牵引动作，碰到不同东西会产生不同结果。",
+        "change": "伸出一根线，勾到移动的衣架就把它拉回来，勾到固定撑杆就架出滑道。让三件衣服顺着有阳光的路线滑去晾干。",
+        "build": "画四根带底座的杆、两只衣架和一块缓缓移动的日照区。按住拉线，松手确认。只按高度差决定滑动方向。",
+        "playtest": "给两种物体换成接近的颜色，看看玩家还能不能从底座和挂钩分清会移动的是哪一个。"
+      },
+      {
+        "title": "修复旧天台",
+        "days": 2,
+        "keep": "带着新工具回到曾经看得见的地方。",
+        "change": "小机器人刚开始只能沿天台步行，找到卷尺后可以铺一段临时跳板。跳板铺好才能到达对面，收回以后又能架向下一座楼。",
+        "build": "五座屋顶、一个电池和三张旧相片。每张相片只拍下一处招牌，按住拖动铺板，走过去再收回。",
+        "playtest": "第一张相片放在出生点正对面的天台。拿到卷尺后不加箭头，观察谁会自己回头去取。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#4A5049",
+        "#8E785C",
+        "#93A3A7",
+        "#D38D4C"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "自然写实"
+      ],
+      "composition": "近处的绳圈、岩边和木架把视线引向断层的另一侧。人物和远处高大的遗迹出现在同一个画面里，能走的路线只占景物很小一部分。",
+      "motion": "拉弓时视野贴近肩膀，准备走绳时画面又要留出角色和终点。看视角什么时候放开，才能同时判断脚下、绳子的方向和对岸的距离。",
+      "solo": "做两块深浅不同的岩壁和三个圆柱。给能连线的柱子缠上粗条纹，绳子张紧后先晃一下再静止，让玩家看出路线已经搭好。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/203160/",
+      "sourceLabel": "Steam ·《古墓丽影（2013）》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203160/ss_846fd1166a03b1d3147618aaba1ff7ef4477085d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203160/ss_c93f9a97f2fd890f21c829cf8781850484eec7f3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203160/ss_822faf14b04eac6140067109e75a5a859f4f42db.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203160/ss_b49a25cb879b6dbaa6f851eae3b5bf6d3fc04478.1920x1080.jpg"
+      ],
+      "captions": [
+        "拉弓时视野贴着人物肩侧，目光自然顺着弓身移向前方",
+        "遗迹里高低交错的建筑把路线拆成几段，先找眼睛能追到的入口",
+        "角色悬在绳上，细线把身体与远处的落脚点连在一起",
+        "直升机出现在开阔视野里，远处的高差和前景人物形成尺度对比"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203160/ss_846fd1166a03b1d3147618aaba1ff7ef4477085d.1920x1080.jpg",
+    "pickStudy": {
+      "group": "空间与机关",
+      "order": 120,
+      "edition": "一根绳把旧路接起来",
+      "rule": "找画面里一处缠绳的物体。它会被拉近，还是能留在原地连出一条路？你凭什么认出来？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.9,
+      "count": 177485,
+      "positive": 170274,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/203160/"
+    },
+    "video": {
+      "id": "BV1xr4y1F7TB",
+      "page": 8,
+      "url": "https://www.bilibili.com/video/BV1xr4y1F7TB/?p=8",
+      "provider": "bilibili",
+      "creator": "劍訣浮雲",
+      "title": "隔着山谷，怎样一眼认出可走的路？",
+      "format": "山中村落 · 绳箭 · 实机",
+      "segment": {
+        "start": 154,
+        "end": 184,
+        "cue": "从墙边的火把转到对岸。站定拉弓时，深色木架上那圈白绳特别显眼。射出去以后，一根绳子横跨两边，刚才只能远远看见的平台已经能爬过去了。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 154,
+            "end": 168,
+            "label": "从屋边寻找对岸"
+          },
+          {
+            "start": 168,
+            "end": 176,
+            "label": "把准星放上缠绳的横梁"
+          },
+          {
+            "start": 176,
+            "end": 184,
+            "label": "沿新绳索跨过缺口"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-god-of-war-2018",
+    "title": "战神（2018）",
+    "titleEn": "God of War",
+    "year": 2018,
+    "releaseDate": "2018-04-20",
+    "yearNote": "2018 年 4 月 20 日首发于 PS4，2022 年 1 月 14 日登陆 Steam。这里观察北欧篇第一作。",
+    "yearSourceUrl": "https://blog.playstation.com/2018/01/23/god-of-war-out-april-20-on-ps4/",
+    "genres": [
+      "动作",
+      "动作角色扮演",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "近战与反击",
+      "战神4",
+      "God of War 2018",
+      "奎托斯",
+      "北欧神话",
+      "利维坦之斧",
+      "飞斧",
+      "近战手感",
+      "盾反",
+      "打击感",
+      "召回"
+    ],
+    "mechanics": [
+      "投掷与召回",
+      "空手积累眩晕",
+      "盾牌格挡",
+      "同伴指令"
+    ],
+    "sourceLabel": "PC Gamer ·《God of War》PC 版评测",
+    "sourceUrl": "https://www.pcgamer.com/god-of-war-pc-review/",
+    "url": "https://store.steampowered.com/app/1593500/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Game of the Year",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2018"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Game Direction",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2018"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Action/Adventure Game",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2018"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Best Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Narrative",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Audio Achievement",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Music",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Game Design",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      },
+      {
+        "event": "GDCA",
+        "year": 2019,
+        "category": "Game of the Year",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2019/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2019,
+        "category": "Best Audio",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2019/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2019,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2019/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2019,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2019/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2019,
+        "category": "Best Technology",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2019/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2019,
+        "category": "Best Visual Art",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2019/"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Art Direction",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Score / Music",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Audio Design",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Performance",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Adventure Game of the Year",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Game of the Year",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Art Direction",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Original Music Composition",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Sound Design",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Game Direction",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Story",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Game Design",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Character - Kratos",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Animation",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Technical Achievement",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2019,
+        "category": "Outstanding Achievement in Character - Atreus",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2019&idGameDeveloper=680"
+      }
+    ],
+    "core": "近身挥斧、举盾挡下攻势，也能把斧头投向远处，暂时冻住一名敌人。空手时照样可以用拳头快速积累眩晕。换个站位再召回斧头，飞回手中的那段路还能命中另一个目标。",
+    "lesson": "投出去只完成了一半动作。斧头留在远处时，自己还能走位、举盾和出拳。等对手踏进回来的路线再伸手，破空声、命中和接住斧柄接连发生，一次操作就把远近两场交手连起来了。",
+    "criticNote": {
+      "label": "PC Gamer ·《God of War》PC 版评测",
+      "url": "https://www.pcgamer.com/god-of-war-pc-review/",
+      "text": "作者喜欢先让斧头把一个敌人留在原地，转身空手对付身边的对手，再挑一个能让回程也命中的角度召回。哪怕已经玩了几十小时，主动把斧头叫回手里仍是他印象最深的部分。"
+    },
+    "designNote": {
+      "title": "斧头离手后，为什么反而多了一次判断？",
+      "sections": [
+        {
+          "heading": "把离手的空档留给拳头",
+          "text": "斧头留在一名敌人身上时，拳头、盾牌和同伴指令依旧可用。空手更容易积累眩晕，玩家才有理由先做完另一件事，再去按召回。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《God of War》PC 版评测",
+              "url": "https://www.pcgamer.com/god-of-war-pc-review/"
+            },
+            {
+              "label": "PlayStation Blog · 投掷、空手与召回",
+              "url": "https://blog.playstation.com/2018/03/19/god-of-war-first-hands-on-report/"
+            }
+          ]
+        },
+        {
+          "heading": "自己走出第二条路线",
+          "text": "直直站在原地，斧头向原路返回。玩家挪到侧面，落点和自己之间就有了新的夹角。召回前看一眼这条线，刚才的一次投掷就可能创造第二次命中。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《God of War》PC 版评测",
+              "url": "https://www.pcgamer.com/god-of-war-pc-review/"
+            },
+            {
+              "label": "PlayStation Blog · 投掷、空手与召回",
+              "url": "https://blog.playstation.com/2018/03/19/god-of-war-first-hands-on-report/"
+            }
+          ]
+        },
+        {
+          "heading": "分辨命中和接住的两拍",
+          "text": "开发者在访谈里提到，挥击的大弧线、对手的反应和厚重的撞击声一起传达分量。看召回时可以再听一遍，斧头碰到目标和斧柄落回手里，各自有没有清楚的收尾。",
+          "sources": [
+            {
+              "label": "PlayStation Blog · 投掷、空手与召回",
+              "url": "https://blog.playstation.com/2018/03/19/god-of-war-first-hands-on-report/"
+            },
+            {
+              "label": "PlayStation Blog · 开发者谈命中声音、镜头与动作",
+              "url": "https://blog.playstation.com/2022/10/04/game-developers-explain-what-makes-god-of-war-2018s-combat-tick/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "接住斧头要有分量，但怎样避免让玩家以为中间那一下没打中？",
+      "impact": "目标离手边太近时，命中反馈和接住的反馈几乎叠在一起。如果两次都用同样的闪光和震动，玩家很难分出哪一下真正改变了敌人的动作。",
+      "test": "让一个圆盘从三个距离飞回。第一版两处都做同样的停顿，第二版只让目标在命中时短暂停住，接住时让手臂后收。请试玩者背对计分板，报出每次回收途中碰到了几个目标。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "收线才得分",
+        "days": 1,
+        "keep": "投出去以后可以换位，回收时再命中。",
+        "change": "一颗发光线轴能钉在墙上。去程穿过彩灯只会点亮它，收线时再次碰到亮灯才得分。线轴离手后，手指能沿底边自由移动。",
+        "build": "竖屏放六盏会横移的灯。拖动瞄准，松手投出，再拖动底座，第二次松手收回。每局六十秒。",
+        "playtest": "让一盏刚点亮的灯缓慢移开原来的直线，观察玩家会不会主动把底座移到另一侧。"
+      },
+      {
+        "title": "接住最后一拍",
+        "days": 2,
+        "keep": "中途碰撞和最后接住是两种独立回馈。",
+        "change": "圆盘自动穿过三道彩门。每过一道门就多一颗光点，回到手边时按准能把光点一次抖进得分槽。漏接只掉最后一颗。",
+        "build": "一条折线跑道、三道门和一个接盘动作。做两版，中途用短亮光，接盘用手臂回弹，另一版交换两者。",
+        "playtest": "让试玩者不看数值说出经过几道门、最后接得准不准。比较哪一版更容易分清这两件事。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#435762",
+        "#95B9C8",
+        "#774637",
+        "#B8A27A"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "黑暗奇幻"
+      ],
+      "composition": "镜头贴在肩后，人物的背、握柄的手和盾牌压住近景。敌人的体量通过肩线和对方身体的高差表现，木料、皮革和冰霜的质感又让近距离动作更容易辨认。",
+      "motion": "先看手臂向外甩开的弧线，再看手空着时身体转向哪里。召回后视线从远处一路追到掌心，留意碰到目标与接住时的两个反应有没有重叠。",
+      "solo": "做一个投盘的小人，只画伸手、空手移动、接住后三个大姿势。中途命中用目标变形，接住用手臂后收，先分清这两拍再加震动。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1593500/",
+      "sourceLabel": "Steam ·《战神（2018）》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_3670ba72c7e3e9c3c3225547ef2c1053504e62b8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_93a3ca63aa2cd8c675bbb6430324ee3f2d44b845.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_8db3de5b5d611e50945268848de2889e1ed4ba84.1920x1080.jpg"
+      ],
+      "captions": [
+        "巨大的对手占据上方空间，肩后视角把双方的高度差放得很大",
+        "狩猎场景把视线引向林间，前方留下观察目标的空隙",
+        "近看斧柄和斧刃相对肩膀的位置，想象挥出去时会扫过哪片区域",
+        "盾牌展开后占住近景一侧，仍留出观察前方动作的空间"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/ss_3670ba72c7e3e9c3c3225547ef2c1053504e62b8.1920x1080.jpg",
+    "pickStudy": {
+      "group": "近战与反击",
+      "order": 121,
+      "edition": "投一次，打两程",
+      "rule": "先遮住冰霜，只看接斧时手臂往回收了多少。再看下砸后第二击隔了多久。哪一种停顿让你感到斧头更沉？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.9,
+      "count": 133249,
+      "positive": 127827,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1593500/"
+    },
+    "video": {
+      "id": "BV1Kg411e7oo",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Kg411e7oo/",
+      "provider": "bilibili",
+      "creator": "Littleb-d",
+      "title": "斧头接回手上和砸到地上，哪一下更有重量？",
+      "format": "召回连招 · 含慢放 · 实机",
+      "segment": {
+        "start": 48,
+        "end": 78,
+        "cue": "先看斧头离手和接回时手臂的高度。慢放时盯住地面的第一圈冰霜，再看紧接着的第二次下砸。最后切回有敌人的场景，比较连续出招和收招所用的时间。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 48,
+            "end": 56,
+            "label": "从投斧衔接召回"
+          },
+          {
+            "start": 56,
+            "end": 69,
+            "label": "数冰霜爆开的次数"
+          },
+          {
+            "start": 69,
+            "end": 78,
+            "label": "观察实战中的收招空档"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-batman-arkham-city",
+    "title": "蝙蝠侠：阿卡姆之城",
+    "titleEn": "Batman: Arkham City - Game of the Year Edition",
+    "year": 2011,
+    "releaseDate": "2011-10-18",
+    "yearNote": "按北美主机原作首发日归档。Steam 画廊与口碑采用 2012 年的年度版，观察本篇的自由流动战斗。",
+    "yearSourceUrl": "https://www.awn.com/news/warner-bros-interactive-launches-batman-arkham-city",
+    "genres": [
+      "动作",
+      "潜行",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "近战与反击",
+      "蝙蝠侠",
+      "阿卡姆城",
+      "阿卡姆之城",
+      "Arkham City",
+      "Batman",
+      "FreeFlow",
+      "自由流动战斗",
+      "群战",
+      "多人反击",
+      "连击",
+      "滑翔"
+    ],
+    "mechanics": [
+      "群战转向",
+      "多人同时反击",
+      "连击中穿插工具",
+      "高处滑翔"
+    ],
+    "sourceLabel": "Game Informer ·《Batman: Arkham City》评测",
+    "sourceUrl": "https://gameinformer.com/games/batman_arkham_city/b/xbox360/archive/2011/10/14/the-best-licensed-video-game-ever-made",
+    "url": "https://store.steampowered.com/app/200260/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2012,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2012/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Action Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Audio Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Best Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Design",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "GAME Award of 2011",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Original Music",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2012,
+        "category": "Story",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2012"
+      }
+    ],
+    "core": "在屋顶滑翔寻找切入点，落到地面后在一群对手之间连续换目标。有人从旁边出手，就插入一次反击，有时还得同时接住几个人的攻势。遇到不同类型的敌人，再把眩晕动作或小工具穿插进去。",
+    "lesson": "打中眼前这一拳，眼睛已经在找下一位要动的人。一次漂亮的反击可以顺势改变身体朝向，把本来会打断节奏的夹击接成连贯动作。围住你的人越多，越要记得看整个圈。",
+    "criticNote": {
+      "label": "Game Informer ·《Batman: Arkham City》评测",
+      "url": "https://gameinformer.com/games/batman_arkham_city/b/xbox360/archive/2011/10/14/the-best-licensed-video-game-ever-made",
+      "text": "作者很喜欢从高处滑翔接近、落地后直接转入交手的过程。续作保留熟悉的基本操作，又允许同时反击三名对手，让原本难以照顾的几个方向变成一次流畅的应对。"
+    },
+    "designNote": {
+      "title": "打中一个人，什么时候该去看另一个人？",
+      "sections": [
+        {
+          "heading": "从屋顶先看清一群人的位置",
+          "text": "滑翔和潜伏让玩家有时间观察分布。落地的位置决定最初正对谁、谁会站在身后。第一拳以前，玩家已经替这场交手选了一次难度。",
+          "sources": [
+            {
+              "label": "Steam ·《蝙蝠侠：阿卡姆之城》",
+              "url": "https://store.steampowered.com/app/200260/"
+            },
+            {
+              "label": "Game Informer ·《Batman: Arkham City》评测",
+              "url": "https://gameinformer.com/games/batman_arkham_city/b/xbox360/archive/2011/10/14/the-best-licensed-video-game-ever-made"
+            }
+          ]
+        },
+        {
+          "heading": "一次反击可以覆盖几个方向",
+          "text": "两三名对手同时出招时，游戏能把对应的反击连成一段动作。看人物的手脚怎样分别朝向不同目标，玩家得到的回报是整圈威胁一起缓下来。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Batman: Arkham City》评测",
+              "url": "https://gameinformer.com/games/batman_arkham_city/b/xbox360/archive/2011/10/14/the-best-licensed-video-game-ever-made"
+            },
+            {
+              "label": "PlayStation Blog · Rocksteady 谈多人反击与工具连用",
+              "url": "https://blog.playstation.com/2011/10/14/arkham-city-qa-rocksteady-answers-your-questions/"
+            }
+          ]
+        },
+        {
+          "heading": "把复杂度留在当下的选择",
+          "text": "Rocksteady 在访谈里把重点放在选对动作。能否继续出拳、需要先反击还是穿插小工具，取决于谁正准备出手。熟练玩家能从更多动作里挑选，简单输入也依然有用。",
+          "sources": [
+            {
+              "label": "PlayStation Blog · Rocksteady 谈多人反击与工具连用",
+              "url": "https://blog.playstation.com/2011/10/14/arkham-city-qa-rocksteady-answers-your-questions/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同一瞬间有人从两边靠近，怎样既读得清又打得顺？",
+      "impact": "如果所有人一起扑上来，玩家没时间分辨方向。若每个人都站着等上一位结束，身边围满人也没有压力。",
+      "test": "在一个圆圈里放六个移动标记。第一版各自倒计时，第二版只让两枚同时逼近，并提前亮起对应方向。记录玩家判断错来向的次数，再问他有没有觉得其他人只是排队。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "环形接力员",
+        "days": 1,
+        "keep": "上一拍还没结束，眼睛已经在寻找下一拍。",
+        "change": "快递员站在环形分拣台中间，六条滑道会轮流送来包裹。点方向接货，如果两边同时到，按住中心就能张开双臂一起接。",
+        "build": "六根滑轨、一个转身小人和三种到达间隔。下一条滑轨提前发亮，四十五秒内按连续接住的件数计分。",
+        "playtest": "给第二版加方向提示，但拿掉数字倒数。比较同时到货的那几次，哪一版更容易连着接住。"
+      },
+      {
+        "title": "今晚我指挥灯光",
+        "days": 2,
+        "keep": "一群人轮流发出动作，处理一个也能照顾下一位。",
+        "change": "舞台周围的舞者轮流举手，聚光灯要跟上。两人同时举手时可以拉宽灯束，但越宽转得越慢，下一位可能来不及。",
+        "build": "六个剪影围一圈，拖动改变灯光方向，按住扩大光圈。预排三段各十五秒的站位变化。",
+        "playtest": "设计一次双人之后立刻切到对面独舞的段落，观察玩家重试时会不会提前收窄光圈。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#1E2E3F",
+        "#5D7887",
+        "#B3B8BA",
+        "#A6583F"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "漫画风格"
+      ],
+      "composition": "披风把主角压成一块清晰的深色形状，灯光落在肩线和建筑边缘。群战时用人物围出的空地判断方向，滑翔时则靠远处发亮的楼顶找落脚点。",
+      "motion": "盯住每次出手后披风甩向哪边。身体已经转向下一位对手，披风末端还留着上一拍的方向，这一点延迟把相邻动作接了起来。",
+      "solo": "俯视画一个中心角色和五个色块，给转身动作留一小段圆弧尾迹。让准备移动的色块先收缩再前冲，测试不用文字能不能分辨下一拍。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/200260/",
+      "sourceLabel": "Steam ·《蝙蝠侠：阿卡姆之城》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200260/ss_31e817088eb23c1373410e3ea70a933ffbb8dbab.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200260/ss_8ff38eebd84802a8f9baf8a6be73bb7803f47ee2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200260/ss_ec8041967b7e8e37ff8be2805c6545cf484e682c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200260/ss_2d9d0a04bec97053c86becd0b26ed7660528ec31.1920x1080.jpg"
+      ],
+      "captions": [
+        "群战时多人围成一圈，先看谁和中心人物之间的距离最短",
+        "潜伏时深色人影贴近环境，周围亮处更容易暴露其他人的位置",
+        "滑翔把披风展开成大轮廓，远处城市给出下一处落点",
+        "门口的边框把前方活动区域收窄，和开阔的群战场地作个对照"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200260/ss_31e817088eb23c1373410e3ea70a933ffbb8dbab.1920x1080.jpg",
+    "pickStudy": {
+      "group": "近战与反击",
+      "order": 122,
+      "edition": "边出拳，边看下一位",
+      "rule": "把注意力从主角移到外围。上一拳刚打中时，下一位准备出手的人站在哪一边？反击后身体又朝向谁？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.9,
+      "count": 57387,
+      "positive": 55046,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/200260/"
+    },
+    "video": {
+      "id": "BV1kv4y1b7Sr",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1kv4y1b7Sr/",
+      "provider": "bilibili",
+      "creator": "高木同学tkg",
+      "title": "上一拳还没打完，下一拳已经选好了吗？",
+      "format": "正义何在 · 连击挑战 · 实机",
+      "segment": {
+        "start": 51,
+        "end": 81,
+        "cue": "先认出棋盘格地板和楼梯，再看披风每次转向。画面左上角的连击从二十多次涨到三十九次。主角越过身边人去打远处目标时，留意近处的谁正在抬手。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 51,
+            "end": 65,
+            "label": "借地砖看人群距离"
+          },
+          {
+            "start": 65,
+            "end": 74,
+            "label": "连击中横跨人群"
+          },
+          {
+            "start": 74,
+            "end": 81,
+            "label": "看转身后谁在出手"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-assassins-creed-2",
+    "title": "刺客信条 II",
+    "titleEn": "Assassin's Creed 2",
+    "year": 2009,
+    "releaseDate": "2009-11-17",
+    "yearNote": "育碧记载的首发日为 2009 年 11 月 17 日。Steam PC 版于 2010 年 3 月发行，动作说明采用 PC 手册。",
+    "yearSourceUrl": "https://www.ubisoft.com/en-us/game/assassins-creed/assassins-creed-II",
+    "genres": [
+      "动作",
+      "潜行",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "近战与反击",
+      "刺客信条2",
+      "刺客信条 2",
+      "Assassin’s Creed II",
+      "艾吉奥",
+      "文艺复兴",
+      "意大利",
+      "跑酷",
+      "反击",
+      "缴械",
+      "近战手感",
+      "潜行"
+    ],
+    "mechanics": [
+      "屋顶跑酷",
+      "情境按键",
+      "持械反击",
+      "空手缴械"
+    ],
+    "sourceLabel": "Ubisoft · 游戏介绍与发行日期",
+    "sourceUrl": "https://www.ubisoft.com/en-us/game/assassins-creed/assassins-creed-II",
+    "url": "https://store.steampowered.com/app/33230/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Action Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Best Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "GAME Award of 2009",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Gameplay",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Original Score",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Story",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "GDCA",
+        "year": 2010,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2010/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2010,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2010/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2010,
+        "category": "Best Technology",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2010/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2010,
+        "category": "Best Visual Arts",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2010/"
+      }
+    ],
+    "core": "在文艺复兴时期的意大利城市穿过人群、爬上屋顶，找机会接近任务地点。进入正面交手时，盯住对手的出招时刻。手上有武器，可以顺势反击，空手时同一操作还能夺下对方的武器。",
+    "lesson": "同样等一次对方出招，手里拿着什么会改变动作的结尾。空手接住这一拍后，原本在对面手里的东西换了主人。玩家一眼就能看出局面变了，下一步也有了新选择。",
+    "criticNote": {
+      "label": "WorthPlaying ·《Assassin’s Creed II》原版评测",
+      "url": "https://worthplaying.com/article/2009/11/19/reviews/70346-xbox-360-review-assassins-creed-ii/",
+      "text": "评测作者认可交手时能随时换武器、缴械和闪避，却也觉得普通对手太容易被同一种反击反复应付。选项虽多，若一直等同一拍就足够，很少有人会主动试遍。"
+    },
+    "designNote": {
+      "title": "同样一次按键，拿着剑和空着手有什么差别？",
+      "sections": [
+        {
+          "heading": "先看自己手上有什么",
+          "text": "原作的动作按身体部位组织。进入交战后，同一个负责武器的按键会结合手里有没有装备和当前防御状态，给出反击或缴械两种结果。",
+          "sources": [
+            {
+              "label": "WorthPlaying ·《Assassin’s Creed II》原版评测",
+              "url": "https://worthplaying.com/article/2009/11/19/reviews/70346-xbox-360-review-assassins-creed-ii/"
+            },
+            {
+              "label": "育碧 · PC 操作手册第 11 页",
+              "url": "https://steamcdn-a.akamaihd.net/steam/apps/33230/manuals/AssassinsCreed.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "heading": "把节奏从自己身上换到对方身上",
+          "text": "主动连击时，手册让玩家在武器触及目标时接下一拍。反击时要改看对方的动作。两种玩法都讲究时机，眼睛等的却是不同信号。",
+          "sources": [
+            {
+              "label": "育碧 · PC 操作手册第 11 页",
+              "url": "https://steamcdn-a.akamaihd.net/steam/apps/33230/manuals/AssassinsCreed.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "heading": "留意哪一招慢慢挤掉了其他选择",
+          "text": "评测提到，面对常见轻装敌人，反击很容易反复奏效。观察连续几次相遇，玩家究竟何时主动闪开、换装备或空手应对，能看出不同动作有没有真正派上用场。",
+          "sources": [
+            {
+              "label": "WorthPlaying ·《Assassin’s Creed II》原版评测",
+              "url": "https://worthplaying.com/article/2009/11/19/reviews/70346-xbox-360-review-assassins-creed-ii/"
+            },
+            {
+              "label": "育碧 · PC 操作手册第 11 页",
+              "url": "https://steamcdn-a.akamaihd.net/steam/apps/33230/manuals/AssassinsCreed.pdf#page=11"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "一次成功的应对带来优势后，怎样避免整场只重复这一拍？",
+      "impact": "如果最快、最安全、收益最大的办法恰好相同，玩家就很少主动换招。临时让反击失灵又会破坏之前练出来的预期。",
+      "test": "安排三轮投球。拍回得一分，空手接住能改变下一球的颜色。最后一轮让同色球相遇才有额外奖励，看玩家会不会主动放弃一次最熟悉的拍回。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "接住还是拍走",
+        "days": 1,
+        "keep": "同样的时机，空手和手里有东西会得到不同结果。",
+        "change": "小海豹空手时点一下能接住球，手里有球再点，就把两颗一起拍上天。同色球相遇能加分，异色球一起飞会打乱下次落点。",
+        "build": "三条弧线依次掉球，点落点接球，滑出屏幕边缘可以提前放掉手里的球。每局四十五秒。",
+        "playtest": "让第一串球同色，下一串故意交替。观察玩家会不会主动空出双手去接更合适的一颗。"
+      },
+      {
+        "title": "风筝换尾巴",
+        "days": 2,
+        "keep": "一次恰到好处的交接，能直接改变下一次操作。",
+        "change": "风筝穿过飘带时按一下。带着尾巴就借风转弯，空着尾巴会把飘带接上。长尾巴转得稳，短尾巴能绕过小圈。",
+        "build": "横向卷轴、三种尾巴和八个风圈。按住放掉旧尾巴，轻点接新尾巴或借风，八十秒飞到终点。",
+        "playtest": "让一处窄圈紧跟一处长弯，看看玩家会在看见窄圈之前还是之后换掉长尾。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#9F6446",
+        "#DDCBA7",
+        "#3C6772",
+        "#712D28"
+      ],
+      "styles": [
+        "写实风格",
+        "历史写实",
+        "电影写实"
+      ],
+      "composition": "屋顶、廊柱和运河把城市分成几条高低不同的路。浅色衣服和局部红色在暖色砖墙与深色水面之间都很醒目，转进夜景后仍容易跟住主角。",
+      "motion": "从楼顶跳下时，建筑边线迅速掠过。回到地面近战，镜头留下对手和自己之间的一小段空间，动作发生前先看双方手里的轮廓。",
+      "solo": "做两个站位相对的剪影和一根彩色接力棒。让接住、换手和重新站稳分成三个姿势，只靠接力棒位置就能看出控制权换了人。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/33230/",
+      "sourceLabel": "Steam ·《刺客信条 II》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_cd8d91454014900f3360f2818d94e3aa0c22ffd3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_ef44b9f703f71acfdeb728a497390d397084ee35.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_627e52a3466b4932ca3d331db6922d165002edaa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_2683f7aa974a6f569ec0f8a2fa0447259aed6b80.1920x1080.jpg"
+      ],
+      "captions": [
+        "持剑对峙时先看手里的长线条，再看两个人之间留了多少距离",
+        "从高处向水面跃下，屋顶和水面之间的落差让人物显得很小",
+        "水上视角把两侧建筑串成一条通道，和屋顶路线的方向不同",
+        "夜间交手时，人物边缘与背景的明暗对比帮助辨认出招方向"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/ss_cd8d91454014900f3360f2818d94e3aa0c22ffd3.1920x1080.jpg",
+    "pickStudy": {
+      "group": "近战与反击",
+      "order": 123,
+      "edition": "空手接下同一拍",
+      "rule": "在白色轮廓圈住对手时暂停。追上去之前，看看身边还剩几名守卫。哪一次停手是在等别人先出招？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 89.5,
+      "count": 59127,
+      "positive": 52928,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/33230/"
+    },
+    "video": {
+      "id": "BV1Wa4y1x7gk",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Wa4y1x7gk/",
+      "provider": "bilibili",
+      "creator": "塞弗Cipher",
+      "title": "对面一停手，就适合追击吗？",
+      "format": "广场 · 反击教学 · 实机",
+      "segment": {
+        "start": 62,
+        "end": 92,
+        "cue": "先看白色轮廓圈住了谁，等对方出招以后再看两个人之间的距离。镜头拉近时能看到追击，回到广场全景，其他守卫已经围了上来。观察下一次反击前主角等了多久。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 62,
+            "end": 70,
+            "label": "认出当前锁定的人"
+          },
+          {
+            "start": 70,
+            "end": 84,
+            "label": "从格挡转到贴身追击"
+          },
+          {
+            "start": 84,
+            "end": 92,
+            "label": "重新面对包围圈"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-resident-evil-2-remake",
+    "title": "生化危机 2 重制版",
+    "titleEn": "Resident Evil 2",
+    "year": 2019,
+    "releaseDate": "2019-01-25",
+    "yearNote": "按卡普空公布的 2019 年 1 月 25 日正式发行日归档，观察重制版警局段落。原版于 1998 年发行。",
+    "yearSourceUrl": "https://www.capcom.co.jp/ir/english/news/html/e220714.html",
+    "genres": [
+      "动作",
+      "射击",
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "生存与追逐",
+      "生化危机2",
+      "生化2",
+      "生化危机 RE:2",
+      "RE2",
+      "Raccoon City",
+      "生存恐怖",
+      "暴君",
+      "警局",
+      "背包管理",
+      "丧尸",
+      "第三人称射击"
+    ],
+    "mechanics": [
+      "钥匙与回路",
+      "资源取舍",
+      "木板封窗",
+      "脚步声追踪"
+    ],
+    "sourceLabel": "Steam ·《生化危机 2 重制版》",
+    "sourceUrl": "https://store.steampowered.com/app/883710/",
+    "url": "https://store.steampowered.com/app/883710/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2020,
+        "category": "Adventure Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/video_game_details.asp?idAward=2020&idGame=1712"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2020,
+        "category": "Outstanding Achievement in Art Direction",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/video_game_details.asp?idAward=2020&idGame=1712"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2020,
+        "category": "Outstanding Achievement in Audio Design",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/video_game_details.asp?idAward=2020&idGame=1712"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2019,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2019/12/the-game-awards-2019-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2019,
+        "category": "Best Game Direction",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2019/12/the-game-awards-2019-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2019,
+        "category": "Best Audio Design",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2019/12/the-game-awards-2019-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2019,
+        "category": "Best Action / Adventure Game",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2019/12/the-game-awards-2019-winners-announced"
+      }
+    ],
+    "core": "在浣熊市警局搜寻钥匙和谜题线索，反复穿过同几条走廊。弹药和能带走的物品有限，得挑哪些房间值得绕进去，哪些通道值得清理。暴君出现后，隔墙传来的脚步声又会让人临时改道。",
+    "lesson": "第一次进一条走廊，只想赶紧穿过去。拿到钥匙才知道还要往返好几次，刚才没封的窗就成了心事。等楼上传来沉重的脚步声，想起自己还留着一条能绕回大厅的路，那份熟悉感才真正救了场。",
+    "criticNote": {
+      "label": "PC Gamer ·《Resident Evil 2》重制版评测",
+      "url": "https://www.pcgamer.com/resident-evil-2-review/",
+      "text": "作者发现，有的敌人会耗掉意外多的弹药，能绕过时就会认真考虑省下这几发。有时却值得提早清理一条必经的走廊，再用木板封窗，给以后被追赶的自己留一点余地。"
+    },
+    "designNote": {
+      "title": "为什么提前封好的一扇窗，十分钟后才让人高兴？",
+      "sections": [
+        {
+          "heading": "先让一条走廊值得记住",
+          "text": "相同的房门、转角和大厅会从不同方向再次经过。去的时候留下一道还开不了的门，回来拿到合适的钥匙，刚才那条不起眼的小路就有了新的价值。",
+          "sources": [
+            {
+              "label": "Steam ·《生化危机 2 重制版》",
+              "url": "https://store.steampowered.com/app/883710/"
+            },
+            {
+              "label": "PC Gamer ·《Resident Evil 2》重制版评测",
+              "url": "https://www.pcgamer.com/resident-evil-2-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把稀缺物资花在未来的路上",
+          "text": "窗户可能成为新的入口，用木板封住能减少后来闯进来的威胁。玩家若已经确定这里会反复经过，现在消耗一件物资就能省掉几趟麻烦。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Resident Evil 2》重制版评测",
+              "url": "https://www.pcgamer.com/resident-evil-2-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让脚步声先于追逐出现",
+          "text": "暴君逼近时，沉重的脚步能在看见人影之前传来。枪声又可能招来他的注意。原本只需权衡弹药的局面，现在还得考虑眼前这点动静会把谁带来。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Resident Evil 2》重制版评测",
+              "url": "https://www.pcgamer.com/resident-evil-2-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让人听得出危险靠近了，还能凭自己记住的路线脱身？",
+      "impact": "只把脚步做得很响，玩家会感到紧张，却未必知道该绕哪边。要是每次都直接标出敌人位置，刚才学到的地形又没了用处。",
+      "test": "画三段相连的环廊，转角各有一件颜色不同的家具。第一版只改脚步音量，第二版同时改变左右方位并给出同步方向波纹。记录追逐开始后玩家是否能说出自己选这扇门的原因。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "闭馆前的钥匙",
+        "days": 1,
+        "keep": "同一处通道要来回用几次，提前处理能给返程省事。",
+        "change": "巡馆员要把三串钥匙交回大厅。推开会吱响的门会叫醒打盹的猫，猫会堵住走廊五秒。你只有两块能垫住门缝的软布。",
+        "build": "画两圈相连的展厅，固定三扇响门和三串钥匙。点相邻房间移动，长按一扇门垫布，九十秒下班。",
+        "playtest": "把第二串钥匙藏在必须折返的展厅。观察玩家第二次玩时会不会先去垫最常过的那扇门。"
+      },
+      {
+        "title": "听见楼上的雨",
+        "days": 2,
+        "keep": "看见危险前，声音已经让人有机会改道。",
+        "change": "小图书馆的天花板在漏水，雨滴开始变密的房间几秒后会积水封路。管理员搬书时只能听隔壁的滴答声，也能看见同方向的墙面水纹。",
+        "build": "六间房连成两条回路，用三种间隔表示积水进度。每趟抱两本书，点门走到下一格，尽量在一分钟内把书送到干燥区。",
+        "playtest": "先让玩家在安静时走一圈。第二轮关掉全图，记录几人会在看见地面积水前，凭声音或水纹主动选长路。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#202A30",
+        "#79553B",
+        "#B99A67",
+        "#475959"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "末世写实"
+      ],
+      "composition": "警局大厅有挑高空间、楼梯与明确的中轴，走廊里则只剩窄门、近处的肩膀和一束手电光。开阔与逼仄的交替，帮人记住什么时候走回了熟悉的地方。",
+      "motion": "视线沿着手电光扫向转角时，墙先把后面的空间遮住。等到镜头拐过去，前方的情况才全部出现。提前响起的脚步给这一转留出了犹豫。",
+      "solo": "用深色矩形拼三段走廊，把一块亮色地毯铺在大厅中央。只让玩家看清当前房间和门边一小段，在相邻房间先给一步脚步提示。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/883710/",
+      "sourceLabel": "Steam ·《生化危机 2 重制版》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/ss_a4adb597c2d4387df495fd997a3636d58ffeeac1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.1920x1080.jpg"
+      ],
+      "captions": [
+        "警局大厅里有足够的纵深和醒目的楼梯，适合当作多次返回的地标",
+        "狭长走廊把注意力引向尽头，拐角外的空间暂时看不清",
+        "几名敌人占据同一个区域，先找一找画面里还有哪条路能通过",
+        "门框挡住了下一段视野，人物与门之间只剩很短的反应距离"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.1920x1080.jpg",
+    "pickStudy": {
+      "group": "生存与追逐",
+      "order": 124,
+      "edition": "听见脚步再选路",
+      "rule": "挑一处可能再次经过的门窗。假如脚步从前方传来，你还能从哪条路绕回来？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.1,
+      "count": 163612,
+      "positive": 158841,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/883710/"
+    },
+    "video": {
+      "id": "BV1vQ4y1Z7Dg",
+      "page": 2,
+      "url": "https://www.bilibili.com/video/BV1vQ4y1Z7Dg/?p=2",
+      "provider": "bilibili",
+      "creator": "功夫灵",
+      "title": "走廊窄到只能过一个人，碰上敌人怎么走？",
+      "format": "里昂里关 · 警局，含惊悚画面 · 实机",
+      "segment": {
+        "start": 1173,
+        "end": 1203,
+        "cue": "从二楼栏杆旁跑过，跟着手电光找到尽头那扇门。下一个狭窄区域里，敌人几乎占满了屏幕。看弹药数字和角色的转身时机，刚挤过去为什么又得停一下？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1173,
+            "end": 1185,
+            "label": "沿栏杆找到门"
+          },
+          {
+            "start": 1185,
+            "end": 1196,
+            "label": "穿过狭长通道"
+          },
+          {
+            "start": 1196,
+            "end": 1203,
+            "label": "近距离遭遇后转身"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dead-space-remake",
+    "title": "死亡空间 重制版",
+    "titleEn": "Dead Space",
+    "year": 2023,
+    "releaseDate": "2023-01-27",
+    "yearNote": "本条收录 2023 年 1 月 27 日发售的重制版，重点看重访旧舱室时的动态变化。2008 年原作另有独立商店页。",
+    "yearSourceUrl": "https://news.ea.com/press-releases/press-releases-details/2023/Dead-Space-Remake-of-theSci-Fi-Survival-Horror-Classic-Now-Available-on-PlayStation-5-Xbox-Series-XS-and-PC/default.aspx",
+    "genres": [
+      "动作",
+      "射击",
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "生存与追逐",
+      "死亡空间重制版",
+      "Dead Space Remake",
+      "绝命异次元",
+      "石村号",
+      "科幻恐怖",
+      "生存恐怖",
+      "第三人称射击",
+      "失重",
+      "场景化界面",
+      "动态遭遇"
+    ],
+    "mechanics": [
+      "断路器分配",
+      "舱室回访",
+      "动态遭遇",
+      "装备显示状态"
+    ],
+    "sourceLabel": "EA · Motive 介绍动态遭遇与角色状态",
+    "sourceUrl": "https://news.ea.com/press-releases/press-releases-details/2023/Dead-Space-Remake-of-theSci-Fi-Survival-Horror-Classic-Now-Available-on-PlayStation-5-Xbox-Series-XS-and-PC/default.aspx",
+    "url": "https://store.steampowered.com/app/1693980/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2024,
+        "category": "Action Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/video_game_details.asp?idAward=2024&idGame=1968"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2023,
+        "category": "Best Audio Design",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2023/12/the-game-awards-2023-winners-announced"
+      }
+    ],
+    "core": "在失联的石村号上抢修设备、搜索补给，穿过失重舱和狭窄走廊。断路器有时要你选哪套系统继续供电。等有了新权限再坐电车回来，熟悉的房间却可能换了灯光、动静和敌人。",
+    "lesson": "第一次去，最怕门后真的有东西。第二次去，明明已经记得路，听见通风口一响还是会停一下。角色背上的生命条和越来越急的呼吸，都留在眼前这段走廊里，玩家不用切走画面就知道情况有多糟。",
+    "criticNote": {
+      "label": "ComicBook ·《Dead Space》重制版评测",
+      "url": "https://comicbook.com/gaming/news/dead-space-remake-review/",
+      "text": "评测作者特别喜欢电车和动态遭遇放在一起的效果。上一次回车站时整段路都很安静，下一趟却未必如此。即使已经熟悉原作，重新推开一扇旧门时也会迟疑。"
+    },
+    "designNote": {
+      "title": "已经清理过的走廊，第二次回来还值得害怕吗？",
+      "sections": [
+        {
+          "heading": "先给人一个合理的回访理由",
+          "text": "电车把几片舱区连起来，支线和新权限让旧房间还有值得拿的东西。知道怎么走以后，玩家才能察觉这一路有哪些细节和上次不同。",
+          "sources": [
+            {
+              "label": "ComicBook ·《Dead Space》重制版评测",
+              "url": "https://comicbook.com/gaming/news/dead-space-remake-review/"
+            },
+            {
+              "label": "Gamer Matters · 装备界面与断路器选择",
+              "url": "https://gamermatters.com/dead-space-remake-review/"
+            }
+          ]
+        },
+        {
+          "heading": "同一地点，动静可以不一样",
+          "text": "重制版的动态系统会调动灯光、烟雾、声响和敌人的出现。一次只听见声响，下一次却真有动静。安静走完一趟，也会成为下一次开门时的参照。",
+          "sources": [
+            {
+              "label": "ComicBook ·《Dead Space》重制版评测",
+              "url": "https://comicbook.com/gaming/news/dead-space-remake-review/"
+            },
+            {
+              "label": "EA · Motive 介绍动态遭遇与角色状态",
+              "url": "https://news.ea.com/press-releases/press-releases-details/2023/Dead-Space-Remake-of-theSci-Fi-Survival-Horror-Classic-Now-Available-on-PlayStation-5-Xbox-Series-XS-and-PC/default.aspx"
+            }
+          ]
+        },
+        {
+          "heading": "让压力留在角色身上",
+          "text": "生命状态沿背甲显示，瞄准时武器附近出现余量，打开物品栏也能看见投影后面的环境。呼吸声随压力变化，玩家看着角色就能读到危急程度。",
+          "sources": [
+            {
+              "label": "EA · Motive 介绍动态遭遇与角色状态",
+              "url": "https://news.ea.com/press-releases/press-releases-details/2023/Dead-Space-Remake-of-theSci-Fi-Survival-Horror-Classic-Now-Available-on-PlayStation-5-Xbox-Series-XS-and-PC/default.aspx"
+            },
+            {
+              "label": "Gamer Matters · 装备界面与断路器选择",
+              "url": "https://gamermatters.com/dead-space-remake-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让重访紧张，同时保留玩家对自己准备工作的信心？",
+      "impact": "每次推门都刷新威胁，玩家会觉得先前的探索白费了。若所有旧路都完全安全，回程又很容易变成单纯跑步。",
+      "test": "搭一条有两间配电室的走廊，让玩家连续经过三次。已修好的门始终可用，只改变一处灯光或脚步。记录他们第一次主动停下看的地点，再问哪些地方仍然值得信赖。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "末班检修车",
+        "days": 1,
+        "keep": "同一条回程路线，每趟只变一件事。",
+        "change": "三站地下小车反复经过同一段隧道。出发前能看见正常的灯号顺序，回程有一盏可能提前变色。按住减速能多看一眼，却会让下一站乘客多等。",
+        "build": "一条横向轨道和五盏灯，开三趟。玩家拖动指针记录异常灯位，也可以选整段正常。每局有一趟完全不变。",
+        "playtest": "问玩家是凭记住位置还是记住节奏判断，交换两盏灯的间距再试一次。"
+      },
+      {
+        "title": "把电留给谁",
+        "days": 2,
+        "keep": "为了开门，只能暂时放弃另一种便利。",
+        "change": "潜艇每间舱室只有两格电，照明、探测器和门各用一格。关灯能留下周围物件的位置，关探测器又只能凭眼前的亮处认路。",
+        "build": "一张六舱平面图、三枚电源开关和四只丢失的工具箱。点开关即时切换显示，捡齐工具再回驾驶室。",
+        "playtest": "走回第一间舱时，观察玩家会不会因为记得地形而切掉照明。第二版让工具箱换到附近一格，比较决策变化。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#10191E",
+        "#5C5851",
+        "#44C6D4",
+        "#C78745"
+      ],
+      "styles": [
+        "写实风格",
+        "科幻写实",
+        "科幻工业"
+      ],
+      "composition": "舱壁和管线用密集的硬边挤出狭窄空间，冷色的装备灯条落在人物背后。准星附近和背甲上的亮点在暗处格外容易辨认，视线不必频繁跑向四角。",
+      "motion": "在失重区域观察身体朝向、背景梁柱和镜头旋转的相对变化。回到狭窄舱内后，墙上哪盏灯先灭、哪块阴影在动，都能影响下一次转身。",
+      "solo": "给一个背影方块装上三格小灯，代替画面角落的状态条。同一条走廊只准备亮灯、闪灯和暗灯三种变化，搭配不同方向的短促提示声。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1693980/",
+      "sourceLabel": "Steam ·《死亡空间 重制版》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/ss_06f8cc8ad27e53078b09df03c5c3fb1c75459960.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/ss_179cb4f80343d464ea2d7712b5982555271ad707.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/ss_b4b02766216117747640523bb6e258d44053e355.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/ss_142a5aa7369ba583049c96dd7b77c62c2bb610d1.1920x1080.jpg"
+      ],
+      "captions": [
+        "举起工具瞄准时，亮色标记紧靠前方目标和手中的设备",
+        "身体在失重环境里漂浮，舱壁和框架给出判断方向的参照",
+        "昏暗舱室里先看见人影，周围细节留在明暗交界处",
+        "近看护甲表面的细密结构，发光条和深色金属在暗处仍能分开"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/ss_06f8cc8ad27e53078b09df03c5c3fb1c75459960.1920x1080.jpg",
+    "pickStudy": {
+      "group": "生存与追逐",
+      "order": 125,
+      "edition": "旧路上的新动静",
+      "rule": "挑一段看上去很普通的通道，先找照明、声音和背甲灯条。只改变其中一项，哪一个最让你想停下确认？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 90.7,
+      "count": 66430,
+      "positive": 60260,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1693980/"
+    },
+    "video": {
+      "id": "BV1GY411Q7m1",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1GY411Q7m1/",
+      "provider": "bilibili",
+      "creator": "lzlzmc",
+      "title": "看着面前那扇门时，你还能读到多少状态？",
+      "format": "石村号 · 走廊搜索，含惊悚画面 · 实机",
+      "segment": {
+        "start": 775,
+        "end": 805,
+        "cue": "看物品提示直接浮在现场，主角背甲上的亮条始终露在镜头里。走向下一扇门时，视线要在角落的补给、背后的状态和头顶的路标之间切换。哪次停下来最让人紧张？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 775,
+            "end": 783,
+            "label": "留意背甲灯条"
+          },
+          {
+            "start": 783,
+            "end": 796,
+            "label": "拾取物资时视野仍在"
+          },
+          {
+            "start": 796,
+            "end": 805,
+            "label": "转向路标寻找出口"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dying-light",
+    "title": "消逝的光芒",
+    "titleEn": "Dying Light",
+    "year": 2015,
+    "releaseDate": "2015-01-26",
+    "yearNote": "按初代 Steam 发行日期归档，聚焦哈兰城区的第一人称跑酷与昼夜追逐。",
+    "yearSourceUrl": "https://dyinglightgame.com/dying-light-1/",
+    "genres": [
+      "动作",
+      "生存建造",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "生存与追逐",
+      "消光",
+      "消光1",
+      "垂死之光",
+      "Dying Light 1",
+      "跑酷",
+      "丧尸",
+      "夜魔",
+      "末世",
+      "屋顶",
+      "追逐",
+      "第一人称",
+      "昼夜循环"
+    ],
+    "mechanics": [
+      "第一人称攀爬",
+      "连续越障",
+      "昼夜威胁变化",
+      "敏捷成长"
+    ],
+    "sourceLabel": "Techland · 初代的昼夜与城市跑酷",
+    "sourceUrl": "https://dyinglightgame.com/dying-light-1/",
+    "url": "https://store.steampowered.com/app/239140/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "白天在城市里搜刮补给、爬墙越过屋顶、记住回到安全区的路线。夜里能追上屋顶的强敌开始活动，外出则能得到额外经验。赶在天黑前收工，还是靠白天走熟的路多跑一趟？",
+    "lesson": "白天觉得两栋楼之间那一跳很轻松，夜里听到身后的追赶声，才发现自己记住了哪块屋檐能攀、哪辆车旁边有近路。跑酷在练手，也让玩家在脑子里存下一张真正会用到的地图。",
+    "criticNote": {
+      "label": "Game Informer ·《Dying Light》PC 版评测",
+      "url": "https://gameinformer.com/games/dying_light/b/pc/archive/2015/02/02/dying-light-game-informer-review",
+      "text": "作者觉得，白天还可以挑一场自己有把握的遭遇，天黑后主动权就交给了追逐者。额外经验让人愿意冒险，偶尔不够可靠的攀爬判定，又会让本来很过瘾的一跳变成挫败。"
+    },
+    "designNote": {
+      "title": "白天走过一次的屋顶，到了晚上能不能救急？",
+      "sections": [
+        {
+          "heading": "白天让人试一遍落脚点",
+          "text": "能不能跳到下一栋楼、哪处低墙能让人重新上房顶，白天可以主动慢下来确认。路上的一次小失误，就足以让玩家记住下次提前起跳。",
+          "sources": [
+            {
+              "label": "Steam ·《消逝的光芒》",
+              "url": "https://store.steampowered.com/app/239140/"
+            },
+            {
+              "label": "Game Informer ·《Dying Light》PC 版评测",
+              "url": "https://gameinformer.com/games/dying_light/b/pc/archive/2015/02/02/dying-light-game-informer-review"
+            },
+            {
+              "label": "Techland · 初代的昼夜与城市跑酷",
+              "url": "https://dyinglightgame.com/dying-light-1/"
+            }
+          ]
+        },
+        {
+          "heading": "晚上让身后的声音跟上来",
+          "text": "追逐者出现后，同一段路很难再停下来仔细观察。看玩家是否提前把视线转到下一个屋檐，还是落地后才开始找路，就知道他对这里有多熟。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Dying Light》PC 版评测",
+              "url": "https://gameinformer.com/games/dying_light/b/pc/archive/2015/02/02/dying-light-game-informer-review"
+            },
+            {
+              "label": "Techland · 初代的昼夜与城市跑酷",
+              "url": "https://dyinglightgame.com/dying-light-1/"
+            }
+          ]
+        },
+        {
+          "heading": "给冒险一个具体理由",
+          "text": "沿屋顶跑跳能训练敏捷，夜间行动又有额外经验。玩家可以先在白天把一段路线跑顺，等自己觉得准备好了，再把熟悉的动作拿去换更高回报。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Dying Light》PC 版评测",
+              "url": "https://gameinformer.com/games/dying_light/b/pc/archive/2015/02/02/dying-light-game-informer-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "高速奔跑时，玩家怎么确认自己抓住了屋檐？",
+      "impact": "第一人称镜头里看不全身体，差一点够着和已经抓住只隔很短的时间。没有及时的手部动作，玩家可能重复按跳，或在刚刚站稳时意外冲出下一处边缘。",
+      "test": "只做三段距离相近的屋顶。第二版在抓住边缘的一刻让手掌先停在檐上，再把镜头抬上去。比较两版里玩家重复按跳的次数，并让他们指出哪一次是自己起跳晚了。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "日班跑腿，夜班赶车",
+        "days": 1,
+        "keep": "先在低压力下认路，再在同一张图里跑一次极限时间。",
+        "change": "白天送快递可以停步，沿途留三盏小灯。夜班要在末班车开走前跑回来，路上只看得清刚才自己放灯的地方。",
+        "build": "一条左右分叉的屋顶跑道，白天点灯，夜间点一下跳、按住滑行。两轮合计七十五秒，使用相同的地形。",
+        "playtest": "第二次玩时，观察灯是留在最远的屋顶，还是移到了最容易选错方向的落地处。"
+      },
+      {
+        "title": "差一点也接住",
+        "days": 2,
+        "keep": "压线抓住边缘的瞬间，能把一次失误接回连续动作。",
+        "change": "一颗软糖在传送带之间弹跳。落短一点会黏在边缘，玩家这时松手可以弹回顶面，握得太久才会掉下去。",
+        "build": "侧面画八段移动平台，按住蓄力、松手跳。边缘只做一段拉长变形和一枚逐渐缩小的亮点，整局一分钟。",
+        "playtest": "一版碰边就自动上去，一版要松手弹回。比较两版的连续通过数，再问哪一次险过最值得回看。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#C89255",
+        "#405B66",
+        "#2A3444",
+        "#945239"
+      ],
+      "styles": [
+        "写实风格",
+        "末世写实",
+        "自然写实"
+      ],
+      "composition": "屋顶边缘、低矮护栏和远处的楼层把画面切成一段段可落脚的高度。白天的亮面方便看清两楼间距，深色街道则把近处的手和下一处亮点推到前面。",
+      "motion": "盯住脚下平台的前沿，起跳时它向画面下方掠过，抓住下一道檐口时又出现短暂停顿。注意什么时候先看见手掌，什么时候视野才越过屋顶。",
+      "solo": "用三种高度的矩形和两只简化手掌做第一人称攀爬。让手先碰到台面，再抬相机，最后才恢复前进。单独调这三个时刻就能比较抓牢的感觉。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/239140/",
+      "sourceLabel": "Steam ·《消逝的光芒》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/ss_ac414827362042b5f4a95ab90df508adc822ddc1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/ss_3b41c96ae1a6f31c597187672221b8db9b78419b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/ss_a3771358b8eb4ea4c8f99c5850711f55b87804de.1920x1080.jpg"
+      ],
+      "captions": [
+        "站在天台上先找下一段高度接近的屋顶，想想能从哪里连续跑过去",
+        "视角朝下跃出，近处的边沿迅速让出下方落脚区",
+        "手里拿着遥控装置，近处的物件和远处的街景处在两个尺度上",
+        "回到街面交手，周围障碍和人群让能移动的空隙变窄"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.1920x1080.jpg",
+    "pickStudy": {
+      "group": "生存与追逐",
+      "order": 126,
+      "edition": "日间探路，夜间追逐",
+      "rule": "沿着镜头找下一个落脚点。角色是起跳前就看准了下一段路，还是落地后才四处找方向？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.2,
+      "count": 380462,
+      "positive": 362291,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/239140/"
+    },
+    "video": {
+      "id": "BV1ZVCBzFE3R",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1ZVCBzFE3R/",
+      "provider": "bilibili",
+      "creator": "一品太玄",
+      "title": "人还没有落地，眼睛已经在找哪里？",
+      "format": "贫民窟 · 计时跑酷 · 实机",
+      "segment": {
+        "start": 19,
+        "end": 49,
+        "cue": "跟着绿色检查点从铁皮屋顶跑过木板。快撞到墙的时候，镜头忽然抬起，双手攀住边缘。再看翻出去的瞬间，视线已经越过脚下，往下一个落点去了。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 19,
+            "end": 30,
+            "label": "在屋顶提前看下个绿点"
+          },
+          {
+            "start": 30,
+            "end": 40,
+            "label": "抬头找能抓的边缘"
+          },
+          {
+            "start": 40,
+            "end": 49,
+            "label": "越过障碍接下一跳"
           }
         ]
       }
