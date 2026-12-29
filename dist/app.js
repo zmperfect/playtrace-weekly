@@ -785,6 +785,7 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
+  const defense = issue.defenseStudy || (issue === issues[0] && issues.find(entry => entry.defenseStudy)?.defenseStudy);
   const duel = issue.cardStudy || (issue === issues[0] && issues.find(entry => entry.cardStudy)?.cardStudy);
   const auto = issue.autoStudy || (issue === issues[0] && issues.find(entry => entry.autoStudy)?.autoStudy);
   const tabletop = issue.tabletop || (issue === issues[0] && issues.find(entry => entry.tabletop)?.tabletop);
@@ -792,6 +793,7 @@ function weekly() {
   const simulation = issue.simulation || (issue === issues[0] && issues.find(entry => entry.simulation)?.simulation);
   const racingSelection = issue.racingSelection || (issue === issues[0] && issues.find(entry => entry.racingSelection)?.racingSelection);
   for (const [note, label, className] of [
+    [defense, "塔防专题", "weekly-tabletop"],
     [duel, "卡牌专题", "weekly-tabletop"],
     [auto, "自走棋专题", "weekly-tabletop"],
     [tabletop, "棋牌专题", "weekly-tabletop"],
@@ -812,12 +814,12 @@ function weekly() {
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));
-    if (note === duel || note === auto) {
+    if (note === defense || note === duel || note === auto) {
       const links = element("div", "tabletop-links");
       const gallery = element("a","race-launch","查看专题画廊");
       gallery.href = libraryUrl({genre:note.genre,view:"art"});
-      const play = element("a","race-launch",note === duel ? "试玩《三路对决》" : "试玩《两分钟自走棋》");
-      play.href = note === duel ? "#lane-duel" : "#auto-arena";
+      const play = element("a","race-launch",note === defense ? "试玩《边拆边守》" : note === duel ? "试玩《三路对决》" : "试玩《两分钟自走棋》");
+      play.href = note === defense ? "#break-guard" : note === duel ? "#lane-duel" : "#auto-arena";
       links.append(gallery,play);
       section.append(links);
     }
@@ -905,7 +907,7 @@ function inCsComparison() {
 }
 
 function updateNavigation() {
-  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush", "#dice-town", "#auto-arena", "#lane-duel"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush", "#dice-town", "#auto-arena", "#lane-duel", "#break-guard"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -921,6 +923,7 @@ function render() {
   const lab = simulationRoute();
   if (!lab || main.firstElementChild?.dataset.sim !== lab) window.stopSimLab?.();
   if (location.hash !== "#mahjong-rush") window.stopMahjongRush?.();
+  if (location.hash !== "#break-guard") window.stopBreakGuard?.();
   if (location.hash !== "#lane-duel") window.stopLaneDuel?.();
   if (location.hash !== "#auto-arena") window.stopAutoArena?.();
   if (location.hash !== "#dice-town") window.stopDiceTown?.();
@@ -931,6 +934,12 @@ function render() {
     return;
   }
   window.stopMudJump?.();
+  if (location.hash === "#break-guard") {
+    stopVideo();
+    if (main.firstElementChild?.id !== "break-guard") main.replaceChildren(breakGuard());
+    document.title = "边拆边守 · 游感周刊";
+    return;
+  }
   if (location.hash === "#lane-duel") {
     stopVideo();
     if (main.firstElementChild?.id !== "lane-duel") main.replaceChildren(laneDuel());

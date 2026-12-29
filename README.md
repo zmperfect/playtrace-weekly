@@ -47,7 +47,18 @@
 
 ## 十二月选读
 
-[卡牌对战](https://zmperfect.github.io/playtrace-weekly/#library?genre=卡牌对战) 新增 9 款游戏，加上《炉石传说》传统对战，共 10 款。两款《游戏王》和初代《影之诗》看连锁与反制。《炉石传说》《万智牌竞技场》《巫师之昆特牌》《符文之地传说》看资源与节奏。《漫威终极逆转》《宝可梦集换式卡牌游戏口袋版》《皇室战争》看短局与预判。每款有 30 秒实机、三个回看点和两个原型点子。[画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=卡牌对战&view=art) 收录 40 张实机画面。9 款新增条目在 `dist/data/card-studies.json`，炉石沿用 `tabletop-studies.json` 的记录。游戏库合计 251 款。
+[塔防与阵地防守](https://zmperfect.github.io/playtrace-weekly/#library?genre=塔防与阵地防守) 新增 11 款，回看 5 款。每款有半分钟实机、三个回看点和两个原型点子。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=塔防与阵地防守&view=art) 共 63 张实机画面，可以按画风交叉筛选。11 款新游戏保存在 `dist/data/defense-studies.json`，其余沿用原条目。游戏库合计 262 款。
+
+| 分组 | 对照游戏 | 看实机时试着回答 |
+| --- | --- | --- |
+| 经典塔防 | 植物大战僵尸 1、2，保卫萝卜 1、4，气球塔防 6 | 敌人走到哪里，就该停止攒钱补火力？ |
+| 策略部署 | 王国保卫战、王国保卫战前线、明日方舟、皇室战争 | 只改一个落点，能让敌人多挨几发？ |
+| 动作塔防 | 兽人必须死！3、银河破裂者、穹顶守护者 | 什么时候需要亲自接管火力？ |
+| 融合创新 | 塔楼战术：解放、箭之岛、Titanium Court、赵云与阿斗 | 合牌或消除之后，地图上还剩哪条防线？ |
+
+[试玩《边拆边守》](https://zmperfect.github.io/playtrace-weekly/#break-guard) 单指点箱，最近的空闲炮塔会转向拆箱，再点一次就能让它回防。点加号花 8 金建塔，依次点两座同级塔，合到第二个位置。撑过最后 20 秒虫潮就获胜。运行 `node tools/check_break_guard.js` 检查拆箱、合成、连爆、胜负与整局模拟。
+
+[卡牌对战](https://zmperfect.github.io/playtrace-weekly/#library?genre=卡牌对战) 新增 9 款游戏，加上《炉石传说》传统对战，共 10 款。两款《游戏王》和初代《影之诗》看连锁与反制。《炉石传说》《万智牌竞技场》《巫师之昆特牌》《符文之地传说》看资源与节奏。《漫威终极逆转》《宝可梦集换式卡牌游戏口袋版》《皇室战争》看短局与预判。每款有 30 秒实机、三个回看点和两个原型点子。[画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=卡牌对战&view=art) 收录 40 张实机画面。9 款新增条目在 `dist/data/card-studies.json`，炉石沿用 `tabletop-studies.json` 的记录。
 
 [试玩《三路对决》](https://zmperfect.github.io/playtrace-weekly/#lane-duel) 先点一张牌，再点一路。对手在你选牌前锁定行动，侦察会排除一路。六轮后领先路线多的一方获胜，路数相同才看总分。每轮 12 秒，点「回看出牌」会暂停计时。运行 `node tools/check_lane_duel.js` 检查技能、判胜、对手决策与整局模拟。
 

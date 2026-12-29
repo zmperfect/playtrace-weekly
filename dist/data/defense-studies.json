@@ -1,0 +1,1977 @@
+[
+  {
+    "id": "ref-carrot-fantasy",
+    "title": "保卫萝卜",
+    "titleEn": "Carrot Fantasy",
+    "year": 2012,
+    "releaseDate": "2012-08-07",
+    "yearNote": "按买购游戏资料收录的初代发行日。天际系列是观察清障顺序的好起点。",
+    "yearSourceUrl": "https://www.maigoo.com/citiao/150103.html",
+    "genres": [
+      "策略",
+      "塔防与阵地防守"
+    ],
+    "tags": [
+      "保卫萝卜1",
+      "保卫萝卜一代",
+      "天际",
+      "休闲塔防",
+      "拆障碍",
+      "金萝卜",
+      "TD"
+    ],
+    "mechanics": [
+      "点选障碍集火",
+      "清障换取金币和空地",
+      "拐角减速",
+      "满血过关"
+    ],
+    "sourceLabel": "小米游戏中心 · w旺旺的天际 5 攻略",
+    "sourceUrl": "https://game.xiaomi.com/viewpoint/1131558792_1612843239307_13",
+    "url": "https://apps.apple.com/cn/app/%E4%BF%9D%E5%8D%AB%E8%90%9D%E5%8D%9C/id534453594",
+    "action": "查看 App Store",
+    "awards": [],
+    "core": "小怪沿固定路线靠近终点，每漏一只就会啃一口萝卜。塔通常自动打怪，你也可以点路边的气球或云朵，让射程内的塔转头拆掉它。拆完既能收钱，又能腾出一块新塔位。",
+    "lesson": "遮住金币栏，只看前排的小怪。你愿意让它再走几步，换一座更靠近弯心的塔？等新塔开火，再看它能不能在同一只怪折返时多打一次。",
+    "criticNote": {
+      "label": "光环助手 · 九婴《保卫旧时光》",
+      "url": "https://www.ghzs666.com/bbs/thread-3528",
+      "text": "九婴建议趁前几波较弱时拆掉云朵和气球，再把范围塔放在能覆盖多段道路的位置。把这个建议倒过来试一次，先把钱花在路边的单体塔上，看看后面还有没有工夫清出中心位置。"
+    },
+    "designNote": {
+      "title": "为什么明明有怪在走，第一炮却要打云？",
+      "sections": [
+        {
+          "heading": "先算清这一朵云能换来什么",
+          "text": "天际第 5 关有一种开局是先用星星打大云，接着打彩虹，再造星星。把顺序记成三个画面就能看出门道。清掉一块东西，账户多了钱，路边又刚好空出一格，新的火力马上可以参与下一次清理。",
+          "sources": [
+            {
+              "label": "小米游戏中心 · w旺旺的天际 5 攻略",
+              "url": "https://game.xiaomi.com/viewpoint/1131558792_1612843239307_13"
+            }
+          ]
+        },
+        {
+          "heading": "用路程衡量还能贪几炮",
+          "text": "盯住队首走过的最后一个弯。它还在弯外时，炮塔可以抽空拆道具。等它快离开射程，再差一炮的云也值得先放下。看着云的血量下降很诱人，真正决定该不该收手的是怪还会在眼前待多久。",
+          "sources": [
+            {
+              "label": "光环助手 · 九婴《保卫旧时光》",
+              "url": "https://www.ghzs666.com/bbs/thread-3528"
+            }
+          ]
+        },
+        {
+          "heading": "一条路可以经过同一座塔两次",
+          "text": "沿着发卡弯的内侧画个圈。上行和折返两段都在圈里时，刚走出射程的怪很快又会回来。再把减速摆到这里，一座范围塔便有机会同时碰到队尾和折返的队首。",
+          "sources": [
+            {
+              "label": "光环助手 · 九婴《保卫旧时光》",
+              "url": "https://www.ghzs666.com/bbs/thread-3528"
+            },
+            {
+              "label": "小米游戏中心 · w旺旺的天际 5 攻略",
+              "url": "https://game.xiaomi.com/viewpoint/1131558792_1612843239307_13"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家看懂，一朵还差一炮的云可能会让自己漏怪？",
+      "impact": "障碍的剩余血量很好读，走出射程还剩几秒却藏在路线里。若几座塔一起转头，第一次漏怪的人很难知道自己究竟晚了哪一拍。",
+      "test": "固定一座塔、一朵要打四炮的云和三只小怪。第二局只增加一个提示，锁定云时在路面标出射程末端。比较两局中途放弃清障的次数，再让玩家指出哪只怪会先走出射程。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "打包搬家",
+        "days": 1,
+        "keep": "在守路的间隙拆障碍，换一个好位置。",
+        "change": "你只有一座炮台。打破木箱就能搬到箱子的位置，搬家途中停火一秒。守住三波小车就赢。",
+        "build": "画一条折线、三个箱子和三波小车。点箱开火，打破后再点决定搬不搬。",
+        "playtest": "让中间的箱子多扛两炮，观察玩家会不会先拆侧边的箱子当跳板。"
+      },
+      {
+        "title": "最后一铲",
+        "days": 2,
+        "keep": "眼看就能拆完时，必须决定要不要收手。",
+        "change": "挖土机按住就挖宝，松开就推回路上的石球。宝箱挖开后自动在下一个弯竖起一道挡板，石球撞门三次就输。",
+        "build": "只做一根进度条、一条盘山道和五处埋宝点，六十秒内守住山门。",
+        "playtest": "对比松手后保留挖掘进度和慢慢回填两版，记录哪一版让人多贪了半秒。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#009ED5",
+        "#ECFDFF",
+        "#FFCA38",
+        "#F06452"
+      ],
+      "styles": [
+        "卡通造型",
+        "手绘插画"
+      ],
+      "composition": "云路用近乎纯白的连续轮廓，路边的白云则是一团团小岛。五角星、气球和胡萝卜有各自很亮的主色，缩小看也能读出哪个格子已经被占用。",
+      "motion": "看弹丸从追着队首改为斜穿道路。障碍消失后，先留意空出来的底色，再看新塔填回同一位置。",
+      "solo": "给路面描一圈浅阴影，装饰物各留半格间隙。用两帧压扁和弹起表现拆除，露出的格子刚好够放一座塔。",
+      "difficulty": "适中",
+      "source": "https://game.xiaomi.com/viewpoint/1131558792_1612843239307_13",
+      "sourceLabel": "图 1、2 · 小米游戏中心天际 5",
+      "shotSources": [
+        {
+          "label": "图 3、4 · 光环助手初代评测",
+          "url": "https://www.ghzs666.com/bbs/thread-3528"
+        }
+      ],
+      "shots": [
+        "https://video.kts.g.mi.com/ktv_1131558792_aW1icmNlalNxUldjbmltVkFPeGJIZz09_1612843206539.jpg",
+        "https://video.kts.g.mi.com/ktv_1131558792_dkd5N29XVFRYMXRvWmRkOHF3eVRXZz09_1612843206530.jpg",
+        "https://resource.ghzs.com/image/community/answer/5d42c96fc41626068e0889e4.png",
+        "https://resource.ghzs.com/image/community/answer/5d42c9712110e1069747c846.jpg"
+      ],
+      "captions": [
+        "云路内侧的气球和彩虹隔开两座星星塔",
+        "彩虹旁多出一座星星，左侧竖路上挤进一列怪物",
+        "蓝底沙路转过直角，粉色弹幕从左边扇开",
+        "相邻的长弯都围着红白蘑菇，先找能照顾两条直道的空格"
+      ]
+    },
+    "image": "https://video.kts.g.mi.com/ktv_1131558792_aW1icmNlalNxUldjbmltVkFPeGJIZz09_1612843206539.jpg",
+    "defenseStudy": {
+      "group": "经典塔防",
+      "order": 2,
+      "edition": "初代 · 天际",
+      "rule": "找一座正朝路外射击的塔。看怪物还差几步走出它的射程，再猜这块障碍拆掉后，下一座塔能同时打到哪两段路。"
+    },
+    "video": {
+      "id": "BV1nk4y127NK",
+      "url": "https://www.bilibili.com/video/BV1nk4y127NK/?p=5",
+      "page": 5,
+      "provider": "bilibili",
+      "creator": "雾昂墨夭",
+      "title": "追着左下角的树打，路上的怪谁管？",
+      "format": "天际 · 第 5 关 · 实机",
+      "segment": {
+        "start": 39,
+        "end": 69,
+        "cue": "开场先看右上方的星星，再找左下角小树上的红色准星。星星往树上飞的时候，沿着弯道找找还有哪座塔在对付路上的怪。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 39,
+            "end": 43,
+            "label": "沿路的炮塔自动开火"
+          },
+          {
+            "start": 43,
+            "end": 59,
+            "label": "准星落在小树上，星星转向"
+          },
+          {
+            "start": 59,
+            "end": 69,
+            "label": "树消失，注意路中间的减速火力"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-carrot-fantasy-4",
+    "title": "保卫萝卜4",
+    "titleEn": "Carrot Fantasy 4",
+    "year": 2022,
+    "releaseDate": "2022-06-30",
+    "yearNote": "按飞鱼科技公布的正式上线日。文中首测体验与上线后的关卡攻略分别标注。",
+    "yearSourceUrl": "https://feiyu.com/news/4-289.html",
+    "genres": [
+      "策略",
+      "塔防与阵地防守"
+    ],
+    "tags": [
+      "保卫萝卜四",
+      "卧兔藏龙",
+      "呆兔",
+      "影视塔防",
+      "防空",
+      "机关",
+      "多路线",
+      "TD"
+    ],
+    "mechanics": [
+      "入口拦截与终点补漏",
+      "用空闲炮塔清场",
+      "为特殊敌人留火力",
+      "攻击机关维持照明"
+    ],
+    "sourceLabel": "18183 · 卧兔藏龙第 8 关布阵",
+    "sourceUrl": "https://www.18183.com/gonglue/202206/4008863.html",
+    "url": "https://apps.apple.com/cn/app/%E4%BF%9D%E5%8D%AB%E8%90%9D%E5%8D%9C4/id1123876959",
+    "action": "查看 App Store",
+    "awards": [],
+    "core": "兔子从入口涌向阿波，沿路的塔要兼顾打怪、清道具和关卡机关。遇到飞行的兔子，还得确保能对空的塔有空出手。离兔子最远的那座塔，往往最有时间先做别的事。",
+    "lesson": "和初代连着看。初代里一朵云被拆掉就腾出一块空地，四代有些关卡里，打亮一盏灯只换来一段时间的视野。试着找出哪座塔有余力分担这份反复出现的工作。",
+    "criticNote": {
+      "label": "TapTap ·《保卫萝卜4》首测体验",
+      "url": "https://www.taptap.cn/moment/215203290902692713",
+      "text": "TapTap 首测体验里，作者既要应付会飞的兔子，又要处理炮塔被冻住或黏住的状况，想一次兼顾满血和清场颇费心。观察一座塔突然失去作用后，旁边哪座塔还有能力接手，会比单看造了多少座塔更有意思。"
+    },
+    "designNote": {
+      "title": "什么时候值得让后排炮塔去忙别的事？",
+      "sections": [
+        {
+          "heading": "让怪物赶路的时间替你干活",
+          "text": "卧兔藏龙第 8 关的一种开局，先升级终点附近的导弹塔，让它趁兔子还在远处时打杂物，再把火力补到入口。顺着道路比较前后两端，位置靠后的塔开火晚，反而有一段可以稳定利用的空闲。",
+          "sources": [
+            {
+              "label": "18183 · 卧兔藏龙第 8 关布阵",
+              "url": "https://www.18183.com/gonglue/202206/4008863.html"
+            }
+          ]
+        },
+        {
+          "heading": "看看谁有资格收拾漏网之鱼",
+          "text": "小兔子从地面经过时，好几座塔都能出手。换成会飞的敌人，能帮忙的塔立刻变少。此时若把唯一能对空的塔调去拆道具，旁边再热闹也补不上这个缺口。",
+          "sources": [
+            {
+              "label": "TapTap ·《保卫萝卜4》首测体验",
+              "url": "https://www.taptap.cn/moment/215203290902692713"
+            },
+            {
+              "label": "18183 · 卧兔藏龙第 8 关布阵",
+              "url": "https://www.18183.com/gonglue/202206/4008863.html"
+            }
+          ]
+        },
+        {
+          "heading": "有的机关需要你再回来一次",
+          "text": "换到第 38 集，灯光会暗下去，玩家得抽空再打亮它。第一波走下路时，上方魔法球可以清障。等走上路的滑板兔出现，那里又成了需要减速的位置。同一块地方在两波之间换了用途。",
+          "sources": [
+            {
+              "label": "小米游戏中心 · 卧兔藏龙第 38 集",
+              "url": "https://game.xiaomi.com/viewpoint/1321189804_1662969735116_13"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "如何让玩家忙着清地图时，还能提前发现哪一路即将没人管？",
+      "impact": "灯变暗、快兔登场、炮塔受限如果挤在同一秒出现，很难判断失守是少了一座能对付它的塔，还是把已有的塔用在别处。",
+      "test": "固定上下两条路，第一波走下路，第二波让快兔走上路。只在第二版提前两秒让上路入口亮起一串滑轮印。记录玩家第一次主动撤掉清障指令的时刻，问他打算把哪座塔留给快兔。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "别让灯熄了",
+        "days": 1,
+        "keep": "从正在守路的炮塔里调一座去维持视野。",
+        "change": "两座探照灯平时自动推开飞虫。点一盏让它转向中央的电池充能，电池空了以后，两盏灯都只能照到近处。",
+        "build": "画两条路和一块电池，点灯切换工作，撑过四十五秒就赢。",
+        "playtest": "交换两路虫群出现的节奏，看玩家会不会每波改派空闲的那盏灯。"
+      },
+      {
+        "title": "码头换班",
+        "days": 2,
+        "keep": "不同目标需要特定手段，手上能用的工具有限。",
+        "change": "三座吊机里只有一座能捞潜水箱。点两个泊位就能交换吊机，吊机移动时无法工作。六十秒内让九件货上岸。",
+        "build": "只做三条水平轨道、两种箱子和三台吊机。箱子进场前先在对应轨道冒泡。",
+        "playtest": "让潜水箱分散进场，再让两只相邻出现。观察玩家会不会提前把普通吊机挪去分担前一件货。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#12B8A1",
+        "#FFE2A3",
+        "#8FCF44",
+        "#F76ABB"
+      ],
+      "styles": [
+        "卡通造型",
+        "微缩景观"
+      ],
+      "composition": "第一场戏只留一条浅黄道路。阿波、兔子和笼子都比路宽一点，有厚实的边缘和落地阴影。换到夜景，亮区边缘同时标出了眼下顾得到多远。",
+      "motion": "先看炮口偏向，再沿着亮色弹道找到落点。换到夜景时留意周围暗角的变化，比盯着中央的灯更容易察觉视野缩小。",
+      "solo": "用三层画出路面、玩具和前景光效。夜景只要一层带圆孔的深绿遮罩，灯亮时把孔扩大即可。",
+      "difficulty": "适中",
+      "source": "https://game.xiaomi.com/viewpoint/1382949900_1656523338282_149",
+      "sourceLabel": "图 1、2 · 小米游戏中心公测体验",
+      "shotSources": [
+        {
+          "label": "图 3 · 小米游戏中心卧兔藏龙第 38 集",
+          "url": "https://game.xiaomi.com/viewpoint/1321189804_1662969735116_13"
+        },
+        {
+          "label": "图 4 · 飞鱼科技上线实机图",
+          "url": "https://feiyu.com/news/4-289.html"
+        }
+      ],
+      "shots": [
+        "https://pic.kts.g.mi.com/48f64c05776d556afe0f91a680f95e061797252934043883066.jpg",
+        "https://pic.kts.g.mi.com/c4d8ae1b22a3476d5a6d001e5150269f3762305370738986816.jpg",
+        "https://pic.kts.g.mi.com/710daa9bcbcacd94e4f79509d1911ade6328701095510452176.jpg",
+        "https://feiyu.com/attachment/img/20220630/100645660236.png"
+      ],
+      "captions": [
+        "直路上方的笼子带着红色准星，兔子从左侧进入",
+        "笼子消失后，路上方的炮塔已经朝入口发射",
+        "灯光只照亮中间的回路，粉色光束横跨两个路口",
+        "海面木板切出多处小塔位，左边密集交火，右边还能看到救援目标"
+      ]
+    },
+    "image": "https://pic.kts.g.mi.com/48f64c05776d556afe0f91a680f95e061797252934043883066.jpg",
+    "defenseStudy": {
+      "group": "经典塔防",
+      "order": 3,
+      "edition": "卧兔藏龙 · 分工防守",
+      "rule": "盯住左下的石头。为什么第一轮没拆完就先去打书？回头补上新塔时，留意它在弯道的哪一侧。"
+    },
+    "video": {
+      "id": "BV1CS4y1p7Fy",
+      "url": "https://www.bilibili.com/video/BV1CS4y1p7Fy/?p=8",
+      "page": 8,
+      "provider": "bilibili",
+      "creator": "幽安不开心",
+      "title": "书和石头，为什么要换着拆？",
+      "format": "卧兔藏龙 · 第 8 集 · 实机",
+      "segment": {
+        "start": 44,
+        "end": 74,
+        "cue": "记住左下方石头的位置。上方弯道多出一座紫色炮塔后，红准星跳到右边的书上，又回到左边。最后看看哪块地方长出了新塔。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 44,
+            "end": 54,
+            "label": "木桶靠近，准星先点石头"
+          },
+          {
+            "start": 54,
+            "end": 64,
+            "label": "补塔后转火右侧书本"
+          },
+          {
+            "start": 64,
+            "end": 74,
+            "label": "回头清石头，空位上补塔"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-plants-vs-zombies-2",
+    "title": "植物大战僵尸2",
+    "titleEn": "Plants vs. Zombies 2: It's About Time",
+    "year": 2013,
+    "releaseDate": "2013-08-15",
+    "yearNote": "按 PopCap 宣布国际版 iOS 全球上线的日期。文中的关卡与截图取自国际版，和中文版可能有差异。",
+    "yearSourceUrl": "https://news.ea.com/press-releases/press-releases-details/2013/PopCap-Launches-Plants-vs.-Zombies-2-Worldwide/default.aspx",
+    "genres": [
+      "策略",
+      "塔防与阵地防守"
+    ],
+    "tags": [
+      "植物大战僵尸 2",
+      "植物大战僵尸2奇妙时空之旅",
+      "PVZ2",
+      "时空之旅",
+      "能量豆",
+      "Plant Food",
+      "神秘埃及",
+      "分路塔防",
+      "TD"
+    ],
+    "mechanics": [
+      "按行布防",
+      "产阳光与花阳光",
+      "发光僵尸掉落能量",
+      "指定植物爆发"
+    ],
+    "sourceLabel": "EA / PopCap · 国际版上线与 Plant Food",
+    "sourceUrl": "https://news.ea.com/press-releases/press-releases-details/2013/PopCap-Launches-Plants-vs.-Zombies-2-Worldwide/default.aspx",
+    "url": "https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-2",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "在分行的场地里种下植物，拦住从右边靠过来的僵尸。普通关卡里，阳光让你多种一棵，打倒发光僵尸得到的能量豆则能让已上场的植物立刻使出特殊招式。两种资源解决的是两种不同的紧急情况。",
+    "lesson": "试着先不看最危险的一行，找找发光的僵尸在哪儿。提前打倒它掉出的能量豆可以拿去救另一行。这样一来，离家门最近的僵尸未必值得你第一个出手。",
+    "criticNote": {
+      "label": "Pocket Gamer · 国际版首发评测",
+      "url": "https://www.pocketgamer.com/plants-vs-zombies-2-its-about-time/review/",
+      "text": "Pocket Gamer 的作者让坚果顶在前面，菜问紧贴在后面出拳，再把得到的能量豆用来维持这排防线。这套搭配能应付不少场面。设计新关卡时，可以试试抽走其中一个关键格子，看玩家会想换植物还是改出手时机。"
+    },
+    "designNote": {
+      "title": "为什么多一颗能量豆，五行草地就连起来了？",
+      "sections": [
+        {
+          "heading": "在一行打到的资源，可以救另一行",
+          "text": "发光的僵尸像一份正在移动的补给。若上路快撑不住，下路恰好有个发光目标快倒了，就值得分出注意力检查下路还差几发。等能量到手，上路也许不用再花阳光重种。",
+          "sources": [
+            {
+              "label": "EA / PopCap · 国际版上线与 Plant Food",
+              "url": "https://news.ea.com/press-releases/press-releases-details/2013/PopCap-Launches-Plants-vs.-Zombies-2-Worldwide/default.aspx"
+            }
+          ]
+        },
+        {
+          "heading": "同一颗豆，给前排还是给后排",
+          "text": "给豌豆射手，能看到一串豌豆沿整行飞出去。给顶在前面的坚果，受益的是后面还在持续输出的伙伴。看完这波，数一下还得补种几棵，才知道刚才那次爆发到底省下了什么。",
+          "sources": [
+            {
+              "label": "Pocket Gamer · 国际版首发评测",
+              "url": "https://www.pocketgamer.com/plants-vs-zombies-2-its-about-time/review/"
+            },
+            {
+              "label": "Game Informer · 西部矿车与海盗栈桥",
+              "url": "https://gameinformer.com/games/plants_vs_zombies_2/b/ios/archive/2013/08/15/plants-vs-zombies-2-review"
+            }
+          ]
+        },
+        {
+          "heading": "让一棵植物在几行之间换班",
+          "text": "狂野西部的轨道占走了本来能种东西的格子，但矿车上的植物可以上下移动。试着把它留在已经有坚果的那一行，再看看旁边哪一行会先破防。缺掉的空地让调度比铺满全场更重要。",
+          "sources": [
+            {
+              "label": "Game Informer · 西部矿车与海盗栈桥",
+              "url": "https://gameinformer.com/games/plants_vs_zombies_2/b/ios/archive/2013/08/15/plants-vs-zombies-2-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同一颗能量豆能触发很多种效果，玩家怎么在慌乱中选对落点？",
+      "impact": "一整行豌豆很容易数，坚果多撑的几秒却很难看见。若结果只强调击杀数，玩家会低估保住后排和省去重种的价值。",
+      "test": "固定两行、一个缺口和一颗能量豆。第二局在拖到植物上时标亮受益的格子。结算并排显示漏掉的敌人和保留下来的植物，问玩家下一次会把豆子留给谁。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "借一口气",
+        "days": 1,
+        "keep": "从安全的一路挣来一次爆发，救下快撑不住的另一路。",
+        "change": "三根水管同时漏水。点亮阀门能攒一口气，点任意一根管子把水推回去。接头脱落两次就输。",
+        "build": "做三根进度条和一个储气格。预排五组漏水速度，每隔几秒只在一根管子上点亮阀门。",
+        "playtest": "让阀门总在最安全的管子上出现，看玩家是否还会只盯最满的一根。"
+      },
+      {
+        "title": "一架巡回鼓",
+        "days": 2,
+        "keep": "让一件强力工具跨行救火，停在哪儿就放弃另外几行。",
+        "change": "三支乐队轮流掉拍。点一行把鼓手派过去，鼓手落位时校准整队节拍，路上经过的队伍得不到帮助。",
+        "build": "三排圆点跟着节拍前进，鼓手每跨一行用半秒。六十秒内让三队都走到终点。",
+        "playtest": "先允许瞬移，再恢复移动时间。看玩家会不会在一队刚恢复时就看向下一队。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#C9A765",
+        "#FFE38A",
+        "#78B93C",
+        "#247A83"
+      ],
+      "styles": [
+        "卡通造型",
+        "手绘插画"
+      ],
+      "composition": "沙地的明暗格相当克制，绿色植物和偏灰的僵尸站在两端。到了海盗关，用海水代替部分地板，玩家一眼就知道原来的五条直道已经变样。",
+      "motion": "平时沿着横线看一颗颗豌豆飞行。喂下能量豆后，先看发光的位置，再看弹丸的间距突然缩短，短促的密集感让这一下显得更有力。",
+      "solo": "先做一行五格和一颗会回弹的豆荚。普攻把子弹拉开，爆发只改发射间隔和发光时间，比较两种节奏能否被一眼分辨。",
+      "difficulty": "适中",
+      "source": "https://gameinformer.com/games/plants_vs_zombies_2/b/ios/archive/2013/08/15/plants-vs-zombies-2-review",
+      "sourceLabel": "Game Informer · 国际版首发实机图集",
+      "shots": [
+        "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/legacy-galleries/44276/Peashooter-Plant-Food.jpg.webp",
+        "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/legacy-galleries/44276/egypt_snapdragons.jpg.webp",
+        "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/legacy-galleries/44276/egypt_save_our_seeds.jpg.webp",
+        "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/legacy-galleries/44276/Pirate-Seas-Day-8.jpg.webp"
+      ],
+      "captions": [
+        "第四行的豌豆射手亮起，一长串豌豆穿过沙地",
+        "橙白火光沿一列升起，和横向的进攻队伍相交",
+        "黑黄条纹划出关键格，菜问和坚果顶在队伍前面",
+        "海盗甲板间露出大片水面，栈桥边的一道亮光吸引视线"
+      ]
+    },
+    "image": "https://static.gameinformer.com/sites/default/files/styles/no_compression/public/legacy-galleries/44276/Peashooter-Plant-Food.jpg.webp",
+    "defenseStudy": {
+      "group": "经典塔防",
+      "order": 4,
+      "edition": "国际版 · 古埃及僵王",
+      "rule": "先数数僵王横跨了几行，再看红圈落在哪些植物上。如果只有一次救场的机会，你会优先护住坚果，还是补齐后面的投手？"
+    },
+    "video": {
+      "id": "BV1Ex411y7Xh",
+      "url": "https://www.bilibili.com/video/BV1Ex411y7Xh/?p=25",
+      "page": 25,
+      "provider": "bilibili",
+      "creator": "晓瑜丶逍娱",
+      "title": "僵王一换行，哪几棵植物还打得到它？",
+      "format": "国际版 · 古埃及僵王 · 实机",
+      "segment": {
+        "start": 233,
+        "end": 263,
+        "cue": "先沿卷心菜的抛物线找到右边的大目标。它挪向下方后，留意左下和上排先后出现的红圈。前排要拦小怪，后排哪一行最怕突然空掉？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 233,
+            "end": 243,
+            "label": "看几行抛投同时命中"
+          },
+          {
+            "start": 243,
+            "end": 253,
+            "label": "僵王下移，左下出现红圈"
+          },
+          {
+            "start": 253,
+            "end": 263,
+            "label": "瞄准标记换到上排，观察缺口"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-kingdom-rush",
+    "title": "王国保卫战",
+    "titleEn": "Kingdom Rush",
+    "year": 2011,
+    "releaseDate": "2011-07-28",
+    "yearNote": "按 Ironhide 在 Armor Games 发布初代的日期，画廊使用后来推出的 Steam 版实机。",
+    "yearSourceUrl": "https://www.ironhidegames.com/News/Details/33",
+    "genres": [
+      "策略",
+      "塔防与阵地防守"
+    ],
+    "tags": [
+      "王国保卫战1",
+      "皇家守卫军",
+      "王国保卫战初代",
+      "Kingdom Rush TD",
+      "兵营",
+      "集结点",
+      "增援",
+      "塔防",
+      "TD"
+    ],
+    "mechanics": [
+      "固定地块建塔",
+      "移动兵营集结点",
+      "路面阻挡与范围炮击",
+      "呼叫增援"
+    ],
+    "sourceLabel": "Ironhide · 初代塔楼分支与增援",
+    "sourceUrl": "https://www.ironhidegames.com/games/kingdom-rush",
+    "url": "https://www.ironhidegames.com/games/kingdom-rush",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "道路两旁只有指定地块能建塔。箭塔、法师塔和炮塔负责从远处攻击，兵营派出的士兵能在路上拦住敌人。调整集结点，或在空当叫来援兵，就能改变敌人停在哪一小截路上。",
+    "lesson": "选一枚炮弹，从起飞一直追到落地。炮弹落下时敌人是不是还挤在那里？再找最近的那队步兵，看看他们替这发慢炮争取了多少时间。",
+    "criticNote": {
+      "label": "iFanzine · 初代移动版评测",
+      "url": "https://www.ifanzine.com/kingdom-rush-review/",
+      "text": "iFanzine 的评测发现，只要两条路都在兵营覆盖范围内，适时调整集结点，一座兵营就能轮流照顾两边。作者也提到小屏上兵种不容易分辨。做原型时，可以先把集结旗和士兵脚下的标记画得比头盔更醒目。"
+    },
+    "designNote": {
+      "title": "兵营的价值，能不能用旁边那座塔多打了几炮来算？",
+      "sections": [
+        {
+          "heading": "固定的是塔基，能动的是交战位置",
+          "text": "点兵营时，先看士兵能走到哪里。再看附近炮塔的射程，找出两者都够得着的路段。把旗子插在交叠处，兵营就可以借到炮塔的火力，炮塔也有了更容易打中的目标。",
+          "sources": [
+            {
+              "label": "iFanzine · 初代移动版评测",
+              "url": "https://www.ifanzine.com/kingdom-rush-review/"
+            },
+            {
+              "label": "Level Winner · 基础塔与兵营集结点",
+              "url": "https://www.levelwinner.com/kingdom-rush-beginners-guide-tips-tricks-strategies-to-vanquish-the-evil-forces/"
+            }
+          ]
+        },
+        {
+          "heading": "让慢炮有时间等到第二个目标",
+          "text": "小怪前后隔着一段路时，一炮也许只能打中一个。第一只被拦住，后面的几只继续往前走，队伍就会缩短。下一炮落地前，观察有几只怪挤进了同一个爆炸范围。",
+          "sources": [
+            {
+              "label": "Level Winner · 基础塔与兵营集结点",
+              "url": "https://www.levelwinner.com/kingdom-rush-beginners-guide-tips-tricks-strategies-to-vanquish-the-evil-forces/"
+            }
+          ]
+        },
+        {
+          "heading": "两条路共用一支队伍，空当留给增援",
+          "text": "把集结点移到另一条路之前，先检查原来这边还剩几只敌人。士兵转移也要花时间。需要临时补位时，增援能填住这个缺口，但下一波赶来时，它可能还没准备好。",
+          "sources": [
+            {
+              "label": "Ironhide · 初代塔楼分支与增援",
+              "url": "https://www.ironhidegames.com/games/kingdom-rush"
+            },
+            {
+              "label": "iFanzine · 初代移动版评测",
+              "url": "https://www.ifanzine.com/kingdom-rush-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家一眼看清自己移动的是集结点，以及哪些敌人仍可能从身边溜走？",
+      "impact": "一小团士兵、敌人和烟尘挤在弯心，旗子移动了，近战却还留在原位。玩家容易以为命令没生效，也可能误以为一个兵营能把整条路完全堵死。",
+      "test": "给同一场战斗做两种显示。第一版只移动旗子，第二版给空闲士兵画出行进线，交战中的士兵脚下留一圈颜色。让玩家预判下一只漏掉的敌人会从哪侧经过，再记录改旗次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "桥头集合",
+        "days": 1,
+        "keep": "只挪动拦截点，让同一门慢炮打出不同结果。",
+        "change": "一门炮每四秒对桥心开火。你可以把两名盾手派到桥头、桥中或桥尾，每人只能拦住一个目标。守过三波，漏掉少于三人就赢。",
+        "build": "画一条直桥、三个落脚点和一圈倒计时。点位置派人，敌人被拦两秒再走。",
+        "playtest": "先让炮口显示倒计时，再只让桥面提前闪一下。看玩家能否在开炮前主动把队伍聚在桥心。"
+      },
+      {
+        "title": "借道十秒",
+        "days": 2,
+        "keep": "一组人手照看相邻两路，调动时会露出空当。",
+        "change": "两条输送带共用一台叉车。点上路或下路拦箱，凑满三个一起打包。每局只能放下一次临时挡板，替你守十秒。",
+        "build": "两排箱子、一台移动耗时一秒的叉车和一个挡板按钮。六十秒交出六包合格货物。",
+        "playtest": "让两路高峰间隔从五秒缩到两秒，看挡板是被提前布置，还是只在快漏箱时才用掉。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#3B5729",
+        "#8BA93D",
+        "#E6C27C",
+        "#9658CB"
+      ],
+      "styles": [
+        "手绘插画",
+        "卡通造型",
+        "微缩景观"
+      ],
+      "composition": "深绿树冠围出黄土道路，塔楼靠高度和屋顶颜色区分，最小的士兵贴着道路排列。到了雪地，深色描线继续替小单位保留轮廓。",
+      "motion": "先看敌方队伍如何从一长串挤到一起，再沿着弧形弹道找到落点。对比紫色射线瞬间接通两端的动作，能看出两类攻击各自在等什么。",
+      "solo": "用三块色面铺树、路和空地。给士兵画小盾牌，举盾时停止前进，在脚底加一个短影子。只靠站位变化就能让人看出谁被拦下。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/246420/Kingdom_Rush/",
+      "sourceLabel": "Steam · Kingdom Rush 官方实机图集",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246420/ss_17b3d326d7fa3aea9ec0d59274c16ff0cf783f07.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246420/ss_502205852350bfd8d64070adf4c38f2ffdf86772.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246420/ss_aaaf33cdb9106bd0801a36049516d95c6f2352b0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246420/ss_f495375724af0ae08f397de3bbaea77394d08d65.1920x1080.jpg"
+      ],
+      "captions": [
+        "林地里的道路分出多个岔口，士兵在塔楼之间的浅色路面交战",
+        "城堡下方两道紫色射线分别指向不同方向的敌人",
+        "雪地上的巨型敌人与脚边的小队形成鲜明的体量差",
+        "几枚火球落向雪地弯道，橙色落点把视线带回战场"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246420/ss_17b3d326d7fa3aea9ec0d59274c16ff0cf783f07.1920x1080.jpg",
+    "defenseStudy": {
+      "group": "策略部署",
+      "order": 6,
+      "edition": "初代 · 兵营与集结点",
+      "rule": "先沿小路找停下来交战的第一队敌人，再看有几座塔能打到这里。若把交战地点往后挪半个弯，同一队士兵能给哪座塔多争取一次开火？"
+    },
+    "video": {
+      "id": "BV1dr4y1P7BG",
+      "url": "https://www.bilibili.com/video/BV1dr4y1P7BG/?p=4",
+      "page": 4,
+      "provider": "bilibili",
+      "creator": "阿珲不细",
+      "title": "兵营建在路边，士兵该站在哪里？",
+      "format": "初代 · 双子河畔 · 实机",
+      "segment": {
+        "start": 160,
+        "end": 190,
+        "cue": "先看下方桥边挤在一起的敌兵和落下的炮火。再移到上方的圆形建造菜单，选中兵营后，士兵出现的位置离桥头还有多远？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 160,
+            "end": 172,
+            "label": "桥边交锋，炮火落在弯道"
+          },
+          {
+            "start": 172,
+            "end": 179,
+            "label": "上方地基打开菜单，选中兵营"
+          },
+          {
+            "start": 179,
+            "end": 190,
+            "label": "找从兵营出来的士兵"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-kingdom-rush-frontiers",
+    "title": "王国保卫战：前线",
+    "titleEn": "Kingdom Rush Frontiers",
+    "year": 2013,
+    "releaseDate": "2013-06-06",
+    "yearNote": "按 Ironhide 宣布 iOS 版发售的日期收录，画廊选用后来推出的 Steam 版。",
+    "yearSourceUrl": "https://www.ironhidegames.com/News/Details/82",
+    "genres": [
+      "策略",
+      "塔防与阵地防守"
+    ],
+    "tags": [
+      "TD",
+      "王国保卫战前线",
+      "皇家守卫军",
+      "王国保卫战2",
+      "Kingdom Rush",
+      "KRF",
+      "兵营",
+      "集结点",
+      "死灵法师",
+      "火雨"
+    ],
+    "mechanics": [
+      "在固定地基建塔",
+      "调整士兵集结点",
+      "选择高阶分支",
+      "援军与火雨救场"
+    ],
+    "sourceLabel": "Ironhide · 前线的兵种和高阶塔",
+    "sourceUrl": "https://www.ironhidegames.com/Games/kingdom-rush-frontiers",
+    "url": "https://store.steampowered.com/app/458710/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在路旁的地基上造箭塔、法师塔、炮塔或兵营，花击杀赚来的钱升级。塔的位置受地基限制，兵营派出去的士兵却能换地方站。把敌人拦在两座塔都够得着的路口，哪怕只多撑几秒，炮弹也能再落一轮。",
+    "lesson": "找一名走在最前面的敌人，看他第一次停下时身边有几座塔在打。若把士兵往后挪一个身位，炮弹能不能同时炸到他和刚追上来的第二排？这个问题比先选哪座塔升满更有意思。",
+    "criticNote": {
+      "label": "Game Informer · Matt Miller 评《前线》",
+      "url": "https://gameinformer.com/games/kingdom_rush_frontiers/b/ios/archive/2013/06/06/better-in-every-way",
+      "text": "Matt Miller 在评测里特别喜欢把死灵法师塔建在敌人挤作一团的地方。附近倒下的敌人会变成骷髅，替下一批敌人再设一道路障。这个例子解释了为什么看起来相同的法师塔，升级之前就该想好建在哪里。"
+    },
+    "designNote": {
+      "title": "兵营自己打得慢，为什么值得占掉一个塔位？",
+      "sections": [
+        {
+          "heading": "先画出炮弹最想落下的地方",
+          "text": "拿弯道做实验。把集结旗插到炮塔射程最外沿，士兵能很早接敌，后排却还在射程外。把旗往弯心收，等前排停住、后排挤上来，炮弹才有机会一发打到一群。沿同一条路只挪一面旗，就能改变另一座塔的收益。",
+          "sources": [
+            {
+              "label": "Armor Games · Ironhide 发布的操作说明与集结点",
+              "url": "https://armorgames.com/play/15717/kingdom-rush-frontiers"
+            },
+            {
+              "label": "Ironhide · 前线的兵种和高阶塔",
+              "url": "https://www.ironhidegames.com/Games/kingdom-rush-frontiers"
+            }
+          ]
+        },
+        {
+          "heading": "想让战线越打越厚，得先倒下一个敌人",
+          "text": "死灵法师塔能把附近的尸体变成骷髅。让它守在已有火力的交汇处，第一批小怪倒下后，骷髅能拖住跟来的大个子。把它独自放在远处，敌人在别处才倒下，花同样的钱可能连第一道屏障也生不出来。",
+          "sources": [
+            {
+              "label": "Game Informer · Matt Miller 评《前线》",
+              "url": "https://gameinformer.com/games/kingdom_rush_frontiers/b/ios/archive/2013/06/06/better-in-every-way"
+            }
+          ]
+        },
+        {
+          "heading": "给第二个路口留一次补救",
+          "text": "两路同时告急，先看哪一路靠现有火力就能消化，只缺人把敌人拦住。那里适合叫援军。另一边若已经在士兵面前挤成一团，就可以把火雨留给它。两种救场手段逼你在几秒里分清缺的是时间还是伤害。",
+          "sources": [
+            {
+              "label": "Steam · 援军、火雨和特殊敌人",
+              "url": "https://store.steampowered.com/app/458710/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "士兵多拖的两秒，玩家能看出换来了哪一炮吗？",
+      "impact": "战斗一热闹，炮弹落点和交战位置会被人群盖住。玩家往往把过关归功于升塔，再也不去碰集结旗。",
+      "test": "锁住金币和敌人顺序，允许玩家重打同一个弯道。第二遍拖动集结旗时叠出炮塔射界和下一发的落点圈。记录每发命中人数，再让玩家在新弯道上自己摆一次。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "再等一炮",
+        "days": 1,
+        "keep": "挪动拦截点，让慢炮多打一整群。",
+        "change": "炮塔每四秒开火一次。你只能点三处路标指挥一名盾兵换位，他每次只能顶住两秒。三波过后让至少五辆货车安全过桥。",
+        "build": "画一条弯路、三个路标和一座固定炮台。货车与追兵同向跑，盾兵只拦追兵。给炮台画一圈逐渐填满的装填条。",
+        "playtest": "让第二波追兵跑快一倍。观察玩家会不会放过最早的路标，把盾兵送到更靠近开炮时刻的位置。"
+      },
+      {
+        "title": "借一堵墙",
+        "days": 2,
+        "keep": "前一批敌人倒下的位置决定下一批要绕过什么。",
+        "change": "冰虫倒下时留一块能挡路三秒的冰。玩家只管点一下切换左右两座热灯，融掉一侧的冰，把下一群虫引向中间的压板。",
+        "build": "用两条并行短路和一个横向缺口，预排六群虫，压板固定节拍落下。冰块画三格倒计时，堵死两路就让虫群破冰。",
+        "playtest": "对调两路出虫次序，看玩家是否会故意提前融掉一块好用的冰，给下一波留出口。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#E9BB76",
+        "#2F8479",
+        "#73513A",
+        "#CF4B29"
+      ],
+      "composition": "浅色路面从深树冠和悬崖中留出来，士兵的头盔轮廓比身体大。地形换成沙滩或洞穴，视线仍能沿着这条亮带找到交火处。",
+      "motion": "先找一群突然不再前进的小人，再看炮弹炸开的烟圈。短促的漫画拟声字让你从整张地图里一眼认出哪一团刚被炸中。",
+      "solo": "画两色地面和一条粗路，塔顶各用一种轮廓。士兵只做迈步和举盾两帧，炮弹命中时加一圈白边烟。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/458710/",
+      "styles": [
+        "手绘插画",
+        "卡通造型"
+      ],
+      "captions": [
+        "船头压着沙滩上沿，两条弯路夹出一排塔位",
+        "上路木桥横跨碧水，下路红龙向人群喷火",
+        "沙路拐弯处的黑烟、亮黄爆点与漫画拟声字",
+        "洞穴里暗色石壁隔开上下两路，蓝光勾出路沿"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/458710/ss_516e418b3270d42b3b508e68ef66fd8854871baf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/458710/ss_27ff10781ae7b00f6da112f14a836b95ab530544.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/458710/ss_8ed20cdaf98dda10e39bb9adbffeee5df54da01d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/458710/ss_d5303784b13da07936e3c8e9121b3d286eda8b9c.1920x1080.jpg"
+      ]
+    },
+    "defenseStudy": {
+      "group": "策略部署",
+      "order": 7,
+      "edition": "兵营与火力交叉",
+      "rule": "盯住最前排敌人第一次停下的地方。哪几座塔够得着他，后面又有多少人追上来？"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/458710/ss_516e418b3270d42b3b508e68ef66fd8854871baf.1920x1080.jpg",
+    "video": {
+      "id": "BV17L4y1h7Kh",
+      "url": "https://www.bilibili.com/video/BV17L4y1h7Kh/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "移动冷源",
+      "title": "为什么火炮总能打中一群？",
+      "format": "战锤要塞 · 无英雄 · 实机",
+      "segment": {
+        "start": 194,
+        "end": 224,
+        "cue": "从右边跟住一名敌兵，看他第一次在上方弯道停住时，后面又追上来几名同伴。留意中间炮塔的落点和下一波入口的骷髅标记。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 194,
+            "end": 204,
+            "label": "敌兵从右侧沿路推进"
+          },
+          {
+            "start": 204,
+            "end": 214,
+            "label": "前排拦住队伍，中间的炮火落下"
+          },
+          {
+            "start": 214,
+            "end": 224,
+            "label": "弯道清空，下一批进场"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-arknights",
+    "title": "明日方舟",
+    "titleEn": "Arknights",
+    "year": 2019,
+    "releaseDate": "2019-05-01",
+    "yearNote": "国服 iOS 于 4 月 30 日先行开放，这里按 5 月 1 日全平台公测记。画廊取自 4Gamer 的日服封测实机。",
+    "yearSourceUrl": "https://ak.hypergryph.com/news/201904662",
+    "genres": [
+      "策略",
+      "塔防与阵地防守",
+      "角色扮演"
+    ],
+    "tags": [
+      "TD",
+      "方舟",
+      "鹰角",
+      "罗德岛",
+      "アークナイツ",
+      "干员",
+      "先锋回费",
+      "重装阻挡",
+      "高台",
+      "部署方向"
+    ],
+    "mechanics": [
+      "积攒部署费用",
+      "地面阻挡敌人",
+      "高台选择朝向",
+      "把技能留给高峰"
+    ],
+    "sourceLabel": "4Gamer · 先锋回费、重装阻挡与高台支援",
+    "sourceUrl": "https://www.4gamer.net/games/442/G044288/20200124040/",
+    "url": "https://ak.hypergryph.com/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "用逐渐积累的部署费用把干员放进格子，拦住从红色入口走向蓝色目标点的敌人。地面干员能同时拦住的人数有限，高台干员可以从旁输出或治疗。落地前还要选朝向，差一格就可能让两路都能照顾到的队员只守住一路。",
+    "lesson": "选一名已经在打的远程干员，从他攻击的目标反推射程。再找正在挨打的队友，看下次能不能把他往后放一格，既挡住敌人，又让另一名队友也打得到面前这群人。",
+    "criticNote": {
+      "label": "4Gamer · タワラ02 的日服封测体验",
+      "url": "https://www.4gamer.net/games/442/G044288/20191223130/",
+      "text": "4Gamer 的试玩作者把第一次战败归结为三面来敌时，有干员朝错了方向。重新考虑各人的特性，调整编队、站位和朝向后，防线才站稳。自己重试可以把改动拆小一点，上一局没接住的敌人，能不能靠同一批人换个方向就接住？"
+    },
+    "designNote": {
+      "title": "为什么选完格子，还值得让玩家再划一次方向？",
+      "sections": [
+        {
+          "heading": "开局先买几秒钟",
+          "text": "最想放的重装可能还差几点费用，第一名敌人却已在路上。先派一名费用低、技能可以回费的先锋，能边拦人边攒出下一名队友。开局的好位置还要考虑交班，先锋要是撑不住，后面能不能补上一名重装？",
+          "sources": [
+            {
+              "label": "4Gamer · 先锋回费、重装阻挡与高台支援",
+              "url": "https://www.4gamer.net/games/442/G044288/20200124040/"
+            }
+          ]
+        },
+        {
+          "heading": "同一格高台可以有四种用途",
+          "text": "看画廊第二、三张。绿色告诉你哪里能放，橙色条纹告诉你选定方向后能打哪里。朝上也许只打到一条长路，转向路口就可能碰到两路的交点。玩家在松手前可以先算一遍，敌人会在哪几格里挨打。",
+          "sources": [
+            {
+              "label": "4Gamer · タワラ02 的日服封测体验",
+              "url": "https://www.4gamer.net/games/442/G044288/20191223130/"
+            }
+          ]
+        },
+        {
+          "heading": "从第一个穿过去的人倒着查",
+          "text": "前排还站着却有人穿过去，先数他已经拦了几个，再看负责输出的人在哪一格才开始攻击。把高台射程往来路多伸一格，敌人也许在碰到前排前就被打掉了。重试时只改一个朝向，最容易看清上一局缺的那一点时间。",
+          "sources": [
+            {
+              "label": "4Gamer · 先锋回费、重装阻挡与高台支援",
+              "url": "https://www.4gamer.net/games/442/G044288/20200124040/"
+            },
+            {
+              "label": "4Gamer · タワラ02 的日服封测体验",
+              "url": "https://www.4gamer.net/games/442/G044288/20191223130/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "松手前，玩家能不能分别看懂哪里能站、站好后能打哪里？",
+      "impact": "手机上手指正好会挡住目标格。两种范围如果都铺成色块，很容易把合法落点看成攻击范围，开战后才发现干员背对来路。",
+      "test": "固定两条路、一个高台和两波不同方向的敌人。让玩家单指拖入再滑动选向。对比纯色块与实心落点、斜纹射程和箭头三者并用的版本，记录第一次松手前能否说对两路中哪一路先挨打。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "末班聚光灯",
+        "days": 1,
+        "keep": "同一位置换个朝向，能覆盖的人群就不同。",
+        "change": "站台上两队旅客同时赶车。只有被灯照到的人会往前走，每盏灯落地时选一次方向。两盏灯要让十二人都在关门前上车。",
+        "build": "做七乘五格的两条折线路、一盏直射灯和一盏扇形灯。点灯位再划方向，显示光斑，允许一键重排同一班车。",
+        "playtest": "第二关把站台出口挪一格，观察玩家先改灯位还是先把扇形灯转九十度。"
+      },
+      {
+        "title": "换岗前十秒",
+        "days": 2,
+        "keep": "便宜的前排争取时间，再把位置让给主力。",
+        "change": "临时工每接一件包裹就挣一元，最多抱两件。自动分拣机要六元，装好后只能朝一条带子卸货。三十秒内别让包裹堆到入口。",
+        "build": "两条传送带、两个交班点。先派工人，攒钱后点人换机，再划出卸货方向。只做三组预排的来货节奏。",
+        "playtest": "让第一波刚好够买一台机器。看玩家会不会为了下一波双线来货，推迟换掉唯一还在挣钱的人。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#252C38",
+        "#738099",
+        "#A3D756",
+        "#EA8939"
+      ],
+      "composition": "深灰地面托住小比例干员，亮色留给路线、技能和当前选中的范围。角色立绘靠边展开，中央仍能辨认角色脚下的格子。",
+      "motion": "拿起干员时先亮可选地块，确定朝向时让斜纹跟着箭头转，放手后收起预览。战斗画面只留下短促的弹道和头顶数字。",
+      "solo": "用方块画地台，干员缩成带朝向的小棋子。先把可落点和射程做成实色与斜纹两套，再试拇指盖住一格时是否还能认出方向。",
+      "difficulty": "适中",
+      "sourceLabel": "4Gamer · 日服封测实机",
+      "source": "https://www.4gamer.net/games/442/G044288/20191223130/",
+      "styles": [
+        "二次元渲染",
+        "手绘插画",
+        "科幻工业"
+      ],
+      "captions": [
+        "双倍速的两处交火，右侧干员头顶跳出绿色回复数字",
+        "拖动阿米娅时，绿色可用地块叠上橙色范围预览",
+        "选择朝上，白色方向箭头和橙色斜纹一起指向上路",
+        "再次选中阿米娅，右侧技能按钮亮起，射程仍留在地面"
+      ],
+      "shots": [
+        "https://www.4gamer.net/games/442/G044288/20191223130/SS/028.jpg",
+        "https://www.4gamer.net/games/442/G044288/20191223130/SS/026.jpg",
+        "https://www.4gamer.net/games/442/G044288/20191223130/SS/027.jpg",
+        "https://www.4gamer.net/games/442/G044288/20191223130/SS/025.jpg"
+      ]
+    },
+    "defenseStudy": {
+      "group": "策略部署",
+      "order": 8,
+      "edition": "地面阻挡与高台朝向",
+      "rule": "先找敌人停住的格子，再沿弹道回到远程干员身上。假如朝向转九十度，眼前这场交火还有谁能帮上忙？"
+    },
+    "image": "https://www.4gamer.net/games/442/G044288/20191223130/SS/028.jpg",
+    "video": {
+      "id": "BV1QiHK6tE2W",
+      "url": "https://www.bilibili.com/video/BV1QiHK6tE2W/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "小蜘蛛想成为高手",
+      "title": "两个蓝色目标点，中间这一格值多少费用？",
+      "format": "剿灭作战 · 开局 · 实机",
+      "segment": {
+        "start": 45,
+        "end": 75,
+        "cue": "先看上路拐过来的敌人，再瞄一眼右下角的部署费用。数字从 16 掉到 6 时，在两个蓝点之间找新上场的干员，再看击倒数怎么变。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 45,
+            "end": 55,
+            "label": "上路来敌，部署费用回涨"
+          },
+          {
+            "start": 55,
+            "end": 61,
+            "label": "两个蓝点之间补上干员"
+          },
+          {
+            "start": 61,
+            "end": 75,
+            "label": "看上方击倒数连续增加"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-orcs-must-die-3",
+    "title": "兽人必须死！3",
+    "titleEn": "Orcs Must Die! 3",
+    "year": 2020,
+    "releaseDate": "2020-07-14",
+    "yearNote": "按 Stadia 首发日收录。Steam 版于 2021 年 7 月 23 日发售。",
+    "yearSourceUrl": "https://www.gematsu.com/2020/07/orcs-must-die-3-now-available",
+    "genres": [
+      "策略",
+      "塔防与阵地防守",
+      "动作",
+      "射击"
+    ],
+    "tags": [
+      "TD",
+      "兽人必须死3",
+      "兽人必须死",
+      "OMD3",
+      "TPS",
+      "第三人称射击",
+      "陷阱",
+      "路障",
+      "裂隙",
+      "战争机器"
+    ],
+    "mechanics": [
+      "路障引流",
+      "在地面墙面和天花板铺设陷阱",
+      "瞄准漏网敌人",
+      "波次间改建"
+    ],
+    "sourceLabel": "Robot Entertainment · 陷阱、武器与战争场景",
+    "sourceUrl": "https://store.steampowered.com/app/1522820/",
+    "url": "https://store.steampowered.com/app/1522820/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "先用一笔钱给通往裂隙的路装上机关，再站到自己铺的陷阱旁，亲手射击冲进来的敌人。地面的减速和头顶的攻击可以挤在同一段路上。陷阱忙不过来时，玩家还能抢在漏网的快怪冲进裂隙前补上一枪。",
+    "lesson": "把目光从准星移到它两边。先认出一处会反复触发的机关，等它打过第一排，看看玩家的下一枪追的是大部队，还是刚从机关后面溜出去的那一个。",
+    "criticNote": {
+      "label": "PC Gamer · Jeremy Peel 评《兽人必须死！3》",
+      "url": "https://www.pcgamer.com/orcs-must-die-3-review/",
+      "text": "Jeremy Peel 写到，一只跑得飞快的狗头人从刀刃间钻过去，自己慌忙瞄准把它打掉，那一下很开心。他觉得武器操作相对简单也有好处。补掉这个缺口之后，玩家还能顾得上看整条走廊出了什么问题。"
+    },
+    "designNote": {
+      "title": "机关已经会自动杀敌，玩家为什么还愿意留在走廊里？",
+      "sections": [
+        {
+          "heading": "路障先替你省下一面墙",
+          "text": "门很宽时，左右两侧都能跑，贴在一面墙上的机关未必碰得到对面的敌人。用几块路障把两股敌人引向同一侧，再把墙上的绞肉机和地上的减速放在一起。先花钱让敌人走对地方，后面的每件机关都有更多开工机会。",
+          "sources": [
+            {
+              "label": "Steam 社区 · 分关卡的路障与绞肉机布置",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2658386189"
+            }
+          ]
+        },
+        {
+          "heading": "瞄准那名恰好跑过空当的敌人",
+          "text": "机关刚收回去，后一排就踩过来。留给人的好任务是认出这批里谁会先到裂隙，转身揪住它。那一枪的价值很容易看懂，敌人已经越过最后一个机关，你能看见它离终点只剩几步。",
+          "sources": [
+            {
+              "label": "PC Gamer · Jeremy Peel 评《兽人必须死！3》",
+              "url": "https://www.pcgamer.com/orcs-must-die-3-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把上一轮追过的路变成下一轮的图纸",
+          "text": "回想刚才为了追那个小个子，自己跑过了哪几个地砖。下一轮有钱了，能在那段路上多装一处拦截，也能把机关往入口挪，争取提前打散后排。下一次开门时留意自己还要不要转身，连枪都没抬的那几秒就是改造的回报。",
+          "sources": [
+            {
+              "label": "Robot Entertainment · 陷阱、武器与战争场景",
+              "url": "https://store.steampowered.com/app/1522820/"
+            },
+            {
+              "label": "PC Gamer · Jeremy Peel 评《兽人必须死！3》",
+              "url": "https://www.pcgamer.com/orcs-must-die-3-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "陷阱要漏掉多少敌人，才轮得到玩家来一记漂亮的补枪？",
+      "impact": "每波都能躺赢就没有转身救场的机会。若机关只擦掉一点血，玩家会一直按着开火，不知道钱花在陷阱上有什么用。",
+      "test": "同一队慢兵里混两只快怪，固定机关伤害，只把两只快怪的间隔从同时到达改成一前一后。记录玩家第一次转身的位置和下一轮添机关的地方。若总在入口扫射，先让漏网的快怪有清楚的脚步提示。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "退回传送带",
+        "days": 1,
+        "keep": "机关的间歇里，玩家亲手处理漏网者。",
+        "change": "检票闸每隔两秒盖一次章，漏盖的箱子会沿传送带滑向出口。点一下把它弹回闸前，误点盖过章的箱子会擦掉印记。",
+        "build": "一条带子、一根压杆、八组不等距的箱子。压杆落下时给范围内的箱子涂色，点按反弹加短尾迹。",
+        "playtest": "把印记从小角标改为整箱变色。看玩家能不能在两只挨得很近的箱子里只弹回一只。"
+      },
+      {
+        "title": "给弹簧留一手",
+        "days": 2,
+        "keep": "手动击退把敌人送回会自动触发的机关。",
+        "change": "一条窄码头，三块跳板轮流抬起。你每波只能扇两阵风，把已经跑过跳板的木偶吹回去。目标是一次把三个木偶弹进海里。",
+        "build": "做一条横向跑道和两种速度的木偶。点地面吹风，落点随距离固定，跳板边缘用三盏小灯提示下次抬起。",
+        "playtest": "先把三块板设成同步，再改成轮流抬起。观察玩家愿不愿意放走第一个木偶，等下一块板前凑够三个。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#423057",
+        "#3376D8",
+        "#7AC539",
+        "#FF9D3E"
+      ],
+      "composition": "肩后视角把角色压在下边，门洞和台阶框出主路。石墙和木梁大多偏暗，发亮的机关在地面、墙面和头顶各占一层。",
+      "motion": "顺着由上往下的光束看落点，再找被掀起来的敌人。围在一起的绿色小个子和高出一截的大块头，让准星有很明确的移动目标。",
+      "solo": "搭一条灰色走道，加两个高度不同的木偶。机关触发时先在地上闪出范围，再让木偶沿抛物线飞起，用落地位置交代击退距离。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1522820/",
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "captions": [
+        "庭院里小兵挤到身前，右侧巨人高出人群一截",
+        "顶棚的蓝色光束垂到楼梯口，和地面机关交错",
+        "绿色飞溅、地刺和横向亮光挤在同一条窄道",
+        "从大型弩机后向外瞄准，门洞两侧挂满木制机关"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1522820/ss_1d34463631885c8f65af3e75241fbd6744c16616.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1522820/ss_84cda1b106b48226eb6d5aa5ab6f7bde7c723da8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1522820/ss_233f151eca027215270cd6133334971039cd5d1d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1522820/ss_7a775f23aeb51c70b5728979a408a6e9e1f3f9dc.1920x1080.jpg"
+      ]
+    },
+    "defenseStudy": {
+      "group": "动作塔防",
+      "order": 10,
+      "edition": "第三人称补漏",
+      "rule": "先挑一处机关，看看它触发之后谁还在往前跑。准星的下一次移动，有没有替这段走廊补上缺口？"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1522820/ss_1d34463631885c8f65af3e75241fbd6744c16616.1920x1080.jpg",
+    "video": {
+      "id": "BV1ZY4y1K79h",
+      "url": "https://www.bilibili.com/video/BV1ZY4y1K79h/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "wk小天",
+      "title": "走廊已经铺满机关，还要自己打哪里？",
+      "format": "北翼 · 第三波 · 实机",
+      "segment": {
+        "start": 138,
+        "end": 168,
+        "cue": "沿准星看向拱门。地面和侧墙的机关反复启动，角色一直留在通道近端补射。连击数字挤到一起后，找出机关再次发动前还能往前走的敌人。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 138,
+            "end": 148,
+            "label": "拱门前的陷阱和射击重叠"
+          },
+          {
+            "start": 148,
+            "end": 158,
+            "label": "连击数字密集跳出"
+          },
+          {
+            "start": 158,
+            "end": 168,
+            "label": "守住走廊，下一批敌人再受击"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-the-riftbreaker",
+    "title": "银河破裂者",
+    "titleEn": "The Riftbreaker",
+    "year": 2021,
+    "releaseDate": "2021-10-14",
+    "yearNote": "按 EXOR Studios 记录的首次发售日期收录。",
+    "yearSourceUrl": "https://www.exorstudios.com/blog/rb-5-years",
+    "genres": [
+      "策略",
+      "塔防与阵地防守",
+      "动作",
+      "生存建造"
+    ],
+    "tags": [
+      "TD",
+      "Riftbreaker",
+      "EXOR",
+      "机甲",
+      "俯视角射击",
+      "基地建设",
+      "电网",
+      "兽潮",
+      "外星生存",
+      "矿场"
+    ],
+    "mechanics": [
+      "驾驶机甲探索矿点",
+      "维持能源供应",
+      "修墙布置炮塔",
+      "奔赴缺口迎战兽潮"
+    ],
+    "sourceLabel": "EXOR Studios · 机甲、基地和资源开采",
+    "sourceUrl": "https://store.steampowered.com/app/780310/",
+    "url": "https://store.steampowered.com/app/780310/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "驾驶机甲在外星开矿、发电、筑墙造炮，护住基地并逐步建起通往地球的裂隙通道。矿藏会耗尽，下一片矿又常在墙外。每多占一处资源点，就多了一处需要供电和保护、而机甲可能来不及赶回的地方。",
+    "lesson": "先分清哪几道火力从墙后射出，哪一道跟着机甲移动。想象机甲现在离开十秒去救另一处矿场，看这条防线哪一段最先需要人回来。",
+    "criticNote": {
+      "label": "Gamereactor ·《银河破裂者》评测",
+      "url": "https://www.gamereactor.eu/the-riftbreaker-1036153/",
+      "text": "Gamereactor 的评测开头写了一次丛林遭遇。作者还在用地雷和燃烧弹抵挡兽潮，雾气笼罩下来，防御设施也停了，最后只好重新规划。拿这个场面做练习，可以先问一句，炮塔突然安静的时候，玩家第一眼会去查哪里？"
+    },
+    "designNote": {
+      "title": "为什么刚守住一波，就要冒险把防线往外推？",
+      "sections": [
+        {
+          "heading": "新矿点的成本要算到围墙外",
+          "text": "基地里的建设和研究还要继续，脚边的矿却会采完。找到远处的新矿后，先别急着算它能产多少。沿回家的路数一数，得铺多长的供电线路，哪几个隘口需要炮塔守住，机甲还要跑多久才能回来。",
+          "sources": [
+            {
+              "label": "EXOR Studios · 机甲、基地和资源开采",
+              "url": "https://store.steampowered.com/app/780310/"
+            },
+            {
+              "label": "PC Gamer · 开采、前哨和机甲探索",
+              "url": "https://www.pcgamer.com/the-riftbreaker-is-a-base-building-action-rpg-for-mech-lovers/"
+            }
+          ]
+        },
+        {
+          "heading": "把供电路线也当作一条防线",
+          "text": "主基地能发够电，也得把电送到矿场。开发组介绍能源塔时举了个很直观的旧办法，拉一条很长的连接线过去，一旦中间被打断，就得沿线回去找断点。对比在矿场旁自己发电，省下的建筑开支可能会变成下一场的抢修时间。",
+          "sources": [
+            {
+              "label": "EXOR Studios · 前哨供电与能源塔",
+              "url": "https://store.steampowered.com/news/posts/?appids=780310&enddate=1694604264&feed=steam_community_announcements"
+            }
+          ]
+        },
+        {
+          "heading": "机甲到场后先替炮塔争取时间",
+          "text": "一大群敌人贴上墙时，站在墙里补火力、绕出去扫侧翼、赶去另一头救矿场，都要占用同一台机甲。回看一次守城，可以在机甲转身离开时暂停，找出那一刻靠墙和炮塔就能独自坚持的那一段。",
+          "sources": [
+            {
+              "label": "EXOR Studios · 机甲、基地和资源开采",
+              "url": "https://store.steampowered.com/app/780310/"
+            },
+            {
+              "label": "Gamereactor ·《银河破裂者》评测",
+              "url": "https://www.gamereactor.eu/the-riftbreaker-1036153/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家忙着扫射时，能否分清另一处矿场是缺火力还是断了电？",
+      "impact": "两种事故若只出现同一个红色警报，玩家就会朝矿场跑。断点明明在半路，赶到墙下才发现炮塔完好却不开火，来回跑就变成了惩罚。",
+      "test": "左右两座矿场同时报警，一处断线，一处破墙。让一版地图只闪红圈，另一版在断点标出熄灭的电缆，破口画出涌入的箭头。记录玩家第一站去哪里，以及修好之后能否找回刚才的战斗方向。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后一卷电缆",
+        "days": 1,
+        "keep": "新矿点越远，补给线越脆弱。",
+        "change": "一张小岛图上有三处灯塔。你只有八段电缆，点一下就能把旧线收回改接。每十秒换一艘船，赶在它触礁前点亮沿途两座灯。",
+        "build": "做十个接点、一个电站和三条固定航线。每条连线消耗一段，通电时高亮，船头虚线预告下一座灯。",
+        "playtest": "让第二艘船与第一艘共用一座灯塔。看玩家是否会保留一段较长的公共线路，少做两次拆接。"
+      },
+      {
+        "title": "救火艇只有一艘",
+        "days": 2,
+        "keep": "自动防线能独立撑多久，决定亲自出手的顺序。",
+        "change": "两座海堤自动挡浪，救火艇靠岸后能加速抽水。点左岸或右岸让船掉头，航行要三秒。撑过一分钟，保住任一岸就过关，两岸都保住得满星。",
+        "build": "左右各画一条潮位尺，远处波峰提前五秒出现。小船沿固定水道移动，每十秒给一次船闸放水的机会。",
+        "playtest": "重放同一组浪头，一次显示当前水位，另一次再给未来五秒的水位刻度。看玩家会不会在水位还低时就提前离港。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#344649",
+        "#8A943A",
+        "#51D4EE",
+        "#EE782C"
+      ],
+      "composition": "俯视下，金属地板的方格和笔直围墙把基地从杂乱的草丛里切出来。晶体的紫、能源的蓝和兽潮的红在很小的比例下仍能分出方向。",
+      "motion": "建造时看半透明建筑贴着方格移动，开战后沿长束武器找机甲，再顺着一排炮口亮起的位置判断兽群压到了哪一截墙。",
+      "solo": "先画一条直墙，把墙外地面打散成不规则斑点。用一根能转动的亮线标机甲火力，固定炮塔只在射击时闪光，敌群靠疏密表现压力。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/780310/",
+      "styles": [
+        "科幻工业",
+        "科幻写实",
+        "写实风格"
+      ],
+      "captions": [
+        "一道纵墙分开草地和金属地板，机甲站在墙外的窄道上",
+        "建造栏展开，浅蓝色建筑预览贴着地板网格",
+        "机甲越过横墙，蓝白光束斜穿草丛",
+        "密集红色兽群绕过紫晶，涌向右侧亮起的炮阵"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/780310/96e0d83e687eaa3d988a3a5c314c916dc89018a7/ss_96e0d83e687eaa3d988a3a5c314c916dc89018a7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/780310/38f891f3f322b121f4e132cdb692ab31bac47b2b/ss_38f891f3f322b121f4e132cdb692ab31bac47b2b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/780310/ss_88c9b2be705a091256ab631db3b471ff1626f451.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/780310/ss_f205a167c21cc880c9a91b4b9bc6c23ce6cd18ba.1920x1080.jpg"
+      ]
+    },
+    "defenseStudy": {
+      "group": "动作塔防",
+      "order": 11,
+      "edition": "机甲与前哨防线",
+      "rule": "沿着火力往回找，分清哪一束会跟着机甲转向。假如机甲去救另一座矿场，哪一段墙还能自己守住？"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/780310/96e0d83e687eaa3d988a3a5c314c916dc89018a7/ss_96e0d83e687eaa3d988a3a5c314c916dc89018a7.1920x1080.jpg",
+    "video": {
+      "id": "BV1uKxtzVEGB",
+      "url": "https://www.bilibili.com/video/BV1uKxtzVEGB/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "明石飛行社",
+      "title": "虫群压到墙根，机甲还能站在墙外吗？",
+      "format": "生存模式 · 放射性沙漠 · 实机",
+      "segment": {
+        "start": 2378,
+        "end": 2408,
+        "cue": "先记住画面下方那几排墙。机甲在外侧迎击，随后视角退回墙边。等爆炸散开，看看敌群最密的那一段还剩几层墙。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 2378,
+            "end": 2386,
+            "label": "机甲出现在防线外侧"
+          },
+          {
+            "start": 2386,
+            "end": 2396,
+            "label": "虫群压向墙体，火力汇在一处"
+          },
+          {
+            "start": 2396,
+            "end": 2408,
+            "label": "沿着墙看缺口和还在开火的位置"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dome-keeper",
+    "title": "穹顶守护者",
+    "titleEn": "Dome Keeper",
+    "year": 2022,
+    "releaseDate": "2022-09-27",
+    "yearNote": "按 Steam 版首发日收录。这里关注单人下矿与手动防守之间的切换。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1637320/?l=schinese",
+    "genres": [
+      "策略",
+      "塔防与阵地防守",
+      "动作",
+      "Roguelike"
+    ],
+    "tags": [
+      "穹顶",
+      "穹顶守卫",
+      "采矿",
+      "挖矿",
+      "负重",
+      "回程",
+      "地下探索",
+      "激光穹顶",
+      "武器升级",
+      "手动瞄准",
+      "Roguelite"
+    ],
+    "mechanics": [
+      "开凿矿道",
+      "牵引矿石回程",
+      "分配升级材料",
+      "转动武器迎敌"
+    ],
+    "sourceLabel": "Bippinbits · 采矿、防守与设备升级",
+    "sourceUrl": "https://store.steampowered.com/app/1637320/?l=schinese",
+    "url": "https://store.steampowered.com/app/1637320/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "两波袭击之间，你钻到地下挖矿，用绳索把矿石拖回穹顶。挂得越多，飞得越慢。回到地面还得亲自操作武器，打退怪物后，再决定先把钻头换好一点，还是给下一轮多添点火力。",
+    "lesson": "最难撒手的往往是最后一块铁。差它就能升级，可带上它，回去时穹顶可能已经挨了两下。留意自己在哪一刻开始把矿道的长度换算成时间。",
+    "criticNote": {
+      "label": "PC Gamer · Jon Bailes 评《穹顶守护者》",
+      "url": "https://www.pcgamer.com/dome-keeper-review/",
+      "text": "Jon Bailes 写到，多拖一块铁就可能赶不及回防。矿道又是自己挖的，绕路的代价会在满载时显出来。做原型时，可以让玩家空手飞过同一条矿道，再挂满矿石试一次。"
+    },
+    "designNote": {
+      "title": "人在地下时，地面那场仗已经开始了吗？",
+      "sections": [
+        {
+          "heading": "把回程的重量挂在身后",
+          "text": "矿石被细线牵在身后，多接一块就能看见队尾变长，飞行也跟着变慢。想抢时间时可以先扔下一块。玩家不用打开背包算负重，掉头的一瞬间就知道这趟拿得有点多。",
+          "sources": [
+            {
+              "label": "PC Gamer · Jon Bailes 评《穹顶守护者》",
+              "url": "https://www.pcgamer.com/dome-keeper-review/"
+            },
+            {
+              "label": "Bippinbits · 采矿、防守与设备升级",
+              "url": "https://store.steampowered.com/app/1637320/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "空手下得去，满载好上来吗？",
+          "text": "沿着矿脉横着挖，很快就能找到下一块铁。可每向外伸一段，满载时都要多走这一截。花时间打通两段相邻的洞，眼前一块矿都没拿到，接下来几趟却可能都赶得上回防。",
+          "sources": [
+            {
+              "label": "PC Gamer · Jon Bailes 评《穹顶守护者》",
+              "url": "https://www.pcgamer.com/dome-keeper-review/"
+            }
+          ]
+        },
+        {
+          "heading": "早到几秒，换来一次提前转炮",
+          "text": "激光炮沿穹顶转动，从左边扫到右边需要时间。两边同时来敌，先收掉左边残血的怪，可能就来不及拦右边那只。下次分配材料时，想想上一波掉血时，你还在矿井里，还是已经坐上了炮台？",
+          "sources": [
+            {
+              "label": "Bippinbits · 采矿、防守与设备升级",
+              "url": "https://store.steampowered.com/app/1637320/?l=schinese"
+            },
+            {
+              "label": "Shacknews · 穹顶武器与升级的取舍",
+              "url": "https://www.shacknews.com/article/132448/dome-keeper-review"
+            },
+            {
+              "label": "PC Gamer · Jon Bailes 评《穹顶守护者》",
+              "url": "https://www.pcgamer.com/dome-keeper-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让玩家在出发前能估个大概，满载后仍有机会补救。",
+      "impact": "如果矿石只在背包里多出一个数字，等警报响了才发现飞不动，玩家很难判断是该少装、早点走，还是下次把路挖直。",
+      "test": "用同一条矿道、相同的负重减速和进攻时刻。甲版只显示负重数，乙版再用拖绳把每块矿石挂出来。比较第二趟有多少人会主动卸下一块，回到炮台时还剩几秒。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "涨潮前一筐",
+        "days": 1,
+        "keep": "再多捞一件，回程就更慢。",
+        "change": "码头吊篮自动下降。点一下挂住经过的货箱，按住收绳，松手丢掉最重的一箱。三次涨潮前运回六箱就赢。",
+        "build": "做一条竖井、六个不同重量的箱子和一条上升的水线。每趟只换箱子的排列，收绳速度按总重分三档。",
+        "playtest": "第一局先给重箱，第二局把它放在最深处。看玩家会不会为最后一箱松手减重。"
+      },
+      {
+        "title": "灯塔换班",
+        "days": 2,
+        "keep": "人在外面多待一秒，回来就少一秒调整武器。",
+        "change": "左右各有船靠岸，回到灯塔才能转动探照灯引航。按住离岗为电池充电，松手归位，点一侧照亮那条航道。灯亮得越久，电量消耗越多。",
+        "build": "两条航道、一个会缓慢转向的光锥、八艘小船。船进港时吃到光就得一分，救下六艘过关。",
+        "playtest": "把第四、第五艘船的到港时间调近，观察玩家会不会提早停下充电，把灯先转向远的一边。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#10151F",
+        "#55886B",
+        "#DB538C",
+        "#FFB743"
+      ],
+      "composition": "地上把半圆穹顶压在天际线下方，天空留给飞行怪和炮口轨迹。地下几乎全黑，细亮的拖绳把矿石和小小的矿工连在一起。",
+      "motion": "下矿时跟着绳尾看，矿石有没有跟上拐角。回到地面，顺着穹顶外沿看武器从一侧移到另一侧。",
+      "solo": "先画一条横线分开地表和地下。只给矿石、拖绳和炮火高亮，其他物体缩成轮廓，测试缩到手机宽度还能不能看清负重。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1637320/?l=schinese",
+      "styles": [
+        "像素艺术",
+        "剪影光影",
+        "科幻工业"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/ss_b3718daa8a5e9bc8deddf5057a4723f36d73c83f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/ss_f2a52537a6dc3458eadd0cfc40b3916b4eb70bae.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/ss_8406a10007a2c6aeca051b8abd5ec451586c0c63.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/ss_7e8e99ca62ac48386cfa23b846c413ce311ce6c3.1920x1080.jpg"
+      ],
+      "captions": [
+        "绿天黑影下，两道橙色光束分守穹顶两侧",
+        "矿工拖着一串绿色矿石穿过褐色岔道",
+        "紫色矿层里，金矿和方形设备分处两边",
+        "穹顶布满白色裂纹，长剑斜指左上方"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/ss_b3718daa8a5e9bc8deddf5057a4723f36d73c83f.1920x1080.jpg",
+    "defenseStudy": {
+      "group": "动作塔防",
+      "order": 12,
+      "edition": "单人回防 · 激光转向",
+      "rule": "炮口从左绕到右也要时间。如果再多挖两秒才赶回来，哪一侧的敌人会先碰到穹顶？"
+    },
+    "video": {
+      "id": "BV16e411L76p",
+      "url": "https://www.bilibili.com/video/BV16e411L76p/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "超神小菜鸟",
+      "title": "炮口在左边，右上方来敌怎么办？",
+      "format": "激光穹顶 · 地表回防 · 实机",
+      "segment": {
+        "start": 490,
+        "end": 520,
+        "cue": "镜头从舱内拉远后，沿光束找左上方的目标。右侧出现黑色飞怪时，别跟着怪走，盯住穹顶外圈的炮口，看它要多久才能转过去。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 490,
+            "end": 502,
+            "label": "视野拉远，激光先扫向左上"
+          },
+          {
+            "start": 502,
+            "end": 511,
+            "label": "右上出现飞怪，炮口转向"
+          },
+          {
+            "start": 511,
+            "end": 520,
+            "label": "光束扫回左侧，视野收回舱内"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-tower-tactics-liberation",
+    "title": "塔楼战术：解放",
+    "titleEn": "Tower Tactics: Liberation",
+    "year": 2023,
+    "releaseDate": "2023-02-06",
+    "yearNote": "按 Steam 正式版发布日收录。游戏在 2021 年已开启抢先体验。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1709900/Tower_Tactics_Liberation/?l=schinese",
+    "genres": [
+      "策略",
+      "塔防与阵地防守",
+      "卡牌",
+      "Roguelike"
+    ],
+    "tags": [
+      "塔楼战术",
+      "Tower Tactics",
+      "牌组构筑",
+      "卡牌塔防",
+      "合成升级",
+      "三合一",
+      "法力",
+      "遗物",
+      "随机路线",
+      "布阵",
+      "Roguelite"
+    ],
+    "mechanics": [
+      "用法力打出塔牌或法术",
+      "三座同级同类塔合并",
+      "战后挑牌或跳过",
+      "沿分支路线收集遗物"
+    ],
+    "sourceLabel": "asraworks · 牌组、法术与防御塔",
+    "sourceUrl": "https://store.steampowered.com/app/1709900/Tower_Tactics_Liberation/?l=schinese",
+    "url": "https://store.steampowered.com/app/1709900/Tower_Tactics_Liberation/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "用手牌在路边造塔，或者花法力打一张法术，替已经成形的防线解围。对能升级的塔，凑齐三座同级同类塔时，前两座会被合进第三座。过关后选下一张牌，一路带着这副牌去守新的地图。",
+    "lesson": "入口和出口各有一座塔，手里又来了第三张。把它落在拐角，火力变强了，出口那层保险也消失了。你愿意为这次升级放弃哪一段射程？",
+    "criticNote": {
+      "label": "Steam 玩家 Synik · 自动合塔的代价",
+      "url": "https://steamcommunity.com/id/Synikx/recommended/1709900",
+      "text": "Synik 喜欢地块加成给选址带来的变化，却不喜欢第三座塔自动吃掉前两座。有时他更愿意保留分散的射程。设计合成时，可以先把即将失去火力的路段画出来，让玩家在落子前决定值不值。"
+    },
+    "designNote": {
+      "title": "第三张塔牌，为什么要比前两张想得更久？",
+      "sections": [
+        {
+          "heading": "先看法力，再看路上缺哪一枪",
+          "text": "新的一波开始前，手里有一座便宜的塔，也有一张暂时付不起的贵牌。上一波只在出口漏了一只，补座小塔也许就够。要是一路打不动大怪，留点法力等下波，可能比把路边摆满更管用。",
+          "sources": [
+            {
+              "label": "asraworks · 牌组、法术与防御塔",
+              "url": "https://store.steampowered.com/app/1709900/Tower_Tactics_Liberation/?l=schinese"
+            },
+            {
+              "label": "Steam 玩家评测 · 波次间的手牌与法力",
+              "url": "https://steamcommunity.com/app/1709900/positivereviews/?browsefilter=toprated"
+            }
+          ]
+        },
+        {
+          "heading": "第三个位置，决定前两个位置的命运",
+          "text": "两座同级塔分守两条路，再落一座同款就会在新位置合成。先找两条路靠得最近的那一格，再看它能不能同时摸到两路。要是没有这样的格子，换一种塔填空也能保住原来的阵形。",
+          "sources": [
+            {
+              "label": "Steam 玩家 Synik · 自动合塔的代价",
+              "url": "https://steamcommunity.com/id/Synikx/recommended/1709900"
+            },
+            {
+              "label": "Steam 社区 · 为什么原有的塔消失了？",
+              "url": "https://steamcommunity.com/app/1709900/discussions/0/3819659084182656951/"
+            }
+          ]
+        },
+        {
+          "heading": "战后有一个很容易忽略的按钮",
+          "text": "选牌时先回想最紧张的一波。是缺一张便宜法术，还是想要的塔迟迟没上手？前一种可以拿牌补洞，后一种不妨按跳过。每多收一张用处不大的牌，下场再凑出第三座塔就多了一点变数。",
+          "sources": [
+            {
+              "label": "asraworks · 牌组、法术与防御塔",
+              "url": "https://store.steampowered.com/app/1709900/Tower_Tactics_Liberation/?l=schinese"
+            },
+            {
+              "label": "SteamAH · 跳过奖励与精简牌组",
+              "url": "https://steamah.com/tower-tactics-liberation-easy-op-strategy-for-every-deck/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "落第三座塔前，玩家能不能预见哪段路会失守？",
+      "impact": "只把合成后的攻击数字做大，玩家很容易误以为原来的两座塔还在。等另一条路漏怪时，已经很难把它跟刚才那张牌联系起来。",
+      "test": "用相同的双路地图，开局两座塔各守一路。甲版只亮出新塔射程，乙版再把旧塔变成虚影，给失去覆盖的路段加斜纹。让玩家落牌前指出危险路段，再看两版首次漏怪的位置。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "第三台分拣机",
+        "days": 1,
+        "keep": "第三个落点会带走前两处的服务能力。",
+        "change": "两条传送带共用五个机位。第三台同色分拣机把前两台合到自己身上，一次能收三件包裹，却可能够不到另一条带。六轮内漏件不超过两件就赢。",
+        "build": "画两条在中间靠拢的折线，标五个圆点。每轮预告两种颜色的包裹，点一张机器牌，再点一个圆点开工。",
+        "playtest": "把两条带靠近的机位从正中移到末端，看看玩家会不会故意压着第三台，等另一种颜色先补上缺口。"
+      },
+      {
+        "title": "断电一拍",
+        "days": 2,
+        "keep": "眼下付得起的小招，会推迟下一轮的大招。",
+        "change": "三条隧道轮流进虫群。每轮加两格电，点亮一盏灯花一格，照清整条通道。花四格可以让三条通道同时亮两轮。漏掉三群就停电。",
+        "build": "用三列灯和一张时间表排出八轮虫群，每次只展示接下来两轮。做一个能保留余电的电池条和一个结束回合按钮。",
+        "playtest": "同一局分别预告一轮和两轮。记录玩家第一次主动放走一群虫子攒电，是否真的救下了后面更多的通道。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#101326",
+        "#5068A1",
+        "#6DE6F3",
+        "#C193FA"
+      ],
+      "composition": "深蓝星空铺在底层，浅色格子划出行军路线。射线从道路两侧穿过，底边仍然留着一整排手牌，左侧蓝色水滴标出能花的法力。",
+      "motion": "连线最密时先沿白色敌群找领头的那只，再倒着追光束的起点。战后换看右侧伤害条，核对哪座塔真的出了力。",
+      "solo": "用方格路和两种几何塔画出一处拐角。先靠轮廓区分塔型，再加短促的细光束，把亮度最高的位置留给被击中的敌人。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1709900/Tower_Tactics_Liberation/?l=schinese",
+      "styles": [
+        "像素艺术",
+        "霓虹光效",
+        "科幻工业"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1709900/ss_0df13bb525f1b93bb06fe591606bcd7e3233633c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1709900/ss_e776a27a77a6eb3e60b8eb618ad664dfe8e01ed5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1709900/ss_e90d2bfac55d48288b362dac743a01edac0f8956.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1709900/ss_05e5ad17e552a448d16839e3a8b87ab6fbc797c6.1920x1080.jpg"
+      ],
+      "captions": [
+        "弯道上方跳出伤害数字，左侧水滴还剩四点法力",
+        "橙色行星前，多道蓝紫光束在左下弯道交汇",
+        "三张候选牌下方可以跳过，右侧列出伤害排名",
+        "第一扇区的虚线分岔，串起问号、篝火和战斗节点"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1709900/ss_0df13bb525f1b93bb06fe591606bcd7e3233633c.1920x1080.jpg",
+    "defenseStudy": {
+      "group": "融合创新",
+      "order": 13,
+      "edition": "牌组构筑 · 三塔合一",
+      "rule": "先看手牌，再看圆圈同时覆盖了哪几条路。假设再放一张同款就会合成，你会选路口，还是把火力留在后半段？"
+    },
+    "video": {
+      "id": "BV1854y1N7No",
+      "url": "https://www.bilibili.com/video/BV1854y1N7No/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "盲啊盲",
+      "title": "抽到的这张牌，能管到路口的哪一边？",
+      "format": "卡组布塔 · 路口 · 实机",
+      "segment": {
+        "start": 290,
+        "end": 320,
+        "cue": "先看左边拐角的小塔和沿路经过的目标。圆形范围亮起后数数里面有几截路。再看下方抬起的手牌和光标回到地图时的位置。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 290,
+            "end": 297,
+            "label": "路口小塔旁有目标经过"
+          },
+          {
+            "start": 297,
+            "end": 306,
+            "label": "查看塔的属性和覆盖范围"
+          },
+          {
+            "start": 306,
+            "end": 320,
+            "label": "选中手牌，在拐角附近试位置"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-isle-of-arrows",
+    "title": "箭之岛",
+    "titleEn": "Isle of Arrows",
+    "year": 2022,
+    "releaseDate": "2022-09-08",
+    "yearNote": "按 Steam 版发售日收录。金币例子采用有常规波次收入的公会规则。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1946970/Isle_of_Arrows/?l=schinese",
+    "genres": [
+      "策略",
+      "塔防与阵地防守",
+      "解谜",
+      "Roguelike"
+    ],
+    "tags": [
+      "箭之岛",
+      "迷你塔防",
+      "Gridpop",
+      "拼图塔防",
+      "板块拼放",
+      "道路拼接",
+      "岛屿扩建",
+      "箭塔",
+      "路线规划",
+      "金币利息",
+      "Roguelite"
+    ],
+    "mechanics": [
+      "抽取随机地块",
+      "旋转道路调整敌人路线",
+      "插旗扩地",
+      "花金币跳过地块"
+    ],
+    "sourceLabel": "Gridpop · 道路、塔与扩建地块",
+    "sourceUrl": "https://gridpop.co/isle/",
+    "url": "https://store.steampowered.com/app/1946970/Isle_of_Arrows/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "每波进攻前，拿到一块随机地砖。抽到塔，就沿路布防。抽到路，就决定敌人接下来得绕多远。旗帜能把小岛往外扩，金币能帮你跳到下一块，岛上的空位却得自己留出来。",
+    "lesson": "把一段弯路换个朝向，敌人走的格数没变，却可能再次经过同一座箭塔。下次拿到路时，先找一座刚才只射了一箭就闲下来的塔。",
+    "criticNote": {
+      "label": "148Apps · Campbell Bird 评《箭之岛》",
+      "url": "https://www.148apps.com/isle-of-arrows/isle-of-arrows-tower-defense-review/",
+      "text": "Campbell Bird 提醒，路修得再长，沿途没钱布塔依然会失守。花园之类的奖励地块还要占掉宝贵的岛面。下次把花园放在转角前，可以先想想，如果下一块恰好是箭塔，会想把它放在哪儿。"
+    },
+    "designNote": {
+      "title": "能让一座箭塔多射两次的那块地，该铺路还是盖塔？",
+      "sections": [
+        {
+          "heading": "算一算怪物有几步走在射程里",
+          "text": "同样一段路，往岛边延伸只会让敌人晚到几秒。折回来贴着旧塔的另一侧走，先前漏过去的敌人就得再挨一轮。摆好后跟住队首，看看它离开第一座塔的射程后会不会再走回来。",
+          "sources": [
+            {
+              "label": "Gridpop · 道路、塔与扩建地块",
+              "url": "https://gridpop.co/isle/"
+            },
+            {
+              "label": "Level Winner · 弯道布局、留空和金币收入",
+              "url": "https://www.levelwinner.com/isle-of-arrows-guide-tips-tricks-strategies/"
+            }
+          ]
+        },
+        {
+          "heading": "给还没抽到的地块留个位置",
+          "text": "弯道内侧那一格，贴着两段路，能同时照顾来去两个方向。花园现在就能换钱，但放在这里，下一座塔可能只能站在外侧。可以先把花园试放在岛边，再看路口还有没有继续转弯的空间。",
+          "sources": [
+            {
+              "label": "148Apps · Campbell Bird 评《箭之岛》",
+              "url": "https://www.148apps.com/isle-of-arrows/isle-of-arrows-tower-defense-review/"
+            },
+            {
+              "label": "Level Winner · 弯道布局、留空和金币收入",
+              "url": "https://www.levelwinner.com/isle-of-arrows-guide-tips-tricks-strategies/"
+            }
+          ]
+        },
+        {
+          "heading": "跳过一块，可能多花一枚金币",
+          "text": "按常规收入算，手里有十一枚金币，花两枚跳过就剩九枚。如果这波没有别的进账，结算时只能领一枚，守着十一枚则能领两枚。要不要现在换地块，取决于眼前的防线还撑不撑得过这一波。",
+          "sources": [
+            {
+              "label": "Level Winner · 弯道布局、留空和金币收入",
+              "url": "https://www.levelwinner.com/isle-of-arrows-guide-tips-tricks-strategies/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让新手看出路变长了多少，以及塔能多射几次。",
+      "impact": "道路连通很容易看懂，沿途能打出几箭却藏在射程和射速里。玩家可能一路朝岛外铺，直到漏怪才发现好几座塔根本没机会开火。",
+      "test": "摆两条长度相同、经过箭塔次数不同的路线。甲版画射程方格，乙版再让一个小点按敌人速度试走，开火时给路面留下一枚短刻度。记录玩家能否在开战前选出挨箭更多的那条路。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "烤到刚刚好",
+        "days": 1,
+        "keep": "转个弯，同一台设备就能再工作一次。",
+        "change": "小饼干沿传送带进烤箱。你只能转动两截弯道，让每块饼干刚好经过三次炉火。少烤一次会夹生，多一次就焦。",
+        "build": "做五乘五格子、两盏烤灯、两块可旋转的弯道和五道固定小题。点弯道旋转，点出炉让一块饼干沿路走，受热一次就深一个色号。",
+        "playtest": "让两条走法长度相同，分别受热两次和三次。看玩家能否靠饼干的颜色定位需要调整的弯。"
+      },
+      {
+        "title": "留一格给明天",
+        "days": 2,
+        "keep": "眼前能领的奖励，可能占了下一轮最好的位置。",
+        "change": "小镇每天发一个摊位。果摊立刻收钱，每间早餐铺按相邻的通勤路段数收钱。花两枚金币可以换摊位，七天后凑够房租就赢。",
+        "build": "预画一条折返的路和八块空地，只做两种摊位和一叠固定顺序的牌。点空地落摊，每天自动结账。",
+        "playtest": "两局发牌顺序相同，第二局提前露出明天的摊位。观察玩家是否开始把拐角留给早餐铺，愿不愿意为它多花两枚金币。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#E6E5D4",
+        "#719CB1",
+        "#C8534D",
+        "#EA89B3"
+      ],
+      "composition": "白色道路从低矮的绿地里凸出来，红屋顶标出高塔，粉色敌人沿路排队。岛外大块云海留白，缩小后也能读出道路怎么折返。",
+      "motion": "先看路块旋转时，预览的格子会不会伸出岛边。开战后追着一列粉色小人，看白色箭迹从哪座塔飞出来。",
+      "solo": "用等距菱形格画一块浮岛，道路用浅色，塔顶和敌人分用两种饱和色。只有正在试放的地块半透明，岛外留出一圈空白。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1946970/Isle_of_Arrows/?l=schinese",
+      "styles": [
+        "低多边形",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946970/ss_136fae1249e72b35cad2dbf6f7c21e91c694d3b3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946970/ss_0b2fadd7fad9b3507bb18cf4a502452fa9d066d0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946970/ss_00ac5c508fe608bb2fdabfd8074f808b68d7d080.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946970/ss_58882f0ec4203afed5e0062e5c6d4d16ba6d1456.1920x1080.jpg"
+      ],
+      "captions": [
+        "白塔红顶之间，粉色队伍沿浅色道路前进",
+        "云海中俯瞰小岛，下方排着旗帜和箭塔地块",
+        "绿色弯道悬在岛边，桥梁图标旁显示需要两座",
+        "两片防区并排展开，右上方有一队粉色入侵者"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946970/ss_136fae1249e72b35cad2dbf6f7c21e91c694d3b3.1920x1080.jpg",
+    "defenseStudy": {
+      "group": "融合创新",
+      "order": 14,
+      "edition": "地块拼放 · 延长路线",
+      "rule": "找一座靠近拐角的箭塔。下一块路往哪边接，能让已经走出射程的敌人再回来一次？"
+    },
+    "video": {
+      "id": "BV1FY4y1N7Ld",
+      "url": "https://www.bilibili.com/video/BV1FY4y1N7Ld/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "大头哥哥的游戏世界",
+      "title": "一块地砖在两个岛边，为什么只有一边能放？",
+      "format": "岛屿拼放 · 战前布置 · 实机",
+      "segment": {
+        "start": 162,
+        "end": 192,
+        "cue": "跟着半透明的轮廓走。放到岛外会变红，贴着已有的路试又会变绿。落定后记住左边的折角，想一想下一块路还能接在哪儿。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 162,
+            "end": 176,
+            "label": "红色预览伸到岛外"
+          },
+          {
+            "start": 176,
+            "end": 185,
+            "label": "移到不同边缘试放"
+          },
+          {
+            "start": 185,
+            "end": 192,
+            "label": "左岛落定，观察新路与箭塔的距离"
+          }
+        ]
+      }
+    }
+  }
+]

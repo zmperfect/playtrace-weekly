@@ -428,7 +428,8 @@
     "titleEn": "Plants vs. Zombies",
     "year": 2009,
     "genres": [
-      "策略"
+      "策略",
+      "塔防与阵地防守"
     ],
     "mechanics": [
       "分路塔防",
@@ -453,6 +454,14 @@
         "build": "做两行各四格，只放向日葵、豌豆和四波来客，每波提前亮出入口。",
         "playtest": "空行第一次亮出入口时，玩家还愿意在忙的那行补第二株向日葵吗？",
         "days": 1
+      },
+      {
+        "title": "迟到的援兵",
+        "keep": "眼前的防守和下一笔收入抢同一份预算。",
+        "change": "花掉阳光后要等运送小车把植物送到位，越靠前越慢。",
+        "build": "画两条传送带，给豌豆和向日葵共用一个车位，每轮只来三只虫。",
+        "playtest": "把车速减半，看看玩家会不会开始提前下单，或者干脆把豌豆种在后方。",
+        "days": 1
       }
     ],
     "yearNote": "按 2009 年 PC 原版收录，商店现列年度版。",
@@ -460,14 +469,32 @@
       "provider": "bilibili",
       "id": "BV1tA411Y7ny",
       "cid": 218717655,
-      "title": "【植物大战僵尸】原版中文版冒险模式攻略实况(附赠一点小游戏番外) · 1-3",
+      "title": "第一只僵尸来了，还能多种一株向日葵吗？",
       "creator": "你爱小蓝",
       "url": "https://www.bilibili.com/video/BV1tA411Y7ny/?p=3",
       "segment": {
         "start": 35,
-        "end": 60,
-        "cue": "看向日葵后面的资源栏，再看僵尸先进入哪一行。玩家在那一行补豌豆射手，火力沿着直线打出去。",
-        "method": "editor"
+        "end": 65,
+        "cue": "盯着最上面那行。第一只僵尸从右侧进场后，先数左边冒出了几株向日葵，再看第一颗豌豆飞出时，僵尸离它们还有多远。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 35,
+            "end": 43,
+            "label": "上路出现第一只僵尸"
+          },
+          {
+            "start": 43,
+            "end": 50,
+            "label": "左边补种向日葵"
+          },
+          {
+            "start": 50,
+            "end": 65,
+            "label": "豌豆沿上路射出，下方又来一只"
+          }
+        ]
       },
       "page": 3,
       "preview": {
@@ -482,9 +509,16 @@
           "cue": "注意豌豆弹道所在的草坪行与僵尸的走向。",
           "method": "official"
         }
-      }
+      },
+      "format": "初代冒险 · 1-3 · 实机"
     },
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3590/header.jpg?t=1777394124"
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3590/header.jpg?t=1777394124",
+    "defenseStudy": {
+      "group": "经典塔防",
+      "order": 1,
+      "edition": "初代 · 阳光与分路",
+      "rule": "第一只僵尸已经露头。先买向日葵的这一轮，最迟什么时候必须把下一份阳光换成豌豆射手？"
+    }
   },
   {
     "id": "ref-machinarium",

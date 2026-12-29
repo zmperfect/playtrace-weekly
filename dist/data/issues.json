@@ -3,6 +3,12 @@
     {
       "id": "2026-W53",
       "date": "2026-12-28",
+      "defenseStudy": {
+        "label": "11 款新选 + 5 款回看 · 4 组对照",
+        "title": "塔防与阵地防守",
+        "genre": "塔防与阵地防守",
+        "intro": "下一发炮弹，打怪还是拆箱？从《保卫萝卜》清障、《王国保卫战》堵桥到《穹顶守护者》转动激光，看看谁能多争取一次出手。再试试《边拆边守》，用两分钟守住城堡。"
+      },
       "cardStudy": {
         "label": "9 款新选 + 炉石传统对战 · 1 个试玩",
         "title": "卡牌对战",
@@ -1891,26 +1897,47 @@
             "塔防",
             "策略",
             "多人",
-            "气球塔防6"
+            "气球塔防6",
+            "气球塔防 6",
+            "BTD6"
           ],
           "genres": [
             "策略",
             "社交协作",
-            "休闲"
+            "休闲",
+            "塔防与阵地防守"
           ],
           "video": {
             "provider": "bilibili",
             "id": "BV1PM411Q7MB",
             "cid": 1320872703,
             "page": 1,
-            "title": "猴子草甸 · 一座塔如何照顾两段路",
+            "title": "两只猴子挤在路口，还要在身后补一座吗？",
             "creator": "小学生范桶桶",
-            "url": "https://www.bilibili.com/video/BV1PM411Q7MB/?p=1",
+            "url": "https://www.bilibili.com/video/BV1PM411Q7MB/",
             "segment": {
-              "start": 76,
-              "end": 98,
-              "cue": "先看 1:16 摆放时的圆形范围，再看左边的气球沿石路绕圈。约 1:30 红蓝气球绕过上方弯道，又经过场中央的猴子。留意哪些气球还能一路走向出口。",
-              "method": "editor"
+              "start": 148,
+              "end": 178,
+              "cue": "先看气球从左上方进场，红蓝交错的一串在路口消失了多少？点选猴子后，留意圆形射程和鼠标带来的新塔预览。最后一长排蓝气球能走多远？",
+              "basis": "visual",
+              "method": "editor",
+              "moments": [
+                {
+                  "start": 148,
+                  "end": 158,
+                  "label": "盯住第一段直路的红蓝气球"
+                },
+                {
+                  "start": 158,
+                  "end": 168,
+                  "label": "看射程圈和下方的新塔位"
+                },
+                {
+                  "start": 168,
+                  "end": 178,
+                  "label": "蓝气球连成一排，再看路口"
+                }
+              ]
             },
             "preview": {
               "provider": "steam",
@@ -1925,20 +1952,21 @@
                 "method": "official"
               },
               "url": "https://store.steampowered.com/app/960090/"
-            }
+            },
+            "format": "猴子草甸 · 第 9 至 11 波 · 实机"
           },
           "year": 2018,
           "yearNote": "Steam 平台发行年份",
           "yearSourceUrl": "https://store.steampowered.com/app/960090/",
           "review": {
-            "core": "选段里的猴子守在两段石路中间。气球从左侧进入，被打漏的继续绕圈。看着同一批气球再次靠近，塔位带来的第二次机会就看得见了。",
+            "core": "气球沿石路依次进场。蓝色气球破掉外层还会变成红色，射程能盖到好几段路的猴子有机会再次出手。盯住入口这一排，再看玩家把新塔放到哪里。",
             "appeal": "玩家 kanekiken486 特别记住了垃圾场那张图，玩家可以控制闸门碾过气球。路线给塔留下怎样的出手机会，有时也给玩家自己留下一次操作。",
-            "coreSourceUrl": "https://www.bilibili.com/video/BV1PM411Q7MB/?p=1&t=76",
+            "coreSourceUrl": "https://www.bilibili.com/video/BV1PM411Q7MB/&t=148",
             "appealSourceUrl": "https://steamcommunity.com/id/kanekiken486/recommended/960090/",
             "sources": [
               {
                 "label": "小学生范桶桶 · 猴子草甸实机",
-                "url": "https://www.bilibili.com/video/BV1PM411Q7MB/?p=1&t=76"
+                "url": "https://www.bilibili.com/video/BV1PM411Q7MB/&t=148"
               },
               {
                 "label": "Steam · kanekiken486 玩家长评",
@@ -1954,6 +1982,14 @@
               "build": "画一条回形路和三个塔位。每波放十个圆点，塔按固定节拍发射，结算显示漏过的数量。",
               "playtest": "第一轮漏球后，让试玩者指出想换到哪一格、预期会多打到哪一段，然后重跑验证。",
               "days": 1
+            },
+            {
+              "title": "气球接力",
+              "keep": "外层破裂后，里面还有目标要处理。",
+              "change": "第一座塔只能剥皮，第二座只打露出内芯的球。每波可以互换一次位置。",
+              "build": "一条折返跑道、两个圆圈和十二个双色球，结算区分没破皮和没收尾的球。",
+              "playtest": "先给一串慢球再换成快球，看玩家会不会把第二座移到回程。",
+              "days": 1
             }
           ],
           "issueUpdate": {
@@ -1966,6 +2002,12 @@
             "focus": "摆塔前显示的射程圆，要能帮玩家预判同一批气球绕回来时还有几次攻击机会。",
             "impact": "圆边看着盖住了两段路，第二段却只擦过一瞬。玩家漏掉气球后会怪塔不肯出手，也学不到下次该往哪里挪。",
             "test": "画一条回弯路，固定气球速度和塔的射速。让试玩者在三个塔位里选一个，先在纸上圈出第二次能打到的路段，再播放轨迹，对比预测和命中位置。"
+          },
+          "defenseStudy": {
+            "group": "经典塔防",
+            "order": 5,
+            "edition": "气球塔防 6 · 射程与弯道",
+            "rule": "画一个圈，把入口、横路和回头弯尽量装进去。入口再挤一只猴子和后面再放一只，哪种更能接住先头漏下来的气球？"
           }
         },
         {

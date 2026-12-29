@@ -1,5 +1,6 @@
 "use strict";
 
+const defenseTag = "塔防与阵地防守";
 const cardTag = "卡牌对战";
 const autoTag = "自走棋与自动战斗";
 const tabletopTag = "棋牌与桌游";
@@ -102,10 +103,10 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", cardTag, deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
-const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
+const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", defenseTag, slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", cardTag, deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
+const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre], ["TD", defenseTag]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
-const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
+const genreAliases = new Map([...genreByCode, ["塔防", defenseTag], ["TOWER DEFENSE", defenseTag], ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
 const genreIntros = new Map([
   [quickGenre, "《One Finger Death Punch 2》让你用左右两键打出一串动作，《瓦力欧制造》让你几秒换一个任务，《超级食肉男孩》让你失误后立刻再跳。挑一段实机，看看从按键到下一次决定，中间等了多久。"],
   [slgGenre, "《文明 V》里，看前排换防时有没有给伤兵留出退路。《陷阵之志》里，试着预判敌人被推开一格后会打中哪里。《超越光速》里，留意护盾掉线时，玩家从哪个系统调电、派谁去修。"],
@@ -118,6 +119,7 @@ const referenceFiles = [
   { name: "award-selections", label: "奖项选游" },
   { name: "action-studies", label: "动作手感选游" },
   { name: "art-studies", label: "美术与画风" },
+  { name: "defense-studies", label: defenseTag },
   { name: "card-studies", label: cardTag },
   { name: "auto-studies", label: autoTag },
   { name: "tabletop-studies", label: tabletopTag },
@@ -171,7 +173,8 @@ function genresOf(game) {
     ? game.genres.filter(genre => typeof genre === "string" && genre.trim()).map(genre => genre.trim())
     : tagsOf(game).filter(tag => libraryGenres.includes(tag));
   if (genres.includes(racingTag) || genres.includes(simulationTag)) genres.push(vehicleTag);
-  return genres.length ? [...new Set(genres)] : ["其他"];
+  if (game.defenseStudy) genres.push(defenseTag);
+  return genres.length ? [...new Set(genres.map(g => g === "塔防" ? defenseTag : g))] : ["其他"];
 }
 
 function mergeAwards(...lists) {
@@ -263,6 +266,7 @@ function rebuildLibrary() {
       row.reference = game;
       row.referenceLabel = source.name === "award-selections" ? "奖项选游" : "历年参考";
     }
+    if (game.defenseStudy) row.defenseStudy = game.defenseStudy;
     if (game.cardStudy) row.cardStudy = game.cardStudy;
     if (game.autoStudy) row.autoStudy = game.autoStudy;
     if (game.tabletopStudy) row.tabletopStudy = game.tabletopStudy;
@@ -454,10 +458,14 @@ function showGenreOptions(section, filters, games) {
 
 function genreLinks(game) {
   const box = element("span", "genre-links");
+  const current = inLibrary() ? libraryFilters() : {};
   for (const genre of genresOf(game)) {
     const label = genreLabels.get(genre) || genre;
     const link = element("a", "genre-link", label);
-    link.href = libraryUrl({ ...(inLibrary() && genre !== artTag && !studyTopics.has(genre) && !selectionFilters.has(genre) ? libraryFilters() : {}), genre });
+    const filters = genre === artTag || studyTopics.has(genre) || selectionFilters.has(genre) ? {} : { ...current };
+    // A subgroup belongs to its own collection, even when one game occurs in both.
+    if (genre !== current.genre && studyCollections.get(current.genre)?.questions.has(current.q)) delete filters.q;
+    link.href = libraryUrl({ ...filters, genre });
     link.setAttribute("aria-label", `在游戏库查看${label}游戏`);
     link.addEventListener("click", () => { if (detail.open) detail.close(); });
     box.append(link);
@@ -883,7 +891,9 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
 }
 
 function filteredLibrary(filters) {
-  const terms = filters.q.normalize("NFKC").toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+  const query = filters.q.normalize("NFKC").toLocaleLowerCase().trim();
+  const terms = genreAliases.has(query.toUpperCase()) ? [query] : query.split(/\s+/).filter(Boolean);
+  const defenseGroup = defenseQuestions.has(query);
   return libraryRows.filter(game => {
     const year = releaseYear(game);
     const genres = genresOf(game);
@@ -901,12 +911,15 @@ function filteredLibrary(filters) {
       const [start, end] = filters.period.split("-").map(Number);
       if (!year || !Number.isInteger(start) || !Number.isInteger(end) || year < start || year > end) return false;
     }
+    if (defenseGroup) return game.defenseStudy?.group === query;
     if (!terms.length) return true;
     const reference = game.reference || {};
     const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
       ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
       game.video?.title, game.video?.segment?.cue,
+      game.defenseStudy?.group, game.defenseStudy?.rule, game.defenseStudy?.edition,
+      game.defenseStudy?.video?.title, game.defenseStudy?.video?.segment?.cue,
       game.cardStudy?.group, game.cardStudy?.rule, game.cardStudy?.edition,
       game.autoStudy?.group, game.autoStudy?.rule, game.autoStudy?.edition,
       game.tabletopStudy?.group, game.tabletopStudy?.rule, game.tabletopStudy?.edition,
@@ -931,6 +944,13 @@ const stealthQuestions = new Map([
   ["接敌与反击", "《食蛇者》里等前路露出空当，《崛起》里等对手准备出招。两种等待各看哪个动作？"]
 ]);
 
+const defenseQuestions = new Map([
+  ["经典塔防", "《植物大战僵尸》里，下一份阳光还够种向日葵吗？《保卫萝卜》里，炮塔还能再打几下障碍？盯住走在最前面的敌人，猜猜什么时候必须补防。"],
+  ["策略部署", "《王国保卫战》里移动集结点，《明日方舟》里决定干员的朝向。把敌人拦在拐角前后，身后能帮忙的远程火力差多少？"],
+  ["动作塔防", "《兽人必须死！3》里可以转身补射，《穹顶守护者》里还得先从地下赶回来。漏掉第一只怪时，玩家本人离最危险的地方有多远？"],
+  ["融合创新", "《塔楼战术：解放》里合塔会空出旧位置，《箭之岛》里一块弯路能让敌人再次走进射程。盯着同一段路，出手前后能打到它的塔多了还是少了？"]
+]);
+
 const cardQuestions = new Map([
   ["连锁与反制", "把两款《游戏王》暂停在对手能响应的那一刻。现在交掉反制，下一张关键牌谁来挡？再看《影之诗》里，主动进化能不能把压力推回去。"],
   ["资源与节奏", "对照《炉石传说》和《万智牌竞技场》，回合结束前要不要花光费用？再看《昆特牌》和《符文之地传说》，什么时候值得主动让出行动机会？"],
@@ -951,11 +971,15 @@ const tabletopQuestions = new Map([
   [diceGroup, "《大富翁4》里，少掷一颗骰子有机会停在自家门口。《超级马力欧派对 空前盛会》里，抢先赶到星星旁却可能没钱买。掷骰前先猜，这一轮你想走多远？"]
 ]);
 
-function collectionNavigation(nav, filters, field) {
-  const tabletop = filters.genre === tabletopTag;
-  const auto = filters.genre === autoTag;
-  const cards = filters.genre === cardTag;
-  const questions = cards ? cardQuestions : auto ? autoQuestions : tabletop ? tabletopQuestions : stealthQuestions;
+const studyCollections = new Map([
+  [defenseTag, { field: "defenseStudy", questions: defenseQuestions, back: "返回塔防专题" }],
+  [cardTag, { field: "cardStudy", questions: cardQuestions, back: "返回卡牌专题" }],
+  [autoTag, { field: "autoStudy", questions: autoQuestions, back: "返回自走棋专题" }],
+  [tabletopTag, { field: "tabletopStudy", questions: tabletopQuestions, back: "返回棋牌专题" }],
+  [stealthTag, { field: "stealthStudy", questions: stealthQuestions, back: "返回潜行专题" }]
+]);
+
+function collectionNavigation(nav, filters, { field, questions, back }) {
   const groups = element("div", "race-groups");
   const pool = filteredLibrary({ ...filters, q:"" });
   for (const group of ["", ...questions.keys()]) {
@@ -965,12 +989,13 @@ function collectionNavigation(nav, filters, field) {
     if (filters.q === group) a.setAttribute("aria-current","page");
     groups.append(a);
   }
-  const gallery = element("a", "race-launch", filters.view ? (cards ? "返回卡牌专题" : auto ? "返回自走棋专题" : tabletop ? "返回棋牌专题" : "返回潜行专题") : "查看专题画廊");
+  const gallery = element("a", "race-launch", filters.view ? back : "查看专题画廊");
   gallery.href = libraryUrl({...filters, view:filters.view ? "" : "art", style:"", level:"", focus:""});
   nav.replaceChildren();
-  if (cards && !filters.view) nav.append(laneDuelFeature());
-  if (auto && !filters.view) nav.append(autoArenaFeature());
-  if (tabletop && !filters.view) {
+  if (filters.genre === defenseTag && !filters.view) nav.append(breakGuardFeature());
+  if (filters.genre === cardTag && !filters.view) nav.append(laneDuelFeature());
+  if (filters.genre === autoTag && !filters.view) nav.append(autoArenaFeature());
+  if (filters.genre === tabletopTag && !filters.view) {
     const games = element("div", "tabletop-games");
     if (!filters.q || filters.q === "听牌与和牌" || filters.q === "牌型与倍率") games.append(mahjongRushFeature());
     if (!filters.q || filters.q === diceGroup) games.append(diceTownFeature());
@@ -1022,7 +1047,7 @@ function refreshLibraryResults() {
   const genreTitle = selection ? filters.genre || filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const galleryHeading = filters.focus === "real" ? "写实的八种风景" : artTag;
   const vehicles = vehicleTopics.includes(filters.genre);
-  const collection = filters.genre === cardTag ? "cardStudy" : filters.genre === autoTag ? "autoStudy" : filters.genre === tabletopTag ? "tabletopStudy" : filters.genre === stealthTag ? "stealthStudy" : "";
+  const collection = studyCollections.get(filters.genre);
   const heading = vehicles || collection ? filters.genre : gallery ? galleryHeading : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   const intro = document.getElementById("library-intro");
@@ -1049,7 +1074,7 @@ function refreshLibraryResults() {
   document.getElementById("library-cs-compare").hidden = gallery || filters.genre !== fpsTag;
   document.getElementById("library-popcorn").hidden = gallery || filters.genre !== quickGenre;
   const options = document.getElementById("library-options");
-  const view = gallery ? "art" : collection ? collection : vehicles ? "vehicles" : selection ? "selection" : studyView ? "study" : "library";
+  const view = gallery ? "art" : collection ? collection.field : vehicles ? "vehicles" : selection ? "selection" : studyView ? "study" : "library";
   refreshArtFilters(filters, results, intro, options);
   document.getElementById("art-tools").hidden = (vehicles || collection) && !gallery;
   const raceNav = document.getElementById("racing-nav");
@@ -1058,6 +1083,7 @@ function refreshLibraryResults() {
     document.getElementById("library-genres").hidden = true;
     results.classList.add("art-grid");
     intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
+      filters.genre === defenseTag ? "16 款游戏，四组对照。先猜哪一路会漏怪，再看半分钟实机。试试《边拆边守》，亲手决定炮塔何时从障碍物转向敌人。" :
       filters.genre === cardTag ? "10 款游戏，三组对照。出牌前先猜对手下一步，再看半分钟实机。点游戏名读玩法、测评和原型点子。" :
       filters.genre === autoTag ? "9 款游戏，三组对照。先猜谁会吃到第一击，再用半分钟看答案。点游戏名可读玩法、测评和原型点子。" :
       filters.genre === tabletopTag && filters.q === diceGroup ? "掷骰与地图经营 · 6 款游戏。沿街买地、抢星星、赶火车，看看同一个点数落到不同的棋盘上，下一步会怎么选。" :
@@ -1118,8 +1144,9 @@ function refreshLibraryResults() {
   }
   notice.hidden = !notice.childNodes.length;
   if (collection && games.length) {
-    games.sort((a,b) => (a[collection]?.order ?? Infinity) - (b[collection]?.order ?? Infinity));
-    results.replaceChildren(...games.map(game => artCard(game, collection)));
+    const { field } = collection;
+    games.sort((a,b) => (a[field]?.order ?? Infinity) - (b[field]?.order ?? Infinity));
+    results.replaceChildren(...games.map(game => artCard(game, field)));
     return;
   }
   if (vehicles && games.length) {

@@ -305,23 +305,25 @@ function artCard(game, collection) {
   const article = element("article", "library-card art-card");
   const brief = game.artBrief;
   const race = game.raceStudy;
-  const study = game[collection] || game.autoStudy || game.tabletopStudy || game.cardStudy || game.stealthStudy;
-  const video = race?.video || game.video;
+  const study = game[collection] || game.autoStudy || game.tabletopStudy || game.cardStudy || game.stealthStudy || game.defenseStudy;
+  const video = study?.video || race?.video || game.video;
   const header = element("div", "library-card-head");
   const names = element("div");
   const title = element("h3");
   title.append(openButton(game, "", game.title));
   names.append(title);
   const year = releaseYear(game);
-  const genres = genresOf(game).filter(g => g !== artTag).slice(0,3);
-  names.append(element("p", "art-year", [year, race?.group || study?.group, race?.edition || study?.edition, (game.autoStudy || game.tabletopStudy || game.cardStudy) && game.releaseStatus, ...genres.filter(g => g !== tabletopTag && g !== autoTag && g !== cardTag)].filter(Boolean).join(" · ")));
+  const genres = genresOf(game).filter(g => ![artTag, tabletopTag, autoTag, cardTag, defenseTag].includes(g)).slice(0,3);
+  const groupedStudy = game.autoStudy || game.tabletopStudy || game.cardStudy || game.defenseStudy;
+  names.append(element("p", "art-year", [year, race?.group || study?.group, race?.edition || study?.edition, groupedStudy && game.releaseStatus, ...genres].filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
   article.append(artPictures(game, media));
   // Some mobile entries use a screenshot strip as their video link in the list.
   // The gallery already shows these frames above, so only keep the link and cue.
-  const watch = game.gallery ? element("section", "watch") : videoSection({ ...game, video }, article, media);
-  if (game.gallery) {
+  const galleryOnly = game.gallery && !study?.video;
+  const watch = galleryOnly ? element("section", "watch") : videoSection({ ...game, video }, article, media);
+  if (galleryOnly) {
     const part = selectedSegment(game.video);
     const url = safeUrl(game.video?.url);
     if (part && url) {
@@ -352,8 +354,8 @@ function artCard(game, collection) {
     article.append(source);
   }
   if (study) {
-    article.append(element("h4", "study-title", video.title), watch,
-      element("p", game.autoStudy || game.tabletopStudy || game.cardStudy ? "stealth-rule tabletop-rule" : "stealth-rule", study.rule));
+    article.append(element("h4", "study-title", video?.title || "观察提示"), watch,
+      element("p", groupedStudy ? "stealth-rule tabletop-rule" : "stealth-rule", study.rule));
     if (game.feelStudy) {
       const trial = element("a","guide-back","进入动作手感 · 试玩弹反 A/B");
       trial.href = libraryUrl({genre:feelTag,q:game.title});
