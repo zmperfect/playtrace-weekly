@@ -47,6 +47,12 @@ def validate(game):
     assert all(game["designChallenge"].get(k) for k in ("focus", "impact", "test")), key
     assert game["criticNote"]["text"] and game["criticNote"]["label"], key
     urls = [game["criticNote"]["url"], game["sourceUrl"], game["yearSourceUrl"], art["source"], *art["shots"]]
+    awards = set()
+    for record in game.get("awards", []):
+        award = (record["year"], record["event"], record["category"])
+        assert award not in awards and record["status"] in {"winner", "nominee"}, (key, award)
+        awards.add(award)
+        urls.append(record["url"])
     assert len(game["designNote"]["sections"]) >= 3, key
     for section in game["designNote"]["sections"]:
         assert section["sources"] and section["text"] and section["heading"], key
@@ -73,7 +79,22 @@ def main():
     entries = load(DATA / "picks.json")
     groups = Counter(g["pickStudy"]["group"] for g in entries)
     frontend = (DIST / "picks.js").read_text(encoding="utf-8")
-    assert all(f'"{g}"' in frontend for g in groups)
+    # The reader uses two maps with JSON literals. Check the actual entries
+    # rather than matching a name somewhere in the source or a comment.
+    def read_map(name):
+        prefix = f"const {name} = new Map(Object.entries("
+        assert frontend.count(prefix) == 1, name
+        data, _ = json.JSONDecoder().raw_decode(frontend.split(prefix, 1)[1].lstrip())
+        return data
+
+    questions = read_map("pickQuestions")
+    families = read_map("pickFamilies")
+    assert set(questions) == set(groups) and all(q.strip() for q in questions.values()), "Missing group prompts"
+    assert all(isinstance(items, list) and items for items in families.values())
+    assert not set(families).intersection(groups), "Overlapping category and group names"
+    members = Counter(item for items in families.values() for item in items)
+    assert members == Counter(groups.keys()), "Unassigned, duplicated or unknown group"
+    assert set(groups.values()) == {3}, "Each comparison needs three distinct picks"
     ids, stores, frames, videos = set(), set(), set(), set()
     for path in DATA.glob("*.json"):
         if path.name in {"picks.json", "issues.json"}:
@@ -96,7 +117,7 @@ def main():
         assert key not in videos, g["id"]
         videos.add(key)
     assert sorted(g["pickStudy"]["order"] for g in entries) == list(range(1, len(entries) + 1))
-    print(f"{len(entries)} games / {len(groups)} groups / {len(videos)} clips / {len(frames)} screenshots")
+    print(f"{len(entries)} games / {len(groups)} groups / {len(videos)} clips / {len(frames)} images")
 
 
 if __name__ == "__main__":

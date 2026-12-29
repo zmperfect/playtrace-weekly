@@ -23,7 +23,9 @@ function artFilters() {
     select.id = "art-" + key;
     field.append(element("span", "", label), select);
     select.addEventListener("change", () => {
-      const hash = libraryUrl({ ...libraryFilters(), [key]: select.value });
+      const filters = libraryFilters();
+      const fieldKey = key === "genre" && filters.genre === picksTag ? "play" : key;
+      const hash = libraryUrl({ ...filters, [fieldKey]: select.value });
       if (hash !== location.hash) history.pushState(null, "", hash);
       refreshLibraryResults();
     });
@@ -62,7 +64,7 @@ function refreshArtFilters(filters, results, intro, options) {
   list.textContent = "回到游戏库";
   featured.href = libraryUrl({ genre: artTag });
   all.href = libraryUrl(gallery && !filters.focus ? { view:"art" } : { ...filters, view:"art", focus:"" });
-  list.href = libraryUrl({ ...filters, view:"", focus:"" });
+  list.href = filters.genre === picksTag ? "#library" : libraryUrl({ ...filters, view:"", focus:"" });
   list.hidden = !gallery;
   const scope = filters.focus === "real" ? real : filters.focus ? featured : all;
   for (const link of [featured, real, all]) {
@@ -97,7 +99,11 @@ function refreshArtFilters(filters, results, intro, options) {
   realism.hidden = !gallery;
   if (gallery) {
     const genres = [...new Set([...libraryGenres, ...libraryRows.flatMap(genresOf)])].filter(g => g !== artTag);
-    fill(play, "genre", "全部玩法", genres, genresOf);
+    if (filters.genre === picksTag) {
+      fill(play, "play", "全部玩法", genres.filter(g => g !== picksTag), genresOf);
+    } else {
+      fill(play, "genre", "全部玩法", genres, genresOf);
+    }
     const base = { ...filters, focus: "", style: "" };
     const pool = filteredLibrary(base);
     realism.replaceChildren(element("strong", "", "全库写实"));
@@ -370,7 +376,7 @@ function artCard(game, collection) {
       article.append(watchLink(url.href, label, game.title + " · " + label));
     }
     const more = element("details", "combat-more");
-    more.append(element("summary","","玩法拆解、测评、制作难点与原型点子"),
+    more.append(element("summary","",game.pickStudy ? "玩法拆解、媒体观察、制作难点与原型点子" : "玩法拆解、测评、制作难点与原型点子"),
       referenceDigest(game,true),designChallenge(game,"h4"),prototypeIdeas(game,"h4"));
     article.append(more);
     if (brief) article.append(artNotes(game));

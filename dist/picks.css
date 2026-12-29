@@ -6,6 +6,9 @@
 .pick-families a span{font-size:12px;opacity:.8;font-variant-numeric:tabular-nums}
 .pick-groups{margin-top:4px;border-left:3px solid #a8bb8d;padding-left:10px}
 .pick-groups a{font-size:13px;padding:6px 10px;gap:3px}
+.pick-applied{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+.pick-applied a{display:inline-flex;align-items:center;min-height:36px;padding:5px 10px;background:#edf1e3;border:1px solid #bbc6ab;border-radius:6px;color:#314522;font-size:13px;font-weight:650;text-decoration:none;overflow-wrap:anywhere}
+.pick-applied a:hover,.pick-applied a:focus-visible{background:#e3ecd4;border-color:#728462}
 .pick-surprise{background:transparent;color:#425d2f;font-size:13px;font-weight:700;padding:8px 0;text-decoration:underline;text-underline-offset:4px}
 .pick-surprise:hover{color:#203c13}
 .pick-reception{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;margin:10px 0 3px;color:#475343;font:600 13px/1.4 var(--sans);font-variant-numeric:tabular-nums}

@@ -23,7 +23,11 @@ const pickQuestions = new Map(Object.entries({
   "放置与增量": "如果十秒钟都不操作，哪一项还在增长？再点一下，看看自己刚刚省掉了哪一步。",
   "物品与整理": "把眼前的物件挪一格。它会让图案完整、让邻座满意，还是让下一次攻击更强？",
   "单键与鼠标": "看手松开的那一下。方块落地、长号断音、攀岩者失去支点，哪一种最容易预判后果？",
-  "街机与冲分": "只盯紧一个数字，试着决定什么时候出手。你更在意离过关还差几分、还剩几次，还是还能撑几秒？"
+  "街机与冲分": "只盯紧一个数字，试着决定什么时候出手。你更在意离过关还差几分、还剩几次，还是还能撑几秒？",
+  "角色与抉择": "遇到同一个难题，换一种身份会改变什么？看看酒馆里的一句追问、战场上的一次出手和分身的一段回忆。",
+  "日式冒险": "记住下一位行动者的位置，等镜头转回来。出招顺序、角色脚下的圆圈、场景边线，谁在帮你保持方向感？",
+  "视觉小说": "给角色回一条短信、端一杯饮料、反驳一句话。哪种操作最像你真的在和对面的人交流？",
+  "电影化叙事": "试着在提示出现前找出那一刻改变了什么。是多出一句能说的话、重新获得一件东西，还是被人记住了态度？"
 }));
 const pickFamilies = new Map(Object.entries({
   "动作对战": [
@@ -60,12 +64,29 @@ const pickFamilies = new Map(Object.entries({
     "恐怖与心理"
   ],
   "故事角色": [
+    "角色与抉择",
+    "日式冒险",
+    "视觉小说",
+    "电影化叙事",
     "互动叙事"
   ]
 }));
 
+// A cached reader may fall back to a newer unversioned archive after a deploy.
+// Keep its extra groups selectable without changing the editorial taxonomy.
+let availablePickFamilies = pickFamilies;
+function refreshPickFamilies(games) {
+  const known = new Set([...pickFamilies.values()].flat());
+  const extra = new Set();
+  for (const game of games) {
+    const group = game.pickStudy?.group;
+    if (group && !known.has(group)) extra.add(group);
+  }
+  availablePickFamilies = extra.size ? new Map([...pickFamilies, ["新增玩法", [...extra]]]) : pickFamilies;
+}
+
 function pickFamily(group) {
-  for (const [name, groups] of pickFamilies) {
+  for (const [name, groups] of availablePickFamilies) {
     if (name === group || groups.includes(group)) return name;
   }
   return "";
@@ -73,7 +94,7 @@ function pickFamily(group) {
 
 function matchesPickGroup(group, game) {
   const specific = game.pickStudy?.group;
-  return specific === group || pickFamilies.get(group)?.includes(specific);
+  return specific === group || availablePickFamilies.get(group)?.includes(specific);
 }
 
 const pickOrders = new Map([
@@ -85,6 +106,7 @@ function pickFilters(params, genre) {
   const group = params.get("group"), sort = params.get("sort");
   return {
     group: pickFamily(group) ? group : "",
+    play: params.get("play") || "",
     sort: pickOrders.has(sort) ? sort : "",
     likes: ["10000", "50000", "100000"].includes(params.get("likes")) ? params.get("likes") : ""
   };
@@ -135,7 +157,7 @@ function pickNavigation(nav, filters) {
     parent.append(a);
   }
   chip(families, "", "全部", pool.length, !selected);
-  for (const [name, members] of pickFamilies) {
+  for (const [name, members] of availablePickFamilies) {
     const total = members.reduce((n, group) => n + (counts.get(group) || 0), 0);
     if (!total && name !== selected) continue;
     chip(families, name, name, total, name === selected);
@@ -179,5 +201,17 @@ function pickNavigation(nav, filters) {
   }
   nav.replaceChildren(options, families);
   if (groups.childElementCount) nav.append(groups);
+  if (!filters.view) {
+    const applied = element("div", "pick-applied");
+    for (const [key, label] of [["play", "玩法"], ["style", "画风"], ["level", "小样难度"]]) {
+      if (!filters[key]) continue;
+      const text = label + " · " + filters[key];
+      const remove = element("a", "", text + " ×");
+      remove.href = libraryUrl({ ...filters, [key]: "" });
+      remove.setAttribute("aria-label", "移除筛选 " + text);
+      applied.append(remove);
+    }
+    if (applied.childElementCount) nav.append(applied);
+  }
   if (pickQuestions.has(filters.group)) nav.append(element("p","stealth-pair",pickQuestions.get(filters.group)));
 }

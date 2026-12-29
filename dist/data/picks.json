@@ -1399,6 +1399,20 @@
         "category": "Game Beyond Entertainment",
         "status": "nominee",
         "url": "https://www.bafta.org/awards/games/game-beyond-entertainment/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "New Intellectual Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2024"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2023,
+        "category": "Games for Impact",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2023/12/the-game-awards-2023-winners-announced"
       }
     ],
     "core": "听不懂塔里的人说话，就看他们在做什么。给反复出现的符号写上暂译，把符号与笔记里的图画配对。整页猜对以后，原来读不懂的路牌和对话也有了意思。",
@@ -3128,6 +3142,13 @@
         "category": "Narrative",
         "status": "nominee",
         "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Strategy Game",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
       }
     ],
     "core": "在极寒里围着燃煤的能量塔盖房，派人采煤、打猎、建造。人手有限，调工人去补一种库存，另一处就可能停工。你还要决定签什么法令、答应居民什么，以及能否在期限前兑现。",
@@ -4101,6 +4122,13 @@
         "category": "Multiplayer",
         "status": "nominee",
         "url": "https://www.bafta.org/awards/games/multiplayer/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "British Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
       }
     ],
     "core": "一边看订单，一边分头切菜、煮饭、装盘、洗碗。有人守着炉子，另一个人可以隔着空隙把生料扔过去。厨房一分开，刚才还只管切菜的人可能就得接过整张订单。",
@@ -4324,6 +4352,13 @@
         "category": "Best Debut",
         "status": "nominee",
         "url": "https://gamechoiceawards.com/archive-gdca-2016/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Debut Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
       }
     ],
     "core": "一位玩家看着倒计时和一组虚构谜题，另一位只能翻手册，看不到屏幕。两个人得把难以叫出名字的符号、颜色和位置说给对方听，再确认双方理解的是同一件事。",
@@ -4557,6 +4592,62 @@
         "category": "Best Multiplayer",
         "status": "nominee",
         "url": "https://www.gematsu.com/2025/11/the-game-awards-2025-nominees-announced"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "New Intellectual Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Technical Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://gdconf.com/article/clair-obscur-expedition-33-leads-with-eight-nominations-at-2026-game-developers-choice-awards/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gdconf.com/article/clair-obscur-expedition-33-leads-with-eight-nominations-at-2026-game-developers-choice-awards/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://gdconf.com/article/clair-obscur-expedition-33-leads-with-eight-nominations-at-2026-game-developers-choice-awards/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Best Technology",
+        "status": "nominee",
+        "url": "https://gdconf.com/article/clair-obscur-expedition-33-leads-with-eight-nominations-at-2026-game-developers-choice-awards/"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Online Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=789"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Outstanding Achievement in Audio Design",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=789"
       }
     ],
     "core": "两位玩家扮演作家米欧和佐伊，穿梭于科幻故事和奇幻故事。每章给两人不同的能力。一个人能把小机器人组成船，另一人操作的球就有了过水的办法。下一段路，两人又要重新找出彼此能帮上什么忙。",
@@ -5336,6 +5427,13 @@
         "category": "Best Fighting",
         "status": "winner",
         "url": "https://thegameawards.com/rewind/year-2021"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2022,
+        "category": "Fighting Game of the Year",
+        "status": "winner",
+        "url": "https://www.interactive.org/awards/2022_25th_awards.asp"
       }
     ],
     "core": "近距离对打时，先试出对手什么时候想动。在他出招时抢先命中，可以趁短暂的慢动作接下一手。持续把人压到版边还能打碎墙壁，把战斗送往新区域，换来一段临时强化。",
@@ -5725,6 +5823,13 @@
         "category": "Best Independent Game",
         "status": "nominee",
         "url": "https://www.gematsu.com/2025/11/the-game-awards-2025-nominees-announced"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Best Visual Art",
+        "status": "nominee",
+        "url": "https://gdconf.com/article/clair-obscur-expedition-33-leads-with-eight-nominations-at-2026-game-developers-choice-awards/"
       }
     ],
     "core": "横向推进，把敌人挑到空中，趁他撞墙弹回时再接一招。对手挥击时也可以迎上去拼招打断。双人合作时，一边负责把目标送上去，另一边接住下落路线，两个人能合打一串连击。",
@@ -6736,6 +6841,48 @@
         "category": "New Intellectual Property",
         "status": "nominee",
         "url": "https://www.bafta.org/awards/games/?award-year=2024"
+      },
+      {
+        "event": "GDCA",
+        "year": 2024,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2024/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2024,
+        "category": "Best Debut",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2024/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2024,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2024/"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2023,
+        "category": "Best Independent Game",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2023/12/the-game-awards-2023-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2023,
+        "category": "Best Debut Indie Game",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2023/12/the-game-awards-2023-winners-announced"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2024,
+        "category": "Outstanding Achievement for an Independent Game",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2024&idGameDeveloper=865"
       }
     ],
     "core": "开船找鱼群，趁指针扫过绿区按键加快收线，把长短各异的鱼塞进船舱。回港卖鱼、换渔具、添引擎，再去更远的海域。偏偏有些鱼天黑才出现，晚归又容易在海上看见怪事。",
@@ -7510,7 +7657,36 @@
     "sourceUrl": "https://www.valheimgame.com/news/valheim-1-0-has-arrived-/",
     "url": "https://store.steampowered.com/app/892970/",
     "action": "查看 Steam 商店",
-    "awards": [],
+    "awards": [
+      {
+        "event": "GDCA",
+        "year": 2022,
+        "category": "Audience Award",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2022/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2022,
+        "category": "Best Debut",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2022/"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Best Multiplayer",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2021/11/the-game-awards-2021-nominees-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Best Debut Indie",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2021/11/the-game-awards-2021-nominees-announced"
+      }
+    ],
     "core": "在程序生成的北欧神话世界里搭长屋、配食物、造船，独自或结伴进入更危险的区域。带回来的材料能解锁武器和食谱，下一次远行前还要安排一路的补给和回程运货。",
     "lesson": "打不过一群怪，回家也许该先升级厨房。三份食物决定能扛几下、能连着跑多远。玩家在灶台边挑的那几口吃的，到了雪山上就成了多翻滚一次、多挡一击的底气。",
     "criticNote": {
@@ -7923,7 +8099,29 @@
     "sourceUrl": "https://store.steampowered.com/app/2198150/",
     "url": "https://store.steampowered.com/app/2198150/",
     "action": "查看 Steam 商店",
-    "awards": [],
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2025,
+        "category": "Technical Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2025"
+      },
+      {
+        "event": "GDCA",
+        "year": 2025,
+        "category": "Best Debut",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2025/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2025,
+        "category": "Best Technology",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2025/"
+      }
+    ],
     "core": "在一片空地上拖出房屋、城墙、小路和水池，拉高屋顶，挪动窗户。小路穿过高墙，墙上就多了一道拱门。继续拓宽路面或压低墙头，柱子、栅栏和门也跟着变。",
     "lesson": "本来只是想把小路画完，发现墙自己开了门，又忍不住把路挪来挪去。玩家画出的每一笔，既在搭场景，也在试探这些材料碰到一起还会发生什么。",
     "criticNote": {
@@ -8890,6 +9088,41 @@
         "category": "Innovation in Game Design",
         "status": "winner",
         "url": "https://www.destructoid.com/reviews/destructoid-review-braid/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2009,
+        "category": "Innovation Award",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2009/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2009,
+        "category": "Game Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2009/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2009,
+        "category": "Writing",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2009/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2009,
+        "category": "Best Downloadable Game",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2009/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2009,
+        "category": "Best Debut",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2009/"
       }
     ],
     "core": "在横版关卡里收集拼图，跳失误了可以随时倒带。后来有些东西会留在原处，有些场景的时间还跟着你左右移动。每一关都得先弄清这一次倒带会留下什么。",
@@ -9078,6 +9311,27 @@
         "category": "Debut Game",
         "status": "nominee",
         "url": "https://www.bafta.org/awards/games/debut-game/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "EE Game of the Year",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Best Debut Indie",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2021/11/the-game-awards-2021-nominees-announced"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2022,
+        "category": "Outstanding Achievement in Story",
+        "status": "nominee",
+        "url": "https://www.interactive.org/awards/2022_25th_awards.asp"
       }
     ],
     "core": "古罗马城里只要一人犯罪，所有人都会遭殃。走访居民，追查谁在什么时候做了什么。灾难发生后赶回神庙重开这一天，带着记忆和手里的物品提前干预。",
@@ -9682,6 +9936,55 @@
         "category": "Innovation Award",
         "status": "nominee",
         "url": "https://gamechoiceawards.com/archive-gdca-2018/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2018,
+        "category": "Game Innovation",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2018"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2018,
+        "category": "Music",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2018"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2017,
+        "category": "Best Narrative",
+        "status": "winner",
+        "url": "https://www.shacknews.com/article/102422/the-game-awards-2017-full-list-of-winners"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2017,
+        "category": "Best Independent Game",
+        "status": "nominee",
+        "url": "https://www.shacknews.com/article/102422/the-game-awards-2017-full-list-of-winners"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2017,
+        "category": "Games for Impact",
+        "status": "nominee",
+        "url": "https://www.shacknews.com/article/102422/the-game-awards-2017-full-list-of-winners"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2018,
+        "category": "Outstanding Achievement in Game Direction",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/video_game_details.asp?idAward=2018&idGame=1597"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2018,
+        "category": "Outstanding Achievement in Story",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/video_game_details.asp?idAward=2018&idGame=1597"
       }
     ],
     "core": "回到一栋不断加盖的老宅，翻看屋主留下的物品，再亲手做一件属于这位家人的事。荡秋千、翻漫画、在流水线上干活，每段记忆都换一套简短的操作。",
@@ -9882,6 +10185,118 @@
         "category": "Best Game",
         "status": "nominee",
         "url": "https://www.bafta.org/awards/games/best-game/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Animation",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Audio Achievement",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Music",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "New Intellectual Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Best Debut",
+        "status": "nominee",
+        "url": "https://gdconf.com/article/clair-obscur-expedition-33-leads-with-eight-nominations-at-2026-game-developers-choice-awards/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://gdconf.com/article/clair-obscur-expedition-33-leads-with-eight-nominations-at-2026-game-developers-choice-awards/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Social Impact Award",
+        "status": "nominee",
+        "url": "https://gdconf.com/article/clair-obscur-expedition-33-leads-with-eight-nominations-at-2026-game-developers-choice-awards/"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Best Debut Indie Game",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2025/12/the-game-awards-2025-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Players' Voice",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2025/12/the-game-awards-2025-winners-announced"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Adventure Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=910"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=910"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Outstanding Achievement in Art Direction",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=910"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Outstanding Achievement in Character - Courtney/Invisigal",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=910"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Outstanding Achievement in Character - Robert Robertson III/ Mecha Man",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=910"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Outstanding Achievement for an Independent Game",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=910"
       }
     ],
     "core": "值班时先读警情，再把擅长谈判、战斗或机动的队员派到合适的地点。队员赶路、工作和休整都要时间。下班后，你还得面对刚刚亲手排进同一队的几个人。",
@@ -10121,6 +10536,62 @@
         "category": "Best Design",
         "status": "nominee",
         "url": "https://gamechoiceawards.com/archive-gdca-2023/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2023,
+        "category": "Music",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2023"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2022,
+        "category": "Best Indie",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2022/12/the-game-awards-2022-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2022,
+        "category": "Best Action / Adventure",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2022/12/the-game-awards-2022-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2022,
+        "category": "Best Debut Indie",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2022/12/the-game-awards-2022-winners-announced"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2023,
+        "category": "Outstanding Achievement for an Independent Game",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2023&idGameDeveloper=821"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2023,
+        "category": "Adventure Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2023&idGameDeveloper=821"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2023,
+        "category": "Outstanding Achievement in Game Direction",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2023&idGameDeveloper=821"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2023,
+        "category": "Outstanding Achievement in Game Design",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2023&idGameDeveloper=821"
       }
     ],
     "core": "小狐狸在陌生海岸醒来。探路、迎战、捡到一页页说明书，再用插图和零星能读懂的词认出地图上的地标。绕了一大圈回来，才看清刚才站过的石墙后还有路。",
@@ -10514,14 +10985,14 @@
         "year": 2026,
         "category": "Best Independent Game",
         "status": "nominee",
-        "url": "https://thegameawards.com/winners/best-independent-game"
+        "url": "https://www.gpb.org/news/2026/12/10/the-game-awards-all-2026-winners-and-nominees"
       },
       {
         "event": "The Game Awards",
         "year": 2026,
         "category": "Games for Impact",
         "status": "nominee",
-        "url": "https://thegameawards.com/winners/games-for-impact"
+        "url": "https://www.gpb.org/news/2026/12/10/the-game-awards-all-2026-winners-and-nominees"
       }
     ],
     "core": "拉远镜头，先挑一段能通向歇脚处的岩壁。靠近后替艾瓦一步步找手点和脚点，观察哪条腿开始发抖，决定挪脚、休息还是打入一枚岩钉。抵达营地再整理补给，准备下一段攀登。",
@@ -12983,6 +13454,2501 @@
             "start": 220,
             "end": 228,
             "label": "绕回另一面找空隙"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-fallout-new-vegas",
+    "title": "辐射：新维加斯",
+    "titleEn": "Fallout: New Vegas",
+    "year": 2010,
+    "releaseDate": "2010-10-19",
+    "yearNote": "按 Steam 原版发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/22380/",
+    "genres": [
+      "角色扮演",
+      "射击",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "角色与抉择",
+      "辐射新维加斯",
+      "新维加斯",
+      "异尘余生",
+      "莫哈维",
+      "开放世界",
+      "CRPG",
+      "黑曜石工作室",
+      "阵营声望"
+    ],
+    "mechanics": [
+      "技能检定",
+      "多方声望",
+      "任务分歧",
+      "同伴同行"
+    ],
+    "sourceLabel": "GamesRadar+ · Josh Sawyer 谈初始小镇的技能设计",
+    "sourceUrl": "https://www.gamesradar.com/games/fallout/fallout-new-vegas-director-josh-sawyer-explains-why-the-rpgs-opening-is-a-perfect-example-of-respecting-the-players-skill-choices/",
+    "url": "https://store.steampowered.com/app/22380/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "GDCA",
+        "year": 2011,
+        "category": "Best Writing",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2011/"
+      }
+    ],
+    "core": "给一名在荒漠中醒来的邮差挑几门专长。第一座小镇就有人需要帮忙。你可以说服居民、争取补给，也可以换一边帮忙。离开时，各方记住的都是你替谁办过什么事。",
+    "lesson": "先让玩家有机会用上刚选的本事，再问他愿意把这份本事借给谁。同一段对话同时回答了两个问题，我擅长什么，又愿意帮什么样的人。",
+    "criticNote": {
+      "label": "PC Gamer ·《辐射：新维加斯》评测",
+      "url": "https://www.pcgamer.com/fallout-new-vegas-review/",
+      "text": "PC Gamer 的评测者很看重游戏接纳不同立场的能力，也提醒初次游玩的人重视口才与交易。对话能绕过太多麻烦，其他专长就得有同样诱人的用武之地。"
+    },
+    "designNote": {
+      "title": "刚离开捏人界面，多久能感到这是自己选的角色？",
+      "sections": [
+        {
+          "heading": "让第一座镇子回应加点",
+          "text": "总监 Josh Sawyer 回顾开场时提到，设计师刻意让各项技能在小镇和附近的冲突里都有发挥机会。重看第一段求助，找一项跟枪法无关、却能改变备战条件的技能。",
+          "sources": [
+            {
+              "label": "GamesRadar+ · Josh Sawyer 谈初始小镇的技能设计",
+              "url": "https://www.gamesradar.com/games/fallout/fallout-new-vegas-director-josh-sawyer-explains-why-the-rpgs-opening-is-a-perfect-example-of-respecting-the-players-skill-choices/"
+            }
+          ]
+        },
+        {
+          "heading": "把招募拆成几次小承诺",
+          "text": "镇上每个人能提供的东西不同。试着把准备工作记成一张名单，谁肯出面，谁能给物资，还有谁留在原地。少过一项检定，玩家仍能带着一支没那么理想的队伍继续。",
+          "sources": [
+            {
+              "label": "GamesRadar+ · Josh Sawyer 谈初始小镇的技能设计",
+              "url": "https://www.gamesradar.com/games/fallout/fallout-new-vegas-director-josh-sawyer-explains-why-the-rpgs-opening-is-a-perfect-example-of-respecting-the-players-skill-choices/"
+            },
+            {
+              "label": "PC Gamer ·《辐射：新维加斯》评测",
+              "url": "https://www.pcgamer.com/fallout-new-vegas-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让一件事留下几份评价",
+          "text": "制作人介绍，居民和组织会分别记录声望。帮一个地方解决麻烦，完全可能同时得罪另一方。下次进镇前，先猜猜哪一群人最介意你刚才的决定。",
+          "sources": [
+            {
+              "label": "PC Gamer · 黑曜石制作人讲解阵营与声望",
+              "url": "https://www.pcgamer.com/interview-we-ask-obsidian-whats-new-in-fallout-new-vegas/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同一场冲突里，怎样让三种专长都带来诱人又不同的结果？",
+      "impact": "如果每个人都能被一句高口才说服，第二局的加点就很容易照抄上一局。反过来，每项技能只对应一把锁，玩家又只是在逐个找门。",
+      "test": "把一个场景交给三名试玩者，分别让他们擅长修理、交易和调解。结束后请每人说出自己拿到的帮助、错过的机会，以及下次最想换哪种办法。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "暴雨来前的街市",
+        "days": 2,
+        "keep": "角色擅长什么，第一场麻烦就让他用上。",
+        "change": "大雨还有六步到来。修理工能接通抽水机，店主能借到货车，调解员能让两家共用一间仓库。任选一人保住尽可能多的摊位。",
+        "build": "一条街、四个摊位、三张角色卡。每次拜访耗一步，摊位用挡板、推车或仓库图标显示已经得到的保护。",
+        "playtest": "让玩家第二局换个角色。若仍按相同顺序点人，就把三条路线的第一位受益人安排到不同街段。"
+      },
+      {
+        "title": "两岸一把钥匙",
+        "days": 1,
+        "keep": "同一决定会在两群人中留下各自的评价。",
+        "change": "桥上只有一把开闸钥匙。每天借给一岸的船队，另一岸的集市就要等。第三天修桥，需要双方各派一位工人。",
+        "build": "两张人像、三天日历、四段回话。借出钥匙后更新双方台词，最后让玩家选一件兑现过的承诺请人。",
+        "playtest": "先把声望数值藏起来。若玩家能预判哪一岸会拒绝，再问他记住的是哪一句具体回话。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#3D3028",
+        "#A17047",
+        "#D5B47C",
+        "#DCA943"
+      ],
+      "styles": [
+        "写实风格",
+        "末世写实"
+      ],
+      "composition": "荒地用低而疏的轮廓留下远方视野。辨认镇子时，招牌、塔楼和路口比一排相似的矮房更容易被记住。",
+      "motion": "由搜寻远处目标切到近距离交谈时，看人物的脸和背景地标还剩多少。对话结束后，能否立刻找回刚刚走来的方向？",
+      "solo": "画一条土路和三间店，把可见距离拉长。分别给店铺一根旗杆、一块斜招牌和一盏暖灯，缩小画面后再测一次辨识度。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/22380/",
+      "sourceLabel": "Steam ·《辐射：新维加斯》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/ss_f703adcb9aa1d718a39288adf7d2e1b4dc0e568a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/ss_e430a2c8a841d4bc32bd8207223a91e3dbe0cdea.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/ss_b898b51f69d795b804374bb6396c7c24b23545d3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/ss_909a95f11266fed10eba4282b36608a9e731a1c5.1920x1080.jpg"
+      ],
+      "captions": [
+        "荒路两旁地形低缓，远处的轮廓适合当作行进参照",
+        "赌场转盘占据画面，冒险暂时切到赌桌",
+        "沙袋和旗子标出据点边界，提示这里有人驻守",
+        "锁定人物后，身体各处成为可以单独选择的目标"
+      ],
+      "realismNote": "西部小镇和公路有熟悉的生活尺度，褪色招牌和破损建筑把这里变成了文明断裂后的居住地。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/ss_f703adcb9aa1d718a39288adf7d2e1b4dc0e568a.1920x1080.jpg",
+    "pickStudy": {
+      "group": "角色与抉择",
+      "order": 67,
+      "edition": "技能开路 · 各方记账",
+      "rule": "看一段有人求援的对话。把“我有没有这项本事”和“我愿不愿意替他做”分开回答，找出两种答案第一次发生分歧的地方。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.9,
+      "count": 214455,
+      "positive": 205690,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/22380/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV17xjozSEDq",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV17xjozSEDq/",
+      "provider": "bilibili",
+      "creator": "关春龙",
+      "title": "同一个柜台，买东西还是打听消息？",
+      "format": "清泉镇 · 酒馆打听 · 实机",
+      "segment": {
+        "start": 3169,
+        "end": 3199,
+        "cue": "先绕过吧台前的椅子，等对话拉近。除了买卖，还能就刚才的争执追问，或打听追杀自己的人。留意选中哪一行后，老板开始提起那个在找地方躲藏的人。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 3169,
+            "end": 3182,
+            "label": "在店里找人"
+          },
+          {
+            "start": 3182,
+            "end": 3191,
+            "label": "靠近柜台交谈"
+          },
+          {
+            "start": 3191,
+            "end": 3199,
+            "label": "从买卖和线索之间选一句"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-divinity-original-sin-2",
+    "title": "神界：原罪2",
+    "titleEn": "Divinity: Original Sin 2",
+    "year": 2017,
+    "releaseDate": "2017-09-14",
+    "yearNote": "按 PC 正式版首发日收录。Steam 商店现列为终极版，评价沿用同一条目。",
+    "yearSourceUrl": "https://store.steampowered.com/app/435150/",
+    "genres": [
+      "角色扮演",
+      "策略",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "角色与抉择",
+      "神界原罪2",
+      "神界原罪II",
+      "神界：原罪2 - 终极版",
+      "CRPG",
+      "拉瑞安",
+      "回合制战斗",
+      "地表互动",
+      "多人合作"
+    ],
+    "mechanics": [
+      "起源角色",
+      "任务多解",
+      "地表连锁",
+      "传送与高低差"
+    ],
+    "sourceLabel": "PlayStation.Blog · 拉瑞安介绍起源角色和组队",
+    "sourceUrl": "https://blog.playstation.com/archive/2018/04/05/acclaimed-sandbox-rpg-divinity-original-sin-2-is-coming-to-ps4-in-august/",
+    "url": "https://store.steampowered.com/app/435150/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2017,
+        "category": "Best Role Playing Game",
+        "status": "nominee",
+        "url": "https://www.famitsu.com/news/201712/08147682.html"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2018,
+        "category": "Multiplayer",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2018"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2018,
+        "category": "Role Playing Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/video_game_details.asp?idAward=2018&idGame=1554"
+      }
+    ],
+    "core": "组成最多四人的小队，选用有自己过往的起源角色，或从头创建主角。遇到紧锁的门，可以打听口令、寻找暗道，也可以动手破门。开战后，脚下的水和油同样给你留着好几种解法。",
+    "lesson": "把同一种本事带出战斗。学会传送后，玩家既会想把敌人挪到一处，也会回头研究刚才隔在断崖对面的箱子。技能有了第二个用处，旧地图就多了一层可玩的内容。",
+    "criticNote": {
+      "label": "Game Informer ·《神界：原罪2》评测",
+      "url": "https://gameinformer.com/review/divinity-original-sin-2/a-godly-ascension",
+      "text": "Game Informer 的评测者特别推荐带上有既定身世的同伴。除了自定义能力，他们还带来自己的人际关系和任务。换一个人同行，旅途中可以遇见的事情也跟着变了。"
+    },
+    "designNote": {
+      "title": "为什么换一名队友，连一扇普通的门都值得重新研究？",
+      "sections": [
+        {
+          "heading": "先问队伍里谁认识这里",
+          "text": "六位起源角色各有背景和打算。进入一处陌生地点时，先观察哪位同伴有话要说，再考虑派谁去交涉。人物背景因此影响了实际的出场顺序。",
+          "sources": [
+            {
+              "label": "PlayStation.Blog · 拉瑞安介绍起源角色和组队",
+              "url": "https://blog.playstation.com/archive/2018/04/05/acclaimed-sandbox-rpg-divinity-original-sin-2-is-coming-to-ps4-in-august/"
+            },
+            {
+              "label": "Game Informer ·《神界：原罪2》评测",
+              "url": "https://gameinformer.com/review/divinity-original-sin-2/a-godly-ascension"
+            }
+          ]
+        },
+        {
+          "heading": "让开门有几种说得通的办法",
+          "text": "撬开、砸开、找口令、另寻通道都能解决通行问题。先想象玩家能看见什么，门锁暗示工具，附近的谈话暗示口令。多条路需要各自的入口线索。",
+          "sources": [
+            {
+              "label": "Game Informer ·《神界：原罪2》评测",
+              "url": "https://gameinformer.com/review/divinity-original-sin-2/a-godly-ascension"
+            }
+          ]
+        },
+        {
+          "heading": "把地面当成下一位队员的准备动作",
+          "text": "油能减速也能点燃，水能结冰也能导电。轮到一名角色时，先看排在他后面的人会什么。一次看似没有造成伤害的行动，可能决定接下来谁还能安全靠近。",
+          "sources": [
+            {
+              "label": "TechRadar · 把地形变成战术的一部分",
+              "url": "https://www.techradar.com/gaming/pc-gaming/im-playing-divinity-original-sin-ii-at-last-i-cant-get-enough-of-its-terrain-based-tactical-battles"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "连锁效果扩散之前，能否让玩家看出哪里才是安全的落脚点？",
+      "impact": "地面颜色一多，玩家很容易低估连通范围。点燃油面以后才发现队友也在其中，下一次可能干脆放弃整套互动。",
+      "test": "在同一张小地图上安排两摊只隔一格的油。一版只圈出施法点，另一版按住时勾出相连的区域。让玩家先指出谁会受影响，再松手验证。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "水洼接力队",
+        "days": 2,
+        "keep": "先改变地面，再让下一名队员利用变化。",
+        "change": "两名清洁工要把旧仓库里的玩具送到出口。第一人只能喷水，第二人能把连着的水洼冻成滑道，玩具会滑到第一块干地。",
+        "build": "做一张六乘六格地图、两个喷头方向、三只木箱。长按冻结前预览整片连通区域，移动一次就换人。",
+        "playtest": "看玩家会不会故意留一格干地给玩具刹车。若只盯着喷头，给预测终点加一道轻描边。"
+      },
+      {
+        "title": "谁去敲门",
+        "days": 1,
+        "keep": "不同同伴对同一扇门有各自的办法。",
+        "change": "闭馆后的展馆丢了钥匙。保洁员认识值班人，乐手听得出哪面墙有空腔，维修工会开侧门。只能带其中两人。",
+        "build": "三张角色卡、一个门厅、两件展品。每种办法显露一条新信息，再允许另一人接手一次。",
+        "playtest": "第二局把目标换成另一件展品。记下玩家是否先换同伴，还是换个顺序让同一队人行动。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#314D47",
+        "#78AEBA",
+        "#D26B32",
+        "#C7B18D"
+      ],
+      "styles": [
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "composition": "斜俯视让人物和地面共享画面。远处瀑布负责区分高度，近处冰、火与地表色块负责告诉玩家这一回合该往哪里走。",
+      "motion": "看一块地面从被覆盖到变色再到人物经过的顺序。若把战斗停在中间一帧，能否凭边界和运动方向预判下一处变化？",
+      "solo": "先只做水面和火面两种贴图，水面用水平波纹，火面用向上的短线。缩成手机大小后测试，不同颜色之外还要能凭纹理认地。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/435150/",
+      "sourceLabel": "Steam ·《神界：原罪2》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/ss_34a428cdd26113e8645b77331d9fc82fcc50a4a2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/ss_66d58326ebea7154d7f3d89e02f13913452caef7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/ss_d3badb07717f13ef3316928c513f8c4c7f7b50b1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/ss_f85eb1d28993d481dcde84118f5ac23c705a8774.1920x1080.jpg"
+      ],
+      "captions": [
+        "冰面和火焰同场，落脚点会影响下一步行动",
+        "人物对话展开，队伍停下来听取眼前的说法",
+        "瀑布和岸边的高差把场景分成几层",
+        "不同颜色的地表紧挨着，先找出哪些位置连在一起"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/ss_34a428cdd26113e8645b77331d9fc82fcc50a4a2.1920x1080.jpg",
+    "pickStudy": {
+      "group": "角色与抉择",
+      "order": 68,
+      "edition": "换人交涉 · 地形接力",
+      "rule": "挑一处障碍，想出一个靠队友身份、一个靠环境变化的办法。再看第一种办法留下了什么可供下一位队友利用的条件。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.5,
+      "count": 182982,
+      "positive": 174772,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/435150/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1Dv4y1f7q1",
+      "page": 3,
+      "url": "https://www.bilibili.com/video/BV1Dv4y1f7q1/?p=3",
+      "provider": "bilibili",
+      "creator": "mmy2016",
+      "title": "轮到别人行动时，你在等什么？",
+      "format": "欢乐堡 · 沙滩遭遇 · 实机",
+      "segment": {
+        "start": 366,
+        "end": 396,
+        "cue": "画面上方的头像预告先后手。借这片白沙看清几个敌人的间距，盯住身上起火的那只再看角色站位。轮次一换，刚才摆好的攻击角度还在吗？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 366,
+            "end": 380,
+            "label": "先读头像顺序"
+          },
+          {
+            "start": 380,
+            "end": 387,
+            "label": "镜头切向敌群"
+          },
+          {
+            "start": 387,
+            "end": 396,
+            "label": "看燃烧目标和栈桥间的距离"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-the-alters",
+    "title": "多重人生",
+    "titleEn": "The Alters",
+    "year": 2025,
+    "releaseDate": "2025-06-13",
+    "yearNote": "按 Steam 发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1601570/",
+    "genres": [
+      "生存建造",
+      "模拟经营",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "角色与抉择",
+      "扬·道尔斯基",
+      "11 bit studios",
+      "平行人生",
+      "分身",
+      "科幻生存",
+      "基地管理"
+    ],
+    "mechanics": [
+      "人生分支造人",
+      "工作排班",
+      "分身情绪",
+      "采集与基地迁移"
+    ],
+    "sourceLabel": "GamesRadar+ · 从人生分支挑选基地成员",
+    "sourceUrl": "https://www.gamesradar.com/games/survival/the-alters-review/",
+    "url": "https://store.steampowered.com/app/1601570/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Best Sim/Strategy Game",
+        "status": "nominee",
+        "url": "https://www.videogameschronicle.com/news/the-game-awards-2025-complete-list-of-winners-as-clair-obscur-wins-game-of-the-year-and-sets-a-new-record-for-awards-won/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Game Beyond Entertainment",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Narrative",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "New Intellectual Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      }
+    ],
+    "core": "太阳升起前，扬得修好基地，带它逃离危险区域。一个人做不完，就在自己的人生经历里找到当年走过另一条路的分身。科学家会做研究，植物学家能照看作物，每个人也都带着各自的牵挂。",
+    "lesson": "挑人时看的是基地缺谁，共事时看的是他想过什么样的日子。一个决定同时补上生产缺口、添上一段需要照料的关系，管理和剧情自然会争用同一份时间。",
+    "criticNote": {
+      "label": "PC Gamer ·《多重人生》评测",
+      "url": "https://www.pcgamer.com/games/adventure/the-alters-review/",
+      "text": "PC Gamer 的评测者本来只想安慰一位不太开心的分身，聊完却答应建间活动室，结果得冒险出门再找一批金属。对人的关心，直接改写了下一次出门的目的。"
+    },
+    "designNote": {
+      "title": "让另一个自己进基地，为什么会改变明天的采集路线？",
+      "sections": [
+        {
+          "heading": "把职业表画成人生岔路",
+          "text": "找一名科学家时，玩家会先看到扬在什么节点继续求学。先解释他为什么擅长这件事，再让他上岗。角色关系在第一次排班之前就已经开始了。",
+          "sources": [
+            {
+              "label": "GamesRadar+ · 从人生分支挑选基地成员",
+              "url": "https://www.gamesradar.com/games/survival/the-alters-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把承诺算进物资预算",
+          "text": "活动室和生存设备都要占用材料。听到一项请求，先看手头资源还够不够，再想下一次出门该往何处去。这里最有意思的是，点头答应的瞬间就能预感到代价。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《多重人生》评测",
+              "url": "https://www.pcgamer.com/games/adventure/the-alters-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让忙碌的人也能遇见队友",
+          "text": "走过基地时会听见分身彼此说话。把这类谈话放在通往工作间的路上，即使玩家只想赶着交货，也能察觉谁和谁的关系开始变差。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《多重人生》评测",
+              "url": "https://www.pcgamer.com/games/adventure/the-alters-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "分身需要照顾时，玩家愿意把自己的计划改到什么程度？",
+      "impact": "每次对话都追加一笔成本，很容易让人绕着队友走。承诺若总能轻松完成，给谁多留一点时间也失去了分量。",
+      "test": "让一间工坊同时缺一块零件和一个休息角。两版都只给一次额外出门的时间，第二版让队友在对话里主动提出省料方案。记录玩家何时答应、是否兑现，以及下一班还会不会主动找他。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "昨天的合伙人",
+        "days": 2,
+        "keep": "招来一名擅长某事的人，也接下了他想完成的事。",
+        "change": "夜市摊主可以请当年选择学厨或学画的另一个自己帮忙。厨师能多出餐却想试新菜，画师能招客却想提前收摊去看展。",
+        "build": "一张摊位图、两位候选人、六个时间格。每格在备餐、接单和履约之间选一次，收摊时分别显示收入与伙伴留言。",
+        "playtest": "让收入最高的路线刚好错过约定。第二局观察玩家愿不愿意放掉最后一单，问问原因。"
+      },
+      {
+        "title": "绕路去听歌",
+        "days": 1,
+        "keep": "一句私人请求能改变下一次出门的路线。",
+        "change": "修灯车要赶在天黑前点亮三条街。同行人想替父亲找一张老唱片，绕到旧货摊会少修一盏灯，但能听说一条穿过后巷的近路。",
+        "build": "七个节点、六步电量、一个可选请求。用亮起的窗户记收益，留一句关于后巷的闲谈供玩家判断。",
+        "playtest": "比较玩家第一次听到请求和第一次发现近路后的走法。若每局都必去，把唱片摊和故障点分成两种布局。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#192933",
+        "#4E6970",
+        "#BB8157",
+        "#EBDAC1"
+      ],
+      "styles": [
+        "写实风格",
+        "科幻写实",
+        "科幻工业"
+      ],
+      "composition": "外部用大块岩石和圆环说明距离，内部用楼层剖面交代工作关系。交谈时再切到脸，玩家能把排班表上的职业认成一个具体的人。",
+      "motion": "从剖面跟住一位分身直到对话开始。镜头靠近后，他身上还保留了哪些能让人认出工种的颜色或物件？",
+      "solo": "做三间横排小屋和同一张人物底图，靠工具、姿势和说话节奏区分工种。先把人物缩到头像大小，再检查谁最容易认错。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1601570/",
+      "sourceLabel": "Steam ·《多重人生》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601570/a0024c1de04857a5e413b86a2047ca4ee70b255a/ss_a0024c1de04857a5e413b86a2047ca4ee70b255a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601570/9aed8f7c5fff6869459fa8e6fde6def00c01195a/ss_9aed8f7c5fff6869459fa8e6fde6def00c01195a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601570/8708b06c6fb47c61d29fc5a54e56224afd50cf51/ss_8708b06c6fb47c61d29fc5a54e56224afd50cf51.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601570/7e0f060e03d4b465e76ff12be0fc9ea35b610218/ss_7e0f060e03d4b465e76ff12be0fc9ea35b610218.1920x1080.jpg"
+      ],
+      "captions": [
+        "近处岩石裂开，通行的空间收窄",
+        "基地剖面露出不同楼层，房间和通道一同可见",
+        "近距离交谈时，注意对方的目光和表情",
+        "巨型圆环与地形同框，看清整座移动基地的规模"
+      ],
+      "realismNote": "岩层、金属舱门和人物面部提供熟悉的材质参照。当圆环基地完整露面时，工程尺度才显得格外陌生。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601570/a0024c1de04857a5e413b86a2047ca4ee70b255a/ss_a0024c1de04857a5e413b86a2047ca4ee70b255a.1920x1080.jpg",
+    "pickStudy": {
+      "group": "角色与抉择",
+      "order": 69,
+      "edition": "改写经历 · 重排一天",
+      "rule": "听完分身的一项请求，先猜下一次出门要多找什么。回到基地剖面后，找出这份承诺会占用谁的时间。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 90.0,
+      "count": 16242,
+      "positive": 14610,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1601570/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV12uMNzcE1J",
+      "page": 3,
+      "url": "https://www.bilibili.com/video/BV12uMNzcE1J/?p=3",
+      "provider": "bilibili",
+      "creator": "11的游戏世界",
+      "title": "如果站在你对面的人也是你，你会怎么问？",
+      "format": "基地对话 · 矿工扬 · 实机",
+      "segment": {
+        "start": 908,
+        "end": 938,
+        "cue": "看说话人名字在扬和矿工扬之间来回切换。两人长着相同的脸，讨论起过去时却各有一份记忆。听回答以前，可以先猜猜哪段人生是对方独有的。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 908,
+            "end": 920,
+            "label": "辨认当前说话人"
+          },
+          {
+            "start": 920,
+            "end": 931,
+            "label": "换矿工扬追问"
+          },
+          {
+            "start": 931,
+            "end": 938,
+            "label": "回到另一份记忆"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-trails-in-the-sky-1st-chapter",
+    "title": "空之轨迹 the 1st",
+    "titleEn": "Trails in the Sky 1st Chapter",
+    "year": 2025,
+    "releaseDate": "2025-09-19",
+    "yearNote": "按 2025 年重制版收录。截图与口碑取自 Steam 国际版 3375780，中文版 3447040 单独上架，两者评价分开统计。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3375780/",
+    "genres": [
+      "角色扮演",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "日式冒险",
+      "英雄传说",
+      "空轨FC",
+      "空之轨迹重制版",
+      "JRPG",
+      "Falcom",
+      "艾丝蒂尔",
+      "约书亚",
+      "轨迹系列"
+    ],
+    "mechanics": [
+      "游击士委托",
+      "即时与指令切换",
+      "抢先行动",
+      "导力器搭配"
+    ],
+    "sourceLabel": "Steam · 中文版《空之轨迹 the 1st》",
+    "sourceUrl": "https://store.steampowered.com/app/3447040/_the_1st/?l=schinese",
+    "url": "https://store.steampowered.com/app/3375780/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "见习游击士艾丝蒂尔和约书亚一路接委托、跑城镇。野外可以直接挥棍、闪避，打晕敌人后再切换到指令战斗。碰到厉害的对手，读行动顺序、打断蓄力，往往比再多打一下管用。",
+    "lesson": "让两种战斗共用一个结果。即时战里敲出的眩晕，能换成指令战开局的优势。于是切换模式也要选时机，玩家会想把握眼前这一下。",
+    "criticNote": {
+      "label": "RPG Site ·《空之轨迹 the 1st》评测",
+      "url": "https://www.rpgsite.net/review/18452-trails-in-the-sky-1st-chapter-review",
+      "text": "RPG Site 记下了一次惊险的插队。普通战技没能打晕正在施法的敌人，却刚好攒够发动大招的点数。角色从行动队尾抢到最前，补满眩晕，拦下了那道魔法。"
+    },
+    "designNote": {
+      "title": "什么时候该停下手里的连击，开始看行动顺序？",
+      "sections": [
+        {
+          "heading": "先在路上赚一次先手",
+          "text": "面对沿途的小怪，直接打完能保持赶路节奏。对手比较难缠时，先把它打晕再进入指令模式。可以对照切换前的最后一击和切换后敌人的第一轮行动。",
+          "sources": [
+            {
+              "label": "TechRadar · 双战斗模式与导力器",
+              "url": "https://www.techradar.com/gaming/trails-in-the-sky-1st-chapter-review"
+            }
+          ]
+        },
+        {
+          "heading": "把插队留给最迟的一刻",
+          "text": "看准敌人即将完成的动作，再查谁攒够了施放特殊战技的点数。即使这名队员轮次靠后，也可能及时打断。行动栏因此成了可以被临场改写的计划表。",
+          "sources": [
+            {
+              "label": "RPG Site ·《空之轨迹 the 1st》评测",
+              "url": "https://www.rpgsite.net/review/18452-trails-in-the-sky-1st-chapter-review"
+            }
+          ]
+        },
+        {
+          "heading": "交完委托，再回去找一个人",
+          "text": "RPG Site 还留意到，重要事件之后许多居民会说起新近的变化。出城前只记住一个街坊的烦恼，回城再听听他的近况，就能看出任务对这座城意味着什么。",
+          "sources": [
+            {
+              "label": "Steam · 中文版《空之轨迹 the 1st》",
+              "url": "https://store.steampowered.com/app/3447040/_the_1st/?l=schinese"
+            },
+            {
+              "label": "RPG Site ·《空之轨迹 the 1st》评测",
+              "url": "https://www.rpgsite.net/review/18452-trails-in-the-sky-1st-chapter-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "从即时战切到回合战，怎样让玩家认出自己刚才争来的优势？",
+      "impact": "切换瞬间如果换了镜头、隐藏了眩晕标志，又同时弹出一整套指令，玩家很难把先手和上一次命中联系起来。",
+      "test": "让试玩者先后遇到两组同样的对手。第一组随时切换，第二组在敌人失衡后切换。锁住同一目标，让失衡图标从头顶移动到行动栏，再问他愿意在哪个瞬间进入第三场。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "抢拍邮差",
+        "days": 2,
+        "keep": "即时阶段最后一下能改变接下来的行动顺序。",
+        "change": "点按让邮差避开路上的水坑。连续两次踩准石板，就能在随后的排队阶段抢到一次加急投递。",
+        "build": "一条自动前进的石板路，接一个四格投递队列。把最后一枚脚印移到队列首位，按顺序结算三封有不同时限的信。",
+        "playtest": "让玩家有一次主动提前结束跑动的机会。看看他会继续凑奖励，还是为了快到期的信先进入队列。"
+      },
+      {
+        "title": "镇上又下雨了",
+        "days": 1,
+        "keep": "每次回到同一个街角，都能听见委托造成的变化。",
+        "change": "同一把伞只能借给三位邻居中的一人。每次回来，赶集的、晒画的和等车的都会改动街景里的一件东西。",
+        "build": "一张街景、三名居民、三次阵雨。用摊布、画架和站牌记录借伞结果，每人只说一句新话。",
+        "playtest": "第三次下雨时先遮住姓名。玩家能否从街上的变化说出谁刚才得到过帮助？"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#539470",
+        "#B8D7E0",
+        "#DD8657",
+        "#52456A"
+      ],
+      "styles": [
+        "二次元渲染",
+        "风格化 3D"
+      ],
+      "composition": "草地给武器弧线留出干净的底色，城镇的屋顶和夕阳提供远景层次。靠近角色以后，站姿和表情承担更多信息。",
+      "motion": "跟着棍尖看最后一击，视角变换时再找一次同一名敌人。角色朝向、受击动作和行动提示中，哪一样最先帮你接上前一拍？",
+      "solo": "用同一组人物做远近两种镜头。远景给武器加一小段明亮残影，近景只补眨眼和转头，先测试切换时能否跟住角色。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/3375780/",
+      "sourceLabel": "Steam ·《空之轨迹 the 1st》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3375780/afdf39824c6d220281a2f300b309e70b89757b22/ss_afdf39824c6d220281a2f300b309e70b89757b22.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3375780/cce5437178465d4d930e475dd69dd379c77dba4b/ss_cce5437178465d4d930e475dd69dd379c77dba4b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3375780/27e315bcd4e577e1abf901eb191ecd4e24c97d61/ss_27e315bcd4e577e1abf901eb191ecd4e24c97d61.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3375780/ss_64b82bed57876005ea52cb38f045e1244e1526f4.1920x1080.jpg"
+      ],
+      "captions": [
+        "草地交战，先看两名队员和敌人之间的距离",
+        "艾丝蒂尔挥棍，武器的弧线交代了攻击范围",
+        "两人面对面交谈，目光和站姿接过了叙事",
+        "夕阳下的建筑剪影给城镇留下清晰的地标"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3375780/afdf39824c6d220281a2f300b309e70b89757b22/ss_afdf39824c6d220281a2f300b309e70b89757b22.1920x1080.jpg",
+    "pickStudy": {
+      "group": "日式冒险",
+      "order": 70,
+      "edition": "打出眩晕 · 抢占先手",
+      "rule": "盯住一名敌人从挨打到进入行动栏的过程。先猜它下一次能否出手，再看看队伍里谁还来得及插队。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.9,
+      "count": 5458,
+      "positive": 5182,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3375780/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV15FeLzMEax",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV15FeLzMEax/",
+      "provider": "bilibili",
+      "creator": "传播正能量壁鱼",
+      "title": "轮到敌人之前，我方还有几次机会？",
+      "format": "体验版 · 翡翠塔 · 实机",
+      "segment": {
+        "start": 65,
+        "end": 95,
+        "cue": "沿左边的行动顺序看头像往前走。镜头切到敌人以后，先看谁站得最近，接着观察另一名队员从哪里出手。打完再看战斗评价，哪些行动被算进了奖励？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 65,
+            "end": 73,
+            "label": "确认出手次序"
+          },
+          {
+            "start": 73,
+            "end": 87,
+            "label": "切到敌人的回合"
+          },
+          {
+            "start": 87,
+            "end": 95,
+            "label": "盯住队友出手与结算"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-like-a-dragon-infinite-wealth",
+    "title": "人中之龙8",
+    "titleEn": "Like a Dragon: Infinite Wealth",
+    "year": 2024,
+    "releaseDate": "2024-01-25",
+    "yearNote": "按 Steam 美国商店所列 PC 发行日收录，部分地区显示为次日。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2072450/",
+    "genres": [
+      "角色扮演",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "日式冒险",
+      "如龙8",
+      "如龙 8",
+      "人中之龙８",
+      "春日一番",
+      "桐生一马",
+      "夏威夷",
+      "JRPG",
+      "回合制战斗",
+      "世嘉"
+    ],
+    "mechanics": [
+      "回合内走位",
+      "街边物件攻击",
+      "击退碰撞",
+      "羁绊合击"
+    ],
+    "sourceLabel": "Gematsu · 世嘉公布的动态指令战斗细节",
+    "sourceUrl": "https://www.gematsu.com/2023/11/like-a-dragon-infinite-wealth-details-battle-system-job-change-system-character-exclusive-jobs-and-new-jobs",
+    "url": "https://store.steampowered.com/app/2072450/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2024,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://www.videogameschronicle.com/news/astro-bot-and-final-fantasy-7-rebirth-lead-the-game-awards-2024-nominations/"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2024,
+        "category": "Best RPG",
+        "status": "nominee",
+        "url": "https://www.videogameschronicle.com/news/astro-bot-and-final-fantasy-7-rebirth-lead-the-game-awards-2024-nominations/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2025,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2025/"
+      }
+    ],
+    "core": "轮到你时，先在脚边的圆圈里走几步。靠近对手可以贴身重击，绕到侧面又能把他撞向同伙，站到熟悉的队友旁边还能合击。街边一块招牌都可能让你临时改主意。",
+    "lesson": "把回合里最便宜的一次普通攻击做成位置题。玩家本来只想省点技能消耗，却会为了多撞到一个人、借到一件物品，在同一条街上反复试角度。",
+    "criticNote": {
+      "label": "RPG Site ·《人中之龙8》评测",
+      "url": "https://www.rpgsite.net/review/15367-like-a-dragon-infinite-wealth-review",
+      "text": "RPG Site 关注到普通攻击还能回补施放技能所需的点数。背击、借物攻击有额外收益，合击还能让两人都补回来。认真走位的一回合也为下一次放招作了准备。"
+    },
+    "designNote": {
+      "title": "同一个普通攻击键，为什么值得先在原地绕半圈？",
+      "sections": [
+        {
+          "heading": "先看脚边的可移动范围",
+          "text": "圆圈把本回合能摸到的东西框了出来。贴近敌人、走到招牌旁、绕向身后，都会改变按下攻击后的结果。留意哪个图标最先出现，又在哪一步消失。",
+          "sources": [
+            {
+              "label": "Gematsu · 世嘉公布的动态指令战斗细节",
+              "url": "https://www.gematsu.com/2023/11/like-a-dragon-infinite-wealth-details-battle-system-job-change-system-character-exclusive-jobs-and-new-jobs"
+            },
+            {
+              "label": "RPG Site ·《人中之龙8》评测",
+              "url": "https://www.rpgsite.net/review/15367-like-a-dragon-infinite-wealth-review"
+            }
+          ]
+        },
+        {
+          "heading": "站到合适的一边再出手",
+          "text": "击退会让目标撞到墙壁、物件或另一名敌人。选定一个目标，试着先沿敌人背后延长出一条直线，再反推自己该站在哪里。回合制也能玩出台球的瞄准感。",
+          "sources": [
+            {
+              "label": "Gematsu · 世嘉公布的动态指令战斗细节",
+              "url": "https://www.gematsu.com/2023/11/like-a-dragon-infinite-wealth-details-battle-system-job-change-system-character-exclusive-jobs-and-new-jobs"
+            }
+          ]
+        },
+        {
+          "heading": "让平时的交情改变站位",
+          "text": "队员关系足够好，靠近同伴就有机会发动合击。观察玩家下一次走位时，先看敌人还是先找朋友。这里多了一个很直观的理由，让人记住街上并肩走路的队友。",
+          "sources": [
+            {
+              "label": "Gematsu · 世嘉公布的动态指令战斗细节",
+              "url": "https://www.gematsu.com/2023/11/like-a-dragon-infinite-wealth-details-battle-system-job-change-system-character-exclusive-jobs-and-new-jobs"
+            },
+            {
+              "label": "RPG Site ·《人中之龙8》评测",
+              "url": "https://www.rpgsite.net/review/15367-like-a-dragon-infinite-wealth-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "靠近道具、靠近队友和绕背同时成立时，玩家怎么知道按下去会发生哪一个？",
+      "impact": "如果只走半步就突然换了攻击方式，辛苦找到的角度会被误触覆盖。堆满全部图标又容易挡住对手和背后的碰撞目标。",
+      "test": "只放一张矮凳、一位伙伴和两个对手。一版靠近就换动作，另一版停稳后才切换，并用短箭头预告碰撞方向。记录按下前最后半秒里来回挪动的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "街角保龄球",
+        "days": 1,
+        "keep": "站位决定击退方向，撞到第二个目标才是大头。",
+        "change": "一圈粉笔线内拖动发球手，松手把面前纸箱推向空瓶。撞到墙能反弹一次，用三球清空街角。",
+        "build": "一名发球手、一个箱子、六只瓶子。只算圆形碰撞，拖动时画出第一段轨迹，撞瓶后按顺序亮分。",
+        "playtest": "先给直线再给拐角布局。若玩家会先找第二次碰撞的位置，再反推手指落点，说明走位已经成了玩法。"
+      },
+      {
+        "title": "搭档递盘",
+        "days": 2,
+        "keep": "靠近伙伴会改变同一条基础指令。",
+        "change": "两名服务员轮流送盘。独自送能走得远，靠在一起可把盘子接力送过吧台，同时恢复两人的体力。",
+        "build": "三张餐桌、一条吧台和两个移动圆。拖动时在送达与接力之间切换，松手提交。六轮内完成尽量多的订单。",
+        "playtest": "故意让一单落在接力和直送的交界。观察玩家能否选到想要的方式，再决定要不要给接力单独的确认区。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#145A72",
+        "#E29F4D",
+        "#AE3B45",
+        "#ECE2C2"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实"
+      ],
+      "composition": "街道里的路牌、车辆和同行者同时提供了战斗参照。人物站位一变，原本像背景的道具就会来到动作中心。",
+      "motion": "击退开始时先看人物双脚，再跟着目标看第二次碰撞。两次停顿之间隔了多久，能否分清哪一下来自出手、哪一下来自环境？",
+      "solo": "用斜俯视画一个路口。先做三件轮廓差异很大的道具，走进范围时只亮一件，让玩家预测下一招会拿起什么。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/2072450/",
+      "sourceLabel": "Steam ·《人中之龙8》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/ss_9399932597a94ea89ecce4feec9a5fd94cbf91da.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/ss_37d6dd21b685fbacd802d8fe6277ed09d1b1c57c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/ss_a8bf355f28619cdb8b7a3db96e7ab411261cc1b6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/ss_0f0d020e8daf57d60e33acd78a8893c5eb4bcdb4.1920x1080.jpg"
+      ],
+      "captions": [
+        "街头开打，留意身边的人和能借用的物件",
+        "巨大的鲨鱼占住前景，战斗尺度突然放大",
+        "四人同框，衣着与站姿让各自的轮廓很好辨认",
+        "骑车穿过街道，城市也能成为日常活动的场地"
+      ],
+      "realismNote": "街边的桌椅、招牌与路面都有日常尺度，夸张的招式碰到这些熟悉的东西，才容易让人会心一笑。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/ss_9399932597a94ea89ecce4feec9a5fd94cbf91da.1920x1080.jpg",
+    "pickStudy": {
+      "group": "日式冒险",
+      "order": 71,
+      "edition": "回合走位 · 借物合击",
+      "rule": "选一名对手，先找他背后能撞到的东西，再看攻击者最后两步往哪儿走。只换站位，结果会差几次碰撞？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 89.9,
+      "count": 16767,
+      "positive": 15080,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2072450/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1QB421B7zy",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1QB421B7zy/",
+      "provider": "bilibili",
+      "creator": "Doctor-W",
+      "title": "突如其来的连续出拳还算回合制吗？",
+      "format": "首领战 · 含后期阵容 · 实机",
+      "segment": {
+        "start": 52,
+        "end": 82,
+        "cue": "留意蓝色效果包住桐生时，底下的行动头像还在。镜头追着他穿过场地，打完一人再找另一个目标。等画面切回队友出招，看看刚才那段自由移动持续了多久。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 52,
+            "end": 60,
+            "label": "辨认蓝色觉醒状态"
+          },
+          {
+            "start": 60,
+            "end": 73,
+            "label": "转身寻找下一个目标"
+          },
+          {
+            "start": 73,
+            "end": 82,
+            "label": "观察切回队友的时机"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-nier-automata",
+    "title": "尼尔：机械纪元",
+    "titleEn": "NieR:Automata",
+    "year": 2017,
+    "releaseDate": "2017-02-23",
+    "yearNote": "按日本 PS4 首发日收录，口碑和截图取自随后发行的 Steam 版。",
+    "yearSourceUrl": "https://www.jp.square-enix.com/company/ja/news/2016/html/4c04dd56ea04af1e8db6001d53bad514.html",
+    "genres": [
+      "动作角色扮演",
+      "动作",
+      "角色扮演",
+      "射击",
+      "口碑精选"
+    ],
+    "tags": [
+      "日式冒险",
+      "尼尔机械纪元",
+      "NieR Automata",
+      "2B",
+      "寄叶",
+      "白金工作室",
+      "横尾太郎",
+      "ARPG",
+      "弹幕",
+      "多视角"
+    ],
+    "mechanics": [
+      "轻重武器切换",
+      "辅助机射击",
+      "战斗视角变化",
+      "插件芯片配装"
+    ],
+    "sourceLabel": "Digital Trends · 战斗和镜头转换",
+    "sourceUrl": "https://www.digitaltrends.com/gaming/nier-automata-review/",
+    "url": "https://store.steampowered.com/app/524220/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2017,
+        "category": "Best Score/Music",
+        "status": "winner",
+        "url": "https://www.shacknews.com/article/102422/the-game-awards-2017-full-list-of-winners"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2017,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://www.shacknews.com/article/102422/the-game-awards-2017-full-list-of-winners"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2017,
+        "category": "Best Role Playing Game",
+        "status": "nominee",
+        "url": "https://www.shacknews.com/article/102422/the-game-awards-2017-full-list-of-winners"
+      },
+      {
+        "event": "GDCA",
+        "year": 2018,
+        "category": "Audience Award",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2018/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2018,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2018/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2018,
+        "category": "Best Audio",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2018/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2018,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2018/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2018,
+        "category": "Game Design",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2018"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2018,
+        "category": "Game Innovation",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2018"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2018,
+        "category": "Role Playing Game of the Year",
+        "status": "winner",
+        "url": "https://www.interactive.org/awards/award_category_details.asp?idAward=2018&idGameAwardType=121"
+      }
+    ],
+    "core": "在被机械生命体占据的废墟里，一边闪避、交替使用轻重攻击，一边让辅助机远程开火。镜头有时升到头顶，有时转到侧面。同一个角色，转眼就从贴身缠斗进入了找弹幕空隙的节奏。",
+    "lesson": "视角突然改变时，留一种玩家已经会用的动作。挥剑距离要重新判断，辅助机仍然可以开火，眼睛适应新画面时，手上还有件熟悉的事能继续做。",
+    "criticNote": {
+      "label": "PC Gamer ·《尼尔：机械纪元》评测",
+      "url": "https://www.pcgamer.com/nier-automata-review/",
+      "text": "PC Gamer 的评测者喜欢突然转入射击或横版跳跃带来的意外，也觉得这种切换格外考验输入设备。要把体验搬到触屏上，最先值得试的就是转场前后能否保持原来的移动方向。"
+    },
+    "designNote": {
+      "title": "镜头从背后升到头顶，手指为什么还跟得上？",
+      "sections": [
+        {
+          "heading": "近处看刀，远处看弹",
+          "text": "两件近战武器分别对应轻重攻击，辅助机可以持续射击。观察目标从远处接近的过程，哪一刻适合改用近战，开火又有没有因此停下？",
+          "sources": [
+            {
+              "label": "Digital Trends · 战斗和镜头转换",
+              "url": "https://www.digitaltrends.com/gaming/nier-automata-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把躲避空间摊在屏幕上",
+          "text": "俯视时，弹体的轨迹和空隙更容易同时进入视野。回到身后视角，距离和朝向重新变得重要。挑一枚颜色突出的弹体跟到镜头变化之后，看它是否还指向同一处危险。",
+          "sources": [
+            {
+              "label": "Digital Trends · 战斗和镜头转换",
+              "url": "https://www.digitaltrends.com/gaming/nier-automata-review/"
+            },
+            {
+              "label": "PC Gamer ·《尼尔：机械纪元》评测",
+              "url": "https://www.pcgamer.com/nier-automata-review/"
+            }
+          ]
+        },
+        {
+          "heading": "连屏幕信息都要占用空间",
+          "text": "插件芯片共享有限容量，部分界面功能也由芯片提供。想多装一种强化时，玩家甚至可以考虑暂时拿掉小地图。角色身为人造人的设定，在整理界面时就能亲手体会。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《尼尔：机械纪元》评测",
+              "url": "https://www.pcgamer.com/nier-automata-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "画面转过去的半秒里，玩家会误把镜头运动当成角色转向吗？",
+      "impact": "输入映射跟镜头一起突变，原本朝空隙移动的角色就可能自己撞进弹幕。玩家会记住这次莫名其妙的受击，之后每次转场都先松手。",
+      "test": "固定一条横穿场地的弹幕，分别试镜头切换时立刻更新方向、保留按住时的方向直到下一次松手。比较切换前后半秒内的反向输入和误撞次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "换窗飞行员",
+        "days": 2,
+        "keep": "切换视野时保留一件始终能做的事。",
+        "change": "救援飞艇沿河飞行，桥下用侧视看高度，桥外用俯视绕浮标。两段都按住喷出标记烟，留下的轨迹帮助辨认刚才的方向。",
+        "build": "用两张二维背景和同一个水平进度值。拖动控制屏幕中的上下位置，切换时保留飞艇高度比例，先做三座桥。",
+        "playtest": "第一轮切画面，第二轮先让桥框收窄再切。记录每次过桥后第一次拖动的方向，有几次需要立即修正。"
+      },
+      {
+        "title": "仪表盘只剩三格",
+        "days": 1,
+        "keep": "把辅助信息和性能强化放在同一份容量里选择。",
+        "change": "巡检车出发前从雷达、剩余电量表、路线箭头、加速器和大电池里装三件。巡完一圈就能重新配装。",
+        "build": "一张环路、两个岔口和六个充电桩。只做点按换道，仪表按装备显隐，加速器与电池各改一个数值。",
+        "playtest": "跑熟路线后再让玩家选一次。看看他愿意靠记忆省掉哪块仪表，第一次换下它以后又在哪里吃了亏。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#343434",
+        "#A69D88",
+        "#DCD7C8",
+        "#73836C"
+      ],
+      "styles": [
+        "写实风格",
+        "末世写实",
+        "科幻工业"
+      ],
+      "composition": "灰褐废墟和远处植被降低了背景对比。人物剪影、明亮刀弧与弹体靠前，即使视角拉高，仍能快速找到正在行动的目标。",
+      "motion": "观察同一场战斗中刀锋轨迹和弹体速度的差异。刀弧迅速扫过，弹体留下更长的判断时间，眼睛可以在两个节奏之间来回切换。",
+      "solo": "做一张灰阶废城底图，近战只留一条短弧，远程用慢速圆点。先试角色缩到原来四分之一时能不能看清危险，再加烟雾和碎片。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/524220/",
+      "sourceLabel": "Steam ·《尼尔：机械纪元》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/ss_d0314b4c134329a483b5e43af951f60274abc66b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/ss_2c265df38c3d2d393d74ee8e74d79bdafa16b143.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/ss_a6d164452c1aa00a0d7b7ca31aa76d787853b39e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/ss_02d2f3f2b7b7add8e6ad50d6b9325d05fa1d7bc7.1920x1080.jpg"
+      ],
+      "captions": [
+        "近距离挥剑，追踪刀锋与身体的相对位置",
+        "巨大机械体把角色衬得很小，留意脚边的移动空间",
+        "树木从建筑废墟间长出，绿意和混凝土重叠",
+        "切换为俯视角度，人物与敌人之间的距离更好判断"
+      ],
+      "realismNote": "植被穿过混凝土，巨型机器和人形角色并置。残存的楼层、墙体和树高，给陌生机械提供了很直观的大小参照。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/ss_d0314b4c134329a483b5e43af951f60274abc66b.1920x1080.jpg",
+    "pickStudy": {
+      "group": "日式冒险",
+      "order": 72,
+      "edition": "挥剑开火 · 视角切换",
+      "rule": "把手想象成始终按着同一个方向。镜头升高后角色会往哪里走，辅助机还能不能继续命中原来的目标？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 88.4,
+      "count": 117440,
+      "positive": 103777,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/524220/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1pPTVzCEci",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1pPTVzCEci/",
+      "provider": "bilibili",
+      "creator": "西服消耗",
+      "title": "换了两次机位，怎么还能认出前进方向？",
+      "format": "工厂 · 近战与视角 · 实机",
+      "segment": {
+        "start": 485,
+        "end": 515,
+        "cue": "先记住铁轨和吊着的机械，再跟着角色拐进集装箱旁的小路。镜头升到头顶，细长地面和脚下的圆环帮你看清站位。回到身后时，远处的工厂又成了方向标。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 485,
+            "end": 493,
+            "label": "从轨道看向来敌"
+          },
+          {
+            "start": 493,
+            "end": 505,
+            "label": "视角抬高看脚下"
+          },
+          {
+            "start": 505,
+            "end": 515,
+            "label": "切回背后继续推进"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-steins-gate",
+    "title": "命运石之门",
+    "titleEn": "STEINS;GATE",
+    "year": 2009,
+    "releaseDate": "2009-10-15",
+    "yearNote": "按 Xbox 360 日版首发日收录。截图和口碑来自 2016 年的 Steam 原版，不含《命运石之门 精英版》。",
+    "yearSourceUrl": "https://steinsgate.jp/15th/",
+    "genres": [
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "视觉小说",
+      "命运石之门",
+      "斯坦因斯之门",
+      "石头门",
+      "科学冒险",
+      "冈部伦太郎",
+      "D-Mail",
+      "时间旅行",
+      "ADV"
+    ],
+    "mechanics": [
+      "来电取舍",
+      "邮件关键词",
+      "向过去发信",
+      "多结局分支"
+    ],
+    "sourceLabel": "英文官网 · 手机交互与 D-Mail",
+    "sourceUrl": "https://steins-gate.com/about",
+    "url": "https://store.steampowered.com/app/412830/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在秋叶原的一间小实验室里，冈部和朋友发现了一种给过去发消息的办法。平日来电要不要接、邮件里挑哪个词回复，以及关键时刻是否按下发送，都会影响你后来读到的故事。",
+    "lesson": "先把查看手机养成日常习惯。等玩家亲眼见过一条短消息能改变什么，再把同一颗发送键交回给他。动作仍然很小，犹豫的时间却会变长。",
+    "criticNote": {
+      "label": "Kotaku ·《命运石之门》评测",
+      "url": "https://kotaku.com/steins-gate-the-kotaku-review-1559811854",
+      "text": "Kotaku 的评测者喜欢从关键词延伸出去的私下交流，也指出有些决定剧情的回信和普通闲聊实在太像。初见时自然，想补看其他分支时却很难知道要改哪一步。"
+    },
+    "designNote": {
+      "title": "一个来电为什么能让继续读下一句也变成选择？",
+      "sections": [
+        {
+          "heading": "让眼前的对话继续走",
+          "text": "手机响起时，面前的人还有话没说完。若直接继续阅读，某些通话机会就这样过去。玩家第一次注意到自己错过了什么，才会开始把不接电话也当成行动。",
+          "sources": [
+            {
+              "label": "英文官网 · 手机交互与 D-Mail",
+              "url": "https://steins-gate.com/about"
+            },
+            {
+              "label": "RPGFan · 手机与重要抉择",
+              "url": "https://www.rpgfan.com/review/steinsgate/"
+            }
+          ]
+        },
+        {
+          "heading": "先挑自己在意的那个词",
+          "text": "一封消息可能出现几个可选关键词。点其中一个，冈部就沿那部分内容组织回信。玩家表达兴趣，角色负责具体措辞，两人的口气可以各自保留。",
+          "sources": [
+            {
+              "label": "Kotaku ·《命运石之门》评测",
+              "url": "https://kotaku.com/steins-gate-the-kotaku-review-1559811854"
+            }
+          ]
+        },
+        {
+          "heading": "同一部手机承担两种分量",
+          "text": "普通通信负责积累对朋友的认识，发往过去的消息又可能改变当下。比较两次伸手点发送之前，玩家会不会先回看前文、重新确认是谁在等答复。",
+          "sources": [
+            {
+              "label": "英文官网 · 手机交互与 D-Mail",
+              "url": "https://steins-gate.com/about"
+            },
+            {
+              "label": "RPGFan · 手机与重要抉择",
+              "url": "https://www.rpgfan.com/review/steinsgate/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让人知道刚刚错过了一次回应机会，又不提前揭晓哪封信最重要？",
+      "impact": "每封重要邮件都加醒目标记，玩家只会按标记行动。完全混在闲聊里，想回看时就只能逐段重读。",
+      "test": "第一版只保留对话记录，第二版额外记下接听、未接和回信关键词。读完五分钟后请玩家找回一次自己想改的回应，记录翻了多少页，以及能否解释当时为何忽略它。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "末班车未接来电",
+        "days": 1,
+        "keep": "继续手头的事也会让一次交流机会消失。",
+        "change": "你在车站播报末班车信息。每念一句，候车人就往站台走一步，手机同时收到失主的线索。接电话会漏掉一条广播。",
+        "build": "一屏显示五句播报、两次振铃和三个站台。点正文继续，点铃声听线索，最后为一件遗失物选站台。",
+        "playtest": "让玩家讲出最后一次没接的原因。若大家都说没看到铃声，改成正文也能看到的振动提示。"
+      },
+      {
+        "title": "只回一个词",
+        "days": 1,
+        "keep": "玩家挑选关注点，角色自己说完整句话。",
+        "change": "灯塔收到三封海上来信。每封只能圈一个词回复，下一封会带回来一小段与这个词相关的航线情报。",
+        "build": "写三封短笺，各放两个可选词。让回信在原句旁展开，最后靠收集到的地名拼出两种抵达方式。",
+        "playtest": "第二轮让玩家专门找另一处港口。若只好挨个试，调整关键词，让地形和人物线索更容易区分。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#473E42",
+        "#AE8667",
+        "#A9B8AA",
+        "#E9DFC0"
+      ],
+      "styles": [
+        "手绘插画",
+        "二次元渲染",
+        "复古艺术"
+      ],
+      "composition": "人物立绘、街景和手机画面分别承载表情、地点和私下通信。偏旧的色彩让不同层次看起来属于同一段日常。",
+      "motion": "收到消息时，先看视线从哪一行对白跳到手机，再看收起手机后能否从同一行继续。这个来回比弹窗本身更值得琢磨。",
+      "solo": "画一处静止街角和一张半身像，手机从画面边缘滑入。正文保留上一句，读回信时也能看见面前人的表情。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/412830/",
+      "sourceLabel": "Steam ·《命运石之门》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412830/ss_2335b7b8d7b5adc666e38443468b4c73ae69e9a3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412830/ss_56d0a07b2ca57c72eb9c74ca918d49e3cf7a06a6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412830/ss_18e33276a72437c7728c969fe079e7bda6b7fb08.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412830/ss_a01b4d237570d27a8495a8f96acf55875ddb8ee2.1920x1080.jpg"
+      ],
+      "captions": [
+        "手机进入阅读画面，视线从主对话移向小屏幕",
+        "戴帽角色的表情和帽檐一起勾出清晰轮廓",
+        "街道全景交代这段故事发生的日常空间",
+        "叉子出现在近景里，普通道具也能接过画面焦点"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412830/ss_2335b7b8d7b5adc666e38443468b4c73ae69e9a3.1920x1080.jpg",
+    "pickStudy": {
+      "group": "视觉小说",
+      "order": 73,
+      "edition": "接听或忽略 · 选词回信",
+      "rule": "手机出现时先别猜结局。找出继续阅读、接听和挑词回复分别会把注意力交给谁。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.0,
+      "count": 25966,
+      "positive": 25194,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/412830/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1Bp411Z7vq",
+      "page": 11,
+      "url": "https://www.bilibili.com/video/BV1Bp411Z7vq/?p=11",
+      "provider": "bilibili",
+      "creator": "闷骚鸵鸟",
+      "title": "选项藏在一句话的什么位置？",
+      "format": "初代 · 第七章手机操作 · 实机",
+      "segment": {
+        "start": 30,
+        "end": 60,
+        "cue": "留意橙色手机里标蓝的几个词，再看下面的对白。合上正文回到桌面，车站的谈话还在继续，玩家又去翻收件箱。试想把这里换成一个暂停剧情的选择框，感觉会差多少？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 30,
+            "end": 38,
+            "label": "找出可点的蓝字"
+          },
+          {
+            "start": 38,
+            "end": 46,
+            "label": "切回手机主界面"
+          },
+          {
+            "start": 46,
+            "end": 60,
+            "label": "对照收件箱与新消息"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-coffee-talk",
+    "title": "咖啡心语",
+    "titleEn": "Coffee Talk",
+    "year": 2020,
+    "releaseDate": "2020-01-29",
+    "yearNote": "按 Steam 原作发行日收录，不含后续章节。",
+    "yearSourceUrl": "https://store.steampowered.com/app/914800/",
+    "genres": [
+      "叙事冒险",
+      "休闲",
+      "口碑精选"
+    ],
+    "tags": [
+      "视觉小说",
+      "咖啡馆",
+      "咖啡心语",
+      "咖啡师",
+      "西雅图",
+      "奇幻日常",
+      "像素艺术",
+      "饮品调配",
+      "Toge Productions"
+    ],
+    "mechanics": [
+      "从闲聊读需求",
+      "三份配料",
+      "饮品回应",
+      "按日回访"
+    ],
+    "sourceLabel": "RPGFan · 饮品配方与客人回访",
+    "sourceUrl": "https://www.rpgfan.com/review/coffee-talk/",
+    "url": "https://store.steampowered.com/app/914800/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在奇幻版西雅图经营一家深夜咖啡馆。听人类、精灵和狼人聊起各自的麻烦，再放入一份基底和两份辅料。没人要求你在对白里劝服谁，但客人喝到什么，会改变部分谈话和后来的相遇。",
+    "lesson": "让人为了回应另一个人而听故事。客人想暖一点，还是今天不想要太甜？把这点小事记住，等打开配料盘时，刚才那段闲聊就有了用处。",
+    "criticNote": {
+      "label": "Game Informer ·《咖啡心语》评测",
+      "url": "https://gameinformer.com/review/coffee-talk/coffee-talk-review-a-caffeine-high-and-a-crash",
+      "text": "Game Informer 的评测者碰过这样的小挫折，三样原料都选对了，只因后两样的先后次序不同，还是做出了另一种饮料。配方增加了探索空间，也可能让已经听懂需求的人困在试错里。"
+    },
+    "designNote": {
+      "title": "一杯饮料怎样替玩家说出“我刚才在听”？",
+      "sections": [
+        {
+          "heading": "把要求藏在一句普通的话里",
+          "text": "客人有时会直接点名，有时只形容想要的温度、甜度或苦味。先合上配方表，试着复述这位客人的偏好，再看配料盘需要表达几种差异。",
+          "sources": [
+            {
+              "label": "RPGFan · 饮品配方与客人回访",
+              "url": "https://www.rpgfan.com/review/coffee-talk/"
+            }
+          ]
+        },
+        {
+          "heading": "让试配留下记录",
+          "text": "一杯饮料由三个位置上的配料组成。冲调后可以决定是否端出去，新发现的配方还会被记下来。上一晚一次意外的尝试，下一晚就可能变成顺手的拿手饮品。",
+          "sources": [
+            {
+              "label": "RPGFan · 饮品配方与客人回访",
+              "url": "https://www.rpgfan.com/review/coffee-talk/"
+            },
+            {
+              "label": "Game Informer ·《咖啡心语》评测",
+              "url": "https://gameinformer.com/review/coffee-talk/coffee-talk-review-a-caffeine-high-and-a-crash"
+            }
+          ]
+        },
+        {
+          "heading": "把客人的反应留在柜台前",
+          "text": "喝到合适的饮料可能带来更多交流。留意客人第一句评价、旁边那个人的表情，还有下次回访时谈起的事情。相隔几晚的两段对话，比一次完成提示更能让人记住常客。",
+          "sources": [
+            {
+              "label": "RPGFan · 饮品配方与客人回访",
+              "url": "https://www.rpgfan.com/review/coffee-talk/"
+            },
+            {
+              "label": "Game Informer ·《咖啡心语》评测",
+              "url": "https://gameinformer.com/review/coffee-talk/coffee-talk-review-a-caffeine-high-and-a-crash"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家听懂了顾客的意思，配料界面能让他把这份理解表达出来吗？",
+      "impact": "当两种配方看起来完全一样，失败会让人怀疑自己漏读对白。直接给出完整配方，又会让前面的谈话变得可跳过。",
+      "test": "让一位客人只说想喝暖和、微甜的东西。一版只显示食材名称，另一版加上选择后的口味变化。试喝之后询问玩家想换哪一味，以及这个判断来自哪句话。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雨棚下的修伞铺",
+        "days": 1,
+        "keep": "不用选对白，交回一件东西就能回应客人的经历。",
+        "change": "一位常客赶夜班，一位常推婴儿车，一位总把伞忘在车上。每把伞只能改装两处，从反光边、腕带、一键开合和醒目伞柄里挑。",
+        "build": "做三位访客和四个部件。听两句日常闲聊，连续点两处改装，第二天让客人带着上一把伞回来。",
+        "playtest": "先藏掉需求清单。若玩家能从第二天的使用场景说出自己漏听了什么，反馈就够用了。"
+      },
+      {
+        "title": "窗台小电台",
+        "days": 2,
+        "keep": "从不完整的偏好里组合一份合适的回应。",
+        "change": "夜间电台收到短笺，玩家用天气声、街景声和一段文字组成三十秒陪伴。同一种雨声放在开头或结尾，会让听众想起不同事情。",
+        "build": "三张环境卡、两句问候，按顺序排三格。先用小动画和字幕代替录音，播完给出一条听众回信。",
+        "playtest": "比较听完回信后玩家是换一种声音，还是只调整顺序。若顺序从未被注意，给每段间加一个简短过场。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#2D242A",
+        "#72444A",
+        "#CE8961",
+        "#F4DBA6"
+      ],
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "composition": "柜台把客人、杯子和配料隔成三层。人物共享同一排座位，制作饮料时画面集中到一只杯子，注意力随之安静下来。",
+      "motion": "对话间看一眼没在讲话的客人。眨眼、停顿和端杯这样的小动作，能让静止的吧台保持有人在听的感觉。",
+      "solo": "固定一个柜台视角，画三套坐姿和两帧表情变化。杯子从近处滑向对应座位，代替额外的确认按钮和完成弹窗。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/914800/",
+      "sourceLabel": "Steam ·《咖啡心语》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/914800/ss_fb39356fdb31c360f81598801f6398fcf83a6324.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/914800/ss_c4253cfc283c92b932286b187ab342e4580bb055.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/914800/ss_f0dd19b6d6ddd5649417d0cf4a367b3d39aabe0d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/914800/ss_3cb691732a8e456a28d73f1a9b1340fbc5ee5d5a.1920x1080.jpg"
+      ],
+      "captions": [
+        "三位客人并排坐在吧台前，视线在彼此之间流动",
+        "打开配料界面，按次序挑选饮品原料",
+        "俯看杯面，拉花给冲调多留了一小段时间",
+        "吧台前两人交谈，看看没在说话的那位有什么反应"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/914800/ss_fb39356fdb31c360f81598801f6398fcf83a6324.1920x1080.jpg",
+    "pickStudy": {
+      "group": "视觉小说",
+      "order": 74,
+      "edition": "听懂口味 · 用饮品回答",
+      "rule": "记下客人一句看似闲聊的话。等配料盘出现，试着指出哪一味是因为听过这句话才会选的。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.6,
+      "count": 11461,
+      "positive": 10842,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/914800/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1394y177Sr",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1394y177Sr/",
+      "provider": "bilibili",
+      "creator": "随便的一个名字啦",
+      "title": "不弹对话选项，怎么回答客人？",
+      "format": "第一晚 · 意式浓缩 · 实机",
+      "segment": {
+        "start": 255,
+        "end": 285,
+        "cue": "从左边的手机回到柜台，三个原料格都填上咖啡。等成品出现，玩家还能选择倒掉或端出去。最后看客人的表情和说的话，判断这杯有没有做对。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 255,
+            "end": 263,
+            "label": "收起手机看配料"
+          },
+          {
+            "start": 263,
+            "end": 270,
+            "label": "三个格子决定风味"
+          },
+          {
+            "start": 270,
+            "end": 285,
+            "label": "端出浓缩等客人回应"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-magical-girl-witch-trials",
+    "title": "魔法少女的魔女审判",
+    "titleEn": "Magical Girl Witch Trials",
+    "year": 2025,
+    "releaseDate": "2025-07-18",
+    "yearNote": "按 Steam 发行日收录。原作包含心理惊悚、暴力与死亡情节，以下只讨论前期调查和讨论方式。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3101040/",
+    "genres": [
+      "叙事冒险",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "视觉小说",
+      "魔裁",
+      "魔法少女ノ魔女裁判",
+      "魔女审判",
+      "法庭推理",
+      "悬疑",
+      "文字冒险",
+      "Acacia"
+    ],
+    "mechanics": [
+      "现场搜证",
+      "限时追问",
+      "提交证据",
+      "指认证人"
+    ],
+    "sourceLabel": "电击 Online · 调查与讨论流程",
+    "sourceUrl": "https://dengekionline.com/article/202508/49856",
+    "url": "https://store.steampowered.com/app/3101040/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "十三名少女被困在一座封闭的宅邸。事件发生后，先在现场找物证，再回到审判室听每个人的说法。发言里标出的词都可以追问，其中有真有假，有时还得指出谁能作证。",
+    "lesson": "把能继续问的地方标出来，把该不该问留给玩家。几条同样醒目的线索里夹着真话，调查阶段认真记过的人，进入限时讨论后就知道该把注意力花在哪里。",
+    "criticNote": {
+      "label": "电击 Online ·《魔法少女的魔女审判》评测",
+      "url": "https://dengekionline.com/article/202507/47447",
+      "text": "电击 Online 的评测者发现，点错词不会立刻吃罚分，但讨论的时钟还在走。挨个点下去真的会耗光时间。前面能从容查证，后面就有理由果断取舍。"
+    },
+    "designNote": {
+      "title": "一句话里有三个重点词，先追问哪一个？",
+      "sections": [
+        {
+          "heading": "调查时给足核对时间",
+          "text": "调查现场没有相同的倒计时压力。找到一件证物以后，再想想它最多能证明什么，尤其要区分亲眼看到、听人转述和靠推理补上的部分。",
+          "sources": [
+            {
+              "label": "电击 Online · 调查与讨论流程",
+              "url": "https://dengekionline.com/article/202508/49856"
+            },
+            {
+              "label": "电击 Online ·《魔法少女的魔女审判》评测",
+              "url": "https://dengekionline.com/article/202507/47447"
+            }
+          ]
+        },
+        {
+          "heading": "高亮表示能问，不保证可疑",
+          "text": "讨论里的红色词有些完全属实。选中某一点后，玩家还可能需要提交证据或指出合适的证人。由一句可疑的话回到此前记录，阅读就变成来回核对的动作。",
+          "sources": [
+            {
+              "label": "电击 Online ·《魔法少女的魔女审判》评测",
+              "url": "https://dengekionline.com/article/202507/47447"
+            }
+          ]
+        },
+        {
+          "heading": "有些分歧只因知道的事情不同",
+          "text": "现场看到的事实没有自动变成所有人的共同知识。某人说法和你不同，也可能是缺一条消息。先试着同意其中一部分、问清细节，再决定是否反驳。",
+          "sources": [
+            {
+              "label": "电击 Online ·《魔法少女的魔女审判》评测",
+              "url": "https://dengekionline.com/article/202507/47447"
+            },
+            {
+              "label": "任天堂商店 · 作品介绍与审判规则",
+              "url": "https://store-jp.nintendo.com/item/software/D70010000116758"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "如何区分推理失败和单纯读得慢？",
+      "impact": "高亮词多、人物多、证据页又深时，玩家可能早已知道正确方向，却在找原句时耗尽时间。下一局就会只背按钮位置。",
+      "test": "同一段四人讨论做两版，一版在翻看记录时继续计时，另一版暂停。记录玩家说出矛盾、找到证物、完成提交的三个时刻，先处理差距最大的一步。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "排练厅里的错音",
+        "days": 1,
+        "keep": "只有几次追问机会，重点词中也有完全正确的信息。",
+        "change": "演出前总有一架谱架摆错位置。三位乐手分别提到入场时间、座号和灯光，玩家只有两次机会问细节。",
+        "build": "画四个座位、一张值班表和三句证言。每句两个可点词，最终把谱架拖回正确座位。",
+        "playtest": "让玩家提交前先指出哪句是真话。若所有人都在找唯一的说谎者，就加一条能从另一个角度证实的细节。"
+      },
+      {
+        "title": "雾港目击簿",
+        "days": 2,
+        "keep": "同一件事在不同位置会留下不同说法。",
+        "change": "三名观察员分别看得到灯塔、大桥和渡口。雾起以后，两个人都说没看见船。先选该向谁问哪一盏灯，再判断船往哪里去了。",
+        "build": "三个扇形视野、两条航线和一段十秒回放。每轮只开放两位观察员的记录，提交后叠放三人视野。",
+        "playtest": "第二轮只移动一个观察岗。若玩家会主动改选证人，说明他在用可见范围推理。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#29223C",
+        "#68496F",
+        "#C76882",
+        "#F1DBCA"
+      ],
+      "styles": [
+        "二次元渲染",
+        "手绘插画"
+      ],
+      "composition": "彩窗与审判室先交代所有人身处同一场合，近景再突出一人的表情。关键词和选项从画面里跳出来时，玩家可以很快找到下一处该读的地方。",
+      "motion": "注意发言者换人、关键词出现、回应选项展开这三个时刻。把它们错开一点，眼睛就来得及先认人，再找论点。",
+      "solo": "只画三个座位和三张半身立绘。用座位高亮交代谁在说话，发言后再逐个浮现可追问词，证据放在同一侧抽屉里。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/3101040/",
+      "sourceLabel": "Steam ·《魔法少女的魔女审判》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101040/e89253b4786d07a3d4a5de6af7a78e16b6e3fadf/ss_e89253b4786d07a3d4a5de6af7a78e16b6e3fadf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101040/c8995511d8f7839da1e75f638b040d3a01c6bbcf/ss_c8995511d8f7839da1e75f638b040d3a01c6bbcf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101040/755f0c11f6572ddab3338f7d7c836e218f47c0d9/ss_755f0c11f6572ddab3338f7d7c836e218f47c0d9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101040/0cbad49b385c84a85343d520c4f987cfdb580d1f/ss_0cbad49b385c84a85343d520c4f987cfdb580d1f.1920x1080.jpg"
+      ],
+      "captions": [
+        "彩窗下的审判室把众人放进同一空间",
+        "角色对话展开，观察文字旁的表情",
+        "出现可选回应，阅读转向判断",
+        "手机界面把信息收进更小的阅读区域"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101040/e89253b4786d07a3d4a5de6af7a78e16b6e3fadf/ss_e89253b4786d07a3d4a5de6af7a78e16b6e3fadf.1920x1080.jpg",
+    "pickStudy": {
+      "group": "视觉小说",
+      "order": 75,
+      "edition": "从容查证 · 限时追问",
+      "rule": "发现一处说法不合时，先问自己他有没有看到同一件事。再选出最能区分误会与谎言的证据。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.6,
+      "count": 31581,
+      "positive": 30501,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3101040/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1wDswzWE8e",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1wDswzWE8e/",
+      "provider": "bilibili",
+      "creator": "露娜sama的maid",
+      "title": "怎么把一句顺耳的推断拆开？",
+      "format": "首场审判 · 轻微剧透 · 实机",
+      "segment": {
+        "start": 461,
+        "end": 491,
+        "cue": "先听发言者把那张画和蝴蝶图样联系起来。横切过来的碎裂画面把话拦住，证物随后摆在角色身旁。试着区分大家亲眼看见的部分和替画者猜出的用意。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 461,
+            "end": 469,
+            "label": "听证词里的关键词"
+          },
+          {
+            "start": 469,
+            "end": 477,
+            "label": "打断发言"
+          },
+          {
+            "start": 477,
+            "end": 491,
+            "label": "对照蝴蝶图案听反驳"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-detroit-become-human",
+    "title": "底特律：化身为人",
+    "titleEn": "Detroit: Become Human",
+    "year": 2018,
+    "releaseDate": "2018-05-25",
+    "yearNote": "按 PS4 首发日收录，口碑和画廊来自 2020 年的 Steam 版。",
+    "yearSourceUrl": "https://blog.playstation.com/2018/03/01/detroit-become-human-launches-may-25/",
+    "genres": [
+      "叙事冒险",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "电影化叙事",
+      "底特律变人",
+      "底特律：成为人类",
+      "仿生人",
+      "康纳",
+      "卡拉",
+      "马库斯",
+      "分支剧情",
+      "互动电影",
+      "Quantic Dream"
+    ],
+    "mechanics": [
+      "现场重建",
+      "证据解锁对话",
+      "限时操作",
+      "章节流程图"
+    ],
+    "sourceLabel": "PlayStation.Blog · 三位主角与剧情分歧",
+    "sourceUrl": "https://blog.playstation.com/2018/03/01/detroit-become-human-launches-may-25/",
+    "url": "https://store.steampowered.com/app/1222140/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Game Direction",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2018,
+        "category": "Best Performance",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2018/12/the-game-awards-2018-winners-announced"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Audio Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      }
+    ],
+    "core": "在三名仿生人的故事之间切换。康纳的开场最适合观察玩法，先扫描现场、拼出发生过的事，再去谈判。找到的线索决定能说什么，做出的选择又会留在章末的流程图上。",
+    "lesson": "先让玩家靠观察争取一种说法，再让他自己决定是否说出口。这样谈判时记起的就有客厅里那件东西、那张脸和刚才的一段动作，前面的调查也有了分量。",
+    "criticNote": {
+      "label": "New Game Network ·《底特律：化身为人》评测",
+      "url": "https://www.newgamenetwork.com/article/1902/detroit-become-human-review/",
+      "text": "New Game Network 认为流程图非常适合二周目，却对每章结束都亮出它有所保留。一见到刚才岔开的路，评测者就想马上读档，原本打算带着结果继续走的念头反而淡了。"
+    },
+    "designNote": {
+      "title": "同样走到谈判桌前，两个人为什么拿到不同的台词？",
+      "sections": [
+        {
+          "heading": "让证物改变一句话",
+          "text": "康纳能扫描现场并重建事件。观察一个新选项出现时，先回忆它来自哪件证物。调查不一定要求解出整道谜题，只要多知道一个细节，已经可能改变接下来的说法。",
+          "sources": [
+            {
+              "label": "New Game Network ·《底特律：化身为人》评测",
+              "url": "https://www.newgamenetwork.com/article/1902/detroit-become-human-review/"
+            },
+            {
+              "label": "Ars Technica · 调查线索与谈判选项",
+              "url": "https://arstechnica.com/gaming/2018/05/detroit-become-human-review-a-lack-of-humanity/"
+            }
+          ]
+        },
+        {
+          "heading": "把决定交给仍在发生的场面",
+          "text": "有些情况只留给玩家短暂的反应时间。尝试在图标出现前先猜角色要做的动作，再看实际提示在哪个位置。提示太难辨认，时间就花在了找按钮上。",
+          "sources": [
+            {
+              "label": "New Game Network ·《底特律：化身为人》评测",
+              "url": "https://www.newgamenetwork.com/article/1902/detroit-become-human-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把回顾和重选分开看",
+          "text": "流程图会留下本次走过的路径，旁边还有未打开的分支。先记下你最想知道的一个后果，再看见那些空格。想继续看下去，还是回去补全它们？",
+          "sources": [
+            {
+              "label": "PlayStation.Blog · 三位主角与剧情分歧",
+              "url": "https://blog.playstation.com/2018/03/01/detroit-become-human-launches-may-25/"
+            },
+            {
+              "label": "New Game Network ·《底特律：化身为人》评测",
+              "url": "https://www.newgamenetwork.com/article/1902/detroit-become-human-review/"
+            },
+            {
+              "label": "Ars Technica · 调查线索与谈判选项",
+              "url": "https://arstechnica.com/gaming/2018/05/detroit-become-human-review-a-lack-of-humanity/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "章末显示多少信息，既能帮助回想因果，又不把首次体验变成填满分支？",
+      "impact": "分叉铺得太开，玩家可能只想最快地填满灰色格子。一点来由都不解释，又容易把一次意外解读成剧本强行安排。",
+      "test": "一段两分钟小故事做两种章末页。甲只展示这一局的三个因果节点，乙再露出所有未选分支。比较主动选择继续和重来的比例，再请玩家复述刚才哪条线索起了作用。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "开幕前的空椅",
+        "days": 2,
+        "keep": "提前观察能在关键对话中多争取一句话。",
+        "change": "剧场缺一位上台嘉宾。开场还有四十秒，先查候场区的伞、空椅和座位表，再决定是请人替补、换节目顺序，还是请主持人去找人。",
+        "build": "一间候场室、三件物品、两次通话。每查一件就解锁一句能说出口的细节，最后用三格小报回顾这场演出如何开始。",
+        "playtest": "先问玩家记不记得那一句从哪里来，再让他选继续看演出或回去重查。找不到联系时，把物品颜色留在台词旁。"
+      },
+      {
+        "title": "对讲机两端",
+        "days": 2,
+        "keep": "一位角色做下的决定会改变另一人的行动条件。",
+        "change": "早班站务员先安排临时通道，换到晚班视角后只能根据客流和路牌疏导乘客。早班打开近路，晚班就会少一处空地。",
+        "build": "画一个车站和三条通道。第一视角拖动两块围栏，第二视角点按路牌分流两批乘客。结束叠回两班各自的布置。",
+        "playtest": "晚班第一次遇到拥堵时，玩家能否指出早班的哪一块围栏影响了这里？若看不懂，先统一两张图上的地标方向。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#182837",
+        "#507886",
+        "#C7D3C6",
+        "#C88553"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "科幻写实"
+      ],
+      "composition": "街道远景建立空间，人物背影把视线带向前方，酒吧近景用局部暖光区分谈话对象。环境先交代了人在哪里，对话再交代他在意谁。",
+      "motion": "限时选项出现时，留意眼睛是不是离开了角色的脸。如果主要动作发生在画面右边，能否在同一眼里看清提示和对方的反应？",
+      "solo": "同一间屋子只留全景、背后和正面三种固定机位。用人物视线指向下一件要调查的物品，先测没有箭头时能否发现它。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1222140/",
+      "sourceLabel": "Steam ·《底特律：化身为人》官方游戏画面",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222140/ss_4ba58d269bce7db923575cc033c888cb83cc1cba.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b1e2a185bea13cccfc662e1286912bcd6f4ee798.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222140/ss_f5625ad291da001ad04f19b6ef0d6c0a404d0c91.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222140/ss_cca3d17b5479784379aaec006dcb36a5406aed34.1920x1080.jpg"
+      ],
+      "captions": [
+        "从角色背后望向前方，先看他身处什么环境",
+        "外观相近的仿生人成排站立，重复轮廓形成秩序感",
+        "酒吧内的局部光线让近处人物从背景里分开",
+        "黄昏街道把近处人物放回城市尺度"
+      ],
+      "realismNote": "面部表演和真实城市空间把仿生人放在熟悉的人群中。成排列队的相同轮廓，与近景里难以忽略的个体表情形成呼应。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222140/ss_4ba58d269bce7db923575cc033c888cb83cc1cba.1920x1080.jpg",
+    "pickStudy": {
+      "group": "电影化叙事",
+      "order": 76,
+      "edition": "拼出现场 · 换来一句话",
+      "rule": "听到一项谈判选项时，倒推它依赖哪条线索。若跳过刚才的调查，剩下的说法里还有合适的吗？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.4,
+      "count": 240172,
+      "positive": 231636,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1222140/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1RvNJeEEMu",
+      "page": 2,
+      "url": "https://www.bilibili.com/video/BV1RvNJeEEMu/?p=2",
+      "provider": "bilibili",
+      "creator": "橘砸肆皮破",
+      "title": "一段家庭录像怎么多换来一句台词？",
+      "format": "第一章 · 人质 · 实机",
+      "segment": {
+        "start": 155,
+        "end": 185,
+        "cue": "看康纳从桌上拿起平板，先认出录像里的人，再等姓名和解锁提示出现。回到布满弹孔的现场时，留意右上角。刚才的观察已经改变了后续谈判能说的话。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 155,
+            "end": 163,
+            "label": "查看现场平板"
+          },
+          {
+            "start": 163,
+            "end": 171,
+            "label": "观看家庭录像"
+          },
+          {
+            "start": 171,
+            "end": 185,
+            "label": "记住名字和对话解锁提示"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-life-is-strange",
+    "title": "奇异人生",
+    "titleEn": "Life is Strange",
+    "year": 2015,
+    "releaseDate": "2015-01-29",
+    "yearNote": "以 2015 年原作第一章发行日收录。画面与口碑来自第一章所在的 Steam 条目，奖项对应整季原作，不含重制版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/319630/",
+    "genres": [
+      "叙事冒险",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "电影化叙事",
+      "奇异人生第一章",
+      "奇妙人生",
+      "奇异人生1",
+      "破茧",
+      "Chrysalis",
+      "麦克斯",
+      "时间倒流",
+      "互动电影",
+      "Dontnod"
+    ],
+    "mechanics": [
+      "短时回溯",
+      "保留已知信息",
+      "重选对白",
+      "后果延迟"
+    ],
+    "sourceLabel": "COGconnected · 第一章的回溯时限和新选项",
+    "sourceUrl": "https://cogconnected.com/review/life-is-strange-episode-1-chrysalis-review-faces-come-out-in-the-rain/",
+    "url": "https://store.steampowered.com/app/319630/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Games for Change",
+        "status": "winner",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2015,
+        "category": "Best Performance",
+        "status": "nominee",
+        "url": "https://www.famitsu.com/news/201512/04094615.html"
+      },
+      {
+        "event": "GDCA",
+        "year": 2016,
+        "category": "Audience Award",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2016/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2016,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2016/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Story",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/story/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Best Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Game Innovation",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2016,
+        "category": "Original Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2016"
+      }
+    ],
+    "core": "摄影学生麦克斯发现自己能把刚刚发生的事倒回去。第一次聊天时没答上来，听到回答后可以回到问题之前，带着新知道的内容再开口。有些话眼前换来笑容，以后会怎样却还不知道。",
+    "lesson": "给玩家看一小段可以改写的过去，再留一截看不见的未来。即时反应可以比较，长远代价仍要自己猜。按下继续的那一刻，才真正决定了要留下哪段经历。",
+    "criticNote": {
+      "label": "RPGFan ·《奇异人生》第一章评测",
+      "url": "https://www.rpgfan.com/episodic/life-is-strange-episode-1-chrysalis/",
+      "text": "RPGFan 的评测者喜欢回头试另一种说法，尤其能体会到总在事后想起“当时还可以这样做”的心情。倒回去能满足好奇心，游戏又常提醒玩家，眼前的反应只是后果的一部分。"
+    },
+    "designNote": {
+      "title": "既然可以反悔，一句话为什么还会让人拿不定主意？",
+      "sections": [
+        {
+          "heading": "先让第一次失误带来消息",
+          "text": "第一次回答不合适，有时能听到原本不知道的事实。回到同一刻，玩家手里多了一个新选项。刚才那次碰壁也会留下进度。",
+          "sources": [
+            {
+              "label": "COGconnected · 第一章的回溯时限和新选项",
+              "url": "https://cogconnected.com/review/life-is-strange-episode-1-chrysalis-review-faces-come-out-in-the-rain/"
+            }
+          ]
+        },
+        {
+          "heading": "重听时跳到真正改动的地方",
+          "text": "回溯有范围，已经经历过的段落还可以加快略过。拿一次简短的问答做观察，第二次需要重新看几句，才轮到真正想改的那一句？",
+          "sources": [
+            {
+              "label": "COGconnected · 第一章的回溯时限和新选项",
+              "url": "https://cogconnected.com/review/life-is-strange-episode-1-chrysalis-review-faces-come-out-in-the-rain/"
+            }
+          ]
+        },
+        {
+          "heading": "给出眼前的反应，暂时收住远处的结果",
+          "text": "重要行为之后会有后果提示。先比较两句回答分别让对方怎么回应，再想哪种影响得等走出当前场景才会出现。短距离的可控感和长期的不确定可以同时存在。",
+          "sources": [
+            {
+              "label": "COGconnected · 第一章的回溯时限和新选项",
+              "url": "https://cogconnected.com/review/life-is-strange-episode-1-chrysalis-review-faces-come-out-in-the-rain/"
+            },
+            {
+              "label": "RPGFan ·《奇异人生》第一章评测",
+              "url": "https://www.rpgfan.com/episodic/life-is-strange-episode-1-chrysalis/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "既要鼓励试另一种回应，又要让玩家愿意离开现场、继续故事。",
+      "impact": "所有后果立刻结算，玩家就会反复读到最满意的表情为止。反应差异太小，回溯又像只把一句台词读了两次。",
+      "test": "写一场朋友向你借相机的对话。两句回答各给一处不同的即时反应，把真正的结果留到下一幕。记录玩家回溯几次、最后保留哪一句，以及离开时仍在担心什么。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "合照前五秒",
+        "days": 1,
+        "keep": "回到同一时刻后保留刚才观察到的信息。",
+        "change": "合照里总有人被遮住。拍完能看见谁在低头、谁被气球挡住，倒回五秒后只够提醒一个人或移动一个物件。",
+        "build": "三个人物、两只气球和一张拍照倒计时。第一次快门后解锁对应提醒，最后保留一张照片和一句同学留言。",
+        "playtest": "看玩家第二次拍照前是先检查遮挡原因，还是直接挨个试按钮。若原因不明，就让第一次照片多停留一秒。"
+      },
+      {
+        "title": "明天的回信",
+        "days": 2,
+        "keep": "眼前能比较两种答复，之后的事情还得承担。",
+        "change": "合租室友问周末能否帮忙搬家。饭桌上可以随时改口，离开饭桌以后，第二天的排班表会按你留下的承诺生成。",
+        "build": "两位室友、三个约定、一个只能容纳两件事的周末。右滑回到上一句，点门把手才进入第二天。",
+        "playtest": "分别记下看见室友表情时和看见排班时最想改的回答。若总是同一句，试着给让人高兴的回应加一点后续成本。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#6F8089",
+        "#BC907A",
+        "#E8CFB0",
+        "#544859"
+      ],
+      "styles": [
+        "风格化 3D",
+        "水彩绘本"
+      ],
+      "composition": "教室、车窗和贴满照片的墙都带有清楚的边框，视线会自然落在某个局部。风暴远景一下把边界推开，日常和异常的距离就显出来了。",
+      "motion": "同一句话重听第二次时，先看对方什么时候移开视线，再听这次改口后的停顿。一个转头就能告诉玩家哪里发生了变化。",
+      "solo": "给一个房间画五张松散的色块照片。回溯时让照片按先后变暗，人物恢复上一套姿势，保留玩家已经读过的便签。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/319630/",
+      "sourceLabel": "Steam ·《奇异人生》原版游戏画面",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/ss_2abb901703c73f9230d0ad42846c29d263825807.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/ss_8df8236403f5aad45eeedd33d2bd545e45435b39.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/ss_bd2379094bf433c9376ba5047ab54c3a601b74ef.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/ss_f0cbce81ce638fca6fa8154d6b5f0178e67eb87f.1920x1080.jpg"
+      ],
+      "captions": [
+        "教室里桌椅排开，日常环境是第一次观察的起点",
+        "照片铺满墙面，过去的经历以物件的形式留在房间里",
+        "隔着车窗看人物，玻璃划出第二层画框",
+        "风暴打破平静景象，画面尺度一下扩到远处"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/ss_2abb901703c73f9230d0ad42846c29d263825807.1920x1080.jpg",
+    "pickStudy": {
+      "group": "电影化叙事",
+      "order": 77,
+      "edition": "回到上一句 · 留下后果",
+      "rule": "第一次对话结束时，记下新知道的一件事。回去再试时，找出由这件事打开的新选项，以及仍然没法预知的结果。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.0,
+      "count": 126573,
+      "positive": 122771,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/319630/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1Jt411x7bF",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Jt411x7bF/",
+      "provider": "bilibili",
+      "creator": "优雅的小张老师",
+      "title": "倒带以后，怎么确信这次真的变了？",
+      "format": "第一章 · 教室 · 实机",
+      "segment": {
+        "start": 1181,
+        "end": 1211,
+        "cue": "先看桌上的空位和左上角回溯提示。按住以后，背景模糊，相机从地面回到桌面。等老师重新开口，你既认得这段话，又能再次操作刚才的物品。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1181,
+            "end": 1195,
+            "label": "看桌面上少了什么"
+          },
+          {
+            "start": 1195,
+            "end": 1203,
+            "label": "按住回溯看相机倒飞"
+          },
+          {
+            "start": 1203,
+            "end": 1211,
+            "label": "重听老师的话并查看桌面"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-the-invisible-guardian",
+    "title": "隐形守护者",
+    "titleEn": "The Invisible Guardian",
+    "year": 2019,
+    "releaseDate": "2019-01-22",
+    "yearNote": "按 Steam 初次上线日收录，后续章节分批推出。商店提供的是宣传剧照与海报，画廊没有实机操作界面。",
+    "yearSourceUrl": "https://store.steampowered.com/app/998940/",
+    "genres": [
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "电影化叙事",
+      "隐形的守护者",
+      "肖途",
+      "真人互动影像",
+      "谍战",
+      "中文原创",
+      "多结局",
+      "历史题材",
+      "New One Studio"
+    ],
+    "mechanics": [
+      "身份与信任",
+      "分支选项",
+      "情境手势",
+      "故事线回看"
+    ],
+    "sourceLabel": "触乐 · 开发团队谈互动影像的诞生",
+    "sourceUrl": "https://www.chuapp.com/article/286069.html",
+    "url": "https://store.steampowered.com/app/998940/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "以地下工作者肖途的身份，在多方势力间维持自己的公开身份。观察眼前的人知道多少，再决定该说哪一句、把话说到哪一层。遇到走不通的结果，可以沿故事线回查先前的决定。",
+    "lesson": "同一句话可以让眼前的人放心，却让另一个人失去信心。先让玩家清楚房间里谁听得到，再让他开口，选择就不能只按“这是不是实话”来判断。",
+    "criticNote": {
+      "label": "17173 ·《隐形守护者》评测",
+      "url": "https://newgame.17173.com/content/03252019/094535894.shtml",
+      "text": "17173 的评测者肯定了故事线能快速跳回关键选择，也指出有些地方突然要求满足之前积累的好感条件。玩家明白眼前该怎么说，仍可能卡在很久以前漏掉的那一步。"
+    },
+    "designNote": {
+      "title": "画面停在一个表情上，玩家能否读出这句话该说给谁听？",
+      "sections": [
+        {
+          "heading": "让静帧承担观察",
+          "text": "触乐对制作团队的报道提到，大量段落由实拍照片、声音和剪辑组成，关键处再切入连续影像。等一个选项出现前，先看此时停在说话的人、听的人，还是一件道具上。",
+          "sources": [
+            {
+              "label": "触乐 · 开发团队谈互动影像的诞生",
+              "url": "https://www.chuapp.com/article/286069.html"
+            }
+          ]
+        },
+        {
+          "heading": "让动作比菜单多一点迟疑",
+          "text": "写字可以变成长按，泼水可以变成划动。把动作放进同一段对白里对比，承诺一句话与亲手完成它，哪一步更让你想停下来考虑？",
+          "sources": [
+            {
+              "label": "触乐 · 开发团队谈互动影像的诞生",
+              "url": "https://www.chuapp.com/article/286069.html"
+            }
+          ]
+        },
+        {
+          "heading": "从结果追回更早的承诺",
+          "text": "故事线能帮助回到过往选择。重来前先判断，是眼下这句话说错了，还是对方早就有了别的看法。两者需要回看的距离不同，提示也应当不同。",
+          "sources": [
+            {
+              "label": "触乐 · 开发团队谈互动影像的诞生",
+              "url": "https://www.chuapp.com/article/286069.html"
+            },
+            {
+              "label": "17173 ·《隐形守护者》评测",
+              "url": "https://newgame.17173.com/content/03252019/094535894.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "前几幕的信任条件影响现在的选择，怎样让人知道该回看哪段关系？",
+      "impact": "一个结果来得突然，玩家会在最近的几个答案里反复试。直接给出正确路线，又让角色之间本来需要揣摩的关系变成了抄答案。",
+      "test": "只做三场交谈，第三场需要对方记得第一场的一次承诺。失败后一版只让人重选，另一版回放对方先前的一个反应。观察玩家第一次重试时跳回哪一幕。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "谁听见了祝词",
+        "days": 1,
+        "keep": "一句话会同时被面前的人和旁边的人听见。",
+        "change": "寿宴上要替家人保守惊喜。每次有人换座，能听见你说话的人就变了。既要叫齐帮手，又不能让寿星提前听懂。",
+        "build": "一张圆桌、四个座位、三轮短句。用亮起的桌面扇区表示听众，最后展示每个人听到的片段。",
+        "playtest": "把同一组短句再玩一次，只调换座位。看玩家是否先检查谁坐在旁边，再决定要说哪句话。"
+      },
+      {
+        "title": "盖章前一秒",
+        "days": 2,
+        "keep": "把一个决定拆成说出口和动手确认两个时刻。",
+        "change": "两间社团都想借同一间排练室。口头答应后还要按住印章才能生效，落章前可以松手查看另一边递来的便签。",
+        "build": "用六幅自绘桌面静帧、两张申请单和一枚可拖动印章。按住时逐渐出现印泥，完成后在日历上写入预约。",
+        "playtest": "对照点一下立即通过和按住盖章两版。记录有几次松手是为了重看便签，有几次只是因为等待太长。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#352A26",
+        "#8B674A",
+        "#BD7E7B",
+        "#E7D2AE"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "历史写实"
+      ],
+      "composition": "手势、火车、花瓣和唱片分别给出人、地点、气氛与时代线索。挑一张遮住标题，试着用画面里最抢眼的道具猜这一幕会讲什么。",
+      "motion": "看实机时数一次对白停顿前后的切图。停在人物脸上和停在手里的动作上，会让下一组选项带来不同的压力。宣传剧照本身没有呈现这段时序。",
+      "solo": "用一张桌面和三件道具画出六个静帧。先只靠顺序和留白表达犹豫，等选项足够清楚以后，再补一小段手势动画。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/998940/",
+      "sourceLabel": "Steam ·《隐形守护者》宣传剧照与海报，非实机截图",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/998940/ss_930add87fa85f2284b346259973aee98704cc6c7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/998940/ss_49fc0bfb473834621da5bf67d72ee3be735d7da0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/998940/ss_48c0e486f2caf8fc64660eb19620125ef108ded7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/998940/ss_95d7106fce09aef3e0eab923faf1b3f84969a0b2.1920x1080.jpg"
+      ],
+      "captions": [
+        "宣传剧照 · 拍手的瞬间，手势比对白先传达态度",
+        "宣传剧照 · 火车入画，故事的空间随之改变",
+        "宣传剧照 · 粉色花瓣掠过画面，氛围转为柔和",
+        "宣传构图 · 舞者和黑胶唱片被放在同一幅画面中"
+      ],
+      "realismNote": "演员、旧式交通工具与唱片提供年代感。四幅图均为商店宣传素材，可用来看服装、构图和色调，无法据此判断操作界面的样子。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/998940/ss_930add87fa85f2284b346259973aee98704cc6c7.1920x1080.jpg",
+    "pickStudy": {
+      "group": "电影化叙事",
+      "order": 78,
+      "edition": "读懂在场者 · 回查承诺",
+      "rule": "每个选择先想谁在场、谁知道先前那件事。若眼前的回答没有奏效，再试着找一处更早的承诺。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 86.8,
+      "count": 45407,
+      "positive": 39420,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/998940/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1ut411b7Be",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1ut411b7Be/",
+      "provider": "bilibili",
+      "creator": "Hivane",
+      "title": "提一个问题，谁会记住你？",
+      "format": "第一章 · 记者会 · 实机",
+      "segment": {
+        "start": 543,
+        "end": 573,
+        "cue": "记者被点名，提问选项很快闪过，建议在 09:15 暂停自己选一句。听完记者的问法，再看左上角谁对他的好感变了。身份压力就藏在公开发言和私下评价的落差里。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 543,
+            "end": 555,
+            "label": "等对方点名"
+          },
+          {
+            "start": 555,
+            "end": 562,
+            "label": "暂停比较提问措辞"
+          },
+          {
+            "start": 562,
+            "end": 573,
+            "label": "留意左上角好感变化"
           }
         ]
       }

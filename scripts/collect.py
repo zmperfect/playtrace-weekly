@@ -122,6 +122,10 @@ def library_genres(tags, description=""):
 
 
 def release_fields(item, url, reference=None):
+    # Curated picks document the edition's first release, sometimes before Steam.
+    if reference and reference.get("pickStudy") and reference.get("releaseDate"):
+        return {key: reference[key] for key in ("year", "releaseDate", "yearNote", "yearSourceUrl", "releaseStatus")
+                if key in reference}
     release = item.get("release") or {}
     for field, label in (("original_release_date", "Steam 标注的原版发行年份"),
                          ("steam_release_date", "Steam 平台发行年份")):

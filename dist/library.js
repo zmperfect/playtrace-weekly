@@ -137,6 +137,7 @@ const awardStatuses = { winner: "获奖", nominee: "提名" };
 const awardEvents = new Map([
   ["IGF", "独立游戏节（IGF）"],
   ["BAFTA Games Awards", "英国电影和电视艺术学院游戏奖（BAFTA）"],
+  ["D.I.C.E. Awards", "D.I.C.E. 游戏大奖"],
   ["GDCA", "游戏开发者选择奖（GDCA）"],
   ["The Game Awards", "The Game Awards（TGA）"]
 ]);
@@ -166,7 +167,47 @@ const awardCategories = new Map([
   ["Innovation in Game Design", "游戏设计创新奖"], ["Best Sim/Strategy Game", "最佳模拟或策略游戏"],
   ["Games for Change", "游戏改变世界奖"], ["Best Performance", "最佳表演"],
   ["Story", "故事奖"], ["Best Writing", "最佳编剧"],
-  ["Audience Award", "观众奖"], ["Best Narrative", "最佳叙事"]
+  ["Audience Award", "观众奖"], ["Best Narrative", "最佳叙事"],
+  ["Best Technology", "最佳技术"], ["Best Visual Arts", "最佳视觉艺术"],
+  ["Action And Adventure", "动作冒险游戏奖"], ["Best Action/Adventure Game", "最佳动作冒险游戏"],
+  ["Game Innovation", "游戏创新奖"], ["Design", "游戏设计奖"], ["Gameplay", "玩法奖"],
+  ["Persistent Game", "持续运营游戏奖"], ["Action Game", "动作游戏奖"],
+  ["Online Multiplayer", "在线多人游戏奖"], ["PC", "电脑游戏奖"],
+  ["Art Direction", "美术指导奖"], ["Technical Direction", "技术指导奖"],
+  ["Music", "音乐奖"], ["Original Music", "原创音乐奖"], ["Original Score", "原创配乐奖"],
+  ["GAME Award of 2009", "2009 年 GAME 玩家票选奖"], ["GAME Award of 2011", "2011 年 GAME 玩家票选奖"],
+  ["EE Game of the Year", "EE 年度游戏奖"],
+  ["Sunday Times Reader Award For Games", "《星期日泰晤士报》读者游戏奖"],
+  ["Adventure Game of the Year", "年度冒险游戏"], ["Action Game of the Year", "年度动作游戏"],
+  ["Outstanding Achievement in Art Direction", "美术指导杰出成就奖"],
+  ["Outstanding Achievement in Audio Design", "音效设计杰出成就奖"],
+  ["Best Action / Adventure Game", "最佳动作冒险游戏"],
+  ["Best Character Design", "最佳角色设计"],
+  ["Best Debut Indie", "最佳独立游戏首作"],
+  ["Best Debut Indie Game", "最佳独立游戏首作"],
+  ["Best Downloadable Game", "最佳下载游戏"],
+  ["Best Indie", "最佳独立游戏"],
+  ["Best Score / Music", "最佳配乐与音乐"],
+  ["Best Score/Soundtrack", "最佳配乐与原声"],
+  ["Best Strategy Game", "最佳策略游戏"],
+  ["Fighting Game of the Year", "年度格斗游戏"],
+  ["Online Game of the Year", "年度在线游戏"],
+  ["Outstanding Achievement for an Independent Game", "独立游戏杰出成就奖"],
+  ["Outstanding Achievement in Animation", "动画杰出成就奖"],
+  ["Outstanding Achievement in Game Design", "游戏设计杰出成就奖"],
+  ["Outstanding Achievement in Game Direction", "游戏指导杰出成就奖"],
+  ["Outstanding Achievement in Original Music Composition", "原创作曲杰出成就奖"],
+  ["Outstanding Achievement in Sound Design", "声音设计杰出成就奖"],
+  ["Outstanding Achievement in Story", "故事杰出成就奖"],
+  ["Outstanding Technical Achievement", "杰出技术成就奖"],
+  ["Role Playing Game of the Year", "年度角色扮演游戏"],
+  ["Role-Playing/Massively Multiplayer Game of the Year", "年度角色扮演或大型多人在线游戏"],
+  ["Writing", "编剧奖"],
+  ["Outstanding Achievement in Character - Atreus", "角色塑造杰出成就奖 · 阿特柔斯"],
+  ["Outstanding Achievement in Character - Courtney/Invisigal", "角色塑造杰出成就奖 · Courtney / Invisigal"],
+  ["Outstanding Achievement in Character - Geralt of Rivia", "角色塑造杰出成就奖 · 利维亚的杰洛特"],
+  ["Outstanding Achievement in Character - Kratos", "角色塑造杰出成就奖 · 奎托斯"],
+  ["Outstanding Achievement in Character - Robert Robertson III/ Mecha Man", "角色塑造杰出成就奖 · Robert Robertson III / Mecha Man"]
 ]);
 let libraryRows = [];
 let libraryById = new Map();
@@ -285,6 +326,10 @@ function rebuildLibrary() {
       row.pickStudy = game.pickStudy;
       row.reception = game.reception;
       row.referenceLabel = picksTag;
+      // Weekly charts can carry a later Steam date than the documented first release.
+      for (const field of ["year", "releaseDate", "yearNote", "yearSourceUrl", "releaseStatus"]) {
+        if (game[field] !== undefined) row[field] = game[field];
+      }
     }
     if (game.tbsStudy) row.tbsStudy = game.tbsStudy;
     if (game.rtsStudy) row.rtsStudy = game.rtsStudy;
@@ -309,6 +354,7 @@ function rebuildLibrary() {
     if (row.artBrief?.order) row.referenceLabel = artTag;
   }
   libraryById = byId;
+  if (typeof refreshPickFamilies === "function") refreshPickFamilies(rows);
   libraryRows = rows.sort((a, b) => (releaseYear(b) || 0) - (releaseYear(a) || 0) || a.title.localeCompare(b.title, "zh-CN"));
 }
 
@@ -382,7 +428,7 @@ function libraryUrl(filters = {}) {
   const params = new URLSearchParams();
   for (const key of ["genre", "view", "focus", "style", "level", "year", "period", "q", "award", "awardStatus"]) if (filters[key]) params.set(key, filters[key]);
   if (filters.genre === picksTag) {
-    for (const key of ["group", "sort", "likes"]) if (filters[key]) params.set(key, filters[key]);
+    for (const key of ["group", "sort", "likes", "play"]) if (filters[key]) params.set(key, filters[key]);
   }
   if (studyTopics.get(filters.genre)?.paired && filters.pair) params.set("pair", filters.pair);
   const query = params.toString();
@@ -541,7 +587,7 @@ function fillAwardRecords(box, awards) {
       const group = element("div", "award-group");
       const head = element("div", "award-head");
       head.append(element("strong", "", awardEvents.get(record.event) || record.event), element("span", "", `${record.year} 年颁奖`),
-        watchLink(record.url, "奖方记录", `查看 ${record.year} 年 ${record.event} 的官方记录`));
+        watchLink(record.url, "奖项来源", `查看 ${record.year} 年 ${record.event} 的获奖或提名依据`));
       const list = element("ul", "award-list");
       group.append(head, list);
       box.append(group);
@@ -618,8 +664,10 @@ function referenceDigest(game, expanded = false) {
   const criticUrl = safeUrl(critic?.url);
   if (criticUrl && typeof critic.text === "string" && critic.text.trim() && typeof critic.label === "string" && critic.label.trim()) {
     const line = element("p", "review-line critic-note");
-    line.append(element("strong", "review-label", critic.heading || "测评观察"), document.createTextNode(critic.text),
-      watchLink(criticUrl, critic.label, `阅读《${game.title}》的测评原文 · ${critic.label}`));
+    const pick = game.pickStudy || reference.pickStudy;
+    line.append(element("strong", "review-label", critic.heading || (pick ? "媒体观察" : "测评观察")), document.createTextNode(critic.text),
+      watchLink(criticUrl, pick ? critic.label + " · 阅读原文" : critic.label,
+        pick ? `阅读《${game.title}》原文 · ${critic.label}` : `阅读《${game.title}》的测评原文 · ${critic.label}`));
     box.append(line);
   }
   box.append(designNoteSection(game, expanded));
@@ -917,6 +965,42 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
   return article;
 }
 
+// Recounting the gallery's menus runs the same search several times per input.
+// Rows are replaced on each rebuild, so cached text cannot outlive a data change.
+const librarySearchIndex = new WeakMap();
+function librarySearchText(game, genres) {
+  if (librarySearchIndex.has(game)) return librarySearchIndex.get(game);
+  const reference = game.reference || {};
+  const art = game.artBrief;
+  const note = game.designNote || reference.designNote;
+  const critic = game.criticNote || reference.criticNote;
+  const ideas = game.prototypeIdeas || reference.prototypeIdeas;
+  const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
+    reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
+    ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
+    game.video?.title, game.video?.format, game.video?.segment?.cue,
+    ...(game.video?.segment?.moments || []).map(item => item.label),
+    critic?.heading, critic?.label, critic?.text, note?.title, ...(note?.paragraphs || []),
+    ...(note?.sections || []).flatMap(section => [section.heading, section.text, section.image?.caption]),
+    pickFamily(game.pickStudy?.group), game.pickStudy?.group, game.pickStudy?.edition, game.pickStudy?.rule, game.reception?.label,
+    game.tbsStudy?.group, game.tbsStudy?.edition, game.tbsStudy?.rule,
+    game.rtsStudy?.group, game.rtsStudy?.edition, game.rtsStudy?.rule,
+    game.defenseStudy?.group, game.defenseStudy?.rule, game.defenseStudy?.edition,
+    game.defenseStudy?.video?.title, game.defenseStudy?.video?.segment?.cue,
+    game.cardStudy?.group, game.cardStudy?.rule, game.cardStudy?.edition,
+    game.autoStudy?.group, game.autoStudy?.rule, game.autoStudy?.edition,
+    game.tabletopStudy?.group, game.tabletopStudy?.rule, game.tabletopStudy?.edition,
+    game.stealthStudy?.group, game.stealthStudy?.rule, game.stealthStudy?.previous?.segment?.cue,
+    game.raceStudy?.group, game.raceStudy?.video?.segment?.cue, game.raceStudy?.video?.title,
+    game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
+    reference.designChallenge?.focus, reference.designChallenge?.impact, reference.designChallenge?.test,
+    ...(Array.isArray(ideas) ? ideas.flatMap(idea => [idea?.title, idea?.keep, idea?.change, idea?.build, idea?.playtest]) : []),
+    game.feelStudy?.focus, game.feelStudy?.exercise, ...(reference.mechanics || []), ...genres, ...tagsOf(game), ...tagsOf(reference),
+    ...game.awards.flatMap(record => [record.event, awardEvents.get(record.event), record.category, awardCategories.get(record.category)])].filter(Boolean).join(" ").normalize("NFKC").toLocaleLowerCase();
+  librarySearchIndex.set(game, text);
+  return text;
+}
+
 function filteredLibrary(filters) {
   const query = filters.q.normalize("NFKC").toLocaleLowerCase().trim();
   const terms = genreAliases.has(query.toUpperCase()) ? [query] : query.split(/\s+/).filter(Boolean);
@@ -926,6 +1010,7 @@ function filteredLibrary(filters) {
     const genres = genresOf(game);
     const art = game.artBrief;
     if (filters.group && !matchesPickGroup(filters.group, game)) return false;
+    if (filters.play && !genres.includes(filters.play)) return false;
     if (filters.likes && !(game.reception?.positive >= Number(filters.likes))) return false;
     if (filters.style && !art?.styles.includes(filters.style)) return false;
     if (filters.level && filters.level !== art?.difficulty) return false;
@@ -942,26 +1027,7 @@ function filteredLibrary(filters) {
     }
     if (exactGroup) return game[exactGroup]?.group === query;
     if (!terms.length) return true;
-    const reference = game.reference || {};
-    const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
-      reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
-      ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
-      game.video?.title, game.video?.segment?.cue,
-      pickFamily(game.pickStudy?.group), game.pickStudy?.group, game.pickStudy?.edition, game.pickStudy?.rule, game.reception?.label,
-      game.tbsStudy?.group, game.tbsStudy?.edition, game.tbsStudy?.rule,
-      game.rtsStudy?.group, game.rtsStudy?.edition, game.rtsStudy?.rule,
-      game.defenseStudy?.group, game.defenseStudy?.rule, game.defenseStudy?.edition,
-      game.defenseStudy?.video?.title, game.defenseStudy?.video?.segment?.cue,
-      game.cardStudy?.group, game.cardStudy?.rule, game.cardStudy?.edition,
-      game.autoStudy?.group, game.autoStudy?.rule, game.autoStudy?.edition,
-      game.tabletopStudy?.group, game.tabletopStudy?.rule, game.tabletopStudy?.edition,
-      game.stealthStudy?.group, game.stealthStudy?.rule, game.stealthStudy?.previous?.segment?.cue,
-      game.raceStudy?.group, game.raceStudy?.video?.segment?.cue, game.raceStudy?.video?.title,
-      game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
-      reference.designChallenge?.focus, reference.designChallenge?.impact, reference.designChallenge?.test,
-      ...(Array.isArray(game.prototypeIdeas) ? game.prototypeIdeas.map(idea => idea?.title) : []),
-      game.feelStudy?.focus, game.feelStudy?.exercise, ...(reference.mechanics || []), ...genres, ...tagsOf(game), ...tagsOf(reference),
-      ...game.awards.flatMap(record => [record.event, awardEvents.get(record.event), record.category, awardCategories.get(record.category)])].filter(Boolean).join(" ").normalize("NFKC").toLocaleLowerCase();
+    const text = librarySearchText(game, genres);
     return terms.every(term => {
       const genre = genreAliases.get(term.toUpperCase());
       return genre ? genres.includes(genre) : text.includes(term);
@@ -1159,7 +1225,8 @@ function refreshLibraryResults() {
   }
   if (options.dataset.view !== view) {
     options.dataset.view = view;
-    options.open = view === "library" || Boolean((!vehicles && !collection && !selection && filters.q) || filters.year || filters.period || filters.award);
+    const showSearch = filters.q && (filters.genre === picksTag || (!vehicles && !collection && !selection));
+    options.open = view === "library" || Boolean(showSearch || filters.year || filters.period || filters.award);
   }
   results.classList.toggle("study-results", studyView && !topic.paired);
   results.classList.toggle("paired-results", selection || Boolean(topic?.paired));
@@ -1320,14 +1387,23 @@ function libraryView() {
     field.append(caption, control);
     form.append(field);
   }
-  function apply(push = false) {
+  let searchTimer;
+  function apply(push = false, typing = false) {
+    clearTimeout(searchTimer);
     const [kind, value] = year.value.split(":");
     const hash = libraryUrl({ ...libraryFilters(), year: "", period: "", q: search.value.trim(), [kind]: value, award: award.value, awardStatus: status.value });
     if (location.hash !== hash) history[push ? "pushState" : "replaceState"](null, "", hash);
+    // Keep the shared URL current, but render only after a short pause in typing.
+    if (typing) {
+      searchTimer = setTimeout(() => {
+        if (search.isConnected && hash === location.hash) refreshLibraryResults();
+      }, 140);
+      return;
+    }
     refreshLibraryResults();
   }
-  search.addEventListener("input", event => { if (!event.isComposing) apply(); });
-  search.addEventListener("compositionend", () => apply());
+  search.addEventListener("input", event => { if (!event.isComposing) apply(false, true); });
+  search.addEventListener("compositionend", () => apply(false, true));
   year.addEventListener("change", () => apply(true));
   award.addEventListener("change", () => {
     if (!award.value) status.value = "";
