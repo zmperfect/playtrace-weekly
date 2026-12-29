@@ -26517,5 +26517,1773 @@
         ]
       }
     }
+  },
+  {
+    "id": "ref-dishonored",
+    "title": "耻辱",
+    "titleEn": "Dishonored",
+    "year": 2012,
+    "releaseDate": "2012-10-08",
+    "yearNote": "按 Steam 美区商店标示的初代发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/205100/",
+    "genres": [
+      "潜行",
+      "动作",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "羞辱",
+      "冤罪杀机",
+      "顿沃城",
+      "科尔沃",
+      "瞬移",
+      "闪现",
+      "垂直关卡",
+      "沉浸式模拟",
+      "Arkane"
+    ],
+    "mechanics": [
+      "预览落点",
+      "短距瞬移",
+      "上下层绕行"
+    ],
+    "sourceLabel": "Steam ·《耻辱》",
+    "sourceUrl": "https://store.steampowered.com/app/205100/",
+    "url": "https://store.steampowered.com/app/205100/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2013,
+        "category": "Best Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/best-game/"
+      }
+    ],
+    "core": "用第一人称视角穿过守卫巡逻的顿沃城。街口被封住，先抬头找窗台、灯架或屋檐，用瞬移预览落点，跨到另一层。进入目标建筑后再选一条出路，整场任务也可以不杀人。",
+    "lesson": "看见一扇开窗时，先问自己能不能过去，再问从那里能看到什么。瞬移距离有限，每次站稳都能多看清下一段路。把几处可落脚的地方接起来，玩家就有了自己发现近道的满足感。",
+    "criticNote": {
+      "label": "PC Gamer ·《耻辱》评测",
+      "url": "https://www.pcgamer.com/games/action/dishonored-review-2012/",
+      "text": "Tom Francis 写到自己从窗户翻出去，又转身瞬移回窗沿。他尤其喜欢施放前就能看见落点，连平常容易从灯架上摔下去的人，也敢把五楼的窗台当入口。"
+    },
+    "designNote": {
+      "title": "为什么一小段瞬移就能把整条街变成路线题？",
+      "sections": [
+        {
+          "heading": "先让地面那条路有点难",
+          "text": "沿街看守卫什么时候转身，再抬头观察高处。地上的巡逻还在继续，窗沿和高台却能把一次长时间的等待换成几次短距离移动。",
+          "sources": [
+            {
+              "label": "Steam ·《耻辱》",
+              "url": "https://store.steampowered.com/app/205100/"
+            },
+            {
+              "label": "PC Gamer ·《耻辱》评测",
+              "url": "https://www.pcgamer.com/games/action/dishonored-review-2012/"
+            }
+          ]
+        },
+        {
+          "heading": "预览让窄窗沿也敢落脚",
+          "text": "施放前会显示预定位置。沿着门框、窗沿和屋顶缓慢移动目标，试着找出一个刚好能站住、又能看清下一座高台的点。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《耻辱》评测",
+              "url": "https://www.pcgamer.com/games/action/dishonored-review-2012/"
+            }
+          ]
+        },
+        {
+          "heading": "被发现以后，目标也可能换地方",
+          "text": "PC Gamer 举过一个例子，警报会让高级督军逃向地下掩体。此时玩家要重新寻找通路，已经观察过的窗户和楼梯也可能成为退路。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《耻辱》评测",
+              "url": "https://www.pcgamer.com/games/action/dishonored-review-2012/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让人看出狭窄的地方究竟能不能站？",
+      "impact": "栏杆和装饰横梁看上去一样宽，落点若在边缘反复跳动，玩家会放弃试探，重新走回最安全的街面。",
+      "test": "做一间四层中庭，设三处能站的窗台和两处纯装饰。一版只显示准星，另一版让合法落点出现脚印。记录第一次主动抬头的时刻、落空次数和实际走过的楼层。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "屋顶送报员",
+        "days": 1,
+        "keep": "每次移到高处都多看见一段近路。",
+        "change": "拖动纸飞机预览能滑到的屋顶，松手飞过去。顺风能多飞一栋，逆风只能落在低层。日出前给三户亮灯的窗台送报。",
+        "build": "侧面画六栋楼、两种风向和一条电线，按住显示落点。每局九十秒，送完自动画出整条线路。",
+        "playtest": "第一次不给路线箭头，看看玩家会不会先飞上一栋没订单的高楼，只为利用它作跳板。"
+      },
+      {
+        "title": "阁楼巡灯",
+        "days": 2,
+        "keep": "进来的路还能用作紧急退路。",
+        "change": "一只萤火虫只能在相邻灯罩间移动，点亮灯后会引来巡夜猫。最后一盏灯亮起，猫会挡住最近出口，必须从没惊动的另一侧离开。",
+        "build": "画一个两层剖面，八盏灯、两扇窗和一只沿固定轨迹走的猫。每次移动前用虚线显示可达点。",
+        "playtest": "比较开局就标出两扇窗和只在最后显示出口的版本。看玩家从第几步起会为自己留一条暗路。"
+      }
+    ],
+    "pickStudy": {
+      "group": "潜行与路线",
+      "order": 127,
+      "edition": "门后探看与瞬移",
+      "rule": "等守卫走开的那一刻，先在地上挑一个落点。站到那里时，哪一处遮挡能让你暂时避开下一双眼睛？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.6,
+      "count": 68563,
+      "positive": 66895,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/205100/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#33434D",
+        "#939A93",
+        "#BF885F",
+        "#CDD7D2"
+      ],
+      "styles": [
+        "风格化 3D",
+        "手绘插画",
+        "黑暗奇幻"
+      ],
+      "composition": "在水道、街口和楼梯间，窗沿与墙角把一栋楼切出好几层。色彩接近的建筑靠远近明暗分开，视线可以从街面一路顺着亮边找到高处入口。",
+      "motion": "瞬移前看窗框相对准星的位置，瞬移后先找同一个框。窗口从一个小小的目标变成视野四周的边界，变化再快也容易认出自己到了哪儿。",
+      "solo": "用灰盒搭一个院子和三层窗台。隔街窗框偏亮，能落脚的边缘多留一点厚度。先只给一处窗沿落点提示，看人能否自己找到后两处。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/205100/",
+      "sourceLabel": "Steam ·《耻辱》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/ss_32d76a6ff4b216410b90ff2cdb7107a28a1baed2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/ss_409bb8591d4c8278815510d9be737b57dfc57e06.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/ss_e6f960fda9132baa23aca305359064dbc1b6f507.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/ss_fd7613fa1b8f19674cc0b4cd53db39c9618641fd.1920x1080.jpg"
+      ],
+      "captions": [
+        "第一人称从楼梯高处向下看，近处的弩和远处的台阶标出视点高度。",
+        "运河里的小舟贴着高墙，沿着墙面往上找，能看到岸边和水面的落差。",
+        "高脚机械跨在街道上方，电光划过建筑之间的空地。",
+        "室内吊灯下爆开一团亮光，天花板、墙面和人物轮廓瞬间分开。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/ss_32d76a6ff4b216410b90ff2cdb7107a28a1baed2.1920x1080.jpg",
+    "video": {
+      "id": "BV1Ts41157gF",
+      "page": 4,
+      "url": "https://www.bilibili.com/video/BV1Ts41157gF/?p=4",
+      "provider": "bilibili",
+      "creator": "-十二岚-",
+      "title": "有瞬移，为什么还要在门边等这么久？",
+      "format": "至高督军坎贝尔 · 幽灵路线 · 实机",
+      "segment": {
+        "start": 713,
+        "end": 743,
+        "cue": "留意门框在画面里微微倾斜，主角还没走进房间。等两个人先后让开，蓝色落点才出现在红地毯附近。眨眼就到了楼梯口，再看看楼梯柱子是怎么把人遮起来的。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 713,
+            "end": 725,
+            "label": "贴着门框侧身探看"
+          },
+          {
+            "start": 725,
+            "end": 734,
+            "label": "等对话结束，两人分开"
+          },
+          {
+            "start": 734,
+            "end": 743,
+            "label": "选定蓝色落点，闪到楼梯旁"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-shadow-tactics-blades-of-the-shogun",
+    "title": "影子战术：将军之刃",
+    "titleEn": "Shadow Tactics: Blades of the Shogun",
+    "year": 2016,
+    "releaseDate": "2016-12-06",
+    "yearNote": "按 Steam 版正式发售日收录，研究初代本篇。",
+    "yearSourceUrl": "https://store.steampowered.com/app/418240/",
+    "genres": [
+      "潜行",
+      "策略",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "影子战术",
+      "将军之刃",
+      "幕府将军之刃",
+      "即时战术",
+      "视野锥",
+      "影子模式",
+      "雪地脚印",
+      "Mimimi Games"
+    ],
+    "mechanics": [
+      "反查谁看得见",
+      "诱导巡逻",
+      "同步执行"
+    ],
+    "sourceLabel": "Steam ·《影子战术：将军之刃》",
+    "sourceUrl": "https://store.steampowered.com/app/418240/",
+    "url": "https://store.steampowered.com/app/418240/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "俯看江户时代的城堡和村落，调度各有所长的小队。点一个守卫看他盯着哪段路，也能在地上指定一个位置，反查有哪些人看得见这里。安排好诱敌和穿越的时机，再用影子模式让几名队员同时行动。",
+    "lesson": "先选定想穿过的那一小块地面，再看几双眼睛正盯着它。当两条视线交错，玩家会开始考虑谁能引开其中一人、另一人多久转头。快慢都由自己掌握，最痛快的几秒常常来自前面那一分钟的观察。",
+    "criticNote": {
+      "label": "PC Gamer ·《影子战术：将军之刃》评测",
+      "url": "https://www.pcgamer.com/shadow-tactics-review/",
+      "text": "PC Gamer 喜欢把雪地脚印反过来用。守卫会循着脚印调查，原本可能暴露队员的痕迹，也能把人从岗位引向角落。几名队员一起行动时，先前的准备会在短短一瞬间得到回报。"
+    },
+    "designNote": {
+      "title": "一道门有三个人盯着，先动哪一个才有用？",
+      "sections": [
+        {
+          "heading": "点地面，反过来找观察者",
+          "text": "点守卫能看见他的视野，给地面设标记又能查出谁看得见这个位置。沿着街面先查一遍，再比较墙角和屋顶。要绕开的往往只有巡逻途中那几步。",
+          "sources": [
+            {
+              "label": "Gamereactor · 视野远近和地面标记",
+              "url": "https://www.gamereactor.eu/shadow-tactics-blades-of-the-shogun-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把可能暴露自己的脚印留下来",
+          "text": "雪地脚印会引发调查。试着把脚印的终点和真正想去的地方放在两侧。守卫转身走向印记的这几秒，原先看守的地方就有机会空出来。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《影子战术：将军之刃》评测",
+              "url": "https://www.pcgamer.com/shadow-tactics-review/"
+            }
+          ]
+        },
+        {
+          "heading": "同步执行只解决最后一刻",
+          "text": "影子模式允许分别给队员安排动作，再统一触发。发令时机仍然得自己挑，因为一名队员早已就位，远处的巡逻者却可能还没有转身。",
+          "sources": [
+            {
+              "label": "Steam ·《影子战术：将军之刃》",
+              "url": "https://store.steampowered.com/app/418240/"
+            },
+            {
+              "label": "PC Gamer ·《影子战术：将军之刃》评测",
+              "url": "https://www.pcgamer.com/shadow-tactics-review/"
+            },
+            {
+              "label": "Gamereactor · 视野远近和地面标记",
+              "url": "https://www.gamereactor.eu/shadow-tactics-blades-of-the-shogun-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "一次多人配合失败，能不能看清计划是从哪一步出错的？",
+      "impact": "三个人一起动，只盯住跑过街口的那位，就可能漏掉远处回头的守卫。若只弹出「被发现」，很难分辨是路线选错了还是起步太早。",
+      "test": "让两名角色从交叉视野中穿过。第一次失败只停住画面，第二次失败额外画出最早发现玩家的那条视线。请人只改一个指令重试，比较第几次能走通。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "博物馆闭馆前",
+        "days": 2,
+        "keep": "先布置两名角色，按一次同时行动。",
+        "change": "小机器人要把展柜归位，不能挡住游客拍照。甲能点亮一块展板吸引目光，乙推着展柜移动。两人的动作都只持续两秒。",
+        "build": "俯视六乘六地板，两名会转身的游客，两个目的地。先拖出路线，点一次开工，失误保留刚才的计划。",
+        "playtest": "看试玩者第二次会修改展板的位置，还是只推迟半秒开工。若两种方法都能过，就保留这张图。"
+      },
+      {
+        "title": "脚印邮差",
+        "days": 1,
+        "keep": "把暴露路线的痕迹变成提示。",
+        "change": "小狗会跟随雪地上最新的脚印。邮差必须先绕到一侧留下痕迹，引它替自己踩住踏板，再从另一边穿门投信。",
+        "build": "十乘六雪地、一道门和一块踏板。手指画一条路线，小狗每隔半秒向前跟一格，脚印五秒后消失。",
+        "playtest": "去掉踏板上的方向箭头，观察玩家是否能从小狗走过的旧路线推断它下一步会往哪儿。"
+      }
+    ],
+    "pickStudy": {
+      "group": "潜行与路线",
+      "order": 128,
+      "edition": "爬上屋顶避开巡逻",
+      "rule": "跟着队员爬上屋顶，先看下方巡逻者什么时候转身。假如还留在街面上，要多等多久才能走到同一个位置？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.0,
+      "count": 31036,
+      "positive": 29795,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/418240/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#293F55",
+        "#B35534",
+        "#91C963",
+        "#D4DDE1"
+      ],
+      "styles": [
+        "风格化 3D",
+        "微缩景观",
+        "东方美学"
+      ],
+      "composition": "高处斜看街巷，屋脊、围墙和木桥交代出几条可以并行的路线。需要判断风险时，绿色视野从守卫脚边铺开，正好覆盖在要走的地面上。",
+      "motion": "把目光放在视野边缘与街角相交的位置。守卫只转了一点头，远处的绿色边界就会扫过大半个路口。看清这个移动速度才知道哪一秒可以穿过去。",
+      "solo": "拼一段俯视街巷，用深浅两层屋顶区分楼上楼下。只在选中一名巡逻者时显示他的视野，让人在地上点一下也能查看某处正在被谁看着。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/418240/",
+      "sourceLabel": "Steam ·《影子战术：将军之刃》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/ss_613e55b14d286aa7b57ccb99a879a10c6d03a47d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/ss_410b4a15c97f1d27ab2e2e86bc7a1ffa1d175f3f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/ss_c53823af83828a28f3798cdd831c40df1c1a2524.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/ss_44f896f63746d9743a6e8f6cb44fbe499e0cbd81.1920x1080.jpg"
+      ],
+      "captions": [
+        "夜巷上铺着绿色视野，狭窄的街口还剩多少空隙很容易看清。",
+        "雪地上的脚印接近绿色范围，能同时比较足迹方向和守卫视线。",
+        "灯笼沿街道排开，屋檐与地面分出两条高度不同的通路。",
+        "木桥折了几次弯，每一个拐角都改变了能直接望见的路段。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/ss_613e55b14d286aa7b57ccb99a879a10c6d03a47d.1920x1080.jpg",
+    "video": {
+      "id": "BV1eW411B73d",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1eW411B73d/",
+      "provider": "bilibili",
+      "creator": "EasyStockTop",
+      "title": "当整条街都有人看守，哪条路还空着？",
+      "format": "大阪城 · 俯视潜行 · 实机",
+      "segment": {
+        "start": 120,
+        "end": 150,
+        "cue": "先看街角守卫面前的扇形范围，跟着蓝色人影绕到房子背后。爬上屋顶以后注意两边的警卫，镜头转过去，屋檐和门廊就这样把街道上方接成了另一条路。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 120,
+            "end": 128,
+            "label": "认出路口的视野范围"
+          },
+          {
+            "start": 128,
+            "end": 140,
+            "label": "从墙脚翻上屋顶"
+          },
+          {
+            "start": 140,
+            "end": 150,
+            "label": "越过院落，查看下一段巡逻线"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-mark-of-the-ninja-remastered",
+    "title": "忍者印记：重制版",
+    "titleEn": "Mark of the Ninja: Remastered",
+    "year": 2018,
+    "releaseDate": "2018-10-09",
+    "yearNote": "《忍者印记》原作于 2012 年推出。这里按 2018 年 10 月 9 日发售的重制版收录，图集与好评统计均对应重制版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/860950/",
+    "genres": [
+      "潜行",
+      "动作",
+      "平台跳跃",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "忍者印记",
+      "忍者之印",
+      "忍者印记复刻版",
+      "声音可视化",
+      "声波",
+      "熄灯",
+      "光影",
+      "横版潜行",
+      "Klei"
+    ],
+    "mechanics": [
+      "观察光锥",
+      "用声圈估距离",
+      "熄灯引开注意"
+    ],
+    "sourceLabel": "Steam ·《忍者印记：重制版》",
+    "sourceUrl": "https://store.steampowered.com/app/860950/",
+    "url": "https://store.steampowered.com/app/860950/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在横版建筑的屋顶、通风道和暗处穿行。守卫往哪看有视野提示，墙后脚步能从声圈判断。飞镖打掉灯能让前面的路暗下来，但碎灯也有声音，可能刚好把附近的守卫叫过来。",
+    "lesson": "打灯前先看灯下有多亮，打灯后改看声音传到哪儿。同一个动作消除了一种危险，又引出另一种危险，玩家不用打开说明也能从两种图形的交替中学会判断。",
+    "criticNote": {
+      "label": "Nintendo Life ·《忍者印记：重制版》评测",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/mark_of_the_ninja_remastered",
+      "text": "Nintendo Life 的评测者特别喜欢隔着楼板看见脚步声化成小圈。人物并没有透视墙壁，玩家却能靠声圈的移动推断巡逻方向，失手时也比较清楚自己漏看了什么。"
+    },
+    "designNote": {
+      "title": "打掉一盏灯，怎么反而有人往这里走？",
+      "sections": [
+        {
+          "heading": "先找光照和视线重叠的位置",
+          "text": "灯下的亮区与守卫正看着的地方各自有边界。先在画面里找一条能贴着黑暗走的路线，再判断眼前哪一盏灯真的挡路。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《忍者印记：重制版》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/mark_of_the_ninja_remastered"
+            },
+            {
+              "label": "坦佩雷大学 PlayLab! · 打碎灯具的光线与声音",
+              "url": "https://blogs.tuni.fi/playlab/game-reviews/stay-unseen-and-unheard-in-mark-of-the-ninja-remastered/"
+            }
+          ]
+        },
+        {
+          "heading": "把声音传播的距离直接画出来",
+          "text": "飞镖打碎灯时，声音以圆圈向外展开，响度决定圈的大小。记住守卫和灯之间隔了多远，看圆圈外缘有没有碰到他，就能理解他为什么会过来。",
+          "sources": [
+            {
+              "label": "坦佩雷大学 PlayLab! · 打碎灯具的光线与声音",
+              "url": "https://blogs.tuni.fi/playlab/game-reviews/stay-unseen-and-unheard-in-mark-of-the-ninja-remastered/"
+            }
+          ]
+        },
+        {
+          "heading": "看不见人，还能读到下一步",
+          "text": "隔着实心楼板，只能先读到守卫走动的声音。看几个小圈出现的位置是越来越近，还是向另一头移动，再决定该下去，还是留在上方等一会儿。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《忍者印记：重制版》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/mark_of_the_ninja_remastered"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让同一盏灯带来的好处和麻烦都看得清？",
+      "impact": "若灯熄灭的黑场盖住了声圈，玩家只看见路变暗，听到动静的守卫却像凭空转过了身。若所有脚步都画得同样醒目，又会把画面遮满。",
+      "test": "让一盏灯和两名同速巡逻者相隔不同距离。一版只用音效，另一版增加短暂的声圈。测试者每次出手前先猜哪人会回头，三次后换一处距离再猜。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "打烊的玩具店",
+        "days": 1,
+        "keep": "一次操作同时改变光线和声音。",
+        "change": "发条小车想摸黑回到盒子里。点灯罩能把它压暗，却会叮一声唤醒附近的玩具熊。熊起身时只看声音来源，正好能从背后溜走。",
+        "build": "侧面画三层货架、三盏灯和两只熊。小车自动走，按住暂停，点灯会画出一圈声音。每局一分钟。",
+        "playtest": "让同一盏灯先后出现在熊的听力范围内外。看试玩者会不会故意选近处的灯把熊引开。"
+      },
+      {
+        "title": "楼下的小猫",
+        "days": 2,
+        "keep": "隔着障碍物用声音猜路线。",
+        "change": "小猫在地板下追一颗滚动的铃铛，地面只能看见一圈圈响声。食盆只能移动三次，玩家要预判小猫会从哪一个洞口探头。",
+        "build": "画两层地板和四个洞口，铃铛在木板上响、在地毯上静音。每轮二十秒，结束回放楼下走过的路。",
+        "playtest": "第一局只显示声圈，第二局加一小段逐渐变淡的旧声圈。比较玩家能否从最后两声预判猫的方向。"
+      }
+    ],
+    "pickStudy": {
+      "group": "潜行与路线",
+      "order": 129,
+      "edition": "打灯之前先估声音",
+      "rule": "在飞镖碰到灯之前暂停，猜哪名守卫会听见。继续看灯光消失、声圈扩开和守卫转头的先后。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.0,
+      "count": 6687,
+      "positive": 6420,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/860950/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#111725",
+        "#D58E4A",
+        "#82A468",
+        "#AFD4D4"
+      ],
+      "styles": [
+        "剪影光影",
+        "漫画风格",
+        "手绘插画"
+      ],
+      "composition": "横版剖面把楼板、屋顶和走廊叠在一起。人物隐入暗处后，路灯照出的亮锥、手电方向和脚步声圈各有轮廓，玩家能同时读出哪里亮、哪里有人。",
+      "motion": "跟着一枚飞镖看灯灭，再把视线交给向外扩开的声圈。光线瞬间收掉，声音却有一段向外传播的过程，这两种不同的速度使因果更好读。",
+      "solo": "先画两层黑色剪影和一盏能关掉的暖灯。光照只画实心扇形，脚步只画空心细圈。关闭声音试玩，确认仍能猜出楼下的人往哪边走。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/860950/",
+      "sourceLabel": "Steam ·《忍者印记：重制版》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860950/ss_187e513e6fde575ccded11cdb181cb7b3fe8f02a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860950/ss_9b8226dd2a991a87676e2c98cf2d8d2de08f9359.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860950/ss_9fbc0952edd1b7c88eec4d8251154154f4ca18fa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860950/ss_a746922d83cd8bb276b902f6ce059a4d4af2daca.1920x1080.jpg"
+      ],
+      "captions": [
+        "横版通道里，路灯投下一道光锥，明暗交界正是需要判断的地方。",
+        "暖光照在深色轮廓后面，人物动作靠剪影就能辨别。",
+        "角色悬在绿雾上方，守卫还在下层，视线可以上下对照。",
+        "屋顶的路灯划出一段亮区，灯下和两侧暗处的路线连在一处。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860950/ss_187e513e6fde575ccded11cdb181cb7b3fe8f02a.1920x1080.jpg",
+    "video": {
+      "id": "BV1Z5411K7on",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Z5411K7on/",
+      "provider": "bilibili",
+      "creator": "花之魔术師",
+      "title": "怎样让路灯照不到自己，又让守卫注意到别处？",
+      "format": "虚静印 · 无警报潜入 · 实机",
+      "segment": {
+        "start": 124,
+        "end": 154,
+        "cue": "盯着外墙的黑色轮廓，看挂在墙角的人什么时候停下来。瞄准线移到一盏灯上，光锥消失，屏幕另一边出现问号。把视线拉回下方，下一段路已经藏在暗处了。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 124,
+            "end": 135,
+            "label": "沿外墙爬到檐角"
+          },
+          {
+            "start": 135,
+            "end": 144,
+            "label": "对照投掷范围和灯光"
+          },
+          {
+            "start": 144,
+            "end": 154,
+            "label": "打灭灯光，从下方通过"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-left-4-dead-2",
+    "title": "求生之路 2",
+    "titleEn": "Left 4 Dead 2",
+    "year": 2009,
+    "releaseDate": "2009-11-16",
+    "yearNote": "按 Steam 美国商店所列 PC 发行日归档。观察续作新加入的特殊感染者如何改变初代的抱团战术。",
+    "yearSourceUrl": "https://store.steampowered.com/app/550/",
+    "genres": [
+      "射击",
+      "动作",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "联机与突围",
+      "求生之路2",
+      "生存之旅2",
+      "恶灵势力2",
+      "L4D2",
+      "第一人称射击",
+      "FPS",
+      "合作生存",
+      "感染者",
+      "营救",
+      "四人合作",
+      "AI 导演"
+    ],
+    "mechanics": [
+      "分散与重组",
+      "强制位移",
+      "区域封锁",
+      "转身救援"
+    ],
+    "sourceLabel": "Steam ·《求生之路 2》",
+    "sourceUrl": "https://store.steampowered.com/app/550/",
+    "url": "https://store.steampowered.com/app/550/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Multiplayer",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Action Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Best Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2010,
+        "category": "Use Of Audio",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2010"
+      }
+    ],
+    "core": "四名幸存者从一处安全屋赶往下一处。普通感染者让人想挤在门后守住正面，特感却专挑这种队形下手。有人被带离队伍时，得有人转身救援，还得留人看住来路。",
+    "lesson": "刚才把门口堵得严严实实，下一秒就有人被撞进了走廊深处。自己松开扳机横移两步，让出一条射线，身后的队友就能把人救回来。合作有时发生在你决定往哪里站的那一刻。",
+    "criticNote": {
+      "label": "Game Informer ·《Left 4 Dead 2》评测",
+      "url": "https://gameinformer.com/games/left_4_dead_2/b/xbox360/archive/2009/11/16/review",
+      "text": "评测特别提到清道夫模式里的最后一桶汽油。队友一路把它送到发电机前，吐酸或一次冲撞仍可能让整趟搬运功亏一篑。换到感染者一边，同一个瞬间又成了最痛快的一次拦截。"
+    },
+    "designNote": {
+      "title": "既要随时够得着队友，又不能站在一起，留下多大空隙才安全？",
+      "sections": [
+        {
+          "heading": "让老办法先奏效",
+          "text": "细长走廊能把普通感染者压在一条线上，两人分别朝前后开火，中间的人腾得出手治疗。先让玩家尝到守住狭口的好处，之后才有理由为离开这里而犹豫。",
+          "sources": [
+            {
+              "label": "Game Developer · 特殊感染者如何打散队形",
+              "url": "https://www.gamedeveloper.com/design/why-i-left-4-dead-i-works"
+            },
+            {
+              "label": "Steam ·《求生之路 2》",
+              "url": "https://store.steampowered.com/app/550/"
+            }
+          ]
+        },
+        {
+          "heading": "对准队形的两个弱点",
+          "text": "Charger 沿直线冲过来，能带走一人并撞开旁人。Spitter 的酸液会暂时占住一片地面。前者让纵队想错开，后者让扎堆的人赶紧散开，两次躲避的走法不同。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Left 4 Dead 2》评测",
+              "url": "https://gameinformer.com/games/left_4_dead_2/b/xbox360/archive/2009/11/16/review"
+            },
+            {
+              "label": "Game Developer · 特殊感染者如何打散队形",
+              "url": "https://www.gamedeveloper.com/design/why-i-left-4-dead-i-works"
+            }
+          ]
+        },
+        {
+          "heading": "抢在拐角前把人救下",
+          "text": "Jockey 骑到幸存者身上后会把人往危险处带，受害者还能略微抵抗。队友一旦被拖过墙角，旁人就得跑过去才能重新看见他。拐角给救援定了一个非常直观的期限。",
+          "sources": [
+            {
+              "label": "Prima Games · 骑乘者的控制与反制",
+              "url": "https://primagames.com/eguides/left-4-dead-2-eguide/essentials/the-infected/the-jockey"
+            },
+            {
+              "label": "Game Informer ·《Left 4 Dead 2》评测",
+              "url": "https://gameinformer.com/games/left_4_dead_2/b/xbox360/archive/2009/11/16/review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让队伍主动拉开，又留得住互救的机会？",
+      "impact": "挤在门口能化解所有袭击，玩家就不会换站位。强制位移若一下子把人送出视野，受困者和同伴都来不及反应。",
+      "test": "摆一条带拐角的走廊，用同一段脚步声提示冲撞。把命中点分别放在距转角两步和六步处，记录同伴第一次转身时还能否看见人，以及下次会不会主动留出侧面空位。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "风口送餐队",
+        "days": 1,
+        "keep": "队友一旦拐过墙角，救援就得多绕一截。",
+        "change": "三辆送餐车自动前进，横风会把末车吹向岔路。按住让头车停下抛绳，但车与车挤成一团时阵风会把整队卷走。",
+        "build": "画一条三车道街道，沿路放两条岔道。滑动切车道，长按抛绳，只判定两车之间有没有墙。九十秒后按送到的饭盒计分。",
+        "playtest": "先去掉墙角，再把它加回来。观察玩家会不会在风吹来之前主动给末车留条看得见的路。"
+      },
+      {
+        "title": "最后一盏灯过去再关门",
+        "days": 2,
+        "keep": "一人掩护前路，另一人回头照顾落单者。",
+        "change": "三只萤火虫要穿过风闸。亮灯能驱散飞蛾，光圈重叠却会引来大群飞蛾。你最多只能点亮其中两只。",
+        "build": "用三条交错的折线安排自动移动，点一只萤火虫就能开关它的灯。两道闸门、三波飞蛾，只做一屏，最后一只飞出才过关。",
+        "playtest": "先让亮灯只产生收益，再加入重叠惩罚。数一数玩家会不会把灯从已经安全的领头者切给身后的同伴。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#303736",
+        "#7F814C",
+        "#D9C384",
+        "#973E31"
+      ],
+      "styles": [
+        "写实风格",
+        "末世写实",
+        "电影写实"
+      ],
+      "composition": "三名幸存者背靠着守住几个方向，桥头的天光却把视线拉向同一个出口。对比这两张无界面场景图，能看出防守和赶路分别需要哪些视觉线索。",
+      "motion": "普通感染者从多处挤向队伍，特殊感染者能突然把其中一人带往相反方向。镜头转向离队者的瞬间，原来守住的正面就从画面里消失了。",
+      "solo": "一块灰地摆几段深墙，用三种亮色标出队友。先让成群小点朝门口移动，再让一道横向的大影子把其中一个亮点带走。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/550/",
+      "sourceLabel": "Steam ·《求生之路 2》官方场景图（无游戏界面）",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_2eae29fbdfe8e5e8999b96d8bb28c5db70507968.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_73ad69168a263ce585e4823d9607d901719ca3c5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_67275710127ce20b62015718dbf84147fde7fc17.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_a9c1227ffe8a1968e234b3ebda08e773fc619e37.1920x1080.jpg"
+      ],
+      "captions": [
+        "三人背靠着守住不同方向，沿着枪口看各自照顾的是哪一侧",
+        "人群从沼泽里逼近，水面与草丛之间还能找到多宽的通道？",
+        "桥头的天光勾出远处的出口，近处路面把视线引向同一方向",
+        "火光前的人影只剩黑色轮廓，隔着火焰很难立刻看清细节"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/ss_2eae29fbdfe8e5e8999b96d8bb28c5db70507968.1920x1080.jpg",
+    "pickStudy": {
+      "group": "联机与突围",
+      "order": 130,
+      "edition": "烟里判断同伴位置",
+      "rule": "浓烟挡住视线时先看队友的血条。如果有人在后面被拖住，你会从哪个方向折回去，才能绕过地上的火？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.6,
+      "count": 832493,
+      "positive": 812311,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/550/"
+    },
+    "video": {
+      "id": "BV1XN411Q7Uf",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1XN411Q7Uf/",
+      "provider": "bilibili",
+      "creator": "kokomi_tom",
+      "title": "浓烟把队友藏起来，怎么知道有人掉队了？",
+      "format": "死亡中心 · 四人写实专家 · 实机",
+      "segment": {
+        "start": 109,
+        "end": 139,
+        "cue": "从烟里若隐若现的两个队友看起。等眼前只剩一点火光，把视线移到左下角，看谁的血条先变了颜色。再看清人影时，一群感染者已经挤到火边，枪口该先指向哪儿？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 109,
+            "end": 117,
+            "label": "进浓烟之前记住队友站位"
+          },
+          {
+            "start": 117,
+            "end": 129,
+            "label": "换枪时观察血条和出口火光"
+          },
+          {
+            "start": 129,
+            "end": 139,
+            "label": "穿过火线，转身面对人群"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-deep-rock-galactic",
+    "title": "深岩银河",
+    "titleEn": "Deep Rock Galactic",
+    "year": 2020,
+    "releaseDate": "2020-05-13",
+    "yearNote": "按 Steam 正式版发行日归档。这里看四名矿工下洞的第一人称合作原作，单人模式另有机器伙伴协助。",
+    "yearSourceUrl": "https://store.steampowered.com/app/548430/",
+    "genres": [
+      "射击",
+      "社交协作",
+      "动作",
+      "口碑精选"
+    ],
+    "tags": [
+      "联机与突围",
+      "深岩银河",
+      "DRG",
+      "矮人矿工",
+      "FPS",
+      "第一人称射击",
+      "职业配合",
+      "可破坏地形",
+      "采矿",
+      "虫群",
+      "撤离",
+      "照明弹",
+      "四人合作"
+    ],
+    "mechanics": [
+      "挖掘改道",
+      "平台与抓钩",
+      "照明探路",
+      "限时撤离"
+    ],
+    "sourceLabel": "Steam ·《深岩银河》",
+    "sourceUrl": "https://store.steampowered.com/app/548430/",
+    "url": "https://store.steampowered.com/app/548430/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2021,
+        "category": "Multiplayer",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2021"
+      }
+    ],
+    "core": "在随机生成的洞穴里采矿、交货、抵挡虫群。矿脉贴在洞顶时，工程师能在下面打出一块落脚台，侦察兵再用抓钩飞过去。完成任务后呼叫撤离，刚才挖的路要经得起全队往回跑。",
+    "lesson": "用抓钩飞上去只爽一秒。在石壁上搭好平台，看着队友马上飞上去挖矿，会有另一种满足感。等到撤离时有人又踩着这块平台跳过沟，那次举手之劳还在替全队省时间。",
+    "criticNote": {
+      "label": "PC Gamer ·《Deep Rock Galactic》评测",
+      "url": "https://www.pcgamer.com/deep-rock-galactic-review/",
+      "text": "作者最初总在洞里迷路。一次扛住虫群、回到矿脉时，他发现钻机手已经在石壁上开好了一道楼梯。让他愿意继续下洞的原因，正是队友把难走的地方改造成了谁都能用的路。"
+    },
+    "designNote": {
+      "title": "怎样让队友隔着半个洞穴，也能看出你刚才帮了什么忙？",
+      "sections": [
+        {
+          "heading": "先让大家看到同一块矿",
+          "text": "黑暗里很难先说清楚目的地。把照明弹打上去，矿脉、落差和墙的朝向一齐出现。远处那块亮起来的石壁可以成为队伍临时的集合点。",
+          "sources": [
+            {
+              "label": "Game Informer · 四种工具的分工与洞穴照明",
+              "url": "https://gameinformer.com/review/deep-rock-galactic/deep-rock-galactic-review-off-to-work-we-go"
+            },
+            {
+              "label": "Steam ·《深岩银河》",
+              "url": "https://store.steampowered.com/app/548430/"
+            }
+          ]
+        },
+        {
+          "heading": "把一个动作拆成两个人的长处",
+          "text": "抓钩能把人送上高墙，却未必有地方站稳。工程师先在矿脉下方造出踏板，侦察兵的目标就从一片陡壁变成了清楚的一块平面。一个人解决落脚，另一个人解决距离。",
+          "sources": [
+            {
+              "label": "Game Informer · 四种工具的分工与洞穴照明",
+              "url": "https://gameinformer.com/review/deep-rock-galactic/deep-rock-galactic-review-off-to-work-we-go"
+            },
+            {
+              "label": "PC Gamer ·《Deep Rock Galactic》评测",
+              "url": "https://www.pcgamer.com/deep-rock-galactic-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让去程的改造留到撤离",
+          "text": "采够矿后要赶在撤离舱离开前归队。钻开的通道和架过深沟的滑索依然可以使用。短暂的战斗一结束，队伍就能亲自检验哪一条路真正节省了时间。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Deep Rock Galactic》评测",
+              "url": "https://www.pcgamer.com/deep-rock-galactic-review/"
+            },
+            {
+              "label": "Game Informer · 四种工具的分工与洞穴照明",
+              "url": "https://gameinformer.com/review/deep-rock-galactic/deep-rock-galactic-review-off-to-work-we-go"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "没开语音时，怎样让人知道队友刚架的东西通往哪里？",
+      "impact": "矿脉在高处，视线却得顾着脚下的虫群。即使一条捷径已经打通，入口太暗或另一端被挡住，急着撤离的人也会原路折返。",
+      "test": "让一名测试者在两条岔路间搭桥，另一名从反方向进场。对照普通桥面和两端同色、入口有方向刻痕的桥面。记录第二个人第一次看见桥后，多久会主动踏上去。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "打个扣，搭条路",
+        "days": 1,
+        "keep": "先留下一个落脚点，让另一名角色完成余下的动作。",
+        "change": "小蜘蛛只能在近处结网，甲虫能把丝头带过深沟。你轮流点选两只虫，在三个树枝间搭出一条能让小蚂蚁回家的路。",
+        "build": "一屏摆八个固定挂点。点近处挂点固定丝头，切到甲虫再点远端，连成一条会持续存在的桥。每关只有三段丝线。",
+        "playtest": "先让甲虫过沟，再放出走得慢的蚂蚁。看玩家会不会为了蚂蚁能走通，主动放弃自己绕得过的捷径。"
+      },
+      {
+        "title": "退潮搬箱",
+        "days": 2,
+        "keep": "探索时修好的路会在紧张的返程派上用场。",
+        "change": "退潮时推木箱穿过滩涂。箱子可以带回去得分，也可以留在泥坑里当踏板。涨潮后每隔几秒就淹掉一排低地。",
+        "build": "画六乘八的方格地图，三只木箱、两道沟。点相邻格行走或推箱，把箱子推进码头就算入库。四十秒后开始涨潮，角色回到码头才结算。",
+        "playtest": "固定地图连玩两把。记录第二次出门时，玩家愿不愿意提前留一只箱子铺路，以及最终多带回几只。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#10243B",
+        "#73C5DA",
+        "#BCCE4F",
+        "#B469DD"
+      ],
+      "styles": [
+        "风格化 3D",
+        "低多边形",
+        "科幻工业"
+      ],
+      "composition": "岩壁被切成大块平面，冰洞里的冷色和枪火的暖色很容易分开。画面里即使站了好几名矿工，也能顺着枪管和照明方向判断他们正在关注哪一片岩壁。",
+      "motion": "先看一束光抵达洞顶时，远近岩壁是怎样从黑暗中分开的。再看集火，短促的枪口光一直在变，持续发亮的装置和护盾能帮人重新找到队友。",
+      "solo": "用多边形拼一座黑洞，照明弹只改周围几块岩壁的明度。踏板顶面保持同一种亮色，确保灯光暗下后还能看出哪里可以站。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/548430/",
+      "sourceLabel": "Steam ·《深岩银河》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/4ae569803aaf7ceca569494a22731db8f00615f3/ss_4ae569803aaf7ceca569494a22731db8f00615f3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/e4267238fac10ae7efec1f381f99115a74fff889/ss_e4267238fac10ae7efec1f381f99115a74fff889.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/02fbd298fa4fdf00f22eef6a7a8cf871b3888ada/ss_02fbd298fa4fdf00f22eef6a7a8cf871b3888ada.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/aa8cf2a80b9ef60c9bd5020250f622c902c30edc/ss_aa8cf2a80b9ef60c9bd5020250f622c902c30edc.1920x1080.jpg"
+      ],
+      "captions": [
+        "冰洞里几股火力汇向一处，暖色亮点在蓝色岩壁前非常显眼",
+        "矿工们朝向不同方向，顺着每个人的视线分辨这座洞穴的开口",
+        "近处的枪口指向绿岩间的设备，沿枪管就能找到下一处关注点",
+        "紫色球形护盾勾出边界，和形状不规则的岩壁形成鲜明对照"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/4ae569803aaf7ceca569494a22731db8f00615f3/ss_4ae569803aaf7ceca569494a22731db8f00615f3.1920x1080.jpg",
+    "pickStudy": {
+      "group": "联机与突围",
+      "order": 131,
+      "edition": "搭好一步，让队友走完",
+      "rule": "从地面往上看，先替队友找一条能绕过去的路。等缆绳的固定点出现，刚才那条路有哪一截可以省掉？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.3,
+      "count": 308368,
+      "positive": 300036,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/548430/"
+    },
+    "video": {
+      "id": "BV1pN411u7Tu",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1pN411u7Tu/",
+      "provider": "bilibili",
+      "creator": "GLEE机器人",
+      "title": "眼前是岩壁，头顶却还有一条路？",
+      "format": "矿洞联机 · 高差与火力 · 实机",
+      "segment": {
+        "start": 1198,
+        "end": 1228,
+        "cue": "先看十字镐敲下的位置，再跟着视线往上找穿过黑暗的细线。队友就在旁边，矿工要换枪照看脚下。等镜头回到墙边，顺着黄色的固定点往上看，刚才的高差有多大？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1198,
+            "end": 1205,
+            "label": "贴着矿壁挥镐"
+          },
+          {
+            "start": 1205,
+            "end": 1217,
+            "label": "抬头查看上方和队友的位置"
+          },
+          {
+            "start": 1217,
+            "end": 1228,
+            "label": "换枪清理近处，再看墙边的索道"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-risk-of-rain-2",
+    "title": "雨中冒险 2",
+    "titleEn": "Risk of Rain 2",
+    "year": 2020,
+    "releaseDate": "2020-08-11",
+    "yearNote": "按 Steam 正式版发行日归档。观察第三人称续作的常规关卡，未把资料片的限定内容列为基础规则。",
+    "yearSourceUrl": "https://store.steampowered.com/app/632360/",
+    "genres": [
+      "射击",
+      "动作",
+      "Roguelike",
+      "社交协作",
+      "连锁与滚雪球",
+      "口碑精选"
+    ],
+    "tags": [
+      "联机与突围",
+      "雨中冒险2",
+      "RoR2",
+      "雨中历险2",
+      "TPS",
+      "第三人称射击",
+      "动作肉鸽",
+      "道具叠加",
+      "动态难度",
+      "传送器",
+      "合作闯关"
+    ],
+    "mechanics": [
+      "时间推高难度",
+      "道具效果叠加",
+      "分头探索",
+      "范围充能"
+    ],
+    "sourceLabel": "Steam ·《雨中冒险 2》",
+    "sourceUrl": "https://store.steampowered.com/app/632360/",
+    "url": "https://store.steampowered.com/app/632360/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "降落后击败敌人赚取金钱，开箱收集会互相影响的道具，再启动传送器、击败首领并完成充能。普通关卡里时间越久，敌人越强。队友已经找到了出口，你还要不要为远处那只箱子多跑一趟？",
+    "lesson": "开始时大家分头翻箱，找到好东西就喊一声。等有人问能不能开传送器，闲聊突然变成了商量。有个队友差几枚金币就能开箱，剩下的人是等他，还是相信现有的装备已经够用？",
+    "criticNote": {
+      "label": "PC Gamer ·《Risk of Rain 2》评测",
+      "url": "https://www.pcgamer.com/risk-of-rain-2-review/",
+      "text": "作者写到一个意料之外的细节。工程师捡到一次复活道具，跟着继承增益的炮台被首领打掉后也自己站了起来。炮台本来就能重放，真正让人开心的是一个大胆的猜想居然成立了。"
+    },
+    "designNote": {
+      "title": "队友已经站在出口，为什么你还想再开一个箱子？",
+      "sections": [
+        {
+          "heading": "让下一只箱子有机会改变打法",
+          "text": "有的道具能改变攻速，有的能让攻击触发额外效果。工程师的炮台还会继承多种增益。拿到一件新东西后，玩家能立即在下一群敌人身上试验组合。",
+          "sources": [
+            {
+              "label": "Steam ·《雨中冒险 2》",
+              "url": "https://store.steampowered.com/app/632360/"
+            },
+            {
+              "label": "PC Gamer ·《Risk of Rain 2》评测",
+              "url": "https://www.pcgamer.com/risk-of-rain-2-review/"
+            }
+          ]
+        },
+        {
+          "heading": "给绕路标上时间成本",
+          "text": "普通关卡里难度持续上升。远处宝箱的价格显示在箱子上，往返花掉的时间却得自己估算。多跑这趟能否让下一场战斗更快结束，只有开过箱才知道。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Risk of Rain 2》评测",
+              "url": "https://www.pcgamer.com/risk-of-rain-2-review/"
+            },
+            {
+              "label": "Steam ·《雨中冒险 2》",
+              "url": "https://store.steampowered.com/app/632360/"
+            }
+          ]
+        },
+        {
+          "heading": "给分头行动一个会合的理由",
+          "text": "启动传送器后，队伍既要打倒首领，也得有人留在范围内充能。所有人都跑出去躲攻击时，进度会停。刚才散开找东西的队友，现在要互相照看脚下的一小片地方。",
+          "sources": [
+            {
+              "label": "Risk of Rain 2 Wiki · 传送器范围与完成条件",
+              "url": "https://riskofrain2.wiki.gg/wiki/Teleporter"
+            },
+            {
+              "label": "PC Gamer ·《Risk of Rain 2》评测",
+              "url": "https://www.pcgamer.com/risk-of-rain-2-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让多搜一会和马上开战都有赢的机会？",
+      "impact": "敌人变强太慢，搜完整张图才走就成了固定流程。难度上涨太快，大多数道具连试一次的时间都没有。合作时，慢一步的人还可能总觉得自己在拖累队伍。",
+      "test": "固定首领、装备掉落和移动速度，把可选箱子放在往返四秒、八秒、十二秒的位置。记录三种路线的通关用时和受伤次数，再问玩家换一件已知道具后会不会改变主意。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "末班云梯",
+        "days": 1,
+        "keep": "找得越久，宝物可能越强，守住出口也越难。",
+        "change": "主角背着一盏会自动赶走飞蛾的灯。捡透镜能让光束分叉，捡电池能延长亮灯时间。云梯到站前需要在站牌旁累计照明八秒，离开就暂停。",
+        "build": "一屏放六个补给点和一个站牌，单指拖动人物，灯自动瞄准。每十秒多来一只飞蛾，只做两件能叠加的道具。",
+        "playtest": "把最远处的透镜换成电池，比较两轮中玩家第一次回到站牌的时间。问他们愿不愿意为了某一件道具再跑出去。"
+      },
+      {
+        "title": "两端供电",
+        "days": 2,
+        "keep": "探索时分开更有效率，最后必须在同一处合作。",
+        "change": "两台小车从车站两头捡电池。捡到的零件会同时装到两台车上，一台加速，另一台也跟着快起来。凑够四节电池，两车都回到站内才能启动列车。",
+        "build": "画两条各有三个分支的小路。按住道路让选中的车朝手指移动，点另一台车切换。每十五秒一阵风会推走停在露天的小车，站内蓄满五秒就发车。",
+        "playtest": "让一个分支多放一枚加速轮，另一个只放普通电池。看玩家会不会先派一辆车走远路，再靠共享的加速把另一辆车接回来。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#293653",
+        "#7DAB6F",
+        "#E69358",
+        "#D94B47"
+      ],
+      "styles": [
+        "风格化 3D",
+        "低多边形",
+        "剪影光影"
+      ],
+      "composition": "草地、沙漠和逆光的林地先用大块颜色区分，再由桥、巨型敌人或竖直光柱给出尺度。留在这些大形状之间的空地，正好能看清第三人称角色往哪边跑。",
+      "motion": "看角色边跑边转动视角时，远处的竖直地标怎样在屏幕上缓慢移动。近身火光打旋，敌人逼近，只要还能认出地标就有机会绕回去。",
+      "solo": "用一块大色面做地表，远处竖一条比敌人高的发光柱。攻击效果只在地面附近短暂展开，先测试玩家转一圈后还能否认出出口。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/632360/",
+      "sourceLabel": "Steam ·《雨中冒险 2》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/ss_328d6fcb223f848c2a1047bb86702c4175d92317.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/ss_2bb49071317f7b241a527cf6e7aabd2cb6af055b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/ss_a3f57f281813cb51cb5d919701470acb962ff297.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/ss_dc777b5c583794c99440b196cd1d26884fb1720b.1920x1080.jpg"
+      ],
+      "captions": [
+        "红色光柱从圆台上升起，远处也能凭这条垂直线找回位置",
+        "草地上高大的敌人压过角色，低矮地面留出了观察脚步的空间",
+        "沙地上火光打着旋扩开，注意它遮住了多少可以移动的地面",
+        "逆光把树林和桥压成剪影，桥的走向仍能指示可以穿行的方向"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/ss_328d6fcb223f848c2a1047bb86702c4175d92317.1920x1080.jpg",
+    "pickStudy": {
+      "group": "联机与突围",
+      "order": 132,
+      "edition": "传送器旁的攻防取舍",
+      "rule": "碰到传送器先记下时间。战斗里最想往远处跑的是哪一秒？再看充能目标，离开圆台太远要付出什么代价？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 93.9,
+      "count": 244320,
+      "positive": 229455,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/632360/"
+    },
+    "video": {
+      "id": "BV1bfCAYGEUx",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1bfCAYGEUx/",
+      "provider": "bilibili",
+      "creator": "放荡不羁朱公子",
+      "title": "首领已经贴脸，为什么还要绕回圆台附近？",
+      "format": "风暴探寻者 DLC · 多人季风难度 · 实机",
+      "segment": {
+        "start": 380,
+        "end": 410,
+        "cue": "先盯住两根弯角之间的传送器。首领血条出现以后，光效把近处几乎盖满。视角拉开，留意右侧的充能目标，再看玩家怎样转身从侧面回到战斗里。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 380,
+            "end": 386,
+            "label": "走向圆台，留意时间和道具栏"
+          },
+          {
+            "start": 386,
+            "end": 399,
+            "label": "首领出现，集中火力"
+          },
+          {
+            "start": 399,
+            "end": 410,
+            "label": "从高处认出战圈，转身再接近"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-firework",
+    "title": "烟火",
+    "titleEn": "Firework",
+    "year": 2021,
+    "releaseDate": "2021-02-03",
+    "yearNote": "采用 Steam 商店标注的发行日。按中国当地时间，游戏于 2021 年 2 月 4 日上线。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1288310/",
+    "genres": [
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "中式悬疑",
+      "中国独立游戏",
+      "中式恐怖",
+      "心理恐怖",
+      "清潭镇",
+      "林理洵",
+      "横版解谜",
+      "月光蟑螂"
+    ],
+    "mechanics": [
+      "横向搜查房间",
+      "比较物件轮廓",
+      "调节旧电器",
+      "重访场景"
+    ],
+    "sourceLabel": "触乐 ·《烟火》，独立绽放",
+    "sourceUrl": "https://www.chuapp.com/?a=index&c=Article&id=287845",
+    "url": "https://store.steampowered.com/app/1288310/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "跟着新人警察林理洵重查山镇旧案。走进一间屋子，找出几件看似不相干的日用品之间的关系，动手调一台电器，或把一张照片安回原处，再看这家人留下了什么。",
+    "lesson": "收音机的推子有高有低，蜡烛也有长有短。认出两者形状相似的瞬间，玩家会重新扫视整个房间，连原来只用来烘托气氛的摆设都值得看第二眼。",
+    "criticNote": {
+      "label": "游民星空 ·《烟火》评测",
+      "url": "https://www.gamersky.com/review/202102/1365176.shtml",
+      "text": "游民星空的评测指出，一处场景通常只安排一道简短谜题，解开后紧跟着新的故事信息。这样能把人物的情绪接起来，代价是有些题刚看懂就已经知道答案。"
+    },
+    "designNote": {
+      "title": "怎样让一台收音机成为调查工具？",
+      "sections": [
+        {
+          "heading": "让陌生现象发生在熟悉的房间",
+          "text": "先看水彩画里的旧电视、电话和相框。一旦记住了它们原先的位置和用处，回到同一间屋时，只需改动一件东西，就能让人怀疑自己的记忆。",
+          "sources": [
+            {
+              "label": "游民星空 ·《烟火》评测",
+              "url": "https://www.gamersky.com/review/202102/1365176.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "让两排物件共享一种形状",
+          "text": "在田家客厅，蜡烛和收音机各有一排可比较的高度。把两排分开放，玩家要来回确认顺序。做小样时，可以先只给三档高度，观察玩家会不会自发用手比画。",
+          "sources": [
+            {
+              "label": "游民星空 · 田家客厅流程（含谜底）",
+              "url": "https://www.gamersky.com/handbook/202102/1361308_8.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "解开后把注意力还给人物",
+          "text": "假如调对推子只弹出一句成功，谜题就成了路障。试着让电器播出一段不完整的留言，里面有玩家刚看见的物品名。看他会不会自己走回去调查。",
+          "sources": [
+            {
+              "label": "Steam ·《烟火》",
+              "url": "https://store.steampowered.com/app/1288310/"
+            },
+            {
+              "label": "游民星空 ·《烟火》评测",
+              "url": "https://www.gamersky.com/review/202102/1365176.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家发现两件日用品之间的对应，又不靠闪光把答案直接标出来？",
+      "impact": "若形状相似得太刻意，玩家照抄就够了。若两排物件在方向和数量上都不一致，他就只能把每个开关轮流试遍。",
+      "test": "做两版桌面。第一版让三件摆设和三个推子严格对齐，第二版只保留相同数量和一个共同的缺口。记录玩家第一次摸推子之前看了哪件物品。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "末班车的报站灯",
+        "days": 1,
+        "keep": "把一排日常物件的外形读成另一台设备的输入。",
+        "change": "值夜员要用站台雨棚上三串水滴的疏密，校准报站台上三个闪烁的指示灯。",
+        "build": "一张站台图，三个有慢中快三档的按钮。按下试播，校准的灯会和落雨一起亮，全部对齐后显示一条失物留言。",
+        "playtest": "第二轮只换水滴节奏。看看玩家先观察雨棚还是按遍九个档位。"
+      },
+      {
+        "title": "合照里少了张凳子",
+        "days": 2,
+        "keep": "解题后换个角度理解一张旧照片。",
+        "change": "给毕业照补上缺失的椅子。每添一把，教室里就多出一道当年留下的粉笔字。",
+        "build": "画一间教室、三把椅子和三处地板磨痕，拖动对齐椅脚即可。最后一句字说明拍照的人站在哪里。",
+        "playtest": "结束时请玩家指出摄影者的位置。如果靠猜，在第一把椅子后补半截朝向摄影者的影子。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#1D2527",
+        "#486C71",
+        "#C4B768",
+        "#A64039"
+      ],
+      "styles": [
+        "水彩绘本",
+        "手绘插画",
+        "复古艺术"
+      ],
+      "composition": "纸花把视线引到门口，庭院里的树和蓝门又把人留在远处。切到电话特写，刚才宽阔的左右空间一下收成一小块密密的按键。",
+      "motion": "比较门前的横向移动和拿起电话后的停顿。视线从找路变成逐个读按键，背景里的动静就更容易让人在意。",
+      "solo": "画一扇门、一株树和一部按键电话。保留相同构图，回访时只改变窗里的红光，让试玩者指出哪里不对。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1288310/",
+      "sourceLabel": "Steam ·《烟火》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1288310/ss_f51ca65295cebf044c4168e964c9aab5bae7e476.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1288310/ss_424f9c77061a3d46b8264c86eb3d862985ca28bc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1288310/ss_0cc0ec79ae15b62f18fd3a55b6e268acc1ff8cf3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1288310/ss_74643bb33e9cf380c7728f3cc0ceb4a6dac98eff.1920x1080.jpg"
+      ],
+      "captions": [
+        "纸花靠在门旁，浅色花瓣勾出门框的位置",
+        "黄绿色的按键电话占住近景，可以逐个辨认号码键",
+        "院中树干和蓝门分居前后，看看走到门边要穿过哪一块阴影",
+        "人物背对镜头站在红色窗光前，身形被压成暗色轮廓"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1288310/ss_f51ca65295cebf044c4168e964c9aab5bae7e476.1920x1080.jpg",
+    "pickStudy": {
+      "group": "中式悬疑",
+      "order": 133,
+      "edition": "旧物机关 · 横版调查",
+      "rule": "在最后一个接头转动前，猜它会先接通哪条线。恢复供电后，哪一处变化让你重新打量这条走廊？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.6,
+      "count": 41407,
+      "positive": 40432,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1288310/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV16D421A79W",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV16D421A79W/",
+      "provider": "bilibili",
+      "creator": "大怪鹿",
+      "title": "转动一块接头，为什么要同时看两条线？",
+      "format": "配电箱 · 接线谜题 · 实机",
+      "segment": {
+        "start": 37,
+        "end": 67,
+        "cue": "先沿着红线从右下角往上找断点，注意同一块拼图上还有蓝线。红框移到上方，两条线路跟着一起转。通电提示消失以后再看配电箱旁边，刚刚空着的地方多了谁？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 37,
+            "end": 47,
+            "label": "沿红蓝两根线找断点"
+          },
+          {
+            "start": 47,
+            "end": 59,
+            "label": "顺着红框观察转动的接头"
+          },
+          {
+            "start": 59,
+            "end": 67,
+            "label": "恢复供电，回到走廊"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-murders-on-the-yangtze-river",
+    "title": "山河旅探",
+    "titleEn": "Murders on the Yangtze River",
+    "year": 2024,
+    "releaseDate": "2024-01-30",
+    "yearNote": "按 Steam 版发行日期收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1746030/",
+    "genres": [
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "中式悬疑",
+      "本格推理",
+      "侦探",
+      "国风",
+      "长江",
+      "沈仲平",
+      "清末民初",
+      "奥秘之家",
+      "交叉询问"
+    ],
+    "mechanics": [
+      "横向走访",
+      "翻转物证",
+      "找证词漏洞",
+      "出示反证"
+    ],
+    "sourceLabel": "TapTap 发布 · 2024 年度游戏大赏专业奖项",
+    "sourceUrl": "https://www.taptap.cn/moment/626823823529872244",
+    "url": "https://store.steampowered.com/app/1746030/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "TapTap 年度游戏大赏",
+        "year": 2024,
+        "category": "最佳独立游戏",
+        "status": "winner",
+        "url": "https://www.taptap.cn/moment/626823823529872244"
+      },
+      {
+        "event": "TapTap 年度游戏大赏",
+        "year": 2024,
+        "category": "最佳叙事",
+        "status": "winner",
+        "url": "https://www.taptap.cn/moment/626823823529872244"
+      }
+    ],
+    "core": "跟侦探沈仲平沿长江走访各地。横向移动调查案发地点，找证人谈话，近看手里的物件，最后挑出证词中站不住脚的那一句，拿出能反驳它的证据。",
+    "lesson": "同一件东西要看两遍。第一次关心它在哪里找到，第二次听完口供，才知道该检查哪一面。把物件翻过去的动作很小，却能让一句原本可信的话当场露出破绽。",
+    "criticNote": {
+      "label": "游民星空 · 干掉昨天的玩法解析",
+      "url": "https://www.gamersky.com/handbook/202402/1710064.shtml",
+      "text": "作者喜欢从横向场景切到能自由转动的立体证物，尤其欣赏部分错误指认会引出专门写的对白。一次看似离谱的尝试，也能让玩家多了解一点同伴的性格。"
+    },
+    "designNote": {
+      "title": "怎样让玩家拿着证物还想再问一句？",
+      "sections": [
+        {
+          "heading": "把地点画成一条可复查的路线",
+          "text": "顺着横卷行走时，先记下两个人之间隔了什么。若后面有人声称自己看清了远处的动作，玩家就有理由再从原位置走一遍，检查距离和遮挡。",
+          "sources": [
+            {
+              "label": "Steam ·《山河旅探 - Murders on the Yangtze River》",
+              "url": "https://store.steampowered.com/app/1746030/"
+            },
+            {
+              "label": "游民星空 · 干掉昨天的玩法解析",
+              "url": "https://www.gamersky.com/handbook/202402/1710064.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "给翻面一个动机",
+          "text": "在平面场景里拿到物品之后，有些物证能转动检查。做原型时可以只画正反面，让正面负责辨认物主，背面的磨损负责验证用法。先问一个有关用法的问题，试试看玩家会不会主动翻面。",
+          "sources": [
+            {
+              "label": "游民星空 · 干掉昨天的玩法解析",
+              "url": "https://www.gamersky.com/handbook/202402/1710064.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "让错误答案也能缩小范围",
+          "text": "出示的物证相关，却没有击中那一句话，最有用的回答可以是承认其中一半。例如承认曾到现场，却否认当时看见了人。下一轮玩家就知道要找视线方面的证据。",
+          "sources": [
+            {
+              "label": "Steam ·《山河旅探 - Murders on the Yangtze River》",
+              "url": "https://store.steampowered.com/app/1746030/"
+            },
+            {
+              "label": "游民星空 · 干掉昨天的玩法解析",
+              "url": "https://www.gamersky.com/handbook/202402/1710064.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家指出了合理的矛盾，系统却只接受策划预想的另一件证物，怎么办？",
+      "impact": "如果门票和打孔记录都能证明到场时间，只认其中一张会让人放弃推理，改成挨个提交。",
+      "test": "把每句口供拆成时间、地点、目击内容，在纸上列出各证物能否独立驳倒其中一项。让两位试玩者各说一条反证，若两条都成立就都接受。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "末班渡口",
+        "days": 1,
+        "keep": "让一处场景细节推翻一段口供。",
+        "change": "摆渡员说在对岸看到了乘客的伞。玩家需要还原渡船的位置，判断那一刻能不能看见伞面。",
+        "build": "一张俯视小图、三座会挡视线的货堆、一条可拖动的时间轴。点选证词，停在某一刻，沿视线画一条线作证。",
+        "playtest": "把挡视线的货堆移开一格，核对玩家能否解释为什么同一句话现在可信。"
+      },
+      {
+        "title": "行李签背面",
+        "days": 2,
+        "keep": "复查旧证物会改变对新信息的理解。",
+        "change": "三件行李被送错码头。正面的地名都对，反面的撕痕却能认出它原来属于哪张票。",
+        "build": "画三张能点按翻面的行李签和三张票根。把边缘拖到一起看缺口，配完再听一段失主的补充说明。",
+        "playtest": "做一张貌似能拼上、但孔距不合的票根，观察玩家会放大看细节还是一直交换配对。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#2C3946",
+        "#678C8D",
+        "#D5AD78",
+        "#A95139"
+      ],
+      "styles": [
+        "东方美学",
+        "手绘插画",
+        "水彩绘本"
+      ],
+      "composition": "码头用远近层次表现江面，夜街靠一排招牌标记位置。切进调查画面，视野缩到镜片内的一小块，物件上的痕迹成了新的地标。",
+      "motion": "留意从沿街横移到放大观察的切换。回到连线界面后，试着只靠相片就认出证据最初出现的位置。",
+      "solo": "把同一处渡口画成三层平面。远岸用浅色剪影，近岸只刻画一个招牌和一块告示，再给告示画一张放大图。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1746030/",
+      "sourceLabel": "Steam ·《山河旅探》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1746030/ss_b02d9ccd8a9c8462d67bbd5b56da1de7322dde3a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1746030/ss_71340ec9d0090395963527e1685ea1c574a8c6c5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1746030/ss_c5472b6e3e3dc97406b5fcfeb545c1c663392264.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1746030/ss_b1d8e9ad64e1636f25c97349c14be80da2b320e6.1920x1080.jpg"
+      ],
+      "captions": [
+        "暮色罩住码头，沿岸的建筑与远处水面分出几层空间",
+        "放大镜圈住待检查的物件，镜片内外能看到的细节不同",
+        "几张相片被线串起来，可以沿连线回看证据之间的关系",
+        "夜街的招牌沿街道排开，亮处标出各家店面"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1746030/ss_b02d9ccd8a9c8462d67bbd5b56da1de7322dde3a.1920x1080.jpg",
+    "pickStudy": {
+      "group": "中式悬疑",
+      "order": 134,
+      "edition": "横卷搜证 · 现场勘验",
+      "rule": "表格弹出来以前，先说一句你能从衣服上确定的事实。对照实际写入的内容，你刚才说的哪些还只是猜测？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.8,
+      "count": 16080,
+      "positive": 15570,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1746030/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1JPttzaEYb",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1JPttzaEYb/",
+      "provider": "bilibili",
+      "creator": "在桥下的慕逸斯",
+      "title": "看见一处细节，要走几步才能把它记成证据？",
+      "format": "第一案 · 现场勘验（含伤口画面） · 实机",
+      "segment": {
+        "start": 681,
+        "end": 711,
+        "cue": "从屋里几个人的站位切到检验画面。注意右边的空白表格，先对照衣服上的痕迹，再等人物说出观察结果。记录写入以后视角又回到现场，下一步还要检查哪儿？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 681,
+            "end": 690,
+            "label": "由房间全景进入检验"
+          },
+          {
+            "start": 690,
+            "end": 701,
+            "label": "放大观察衣服与伤口"
+          },
+          {
+            "start": 701,
+            "end": 711,
+            "label": "表格填入一项，再回现场"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-paper-bride",
+    "title": "纸嫁衣",
+    "titleEn": "Paper Bride",
+    "year": 2021,
+    "releaseDate": "2021-12-02",
+    "yearNote": "收录初代，按 Steam 移植版发行日期排序。触乐的体验文章针对同年更早推出的手机原版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1735950/",
+    "genres": [
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "中式悬疑",
+      "纸嫁衣1",
+      "纸嫁衣一",
+      "初代",
+      "中式恐怖",
+      "民俗解谜",
+      "婚俗",
+      "宁子服",
+      "聂莫琪",
+      "密室逃脱",
+      "点击解谜"
+    ],
+    "mechanics": [
+      "切换静态场景",
+      "组合道具",
+      "读灯影符号",
+      "跨场景比对"
+    ],
+    "sourceLabel": "18183 · 初代第一章操作流程（含谜底）",
+    "sourceUrl": "https://www.18183.com/zhijiayi/202101/3221079.html",
+    "url": "https://store.steampowered.com/app/1735950/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "婚礼上，新娘的红嫁衣忽然变成白纸。扮演寻找新娘的宁子服，在几处相通的场景间切换，检查婚宴摆设，找出能搭配的物件，把显出的时辰或图案带到另一处机关前比对。",
+    "lesson": "灯笼先让人猜到应该往里放什么，点亮后才让人发现还有东西要读。玩家做对了最寻常的一步，才看见最不寻常的一幕，惊吓和解谜因此可以用同一个动作触发。",
+    "criticNote": {
+      "label": "触乐 · 陈静谈《纸嫁衣》手机初代",
+      "url": "https://www.chuapp.com/?a=index&c=Article&id=287799",
+      "text": "触乐的陈静认为初代手机版的惊吓能随人物故事改变意味。她也提到，部分图案很难靠记忆复述，明白了怎么解，仍可能把时间耗在抄写和反复切换画面上。"
+    },
+    "designNote": {
+      "title": "一盏灯笼如何从婚礼摆设变成线索？",
+      "sections": [
+        {
+          "heading": "让道具先有一种日常用法",
+          "text": "灯笼里缺烛火，玩家能凭常识猜出下一步。再给亮起的灯面安排一条时辰线索，第一次动手就能得知两件事，手里的物品有用，眼前的房间还要再看一遍。",
+          "sources": [
+            {
+              "label": "18183 · 初代第一章操作流程（含谜底）",
+              "url": "https://www.18183.com/zhijiayi/202101/3221079.html"
+            }
+          ]
+        },
+        {
+          "heading": "让材质变化先于解释",
+          "text": "婚宴布置给人熟悉的预期。一件理应有重量的东西露出纸的质感，玩家就会重新检查其余桌面陈设。小样只要给三件东西各画一幅近景，就有机会诱发这种怀疑。",
+          "sources": [
+            {
+              "label": "Steam ·《纸嫁衣》",
+              "url": "https://store.steampowered.com/app/1735950/"
+            }
+          ]
+        },
+        {
+          "heading": "把记住图案和理解规则分开",
+          "text": "试做一张可随时调出的拓印纸，把已经发现的符号按原样保留。玩家再去碰机关时，仍然得判断该从哪一头开始读。这样更容易查明究竟哪一步让人卡住。",
+          "sources": [
+            {
+              "label": "触乐 · 陈静谈《纸嫁衣》手机初代",
+              "url": "https://www.chuapp.com/?a=index&c=Article&id=287799"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让没有相关民俗知识的玩家，也能自己发现线索该怎么读？",
+      "impact": "熟悉时辰和传统纹样的人可能一眼就认得规律，其他人连哪个图案算起点都不清楚，越试越像碰运气。",
+      "test": "找两位熟悉程度不同的试玩者。第一回只给图案，第二回在灯纸边缘加一幅读序示范。记录他们第一次尝试的方向和往返查看次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "照纸寻春",
+        "days": 1,
+        "keep": "点亮一件日常物品后，表面纹样变成可以操作的线索。",
+        "change": "在灯会里替摊主找三盏配套的灯。灯罩看着一样，转动内层纸圈后，只有一组能拼出完整的花枝。",
+        "build": "三盏灯各放一张四格透明纸带，点灯切换图案。对齐的枝条会从左往右开花，错位时花停在断口。",
+        "playtest": "关掉正确提示，只保留花停下的位置。看玩家下一次是否去转紧邻断口的那盏灯。"
+      },
+      {
+        "title": "雨巷借伞",
+        "days": 2,
+        "keep": "从另一处场景找来的线索，需要换一种读法才能使用。",
+        "change": "巷口的雨伞铺记着三位客人的伞面图案，玩家从伞底往上看，要把左右翻转的纹样认出来。",
+        "build": "画三张取伞单、四把伞和一面镜子，单指拖伞到镜前核对。取伞单可以钉在画面一角。",
+        "playtest": "分别让人试用有无置顶取伞单两版。如果置顶后仍选错同一把伞，检查两幅纹样是否过于相似。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#2B2025",
+        "#734037",
+        "#BD3633",
+        "#E6CE9E"
+      ],
+      "styles": [
+        "东方美学",
+        "手绘插画",
+        "复古艺术"
+      ],
+      "composition": "对联给木门框出左右边界，红桌布又把桌上物件衬出轮廓。切到伞面时，同一种圆形反复出现，细小的花纹差别更显眼。",
+      "motion": "从看整扇门切换到横屏手机的取景框，观察原本落在视野边缘的东西，何时被收进屏幕中央。",
+      "solo": "做一张固定机位的门厅图，红纸和桌布共用一种底色。再画一个能拖动的手机取景框，只在框内露出第二层纹样。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1735950/",
+      "sourceLabel": "Steam ·《纸嫁衣》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/ss_3d7e6a5b174a3330646958229da8683d6feff142.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/ss_7598eef0da681257dd11287c79eb5219f58d9af5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/ss_7acd4dfa329103c3b91942111773b8436df3e3c2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/ss_94d41919c59f0cc3435fc78cd9b30e9fdfba97b7.1920x1080.jpg"
+      ],
+      "captions": [
+        "木门两边贴着对联，左右两条红纸限定了观察范围",
+        "食物摆在红桌布上，靠器皿轮廓分清各个位置",
+        "横过来的手机形成第二层取景框，对照屏幕内外的景物",
+        "彩色纸伞成排铺开，比较相邻伞面的颜色和纹样"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735950/ss_3d7e6a5b174a3330646958229da8683d6feff142.1920x1080.jpg",
+    "pickStudy": {
+      "group": "中式悬疑",
+      "order": 135,
+      "edition": "婚俗道具 · 跨场景读图",
+      "rule": "离开牌桌前，找出木盒旁边最值得记住的东西。金锁出现时，牌面上哪个细节能让你少试几次？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 91.1,
+      "count": 2056,
+      "positive": 1872,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1735950/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV19dHX6cENq",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV19dHX6cENq/",
+      "provider": "bilibili",
+      "creator": "路邊的一棵樹",
+      "title": "牌桌上最值得多看一眼的是什么？",
+      "format": "第一章 · 拜堂 · 机关解法 · 实机",
+      "segment": {
+        "start": 302,
+        "end": 332,
+        "cue": "跟着鼠标从红桌布旁转到绿桌面。注意木盒前那几张麻将牌，再数一遍锁上有几个能拨的字。如果想自己解，看到金锁就暂停，等想好再看最后拿到的东西。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 302,
+            "end": 310,
+            "label": "离开饭桌，转向牌桌"
+          },
+          {
+            "start": 310,
+            "end": 320,
+            "label": "比对散落的牌和木盒"
+          },
+          {
+            "start": 320,
+            "end": 332,
+            "label": "拨动字锁，拿到钥匙"
+          }
+        ]
+      }
+    }
   }
 ]

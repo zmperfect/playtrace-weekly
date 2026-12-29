@@ -47,7 +47,7 @@
 
 ## 十二月选读
 
-[口碑精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=口碑精选) 本次新收录 126 款，游戏库从 284 款增至 410 款。按 7 个大类、42 组玩法整理，也可按好评数、好评率、发行日排序。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=口碑精选&view=art) 可以继续叠加画风、年份和个人美术小样难度。每款有四张画廊图片、半分钟实机、三个回看点、媒体观察、制作难点和两个原型点子。《隐形守护者》的剧照与宣传构图已注明。B 站原片从选定时间起播，30 秒后继续播放。
+[口碑精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=口碑精选) 本次新收录 135 款，游戏库从 284 款增至 419 款。按 7 个大类、45 组玩法整理，也可按好评数、好评率、发行日排序。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=口碑精选&view=art) 可以继续叠加画风、年份和个人美术小样难度。每款有四张画廊图片、半分钟实机、三个回看点、媒体观察、制作难点和两个原型点子。《隐形守护者》的剧照和《求生之路 2》的官方场景图已注明。B 站原片从选定时间起播，30 秒后继续播放。
 
 评价为收录时的静态快照，按 [Steam 评测接口](https://partner.steamgames.com/doc/webapi/IUserReviewsService) 的全语言 Steam 购买者汇总口径记录。好评率按好评条数除以总评测数计算，显示一位小数，排序使用原始比值。商店页的语言过滤、后续新增评测可能使数字不同。数据见 `dist/data/picks.json`。运行 `python tools/check_picks.py` 检查重复条目、口碑数字、来源、图片及回看时间点。
 
