@@ -10676,5 +10676,2316 @@
         ]
       }
     }
+  },
+  {
+    "id": "ref-cookie-clicker",
+    "title": "饼干点点乐",
+    "titleEn": "Cookie Clicker",
+    "year": 2013,
+    "releaseDate": "2013-08-08",
+    "yearNote": "按网页版初版上线时间收录。Steam 版于 2021 年 9 月 1 日发售，图集取自该版。",
+    "yearSourceUrl": "https://cookieclicker.wiki.gg/wiki/Cookie_Clicker",
+    "genres": [
+      "休闲",
+      "模拟经营",
+      "极简操作",
+      "自动化与成长",
+      "口碑精选"
+    ],
+    "tags": [
+      "饼干点击器",
+      "曲奇饼干",
+      "Orteil",
+      "放置",
+      "增量游戏",
+      "黄金饼干",
+      "转生",
+      "每秒产量"
+    ],
+    "mechanics": [
+      "点击生产",
+      "雇人代劳",
+      "重开留加成"
+    ],
+    "sourceLabel": "Steam ·《饼干点点乐》",
+    "sourceUrl": "https://store.steampowered.com/app/1454400/",
+    "url": "https://store.steampowered.com/app/1454400/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "点大饼干攒第一笔本钱，买下会替你点击的光标，再请老奶奶来烤饼干。手停下来，饼干总数还在涨。下一笔可以扩大产量，也可以先攒着，等更贵的升级亮起来。",
+    "lesson": "第一次买下自动光标时停一下手，看看总数何时又涨了一格。玩家刚用手做过同样的活，知道这一格原本要花多少力气。等生产线足够快，追逐偶尔出现的金饼干又给了手指一件值得做的事。",
+    "criticNote": {
+      "label": "Thumb Culture ·《饼干点点乐》评测",
+      "url": "https://www.thumbculture.co.uk/cookie-clicker-review/amp",
+      "text": "Thumb Culture 的评测从手点一次只烤出一块饼干讲起。解锁农场后，作者仍可在提高农场效率和增加点击收益之间选，走到更高的产量还会遇到值得重开的传承系统。"
+    },
+    "designNote": {
+      "title": "已经能自动生产了，为什么还会伸手去点？",
+      "sections": [
+        {
+          "heading": "一次点击给等待定了价",
+          "text": "自己按十下，再看自动光标花多久做出同样多的饼干。把生产速度单独列在总数下方，玩家就能在「再点几下」与「让它自己做」之间来回切换。",
+          "sources": [
+            {
+              "label": "Steam ·《饼干点点乐》",
+              "url": "https://store.steampowered.com/app/1454400/"
+            },
+            {
+              "label": "Thumb Culture ·《饼干点点乐》评测",
+              "url": "https://www.thumbculture.co.uk/cookie-clicker-review/amp"
+            },
+            {
+              "label": "PC Gamer · 点击与放置的玩家反馈",
+              "url": "https://www.pcgamer.com/cookie-clicker-has-overwhelmingly-positive-reviews-on-steam-because-it-deserves-it/"
+            }
+          ]
+        },
+        {
+          "heading": "金饼干打断日常",
+          "text": "金饼干偶尔出现在界面上，点它可能立刻多一笔收入，也可能暂时提高产量。前一种让人马上逛商店，后一种让人重新关心接下来几秒能做多少事。",
+          "sources": [
+            {
+              "label": "Thumb Culture ·《饼干点点乐》评测",
+              "url": "https://www.thumbculture.co.uk/cookie-clicker-review/amp"
+            },
+            {
+              "label": "Cookie Clicker Wiki · 初版与金饼干",
+              "url": "https://cookieclicker.wiki.gg/wiki/Cookie_Clicker"
+            }
+          ]
+        },
+        {
+          "heading": "第二次开局有了参照",
+          "text": "进入传承系统可以重开并取得永久强化。记一次初次雇到老奶奶的时间，再和重开后比较。玩家早已走过这段路，少等的那一截很容易察觉。",
+          "sources": [
+            {
+              "label": "Steam ·《饼干点点乐》",
+              "url": "https://store.steampowered.com/app/1454400/"
+            },
+            {
+              "label": "Thumb Culture ·《饼干点点乐》评测",
+              "url": "https://www.thumbculture.co.uk/cookie-clicker-review/amp"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让自动化省力，又让人偶尔愿意回来？",
+      "impact": "若每秒手点都更赚，放置成了负担。若自动收益很快甩开手点，玩家一买完设备便可以把窗口放到一边。",
+      "test": "做两个三分钟版本，累计收入调到接近。一版手点收益固定，另一版只在炉子转热时点一下能让整炉提前出货。记玩家最长持续点击时间和主动回来看炉子的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "落雨邮局",
+        "days": 1,
+        "keep": "让机器接手玩家亲自做过的活。",
+        "change": "开局点信封逐张盖戳。买到自动印章后，雨天会有一小批湿信，按一次烘干整排就能提前寄出。",
+        "build": "一条传送带、一个印章和两种信封。做三轮各三十秒的阵雨，结束显示寄出与退回数。",
+        "playtest": "把自动印章放到第十秒和第四十秒各试一局。哪一次买完后，玩家会先停手看它工作？"
+      },
+      {
+        "title": "纸桥旧址",
+        "days": 2,
+        "keep": "重开后亲眼看出省了多少工夫。",
+        "change": "折纸铺路到对岸。潮水每分钟冲掉桥面，只能留下自己选的一座桥墩，下轮从桥墩向两边同时铺。",
+        "build": "一条十二格河道，点按折纸，自动铺设。三次潮汐后统计过桥人数，桥墩最多保留两座。",
+        "playtest": "让人玩到第二次涨潮前预测会多走几格。若每个人都只选正中间，给河道加一处急流再看选址。"
+      }
+    ],
+    "pickStudy": {
+      "group": "放置与增量",
+      "order": 55,
+      "edition": "从亲手点到自动烤",
+      "rule": "记住买第一台自动设备前后各十秒的产量。哪次升级让你第一次愿意把手离开鼠标？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.4,
+      "count": 89996,
+      "positive": 86767,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1454400/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#3D6985",
+        "#CB8544",
+        "#F3D594",
+        "#352434"
+      ],
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "composition": "大饼干、已买下的生产设施和商店各占一列。第一列只要一个醒目的圆形，另外两列就能放心摆上数量、图标和价钱。",
+      "motion": "第一次点饼干时看总数跳动，再停手看自动产量。金饼干出现在日常布局之上，会暂时把视线从商店拉回画面中央。",
+      "solo": "画一个有缺口的大圆和三种十六像素的生产图标。给新买到的那一排添一个小图标，先看起来像一条正在扩充的生产线。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1454400/",
+      "sourceLabel": "Steam ·《饼干点点乐》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1454400/ss_f02c40720fca88f7c59b95127d26ef668d372b8c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1454400/ss_a51ba3f4d57e1e4d95fb33f90a8422e42551e8a9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1454400/ss_fa3ee19c5a98f765e1b87bee4051ca36e577c25e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1454400/ss_b76e595cde023a1500e2f28078a380b3d8b735d2.1920x1080.jpg"
+      ],
+      "captions": [
+        "开局的生产区还很空，左侧大饼干是最显眼的操作目标。",
+        "农田和其他生产设施排成横行，能直接看出哪一行添了人手。",
+        "多个金饼干浮在日常界面上，亮金色从密集的小图标中跳出来。",
+        "升级路线摊开在星空里，沿着亮点能追到下一处分支。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1454400/ss_f02c40720fca88f7c59b95127d26ef668d372b8c.1920x1080.jpg",
+    "video": {
+      "id": "BV1w3411q7A8",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1w3411q7A8/",
+      "provider": "bilibili",
+      "creator": "籽岷",
+      "title": "花光刚攒的饼干，为什么看着反而更爽？",
+      "format": "开局经营 · 含加速 · 实机",
+      "segment": {
+        "start": 131,
+        "end": 161,
+        "cue": "只盯左上角的饼干数，它从八十多突然掉到两位数。再看中间一排帮手和每秒产量，刚才的消费已经换来了更快的增长。金色光晕亮起后，同样的点击又能把数字推到多高？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 131,
+            "end": 145,
+            "label": "看点击和自动生产"
+          },
+          {
+            "start": 145,
+            "end": 153,
+            "label": "消费后对照每秒产量"
+          },
+          {
+            "start": 153,
+            "end": 161,
+            "label": "金色效果带来暴涨"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-rustys-retirement",
+    "title": "锈锈的退休生活",
+    "titleEn": "Rusty's Retirement",
+    "year": 2024,
+    "releaseDate": "2024-04-26",
+    "yearNote": "按 Steam 版发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2666510/",
+    "genres": [
+      "休闲",
+      "模拟经营",
+      "自动化与成长",
+      "口碑精选"
+    ],
+    "tags": [
+      "退休农场",
+      "Rusty的退休生活",
+      "鲁斯蒂的退休生活",
+      "桌面宠物",
+      "种田",
+      "像素农场",
+      "放置",
+      "生物燃料",
+      "机器人"
+    ],
+    "mechanics": [
+      "屏幕边缘种植",
+      "工作范围覆盖",
+      "收获换燃料"
+    ],
+    "sourceLabel": "Steam ·《锈锈的退休生活》",
+    "sourceUrl": "https://store.steampowered.com/app/2666510/",
+    "url": "https://store.steampowered.com/app/2666510/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在屏幕边缘铺一小块田，挑种子播下去。老机器人会自己浇水、收菜。把作物转成燃料，换来零件扩建农场，再把浇水、收获和运送交给各自的机器人。",
+    "lesson": "看机器人的去程和回程。两块田长得一样快，离水井远的那块却可能总在等水。等人找出原因，把井挪近一点，往返的路程立刻变短，下一次瞥过屏幕也看得出改动有没有用。",
+    "criticNote": {
+      "label": "Pixelkin ·《锈锈的退休生活》评测",
+      "url": "https://pixelkin.org/2024/06/11/rustys-retirement-review/",
+      "text": "Pixelkin 的作者玩了约一百小时，尤其在意每台机器人的工作半径。农场铺开后，能把最后一道播种也交出去的帮手很晚才买得到，结果前期比想象中更常需要照料。"
+    },
+    "designNote": {
+      "title": "一条窄窄的农场，怎样让人一眼看出哪里缺人手？",
+      "sections": [
+        {
+          "heading": "给每一步留一段路",
+          "text": "从田里摘下作物，再送去转换器做燃料。看搬运机器人去了哪一处取货，比较收获堆积和机器空等两种情况，决定优先增派帮手还是改布局。",
+          "sources": [
+            {
+              "label": "Steam ·《锈锈的退休生活》",
+              "url": "https://store.steampowered.com/app/2666510/"
+            },
+            {
+              "label": "Pixelkin ·《锈锈的退休生活》评测",
+              "url": "https://pixelkin.org/2024/06/11/rustys-retirement-review/"
+            }
+          ]
+        },
+        {
+          "heading": "工作半径让位置有代价",
+          "text": "水源、田块、仓库都要占地，机器人又管不到整张地图。在两片田中间留一个空位，就有机会让同一台机器人照顾两边。",
+          "sources": [
+            {
+              "label": "Pixelkin ·《锈锈的退休生活》评测",
+              "url": "https://pixelkin.org/2024/06/11/rustys-retirement-review/"
+            }
+          ]
+        },
+        {
+          "heading": "给玩家一个慢下来的开关",
+          "text": "桌面上还在做别的事时，可以缩小画面，或开专注模式减慢作物生产。对照前后两次瞥向农田的间隔，看看节奏从什么时候开始催着你播种。",
+          "sources": [
+            {
+              "label": "Steam ·《锈锈的退休生活》",
+              "url": "https://store.steampowered.com/app/2666510/"
+            },
+            {
+              "label": "Pixelkin ·《锈锈的退休生活》评测",
+              "url": "https://pixelkin.org/2024/06/11/rustys-retirement-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "人不盯着看，也能知道应该挪哪座建筑吗？",
+      "impact": "东西都在动时，少收了两棵菜可能是缺水、缺运力，也可能只是路太远。若必须打开每台机器的面板，桌面农场很难让人随手照料。",
+      "test": "让三名试玩者离开农场半分钟，再给每人五秒观察。分别显示数字面板和田边积压的小筐，比较他们能否指出缺水或缺搬运的田。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "窗台早餐车",
+        "days": 2,
+        "keep": "从一个往返动作看出送货慢在哪里。",
+        "change": "面包从左边出炉，顾客从右边来。玩家能拖动两架小车的停靠站，只有工作范围重叠时才会接力传递早餐。",
+        "build": "画一条十格街道，放一座烤箱、两架小车和三扇窗。自动跑三分钟，冷掉的面包不给小费。",
+        "playtest": "遮住所有产量数字，看玩家能否根据哪一格堆满面包把站点调对。"
+      },
+      {
+        "title": "晾晒巷",
+        "days": 1,
+        "keep": "让屏幕边缘的小动作提示玩家回来。",
+        "change": "衣服随风晾干，衣架会沿绳滑动。手指拖一下夹子决定在哪里把干衣送进篮子，太靠前收不干，太靠后挡住新衣服。",
+        "build": "一条晾衣绳、三种厚度、两个夹子。风每二十秒换强弱，湿衣颜色更深。",
+        "playtest": "先给湿度百分比，再只留颜色变化。比较两版玩家需要盯着画面看的时间和收对的件数。"
+      }
+    ],
+    "pickStudy": {
+      "group": "放置与增量",
+      "order": 56,
+      "edition": "看小机器人来回跑",
+      "rule": "追一趟从水源到农田的往返。哪一段路重走得最多，能不能只挪一个设施就把它缩短？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.8,
+      "count": 14040,
+      "positive": 13586,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2666510/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#87AC51",
+        "#F1CF7D",
+        "#A06647",
+        "#769FA6"
+      ],
+      "styles": [
+        "像素艺术",
+        "微缩景观"
+      ],
+      "composition": "整片农场挤在细长的横带里。田垄反复排成整齐小块，屋顶、树冠和桥偶尔抬高轮廓，帮人记住自己刚才看到哪一段。",
+      "motion": "看一个小机器人从水边返回田地。把游戏缩小到屏幕底部后，仍能借移动的小色块判断哪块田正在被照料。",
+      "solo": "把视野限制在六格高的一条带子。画干湿两种土色、三种作物轮廓和一辆背着小桶的车，先检查缩小一半后能否看出它在运什么。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2666510/",
+      "sourceLabel": "Steam ·《锈锈的退休生活》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2666510/ss_f15441bfd5758bae1c69fa51a068c9869d26a200.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2666510/ss_3496a84df0dbe09dd5949e2e9d6b47892a80311f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2666510/ss_6bbf47b0651ac753e303e77da2ae8b5b586f52c4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2666510/ss_85bb3668f2a3df2c32977da4d3971e730e58ab06.1920x1080.jpg"
+      ],
+      "captions": [
+        "屏幕底部留出细细一条农场，上方仍有大片空间。",
+        "一座小桥越过水道，把两边的种植区接起来。",
+        "家畜和成排庄稼并排出现，活动区和种植区有了不同的轮廓。",
+        "农产转换面板列出投入与产出，打开时还能看到后面的农场。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2666510/ss_f15441bfd5758bae1c69fa51a068c9869d26a200.1920x1080.jpg",
+    "video": {
+      "id": "BV1kf421U7C4",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1kf421U7C4/",
+      "provider": "bilibili",
+      "creator": "慕游Mooyo",
+      "title": "怎么在工作间隙看出农场还在运转？",
+      "format": "桌面农场 · 实机",
+      "segment": {
+        "start": 447,
+        "end": 477,
+        "cue": "画面真正有用的地方只有中间一条。先看左侧方格闪出播种标记，再看右侧田里的小机器人自己来回走。把目光移到右边作物列表，数值和田里的变化就接上了。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 447,
+            "end": 455,
+            "label": "找屋旁的空地"
+          },
+          {
+            "start": 455,
+            "end": 469,
+            "label": "看整块田出现标记"
+          },
+          {
+            "start": 469,
+            "end": 477,
+            "label": "观察机器人和库存"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-nodebuster",
+    "title": "Nodebuster",
+    "titleEn": "Nodebuster",
+    "year": 2024,
+    "releaseDate": "2024-08-13",
+    "yearNote": "按 Steam 版发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3107330/",
+    "genres": [
+      "休闲",
+      "射击",
+      "自动化与成长",
+      "极简操作",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "节点破坏者",
+      "增量游戏",
+      "主动增量",
+      "技能树",
+      "鼠标瞄准",
+      "方块",
+      "自动射击"
+    ],
+    "mechanics": [
+      "定时脉冲",
+      "局外技能树",
+      "升阶换资源"
+    ],
+    "sourceLabel": "Steam ·《Nodebuster》",
+    "sourceUrl": "https://store.steampowered.com/app/3107330/",
+    "url": "https://store.steampowered.com/app/3107330/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "把准星挪到红色方块上，等脉冲自动击碎目标。花收集到的资源升级，再回来扫一轮。蓝色方块能掉落另一种升级材料，击败大块头还能推进到更难、产出更高的一阶。",
+    "lesson": "观察同一小群方块要吃几次脉冲才消失。伤害从差一点到刚好击碎时，视线上会多出一次寻找下个目标的机会。一次升级到底值多少，手移动的节奏就能告诉你。",
+    "criticNote": {
+      "label": "The Mancunion ·《Nodebuster》评测",
+      "url": "https://mancunion.com/games/nodebuster-review-a-short-and-sweet-incremental-game",
+      "text": "The Mancunion 的评测者用了四个多小时打完，喜欢它一开始只放出战斗和升级两页。新的资源、里程碑和终局目标沿途才出现，短流程里始终有下一件能试的事。"
+    },
+    "designNote": {
+      "title": "怎样让一次小幅加伤，变成鼠标走法的改变？",
+      "sections": [
+        {
+          "heading": "发射时间交给机器",
+          "text": "准星会定时开火。玩家要做的是在下一次脉冲前把它挪到有价值的位置。停住打第二下或赶去另一团方块，这个选择决定了鼠标何时离开。",
+          "sources": [
+            {
+              "label": "Steam ·《Nodebuster》",
+              "url": "https://store.steampowered.com/app/3107330/"
+            },
+            {
+              "label": "The Mancunion ·《Nodebuster》评测",
+              "url": "https://mancunion.com/games/nodebuster-review-a-short-and-sweet-incremental-game"
+            }
+          ]
+        },
+        {
+          "heading": "第二种颜色改变顺序",
+          "text": "红色目标给基础资源，打蓝色目标能拿到更进阶的材料。刚好缺一份升级材料时，试着看玩家会不会放过更密的一团红块。",
+          "sources": [
+            {
+              "label": "The Mancunion ·《Nodebuster》评测",
+              "url": "https://mancunion.com/games/nodebuster-review-a-short-and-sweet-incremental-game"
+            }
+          ]
+        },
+        {
+          "heading": "升阶前先尝一口强度",
+          "text": "击败大块紫色首领后，可以升阶挑战更强敌人，换取更高收益。比较升阶前最后一轮和之后第一轮的清场速度，留意原来能一击带走的目标还能不能一击带走。",
+          "sources": [
+            {
+              "label": "The Mancunion ·《Nodebuster》评测",
+              "url": "https://mancunion.com/games/nodebuster-review-a-short-and-sweet-incremental-game"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "升级的效果能不能在下一次开火时直接看出来？",
+      "impact": "伤害增加了，若小怪依旧要打三次，玩家可能连着几轮都感受不到变化。反过来，若每轮都能整屏扫空，又不用再选目标。",
+      "test": "给同一批测试者各玩两轮。一版三次升级才从三击变两击，另一版第一次升级先让一类小怪少挨一击。隐藏伤害数字，看哪版的人最先改变准星停留时间。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "脉冲除霜",
+        "days": 1,
+        "keep": "定时出手，把技巧留给站位。",
+        "change": "窗户结霜，手指拖动一个每秒发热一次的圆。薄霜一下融掉，厚霜要连续烤两次。先露出窗外哪盏灯，就先获得对应工具。",
+        "build": "做八乘六的霜格、两盏灯和两种升级，四十五秒内找出窗外驶来的车牌。",
+        "playtest": "看玩家第一次升级后是否主动改走大圈。若所有人只盯圆心，加一圈下次脉冲的范围提示。"
+      },
+      {
+        "title": "灯塔捞星",
+        "days": 2,
+        "keep": "用新资源让熟悉的路径出现岔路。",
+        "change": "光束自动绕灯塔旋转，按住只把焦点推远。白星补充时间，蓝星点亮下一座塔。每轮结束选延长光束或加宽焦点。",
+        "build": "三条同心轨道、两色星点、两次升级。做三组固定星阵，一分半钟内尽量点亮远塔。",
+        "playtest": "用同一星阵重玩，记录为了蓝星漏掉了几颗白星。若白星总被忽略，就缩短开场时间。"
+      }
+    ],
+    "pickStudy": {
+      "group": "放置与增量",
+      "order": 57,
+      "edition": "少等一次脉冲",
+      "rule": "数一团红色方块要几下才消失。升级后再数一次，注意准星何时开始提前移向下一团。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.3,
+      "count": 14047,
+      "positive": 13666,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3107330/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#111324",
+        "#F64D5D",
+        "#48BDEE",
+        "#AD70E7"
+      ],
+      "styles": [
+        "几何抽象",
+        "极简艺术",
+        "霓虹光效"
+      ],
+      "composition": "深色底上只有少数鲜明的几何形状，红蓝两类目标即使混在一处也容易分开。切到升级页后，大小和间隔相近的方块变成能顺着阅读的路线。",
+      "motion": "在准星附近找一次脉冲前后的空白。原来挤在一起的一团方块被清掉几颗，留下的缺口比不停滚动的总数更能说明这一击有多大。",
+      "solo": "黑底画空心方框，命中时让边线闪白一帧，击碎后留下三颗向外散开的碎点。把奖励数字放在边角，免得遮住下一次瞄准。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/3107330/",
+      "sourceLabel": "Steam ·《Nodebuster》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107330/ss_1d341bdf6f45eb492a3e1aa75c24a241668e319f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107330/ss_1ef930c97f414df2135f121fbb6c4a82c262fb8a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107330/ss_e3142b38150fbc49492892fdaae6e4e76f1207a3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107330/ss_3476fa389d59f133ea70e60393295cc7a567668e.1920x1080.jpg"
+      ],
+      "captions": [
+        "红蓝几何体散在黑背景上，能从一片红色中挑出蓝色目标。",
+        "初始节点周围留着大块空白，目标轮廓和准星都很清楚。",
+        "升级树向多路展开，节点之间的线说明下一步能往哪儿走。",
+        "重置等级的界面把成长进度单独列出来，方便升阶前比较。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107330/ss_1d341bdf6f45eb492a3e1aa75c24a241668e319f.1920x1080.jpg",
+    "video": {
+      "id": "BV148B8BZEy3",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV148B8BZEy3/",
+      "provider": "bilibili",
+      "creator": "-density-",
+      "title": "没有开火键，怎么把瞄准做成一整局？",
+      "format": "开局升级 · 实机",
+      "segment": {
+        "start": 165,
+        "end": 195,
+        "cue": "左上角先选增加生命的节点。进场后蓝框跟着鼠标挪，红色方块从边上飘进来，被框住后碎成小点。留意左上角，经验往上涨的同时，生命也一直在掉，你会优先追哪一颗？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 165,
+            "end": 173,
+            "label": "从升级树选生命"
+          },
+          {
+            "start": 173,
+            "end": 185,
+            "label": "移动蓝框找目标"
+          },
+          {
+            "start": 185,
+            "end": 195,
+            "label": "比较经验和生命变化"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-a-little-to-the-left",
+    "title": "往左一点",
+    "titleEn": "A Little to the Left",
+    "year": 2022,
+    "releaseDate": "2022-11-08",
+    "yearNote": "按 Steam 版发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1629520/",
+    "genres": [
+      "休闲",
+      "解谜",
+      "极简操作",
+      "口碑精选"
+    ],
+    "tags": [
+      "整理收纳",
+      "分类",
+      "排序",
+      "多解",
+      "猫",
+      "Max Inferno",
+      "日常用品"
+    ],
+    "mechanics": [
+      "观察差异",
+      "拖拽排序",
+      "一题多解"
+    ],
+    "sourceLabel": "Steam ·《往左一点》",
+    "sourceUrl": "https://store.steampowered.com/app/1629520/",
+    "url": "https://store.steampowered.com/app/1629520/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "书摞歪了，刀叉散在抽屉里。没有人先告诉你该按什么顺序排，拖动几件东西，看看哪种规律能让它们各就各位。有些关卡可以按另一条规律再解一次，家里的猫还会伸爪来拨弄。",
+    "lesson": "先给人一排眼熟的书，让高矮和颜色讲出两种整理方法。玩家第一次排好后才知道还有别的答案，重新看同一排书时，视线会主动去找刚刚忽略的差异。",
+    "criticNote": {
+      "label": "Nintendo World Report ·《往左一点》评测",
+      "url": "https://nintendoworldreport.com/review/62463/a-little-to-the-left-switch-review",
+      "text": "Nintendo World Report 的作者喜欢同一批书既能按大小又能按颜色整理，也直言后面越来越抽象的物件让自己失了兴趣。真实抽屉里的摆放经验，是前几关特别容易上手的原因。"
+    },
+    "designNote": {
+      "title": "怎样让人没看题目就动手，做完还想找第二解？",
+      "sections": [
+        {
+          "heading": "轮廓先给出一半答案",
+          "text": "先看餐具和抽屉里的长短凹槽，试着猜最长的勺子能放哪里。物件和空位的形状在互相提示，拖动只是验证刚想到的摆法。",
+          "sources": [
+            {
+              "label": "Steam ·《往左一点》",
+              "url": "https://store.steampowered.com/app/1629520/"
+            },
+            {
+              "label": "Nintendo World Report ·《往左一点》评测",
+              "url": "https://nintendoworldreport.com/review/62463/a-little-to-the-left-switch-review"
+            }
+          ]
+        },
+        {
+          "heading": "第二条规则提前画进去",
+          "text": "同一排书有高矮，也有颜色。把画面缩到看不清书名，若两种顺序仍然容易辨认，才值得让玩家为了另一解把刚排好的书打乱。",
+          "sources": [
+            {
+              "label": "Nintendo World Report ·《往左一点》评测",
+              "url": "https://nintendoworldreport.com/review/62463/a-little-to-the-left-switch-review"
+            }
+          ]
+        },
+        {
+          "heading": "偶尔有个捣乱者",
+          "text": "猫爪抓走一件小东西或尾巴扫过桌面，玩家立刻能看出哪儿乱了。试着分辨哪一次干扰让人会心一笑，哪一次迫使人重复已经做过的事。",
+          "sources": [
+            {
+              "label": "Steam ·《往左一点》",
+              "url": "https://store.steampowered.com/app/1629520/"
+            },
+            {
+              "label": "Nintendo World Report ·《往左一点》评测",
+              "url": "https://nintendoworldreport.com/review/62463/a-little-to-the-left-switch-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家的排列也说得通，程序该怎么认？",
+      "impact": "若只能逐件核对固定坐标，颜色倒序、等高物件互换之类的合理摆法也会被拒绝。遇到一次，玩家就可能开始靠乱拖找触发点。",
+      "test": "做六件物品，两种排列规则。先让五人用纸片摆出自己最满意的顺序，再把这些排列放进原型，逐条检查倒序、并列和对称摆法是否应该通过。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "收伞了",
+        "days": 1,
+        "keep": "让同一排物件藏着两种秩序。",
+        "change": "六把雨伞的伞柄有高低，滴水时的水纹有宽窄。按高度摆出斜线可以过关，按水纹拼成不断的波浪也可以。",
+        "build": "一排六个吸附点，拖到另一把伞上交换位置。用两套排列检查，过关后让玩家看见还有一张空白合影。",
+        "playtest": "第一次解完别给提示，问玩家想依据什么再排一遍。没人注意雨滴时，让它们同时落下再试。"
+      },
+      {
+        "title": "车窗拼夜景",
+        "days": 2,
+        "keep": "把熟悉的小东西排成一张完整图。",
+        "change": "乘客把带图案的车票夹在车窗前。按票边缺口拼好白天的街道，车驶入隧道后，透光小孔又能拼出夜空。",
+        "build": "五张可互换的票，画两条分段轮廓。点隧道按钮切换灯光，保留当前位置。",
+        "playtest": "记录有人在熄灯前先留意到小孔吗。再看第二次解题时他们是观察轮廓，还是逐张乱换。"
+      }
+    ],
+    "pickStudy": {
+      "group": "物品与整理",
+      "order": 58,
+      "edition": "同一排书的两种摆法",
+      "rule": "在整理完成前暂停，先说出自己会照哪条规律摆。换个角度看这批物件，还有哪种差别没用上？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 91.7,
+      "count": 17674,
+      "positive": 16207,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1629520/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#E35843",
+        "#F3EEDF",
+        "#F1BD60",
+        "#607F76"
+      ],
+      "styles": [
+        "手绘插画",
+        "极简艺术"
+      ],
+      "composition": "把桌面铺平，工具、容器和分格几乎都沿画面正面展开。物品轮廓与周围空白互相配合，手还没拖过去就能先比较长短和宽窄。",
+      "motion": "留意物件被拖走后露出的空位，再看落回去时边缘怎样对齐。最后一小截移动越清楚，整理完的满足感就越容易传出来。",
+      "solo": "取一张纸画三种简单工具，把轮廓缩窄一圈当作盒内凹槽。统一阴影方向，只为正在拿起的那件多留一点阴影。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1629520/",
+      "sourceLabel": "Steam ·《往左一点》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1629520/ss_dfd3c87efd52db3ea48b4de22de569bd9eb42ca2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1629520/ss_503c02f55a3e873a0bd5a177aee5a07c462b27b8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1629520/ss_fd61e2eff377c9ecae9ea5ade13876d88eef9e47.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1629520/ss_d6cbf5f38a4d14b673f8d7e2cc595a3da3a18dd6.1920x1080.jpg"
+      ],
+      "captions": [
+        "红色工具盒先框出边界，里面的工具各有一段不同的轮廓。",
+        "电池散在分格旁，比较电池长度和空槽宽度就能开始试摆。",
+        "线条在几个容器之间分段，眼睛会顺着断开的地方寻找下一截。",
+        "镜面与桌上静物成对出现，物件之间细小的位置差更容易察觉。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1629520/ss_dfd3c87efd52db3ea48b4de22de569bd9eb42ca2.1920x1080.jpg",
+    "video": {
+      "id": "BV1re4y1K7gd",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1re4y1K7gd/",
+      "provider": "bilibili",
+      "creator": "GeometryGEN",
+      "title": "没有给目标图，怎么猜出邮票贴在哪儿？",
+      "format": "信封与邮票 · 实机",
+      "segment": {
+        "start": 151,
+        "end": 181,
+        "cue": "先看三只信封上已经贴好的图案。散落的邮票有的能接成一排，有的会把中间的图案夹在正中。信封整理好后自动滑走，下一关只留几道断线，刚才那套判断还能接着用吗？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 151,
+            "end": 164,
+            "label": "看信封上已有的图案"
+          },
+          {
+            "start": 164,
+            "end": 175,
+            "label": "拖动邮票补齐规律"
+          },
+          {
+            "start": 175,
+            "end": 181,
+            "label": "过关后换成断线拼图"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-is-this-seat-taken",
+    "title": "这个座位有人坐吗？",
+    "titleEn": "Is This Seat Taken?",
+    "year": 2025,
+    "releaseDate": "2025-08-07",
+    "yearNote": "按 Steam 版发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3035120/",
+    "genres": [
+      "休闲",
+      "解谜",
+      "极简操作",
+      "口碑精选"
+    ],
+    "tags": [
+      "这座位有人吗",
+      "安排座位",
+      "逻辑推理",
+      "空间邻接",
+      "几何角色",
+      "社交距离",
+      "Poti Poti"
+    ],
+    "mechanics": [
+      "按偏好入座",
+      "邻座冲突",
+      "交换位置"
+    ],
+    "sourceLabel": "Steam ·《这个座位有人坐吗？》",
+    "sourceUrl": "https://store.steampowered.com/app/3035120/",
+    "url": "https://store.steampowered.com/app/3035120/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Family",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/family/"
+      }
+    ],
+    "core": "在出租车、影院和巴士里给一群小人安排座位。有人想靠窗，有人要睡觉，有人偏爱把音乐开很响。先安顿要求最多的那几位，再挪动其他人，直到每个人都有合意的位置。",
+    "lesson": "把一条抽象的相邻限制变成「我想睡觉，他在外放音乐」，玩家会本能地把两人隔开。下一关换成浓香水和敏感鼻子，玩家已经知道该从谁旁边腾空位了。",
+    "criticNote": {
+      "label": "Nintendo Life ·《这个座位有人坐吗？》评测",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/is-this-seat-taken",
+      "text": "Nintendo Life 觉得每次回来玩一两关很舒服，尤其喜欢换个场景就多一个值得考虑的小习惯。人多时有些关卡会陷入试错，作者曾把安排好的人全部请回去重新坐。"
+    },
+    "designNote": {
+      "title": "移动一个人，为什么会牵动整排座位？",
+      "sections": [
+        {
+          "heading": "先把稀缺座位圈出来",
+          "text": "想坐窗边的人只能挑少数几个位置。先在心里扣掉这些座位，看还剩哪几排能容得下怕吵的人。几个人的偏好相同，位置总数却有限，顺序就有了分量。",
+          "sources": [
+            {
+              "label": "Steam ·《这个座位有人坐吗？》",
+              "url": "https://store.steampowered.com/app/3035120/"
+            },
+            {
+              "label": "Nintendo Life ·《这个座位有人坐吗？》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/is-this-seat-taken"
+            }
+          ]
+        },
+        {
+          "heading": "认出麻烦会传向哪里",
+          "text": "巴士上的乘客外放音乐时，真正难安置的是附近打算小睡的人。先把这两个人在图上找出来，试着预测挪动其中一位后，谁的感受会跟着变。",
+          "sources": [
+            {
+              "label": "Steam ·《这个座位有人坐吗？》",
+              "url": "https://store.steampowered.com/app/3035120/"
+            },
+            {
+              "label": "Nintendo Life ·《这个座位有人坐吗？》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/is-this-seat-taken"
+            }
+          ]
+        },
+        {
+          "heading": "场景替新规则作铺垫",
+          "text": "影院里有人看手机，船上有人想聚会，有人只想看景。切到新地点时，先猜猜什么行为可能打扰别人，再看新乘客提出了什么条件。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《这个座位有人坐吗？》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/is-this-seat-taken"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "一次换座带来两处冲突，怎样让人知道该从哪里改？",
+      "impact": "只给「还差两位」这个数字，玩家很可能把所有人都挪开重来。若系统直接标好每个正确位置，排座的乐趣也会消失。",
+      "test": "做一辆八座小巴。一版只给不高兴的人画表情，另一版点表情时同时亮起打扰他的邻座。记录第一次冲突后，玩家平均动了几个人才修好。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "夜班卧铺",
+        "days": 1,
+        "keep": "把相邻条件藏在人的小习惯里。",
+        "change": "三站短途火车，每站只上两人。看书要亮灯，熟睡怕光，夜班乘客下一站就下车。每站发车前只能让一对老乘客换铺。",
+        "build": "画两排各四个铺位，用灯泡和眼罩表示条件。显示下一站上车名单，做三套固定乘客表。",
+        "playtest": "看第一次失败后玩家是否主动给下一站留出一张铺位，还是只挪眼前这两人。"
+      },
+      {
+        "title": "合唱团站位",
+        "days": 2,
+        "keep": "挪动一个角色时，身边的人也会受影响。",
+        "change": "怕羞的歌手要站在熟人旁边，嗓门大的需要和话筒隔一格。副歌时第一排统一后退一步，站位要同时适合两段。",
+        "build": "两排错位格和六名角色。用圆圈标音量范围，点排练在两段之间切换，用表情表示各自是否满意。",
+        "playtest": "把副歌预告打开和关闭各试一次，观察玩家何时开始主动给后退的人留位置。"
+      }
+    ],
+    "pickStudy": {
+      "group": "物品与整理",
+      "order": 59,
+      "edition": "把爱外放的乘客安排好",
+      "rule": "选一名乘客，想象把他的座位换到隔壁。先猜哪位邻居会第一个不高兴，再看对方提出的要求。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.0,
+      "count": 9661,
+      "positive": 9376,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3035120/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#F1C966",
+        "#ED8B80",
+        "#6A9FC3",
+        "#413851"
+      ],
+      "styles": [
+        "卡通造型",
+        "几何抽象",
+        "极简艺术"
+      ],
+      "composition": "乘客用几个鲜明的几何轮廓区分，座位重复同一种形状。车窗、过道、桌边都能当位置参照，移动几位乘客后也不容易认错人。",
+      "motion": "别一直跟着手里拖动的小人，看它落座后附近哪张脸先变了。连着动几位时，从其他人的表情就能追到影响传去了哪里。",
+      "solo": "用圆、方和三角形画三类乘客，每个角色只做高兴、疑惑和不快的眉眼。座椅保持低饱和，把最鲜亮的一笔留给刚被打扰的人。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/3035120/",
+      "sourceLabel": "Steam ·《这个座位有人坐吗？》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035120/37f855cec1b35b85586cb0fb8f5b8cf292d6babb/ss_37f855cec1b35b85586cb0fb8f5b8cf292d6babb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035120/f0f32b63e20b7f425451627f9bbabff883ead7af/ss_f0f32b63e20b7f425451627f9bbabff883ead7af.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035120/a52a2f2800f6a4ae141cbfc37669d42e9799a21a/ss_a52a2f2800f6a4ae141cbfc37669d42e9799a21a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035120/c5832f8797fee466cb2ed01002e0ad5ab4e699d4/ss_c5832f8797fee466cb2ed01002e0ad5ab4e699d4.1920x1080.jpg"
+      ],
+      "captions": [
+        "出租车内的少数座位构成第一道小题，靠窗位置一眼就能数清。",
+        "巴士座椅沿着过道排开，前后排和左右邻座同时可见。",
+        "影院里一排排座位朝向同一边，后排观众和前方座位的关系很直观。",
+        "餐厅用卡座把顾客分成小组，隔着一张桌子也能看出谁和谁同席。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035120/37f855cec1b35b85586cb0fb8f5b8cf292d6babb/ss_37f855cec1b35b85586cb0fb8f5b8cf292d6babb.1920x1080.jpg",
+    "video": {
+      "id": "BV1JDtCzLE6U",
+      "page": 8,
+      "url": "https://www.bilibili.com/video/BV1JDtCzLE6U/?p=8",
+      "provider": "bilibili",
+      "creator": "雨笼Noir",
+      "title": "两个空位都能坐，为什么还要把别人挪开？",
+      "format": "巴塞罗那 · 电影院 · 实机",
+      "segment": {
+        "start": 5,
+        "end": 35,
+        "cue": "先看座椅的前后排，再看左下角每个人的要求。有人不想被挡住，有人想和同伴坐在一起。试着在光标松开前替最后一位选座，等小表情和确认结果出来，看哪条要求最容易漏掉。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 5,
+            "end": 13,
+            "label": "对照前后排的视野"
+          },
+          {
+            "start": 13,
+            "end": 25,
+            "label": "读结伴和位置要求"
+          },
+          {
+            "start": 25,
+            "end": 35,
+            "label": "确认座次看角色反应"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-backpack-hero",
+    "title": "背包英雄",
+    "titleEn": "Backpack Hero",
+    "year": 2023,
+    "releaseDate": "2023-11-14",
+    "yearNote": "按 Steam 1.0 正式版发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1970580/",
+    "genres": [
+      "策略",
+      "Roguelike",
+      "角色扮演",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "背包管理",
+      "物品栏",
+      "格子",
+      "相邻加成",
+      "回合制战斗",
+      "地牢",
+      "旋转物件"
+    ],
+    "mechanics": [
+      "旋转拼放",
+      "相邻物品联动",
+      "点装备出招"
+    ],
+    "sourceLabel": "Steam ·《背包英雄》",
+    "sourceUrl": "https://store.steampowered.com/app/1970580/",
+    "url": "https://store.steampowered.com/app/1970580/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在地牢里捡武器、盔甲和宝石，先旋转物品塞进背包，再看它该挨着谁、放在哪一排。进战斗后，直接点包里的剑攻击，点盾防御。打完拿到新东西，又得权衡要不要拆开刚摆好的组合。",
+    "lesson": "把一双靴子从包底移开，它仍占同样多的格子，实战效果却可能变了。新装备值不值得拿，得连它会挤走谁、断掉哪条加成一起想。这让熟悉的整理动作带上了取舍。",
+    "criticNote": {
+      "label": "Destructoid ·《背包英雄》评测",
+      "url": "https://www.destructoid.com/reviews/review-backpack-hero/",
+      "text": "Destructoid 举了头盔、靴子和需要留空的魔法物件几个例子。装备怎样摆会影响战斗，每次捡到战利品都有重排的理由，评测者对部分外围系统则有所保留。"
+    },
+    "designNote": {
+      "title": "背包还有空格，为什么也会舍不得放进一件好装备？",
+      "sections": [
+        {
+          "heading": "上沿和下沿成了好地段",
+          "text": "有的头盔适合放在最上排，有的靴子靠包底才好用。先观察这两排被谁占着，再判断一件长条形装备横放和竖放各要让出多少位置。",
+          "sources": [
+            {
+              "label": "Steam ·《背包英雄》",
+              "url": "https://store.steampowered.com/app/1970580/"
+            },
+            {
+              "label": "Destructoid ·《背包英雄》评测",
+              "url": "https://www.destructoid.com/reviews/review-backpack-hero/"
+            }
+          ]
+        },
+        {
+          "heading": "空白格也有用途",
+          "text": "有些魔法物品需要四周留空，另一些装备却能给相邻或斜对角的物件加成。看见一个空格时先问，填进去会破坏旁边什么效果？",
+          "sources": [
+            {
+              "label": "Destructoid ·《背包英雄》评测",
+              "url": "https://www.destructoid.com/reviews/review-backpack-hero/"
+            }
+          ]
+        },
+        {
+          "heading": "开战后还在用同一个背包",
+          "text": "战斗里可以直接点包中的剑、盾、法术和药水。刚才为一件装备腾位置的人，接着就能亲手试出那次调整值不值。",
+          "sources": [
+            {
+              "label": "Steam ·《背包英雄》",
+              "url": "https://store.steampowered.com/app/1970580/"
+            },
+            {
+              "label": "Destructoid ·《背包英雄》评测",
+              "url": "https://www.destructoid.com/reviews/review-backpack-hero/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "挪走一件物品，怎样看清整套装备少了什么？",
+      "impact": "一格移动可能同时改变攻击和防御。等到下场战斗才发现连带损失，玩家很难记住是哪次整理出了问题。",
+      "test": "固定六件物品，在拖动预览里分别只显示总战力，或高亮发生变化的物件并显示差值。请人预测下一次挥剑的结果，记录预测错在哪里。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "救援工具箱",
+        "days": 2,
+        "keep": "有限格子里，挨着谁会决定工具用途。",
+        "change": "每关出发前装一箱工具。电池给接触的灯和电钻供电，水袋要和电池隔开。到现场按自己排好的顺序点工具救人。",
+        "build": "四乘四工具箱，六个多格物件，三间分别需要照明、开门或灭火的房间。关卡中途只允许重新打包一次。",
+        "playtest": "安排一关能塞下所有东西却无法通电的局面，看玩家是否愿意主动留空，还是继续旋转每件物品。"
+      },
+      {
+        "title": "便当热区",
+        "days": 1,
+        "keep": "空一格也有价值。",
+        "change": "把热汤、寿司和冰袋装进便当。热汤向四周传热，冰袋会降温，每多隔一格影响就弱一档。送到时按每道菜的温度给星。",
+        "build": "画一个三乘四餐盒，三种食材，点击两格互换。点送餐后依次闪过三次热量变化。",
+        "playtest": "比较显示所有格温度和只让冷热菜冒烟的版本。哪种更容易让人看懂为什么空出中间一格？"
+      }
+    ],
+    "pickStudy": {
+      "group": "物品与整理",
+      "order": 60,
+      "edition": "给一双靴子留出包底",
+      "rule": "找一件占两格以上的装备。先看它现在紧挨着谁，再想象把它转九十度，哪些加成会受影响？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 85.7,
+      "count": 7482,
+      "positive": 6412,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1970580/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#795442",
+        "#C19059",
+        "#B9B2A2",
+        "#62A88E"
+      ],
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "composition": "背包格子和战斗场景各占一块。把物品的长短、朝向直接画在格子里，一把横着的剑只看轮廓就知道要给它腾多宽的地方。",
+      "motion": "看玩家先整理装备再进入战斗。拿起、旋转、放回和主动使用看上去都是在操作同一件小东西，位置不会在开打后突然换掉。",
+      "solo": "用四格长的刀、两格宽的盾和单格宝石拼一套小背包。格线比物品暗两档，拿起物件时先标出前后受影响的邻居。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1970580/",
+      "sourceLabel": "Steam ·《背包英雄》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1970580/ss_64473fa1f8acb2e947782f1bfb916326e6e835e2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1970580/ss_63eba8ff0378c648d8333adc01ad8f2b9d672c68.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1970580/ss_722cdc9922527d3e4eba3c7644063c550de0bf4b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1970580/ss_965b7bd0478f89175d264270920b1444a8d009e9.1920x1080.jpg"
+      ],
+      "captions": [
+        "背包和交战双方同屏，能对照着看包内装备和眼前的敌人。",
+        "地图路径在岔口分开，下一站能去哪几处一目了然。",
+        "两个背包并排展开，物件的形状和剩余空格都能横向比较。",
+        "格子面板把物品挨个摆开，长条形和单格物品占地相差明显。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1970580/ss_64473fa1f8acb2e947782f1bfb916326e6e835e2.1920x1080.jpg",
+    "video": {
+      "id": "BV1gt4y1j7fE",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1gt4y1j7fE/",
+      "provider": "bilibili",
+      "creator": "先电攻",
+      "title": "为了放下一件上衣，要牺牲几件东西？",
+      "format": "早期版本 · 事件奖励 · 实机",
+      "segment": {
+        "start": 333,
+        "end": 363,
+        "cue": "先看奖励从哪来，再盯背包中间的几格。拿到红色上衣时，弓和蓝色小物件还占着位置。玩家把它们挪到包外，腾出连续的方格，回到地图时能带走哪些东西已经决定了。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 333,
+            "end": 341,
+            "label": "看弹珠奖励落点"
+          },
+          {
+            "start": 341,
+            "end": 349,
+            "label": "比上衣和背包的形状"
+          },
+          {
+            "start": 349,
+            "end": 363,
+            "label": "腾出相邻格回地图"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-geometry-dash",
+    "title": "几何冲刺",
+    "titleEn": "Geometry Dash",
+    "year": 2013,
+    "releaseDate": "2013-08-13",
+    "yearNote": "按移动端首次发行时间收录。Steam 版于 2014 年 12 月 22 日发售。",
+    "yearSourceUrl": "https://www.gamepressure.com/games/geometry-dash/z34b9d",
+    "genres": [
+      "节奏",
+      "动作",
+      "平台跳跃",
+      "极简操作",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "GD",
+      "RobTop",
+      "单键",
+      "自动前进",
+      "练习模式",
+      "关卡编辑器",
+      "跳跃球",
+      "重力反转"
+    ],
+    "mechanics": [
+      "单键连跳",
+      "空中再跳",
+      "分段练习"
+    ],
+    "sourceLabel": "Steam ·《几何冲刺》",
+    "sourceUrl": "https://store.steampowered.com/app/322170/",
+    "url": "https://store.steampowered.com/app/322170/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在经典横版关卡里，方块自己向前跑，点击跳跃，按住就能在落地后继续跳。踩到弹垫会被抛起，空中的跳跃球却要自己按。再往前还可能切换飞行或颠倒重力。",
+    "lesson": "盯一段连续尖刺，先找出哪几跳能一直按住，再看哪里必须松一下。那一次松手会打破刚形成的节奏，即使只有一个键，关卡也能让玩家从照着做变成提前准备。",
+    "criticNote": {
+      "label": "148Apps ·《几何冲刺》评测",
+      "url": "https://www.148apps.com/geometry-dash/geometry-dash-review/",
+      "text": "148Apps 认为它严苛却还算公平，尤其肯定练习模式会沿途放检查点。普通模式临近终点失误仍要从头再跑，先单练最容易出错的几秒能减轻挫败。"
+    },
+    "designNote": {
+      "title": "同一个键，怎样让人分清这一下该按还是该等？",
+      "sections": [
+        {
+          "heading": "先给手指一段规律",
+          "text": "连续按住可以让方块落地就起跳。找一段等距障碍，先记下接连几次落地的位置。玩家一旦能预测下一跳，就腾出了看远处的时间。",
+          "sources": [
+            {
+              "label": "148Apps ·《几何冲刺》评测",
+              "url": "https://www.148apps.com/geometry-dash/geometry-dash-review/"
+            }
+          ]
+        },
+        {
+          "heading": "碰到和按下要分开看",
+          "text": "地上的自动弹垫与需要主动触发的空中跳跃球都能改变轨迹。看方块被自动抛起后，玩家要等多久才能接上下一次输入。",
+          "sources": [
+            {
+              "label": "148Apps ·《几何冲刺》评测",
+              "url": "https://www.148apps.com/geometry-dash/geometry-dash-review/"
+            },
+            {
+              "label": "Kotaku · 在移动端与电脑反复挑战同一关",
+              "url": "https://kotaku.com/one-of-my-favorite-mobile-games-is-now-one-of-my-favori-1677265434"
+            }
+          ]
+        },
+        {
+          "heading": "让人知道这次多走了一点",
+          "text": "练习模式可以反复单练难处，正常闯关则得把几段连起来。Kotaku 的作者会为了把进度从 23% 推到 24% 再来一次。给半秒钟的进步一个看得见的刻度，就能形成眼前的小目标。",
+          "sources": [
+            {
+              "label": "Steam ·《几何冲刺》",
+              "url": "https://store.steampowered.com/app/322170/"
+            },
+            {
+              "label": "148Apps ·《几何冲刺》评测",
+              "url": "https://www.148apps.com/geometry-dash/geometry-dash-review/"
+            },
+            {
+              "label": "Kotaku · 在移动端与电脑反复挑战同一关",
+              "url": "https://kotaku.com/one-of-my-favorite-mobile-games-is-now-one-of-my-favori-1677265434"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "失败后，玩家知道下次该早按、晚按还是少按吗？",
+      "impact": "连续一键操作里，上一跳落地晚一点就可能让下一跳踩空。只在撞刺处放爆炸，很容易让人误以为最后一下按错了。",
+      "test": "固定一条十二秒的路线，一版撞到就重来，另一版在下一次经过失误点前显示上次起跳位置。记录五次内能否主动调整到正确时机。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "盖章快递",
+        "days": 1,
+        "keep": "单键里交替安排连按和停手。",
+        "change": "包裹沿带子滑来，按住印章会按固定间距连盖。玻璃箱不能盖，特急件要等箱盖弹起再补一次。",
+        "build": "画一条传送带、三种箱子和一个上下移动的印章，三段各十五秒。错件保留一个淡色印迹。",
+        "playtest": "用等距箱子教会长按，再插入两件玻璃箱。看玩家从哪一次开始主动提前松手。"
+      },
+      {
+        "title": "夜航信标",
+        "days": 2,
+        "keep": "保留前进速度，只改变按住时的反应。",
+        "change": "小船自动过河，按住收紧绳子会靠近浮标。通过换边门后绳子接到另一岸，同一个动作会把船拉向相反方向。",
+        "build": "俯视一条直河、两枚换边门、四片礁石。每过一道门点亮新绳索，落水可从门前重试。",
+        "playtest": "各试玩一版提前亮绳和过门才亮绳，比较首门后的第一次修正方向是否正确。"
+      }
+    ],
+    "pickStudy": {
+      "group": "单键与鼠标",
+      "order": 61,
+      "edition": "找到必须松手的那一跳",
+      "rule": "找一排连续跳跃，先猜按住能过几次。再分辨下一次改变轨迹，是踩到弹垫还是玩家在空中又按了一下。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 93.0,
+      "count": 625719,
+      "positive": 582184,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/322170/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#FF732E",
+        "#92E149",
+        "#8065EC",
+        "#211C38"
+      ],
+      "styles": [
+        "几何抽象",
+        "霓虹光效"
+      ],
+      "composition": "三角尖刺、圆形跳跃点和方形平台各有稳定的轮廓。关卡频繁换色，地面的硬边和能触发的发光圆环仍然很容易分开。",
+      "motion": "先跟着方块看它落地，再把目光放在前方半屏。已经跑过的地形快速退出，下一处尖刺和圆环却在同一条线上等着你。",
+      "solo": "做一条只有黑白方块和亮色圆圈的横版短路。用稳定速度横移，先让人分得清哪些东西会撞死、哪些会带来下一跳，再加入背景闪动。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/322170/",
+      "sourceLabel": "Steam ·《几何冲刺》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322170/ss_05cb182b93131a5faf0516232a7ad27c83f2c0e8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322170/ss_5aa7c52b6f29b138712c0e89c7f9f2791ec289a9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322170/ss_0e841fa6622be28851d8aa9624bb0d727c533029.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322170/ss_f8428bf7ccc0e1412a8d9eee24d5c483df38ab54.1920x1080.jpg"
+      ],
+      "captions": [
+        "熔岩色的跳跃段里，发光圆环标出半空中还能接一次动作的位置。",
+        "绿色通道的上下两侧都留有障碍，飞行时要盯住中间的空隙。",
+        "紫蓝色坡道一段接一段，折线轮廓先把高度变化交代出来。",
+        "尖刺从上方倒悬，旁边的圆环给了下一次改变轨迹的机会。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322170/ss_05cb182b93131a5faf0516232a7ad27c83f2c0e8.1920x1080.jpg",
+    "video": {
+      "id": "BV1nr4y1A7CF",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1nr4y1A7CF/",
+      "provider": "bilibili",
+      "creator": "Kryptonia18",
+      "title": "为什么一个按钮也能玩出两种节奏？",
+      "format": "官方第一关 · 实机",
+      "segment": {
+        "start": 20,
+        "end": 50,
+        "cue": "紫色段落里方块要踩稳小台阶，在尖刺前按一下就跳。背景转红后，角色变成小飞船，上下都有尖刺，按多久决定飞多高。颜色变回紫色那一刻，看看手指得多快换回点按。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 20,
+            "end": 32,
+            "label": "踩跳台避开尖刺"
+          },
+          {
+            "start": 32,
+            "end": 45,
+            "label": "按住控制飞行高度"
+          },
+          {
+            "start": 45,
+            "end": 50,
+            "label": "变回方块重新找拍"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-trombone-champ",
+    "title": "长号冠军",
+    "titleEn": "Trombone Champ",
+    "year": 2022,
+    "releaseDate": "2022-09-15",
+    "yearNote": "按首发的 Steam 电脑版收录，操作说明采用鼠标和键盘。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1059990/",
+    "genres": [
+      "节奏",
+      "休闲",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "长号",
+      "滑音",
+      "鼠标",
+      "节奏游戏",
+      "音高",
+      "喜剧",
+      "Holy Wow"
+    ],
+    "mechanics": [
+      "鼠标调音高",
+      "按键控制发声",
+      "即时听见偏差"
+    ],
+    "sourceLabel": "Steam ·《长号冠军》",
+    "sourceUrl": "https://store.steampowered.com/app/1059990/",
+    "url": "https://store.steampowered.com/app/1059990/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2023,
+        "category": "Debut Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/debut-game/"
+      }
+    ],
+    "core": "沿着音符线条移动鼠标调节音高，按下鼠标键或键盘吹奏，松开就停。你随时可以发出任何音，吹高了、偏低了、或者从一个音滑到另一个音，都会原样传到耳朵里。",
+    "lesson": "先只听一处走音，再看游标当时离线多远。手移多了，声音也跟着滑过头。玩家知道错在哪，旁观者能听见他试图补救的全过程，同一次失误既能教人，也能逗人笑。",
+    "criticNote": {
+      "label": "PC Gamer ·《长号冠军》年度喜剧游戏评语",
+      "url": "https://www.pcgamer.com/best-comedy-2022-trombone-champ/",
+      "text": "PC Gamer 的几位编辑把它选作年度喜剧游戏。操作容易理解，吹歪时很难怪到别处去，一串努力往回找音的滑音反倒让人笑到想再吹一遍。"
+    },
+    "designNote": {
+      "title": "为什么吹错一个音，有时比拿高分还好玩？",
+      "sections": [
+        {
+          "heading": "把何时响和响多高分开",
+          "text": "按键决定发声时长，鼠标位置决定音高。先把节奏吹准，再对齐音高，两种练习会留下完全不同的失误。",
+          "sources": [
+            {
+              "label": "Steam ·《长号冠军》",
+              "url": "https://store.steampowered.com/app/1059990/"
+            },
+            {
+              "label": "PC Gamer ·《长号冠军》年度喜剧游戏评语",
+              "url": "https://www.pcgamer.com/best-comedy-2022-trombone-champ/"
+            },
+            {
+              "label": "Nintendo Life · 音高和时机的双重要求",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/trombone-champ"
+            }
+          ]
+        },
+        {
+          "heading": "给错误保留方向",
+          "text": "把游标慢慢移过目标线，听音高怎样连续变化。一次高了，一次低了，即使扣分相同，耳朵也能告诉手下一次该往哪边挪。",
+          "sources": [
+            {
+              "label": "Steam ·《长号冠军》",
+              "url": "https://store.steampowered.com/app/1059990/"
+            },
+            {
+              "label": "Nintendo Life · 音高和时机的双重要求",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/trombone-champ"
+            }
+          ]
+        },
+        {
+          "heading": "让旁观者听见补救",
+          "text": "一段长音吹歪后，玩家常会按住键继续找准位置。注意那一串来回摆动的声音，旁边的人即使看不清分数也能猜到这次找得多辛苦。",
+          "sources": [
+            {
+              "label": "Steam ·《长号冠军》",
+              "url": "https://store.steampowered.com/app/1059990/"
+            },
+            {
+              "label": "PC Gamer ·《长号冠军》年度喜剧游戏评语",
+              "url": "https://www.pcgamer.com/best-comedy-2022-trombone-champ/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让失误越听越好笑，又不妨碍下次修正？",
+      "impact": "判定太松，游标偏离很远听起来仍然正确。偏差放大得太多，稍微动一下又会来回过头，玩久了只剩噪声。",
+      "test": "用一条先平后弯的线做十秒练习。分别试直接跟随与轻微平滑，记录越过目标线的次数，再请旁观者指出玩家哪一次在补救。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "汽笛过港",
+        "days": 1,
+        "keep": "把手上偏差连续传进耳朵。",
+        "change": "船只用高低不同的汽笛请求进港，玩家拖动阀门调气压，按住鸣笛回应。对上气压才能开闸，太猛会把海鸥吓飞。",
+        "build": "画三只气压表，用短促的合成汽笛声和指针晃动表示偏差。六条船排队，九十秒后结算。",
+        "playtest": "先让人看表，再遮住刻度。能否只听汽笛就把阀门往正确方向挪？"
+      },
+      {
+        "title": "奶油写字铺",
+        "days": 2,
+        "keep": "失误留下看得见的笑点。",
+        "change": "鼠标上下控制裱花嘴，按住挤奶油，蛋糕匀速转动。出界的奶油照样留下，每圈结束都能看到自己画出的歪脸。",
+        "build": "用圆盘、三条示范曲线和一支连续画线的笔。只在松手时结算覆盖率，保存最后一圈成品。",
+        "playtest": "让两人互看成品，猜对方哪一下在补救。记录哪张低分成品反而最想留下。"
+      }
+    ],
+    "pickStudy": {
+      "group": "单键与鼠标",
+      "order": 62,
+      "edition": "听出鼠标偏了多少",
+      "rule": "选一个长音，先听哪里开始跑调，再看游标怎么回到线上。手指一直按着和先松开再按，听起来差在哪？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 98.0,
+      "count": 10437,
+      "positive": 10231,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1059990/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#EC7AB8",
+        "#F4C04F",
+        "#64C765",
+        "#4E5388"
+      ],
+      "styles": [
+        "卡通造型",
+        "风格化 3D",
+        "潮流平面"
+      ],
+      "composition": "游标和音符线条始终留在前面，后面的演奏者换场景、换灯光。先看一条简单的粉色曲线，再看背景最热闹的一段，比较眼睛会被哪一层拉走。",
+      "motion": "游标的上下移动和耳朵听见的滑音同步。盯一次长音从偏离到回正的过程，猜猜玩家是小幅微调，还是用力过头又拖了回来。",
+      "solo": "先画一条移动的弧线和一个圆游标，背景只放一位会伸缩手臂的纸片演奏者。让表情跟随偏差变，避免在判定线附近堆特效。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1059990/",
+      "sourceLabel": "Steam ·《长号冠军》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1059990/bf0ad6ced4e98415f9db9fab9f354f447bbbf68c/ss_bf0ad6ced4e98415f9db9fab9f354f447bbbf68c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1059990/0f792628ff91174ac723d7533cf18a7d082f2653/ss_0f792628ff91174ac723d7533cf18a7d082f2653.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1059990/4fa992a70813aa2d42eb57e4e53220a7516e1009/ss_4fa992a70813aa2d42eb57e4e53220a7516e1009.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1059990/9a01ffea804d34e965026c0fc902eaf7d8f80679/ss_9a01ffea804d34e965026c0fc902eaf7d8f80679.1920x1080.jpg"
+      ],
+      "captions": [
+        "粉色曲线沿着画面展开，高低起伏直接对应手要移动的方向。",
+        "绿色舞台灯光铺开，前景的连击提示和音符轨迹仍然清楚。",
+        "演奏背景换成海面，留意游标和目标线错开的距离。",
+        "编辑画面把选项集中起来，节奏段落中持续滚动的线条暂时让位。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1059990/bf0ad6ced4e98415f9db9fab9f354f447bbbf68c/ss_bf0ad6ced4e98415f9db9fab9f354f447bbbf68c.1920x1080.jpg",
+    "video": {
+      "id": "BV1D14y177eV",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1D14y177eV/",
+      "provider": "bilibili",
+      "creator": "虎佐道TorasaDo",
+      "title": "明知道吹歪了，为什么还想接着吹？",
+      "format": "长号演奏 · 实机",
+      "segment": {
+        "start": 197,
+        "end": 227,
+        "cue": "看左边竖线上的圆点，它要追上从右面滑来的弧线。先是一串偏离，屏幕直说 NASTY，角色还在卖力演奏。后面从 OK 回到 NICE，留意它给了玩家多少次当场补救的机会。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 197,
+            "end": 205,
+            "label": "找准竖线上的圆点"
+          },
+          {
+            "start": 205,
+            "end": 219,
+            "label": "观察偏离时的评价"
+          },
+          {
+            "start": 219,
+            "end": 227,
+            "label": "追上长音恢复判定"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-a-difficult-game-about-climbing",
+    "title": "高难度攀岩游戏",
+    "titleEn": "A Difficult Game About Climbing",
+    "year": 2024,
+    "releaseDate": "2024-03-06",
+    "yearNote": "按 Steam 版发售日收录，中文标题采用意译。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2497920/",
+    "genres": [
+      "动作",
+      "平台跳跃",
+      "体育",
+      "口碑精选"
+    ],
+    "tags": [
+      "攀岩",
+      "爬山",
+      "攀爬",
+      "左右手",
+      "鼠标操作",
+      "物理动作",
+      "Pontypants",
+      "高难度"
+    ],
+    "mechanics": [
+      "双键抓握",
+      "交替支撑",
+      "湿滑落点"
+    ],
+    "sourceLabel": "Steam ·《高难度攀岩游戏》",
+    "sourceUrl": "https://store.steampowered.com/app/2497920/",
+    "url": "https://store.steampowered.com/app/2497920/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "鼠标移动双臂，左右键分别让对应的手抓住岩面。先让一只手吃住重量，另一只手伸向更高的地方，再换手把身体拉过去。遇到湿滑岩石时，平常能歇口气的落点也可能留不住人。",
+    "lesson": "盯着先抓稳的那只手。它固定后，同一段鼠标移动会同时改变身体和另一只手的位置。熟练的人知道什么时候还能再探一点，什么时候必须先松手借势，危险感就藏在这次交接里。",
+    "criticNote": {
+      "label": "WayTooManyGames ·《高难度攀岩游戏》评测",
+      "url": "https://waytoomany.games/2024/04/24/review-a-difficult-game-about-climbing/",
+      "text": "WayTooManyGames 的评测者觉得操作仍然生硬，但至少手上的动作能及时得到回应。记住一段路线并反复试抓，终于知道怎样过去，比无缘无故滑落更能让他接受高难度。"
+    },
+    "designNote": {
+      "title": "只有一只鼠标，怎样让左右手分别承担风险？",
+      "sections": [
+        {
+          "heading": "先决定哪只手不动",
+          "text": "两条手臂共用鼠标位移，左右键分别负责抓握。按下其中一个键，岩面上的接触点就成了身体的支点，另一只手终于有机会伸向新位置。",
+          "sources": [
+            {
+              "label": "Steam ·《高难度攀岩游戏》",
+              "url": "https://store.steampowered.com/app/2497920/"
+            },
+            {
+              "label": "Destructoid · 开发者怎样从四肢控制改为双手",
+              "url": "https://www.destructoid.com/dev-of-new-rage-game-a-difficult-game-about-climbing-details-his-process-of-pain/"
+            },
+            {
+              "label": "Steam 社区 · 左右键和移动方向说明",
+              "url": "https://steamcommunity.com/app/2497920/discussions/0/7056649947873630265/"
+            }
+          ]
+        },
+        {
+          "heading": "把松手看作一次主动选择",
+          "text": "两处抓点相隔很远时，留着原来的手最安全，却也限制身体能挪多远。逐帧看先松手还是先碰到新岩面，能分清这次换手有没有腾空。",
+          "sources": [
+            {
+              "label": "WayTooManyGames ·《高难度攀岩游戏》评测",
+              "url": "https://waytoomany.games/2024/04/24/review-a-difficult-game-about-climbing/"
+            },
+            {
+              "label": "Destructoid · 开发者怎样从四肢控制改为双手",
+              "url": "https://www.destructoid.com/dev-of-new-rage-game-a-difficult-game-about-climbing-details-his-process-of-pain/"
+            },
+            {
+              "label": "Steam 社区 · 左右键和移动方向说明",
+              "url": "https://steamcommunity.com/app/2497920/discussions/0/7056649947873630265/"
+            }
+          ]
+        },
+        {
+          "heading": "让危险先出现在岩面上",
+          "text": "评测者特别提醒了打滑的绿色岩石。比较玩家在普通岩壁和湿滑岩面停留的时间，观察松手从小心翼翼变成连贯动作的地方。",
+          "sources": [
+            {
+              "label": "Steam ·《高难度攀岩游戏》",
+              "url": "https://store.steampowered.com/app/2497920/"
+            },
+            {
+              "label": "WayTooManyGames ·《高难度攀岩游戏》评测",
+              "url": "https://waytoomany.games/2024/04/24/review-a-difficult-game-about-climbing/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让一次跌落教人看清哪只手出了问题？",
+      "impact": "两手接近同一处岩面时，手掌碰到了、已经抓紧、开始滑落是三个不同状态。画面看不出区别，玩家很容易怀疑按键没反应。",
+      "test": "做六个落点的短墙，分别用手掌开合和接触处挤压变形表示抓紧。每次跌落先请试玩者说出是哪只手、哪一步出了问题，再核对输入记录。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "磁靴过船底",
+        "days": 2,
+        "keep": "同一股推力，左右两个支点轮流承重。",
+        "change": "维修员倒挂在船底，左右键吸附两只磁靴，鼠标摆动身体。生锈钢板只能承重一秒，断电前要换到旁边的板。",
+        "build": "用一根带两个圆脚的短杆模拟身体，八块钢板、一段空隙。掉落回到前两块板，计时九十秒。",
+        "playtest": "先只让锈板变色，再补一圈收缩亮边，看玩家有没有主动提前换脚。"
+      },
+      {
+        "title": "吊灯搬家",
+        "days": 1,
+        "keep": "让松开的那一刻决定下一步。",
+        "change": "一盏灯由两条能伸缩的绳吊住。按住一侧卷绳，松开另一侧让灯摆过去，穿过三只移动窗框抵达新家。",
+        "build": "两个键各控制一根绳长，用一个圆摆和三段墙。碰墙留下淡淡的碰撞印记，直接从上一扇窗继续。",
+        "playtest": "统计第二次过同一扇窗时，玩家先改的是按住多久还是松手时刻。"
+      }
+    ],
+    "pickStudy": {
+      "group": "单键与鼠标",
+      "order": 63,
+      "edition": "先看哪只手敢松开",
+      "rule": "挑一段换手，看两只手有没有同时抓牢的一刻。换到会打滑的岩面，停顿时间变了多少？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 87.1,
+      "count": 5513,
+      "positive": 4804,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2497920/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#77695C",
+        "#466B70",
+        "#9BBC91",
+        "#D9A076"
+      ],
+      "styles": [
+        "风格化 3D"
+      ],
+      "composition": "攀登者通常贴着一整块岩壁，手臂和接触点显得格外重要。往上能看到下一处抓点，往下留出先前爬过的距离，跌落的代价就在同一幅画里。",
+      "motion": "先看一只手固定后身体往哪边摆，再看另一侧肩膀什么时候伸展开。角色的重量通过肩、肘和躯干相对位置的变化传出来。",
+      "solo": "先做二维侧面，用一个有重量的躯干、两段手臂和两枚抓点控制摆动。把抓牢和滑动的手掌画成两种轮廓，等动作读得清再做立体岩壁。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/2497920/",
+      "sourceLabel": "Steam ·《高难度攀岩游戏》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2497920/ss_726726f24961c07eb993bd61a040601d1b51e5a8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2497920/51c301d2afc30522aa692447f9a3aa6aebdf489f/ss_51c301d2afc30522aa692447f9a3aa6aebdf489f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2497920/ss_d3e56c4e9b2b4176ff5c059166b2cfd32da873a9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2497920/8e678df73d925ec1fb0a623a13619388d492554f/ss_8e678df73d925ec1fb0a623a13619388d492554f.1920x1080.jpg"
+      ],
+      "captions": [
+        "一只手抓在岩面上，身体离开支点，另一条手臂还在寻找落点。",
+        "齿轮的硬边和空隙取代了天然岩缝，伸手前先要看清轮缘。",
+        "一排晾衣绳横穿攀登路线，细线把两处高低不同的位置连起来。",
+        "篮筐悬在半空，熟悉的圆框成了衡量一次伸手距离的参照。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2497920/ss_726726f24961c07eb993bd61a040601d1b51e5a8.1920x1080.jpg",
+    "video": {
+      "id": "BV1tm411d7Eh",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1tm411d7Eh/",
+      "provider": "bilibili",
+      "creator": "谜之声",
+      "title": "手抓住了，为什么身体还在往下掉？",
+      "format": "崖壁换手 · 实机",
+      "segment": {
+        "start": 324,
+        "end": 354,
+        "cue": "看手臂拉直时腿还在往外荡。一次失手，镜头跟着人从高处一直落进水里。再攀同一块石头，留意他怎么把身体摆回手底下，再伸另一只手。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 324,
+            "end": 338,
+            "label": "伸手抓住石沿"
+          },
+          {
+            "start": 338,
+            "end": 346,
+            "label": "松脱后落进水里"
+          },
+          {
+            "start": 346,
+            "end": 354,
+            "label": "从水面重找支点"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-nubbys-number-factory",
+    "title": "纳比数字工厂",
+    "titleEn": "Nubby's Number Factory",
+    "year": 2025,
+    "releaseDate": "2025-03-07",
+    "yearNote": "按 Steam 版发售日收录，中文标题采用玩家译名。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3191030/",
+    "genres": [
+      "休闲",
+      "Roguelike",
+      "极简操作",
+      "连锁与滚雪球",
+      "口碑精选"
+    ],
+    "tags": [
+      "Nubby",
+      "纳比的数字工厂",
+      "弹珠",
+      "弹球",
+      "钉板",
+      "帕青哥",
+      "分数构筑",
+      "倍率",
+      "数字"
+    ],
+    "mechanics": [
+      "选角度发射",
+      "碰钉得分衰减",
+      "道具连锁"
+    ],
+    "sourceLabel": "Steam ·《纳比数字工厂》",
+    "sourceUrl": "https://store.steampowered.com/app/3191030/",
+    "url": "https://store.steampowered.com/app/3191030/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "把一颗蓝色小球射向标着数字的钉板。每碰一次，就把那枚钉上的数字计入本轮得分，同时它的分值会减半。用有限的机会完成生产指标，再去商店挑会连着触发的道具，追下一轮更夸张的数字。",
+    "lesson": "一颗球已经弹了十几下，玩家最关心的可能是它能不能再向左偏一点，撞到那颗还没碰过的大数。让打过的钉子当场改写分值，一整局的选择就留在了板面上。",
+    "criticNote": {
+      "label": "The Mancunion ·《纳比数字工厂》评测",
+      "url": "https://mancunion.com/games/nubbys-number-factory-review-a-chaotic-twist",
+      "text": "The Mancunion 采访了独立开发者 MogDogBlog。他愿意保留能让分数涨到离谱的组合，只会格外留意那些拿到手就能稳过、让人无需再想搭配的道具。"
+    },
+    "designNote": {
+      "title": "弹出去就管不着的球，怎么让人一直盯到最后？",
+      "sections": [
+        {
+          "heading": "给第一下一个明确目标",
+          "text": "各枚钉子有不同分值。先看瞄准时想拿哪颗，再看球撞完的方向，分清玩家确定要拿的分和顺路多赚的分。",
+          "sources": [
+            {
+              "label": "Steam ·《纳比数字工厂》",
+              "url": "https://store.steampowered.com/app/3191030/"
+            },
+            {
+              "label": "The Mancunion ·《纳比数字工厂》评测",
+              "url": "https://mancunion.com/games/nubbys-number-factory-review-a-chaotic-twist"
+            },
+            {
+              "label": "PC Gamer · 瞄准、商店和道具实例",
+              "url": "https://www.pcgamer.com/games/roguelike/nubbys-number-factory-is-like-balatro-if-it-were-a-plinko-roguelike-and-instead-of-jokers-had-items-like-squirmy-pedro-and-a-ton-of-feathers/"
+            }
+          ]
+        },
+        {
+          "heading": "旧路线自己降价",
+          "text": "同一枚钉被碰过后分值减半。第二球再向同一个角度打，熟悉的路径还在，沿途收益却变了。此时要重新比较近处的密集小数和远处没碰过的大数。",
+          "sources": [
+            {
+              "label": "The Mancunion ·《纳比数字工厂》评测",
+              "url": "https://mancunion.com/games/nubbys-number-factory-review-a-chaotic-twist"
+            }
+          ]
+        },
+        {
+          "heading": "让道具改变哪一碰最重要",
+          "text": "有的道具会在首次打中时触发，有的会额外击中别的钉子。先盯第一颗被命中的钉，再追分数突然多出来的那一截，试着找到背后是哪件道具。",
+          "sources": [
+            {
+              "label": "The Mancunion ·《纳比数字工厂》评测",
+              "url": "https://mancunion.com/games/nubbys-number-factory-review-a-chaotic-twist"
+            },
+            {
+              "label": "PC Gamer · 瞄准、商店和道具实例",
+              "url": "https://www.pcgamer.com/games/roguelike/nubbys-number-factory-is-like-balatro-if-it-were-a-plinko-roguelike-and-instead-of-jokers-had-items-like-squirmy-pedro-and-a-ton-of-feathers/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "分数跳得很快时，怎样让玩家看懂是哪件道具立了功？",
+      "impact": "同一秒几十次碰撞，每碰一次都飘数字会把球遮住。只给总分，又很难判断刚买的道具到底有没有用。",
+      "test": "把一记固定发射重放两次。一版每次弹出得分，另一版只在额外触发时闪动道具图标，球落下后分列直接和额外得分。问玩家下一轮最想留哪件，为什么。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "云层收电",
+        "days": 1,
+        "keep": "走过一次的高分路线会自己降价。",
+        "change": "从屋顶射出一颗导电珠，每片云第一次被碰到才放出满额电量。击中风筝能给旁边两片空云充电，下一发又值得走回来。",
+        "build": "十二片圆云、两只风筝、五发珠子。按住画出第一段方向，松手自动弹跳，云内直接显示剩余电量。",
+        "playtest": "保留同一块板，观察第三发有没有人为了一只风筝舍弃眼前最高分。"
+      },
+      {
+        "title": "晚班印染厂",
+        "days": 2,
+        "keep": "一次出手触发一串能追溯的加分。",
+        "change": "白布球穿过染缸，按经过的颜色顺序给布上色。订单只看最后三色，越靠近出口，碰到不该要的颜色越让人紧张。",
+        "build": "九个染缸和一个出口，屏幕边缘挂三格色带。每关六发，开局可移动一只染缸。",
+        "playtest": "比较显示弹道前两次碰撞和只画第一段的版本。看玩家是先挪入口还是先布置出口。"
+      }
+    ],
+    "pickStudy": {
+      "group": "街机与冲分",
+      "order": 64,
+      "edition": "盯住还没撞过的大数",
+      "rule": "看一枚钉子被撞两次，分别记下它前后的数字。下一球还值得打同一条路吗？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.2,
+      "count": 18720,
+      "positive": 18193,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3191030/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#1E3045",
+        "#E1BC50",
+        "#6CD663",
+        "#DC5548"
+      ],
+      "styles": [
+        "复古艺术",
+        "像素艺术",
+        "几何抽象"
+      ],
+      "composition": "数字、硬币和机器面板让一块钉板带上了早期电脑小游戏的味道。板面把一颗钉的价值写在原地，边上的总分和指标单独显示，不必靠记忆补出上一发的结果。",
+      "motion": "选一次特效最密的弹跳，盯住球第一次碰到的数字。粒子散去后再去找刚才那个位置，看分值的变化能不能帮你还原这一发走过的路线。",
+      "solo": "先把数字放进等宽圆盘，用统一字宽防止分值变化时来回晃。碰撞时只把对应圆盘放大一瞬，额外加分才放一圈彩点。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/3191030/",
+      "sourceLabel": "Steam ·《纳比数字工厂》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3191030/4d54c5c7751bef7b3ab46f33de22d0e7c07ae1dc/ss_4d54c5c7751bef7b3ab46f33de22d0e7c07ae1dc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3191030/45b42f6e355904e3eb3a03acc659809044c7668d/ss_45b42f6e355904e3eb3a03acc659809044c7668d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3191030/16514d446db919bb6c64843e58a87bdc612be08b/ss_16514d446db919bb6c64843e58a87bdc612be08b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3191030/75d611090ec962ecbe596ad48ec092f068400b4c/ss_75d611090ec962ecbe596ad48ec092f068400b4c.1920x1080.jpg"
+      ],
+      "captions": [
+        "硬币和方格挤在一起，重复的小格给不同数值留出固定的位置。",
+        "机器升级界面把几个可选项目放进同一块面板，方便停下来看效果。",
+        "一条红线穿过板面，视线能顺着它找到瞄准的方向。",
+        "大量绿色粒子铺开，尝试从发亮的区域找回仍在跳动的数字。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3191030/4d54c5c7751bef7b3ab46f33de22d0e7c07ae1dc/ss_4d54c5c7751bef7b3ab46f33de22d0e7c07ae1dc.1920x1080.jpg",
+    "video": {
+      "id": "BV11aQwYnENh",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV11aQwYnENh/",
+      "provider": "bilibili",
+      "creator": "谜之声",
+      "title": "为什么这一球要瞄两颗数字之间？",
+      "format": "开局发球 · 实机",
+      "segment": {
+        "start": 177,
+        "end": 207,
+        "cue": "从教学结束看到第四轮。白色虚线只管第一段方向，弹球一落下就要改看它经过了哪些数字。对比右边每轮的目标和重新填进来的小球，试着给下一发找落点。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 177,
+            "end": 189,
+            "label": "教学结束看落点"
+          },
+          {
+            "start": 189,
+            "end": 199,
+            "label": "瞄准数字缝隙"
+          },
+          {
+            "start": 199,
+            "end": 207,
+            "label": "过关后补满空位"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-cloverpit",
+    "title": "四叶草深渊",
+    "titleEn": "CloverPit",
+    "year": 2025,
+    "releaseDate": "2025-09-26",
+    "yearNote": "按 Steam 版发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3314790/",
+    "genres": [
+      "策略",
+      "Roguelike",
+      "连锁与滚雪球",
+      "口碑精选"
+    ],
+    "tags": [
+      "CLOVERPIT",
+      "四叶草",
+      "老虎机",
+      "护符",
+      "债务",
+      "恐怖氛围",
+      "符号连线",
+      "概率构筑"
+    ],
+    "mechanics": [
+      "限期交款",
+      "改写符号概率",
+      "存款生息"
+    ],
+    "sourceLabel": "Steam ·《四叶草深渊》",
+    "sourceUrl": "https://store.steampowered.com/app/3314790/",
+    "url": "https://store.steampowered.com/app/3314790/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "困在一间狭小的铁屋里，得靠一台转轮机在期限前攒够虚拟钱币。每次转动先看图案怎样连线，回合间用护符改变符号出现的机会、追加转动次数，再决定手上的钱先存进机器吃利息，还是拿去刷新商店。",
+    "lesson": "观察一个常见符号第一次变得值钱的过程。起初它只是填空，添一件护符后它更常出现，再添另一件，连出多个图案还能带来额外回报。玩家眼里那一排普通水果，慢慢成了自己设计的一套计分规则。",
+    "criticNote": {
+      "label": "PC Gamer ·《四叶草深渊》评测",
+      "url": "https://www.pcgamer.com/games/roguelike/cloverpit-review/",
+      "text": "PC Gamer 比较了追逐罕见大奖和依赖常见水果、利息的两种搭配。评测也点出后期的问题，解锁的护符越多，商店给出刚好适合当前打法的选择反而越难。"
+    },
+    "designNote": {
+      "title": "转轮停下以前，玩家能改变哪些事？",
+      "sections": [
+        {
+          "heading": "先看下一道期限",
+          "text": "每期有三轮机会，未能足额交款就会坠落。回合推进时，留意玩家还差多少、余下几轮。相同一笔收入放在第一轮和最后一轮，能承担的风险不一样。",
+          "sources": [
+            {
+              "label": "Steam ·《四叶草深渊》",
+              "url": "https://store.steampowered.com/app/3314790/"
+            },
+            {
+              "label": "PC Gamer ·《四叶草深渊》评测",
+              "url": "https://www.pcgamer.com/games/roguelike/cloverpit-review/"
+            }
+          ]
+        },
+        {
+          "heading": "优先让一种符号重复出现",
+          "text": "用护符抬高常见符号的出现率，再把奖励和多次连线联在一起。下一次结算时看看先增加的是连线次数，还是每一条线的分值。",
+          "sources": [
+            {
+              "label": "Steam ·《四叶草深渊》",
+              "url": "https://store.steampowered.com/app/3314790/"
+            },
+            {
+              "label": "PC Gamer ·《四叶草深渊》评测",
+              "url": "https://www.pcgamer.com/games/roguelike/cloverpit-review/"
+            }
+          ]
+        },
+        {
+          "heading": "离开转轮机时才有空算账",
+          "text": "手上钱币可以刷新护符商店，也能存入终端积累利息。视线从转轮移向终端的这几秒，给了玩家一个重新盘算下轮收支的机会。该作获 2026 年 GDCA 创新奖荣誉提及。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《四叶草深渊》评测",
+              "url": "https://www.pcgamer.com/games/roguelike/cloverpit-review/"
+            },
+            {
+              "label": "GDCA · 2026 创新奖荣誉提及",
+              "url": "https://gamechoiceawards.com/recipients/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "随机结果里，怎样让玩家知道哪一部分可以亲手改？",
+      "impact": "如果挑过护符后接连出现几个低分，玩家很难分清是刚选的规则不合适，还是碰巧没触发。久而久之只盯最后总额。",
+      "test": "用一组固定随机数，让玩家在换道具前后各结算六次。一版只亮总分，另一版依次亮出受影响的格子和额外奖励。再请玩家说出下轮会继续强化哪个符号。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "蔬果分拣夜班",
+        "days": 2,
+        "keep": "先改一条生成规则，再看它如何影响整批结果。",
+        "change": "传送带每轮落下十二颗果子，同色相邻就整箱发走。每批前可加装一块分流板，把某种果子导向左边或右边。三批做完一张订单。",
+        "build": "四列三行，三种果子，两个方向的分流板。预告下一批前四颗，分开统计自然装箱和分流多出的箱数。",
+        "playtest": "让玩家解释本轮多做出来的一箱是怎么来的，再看他是否愿意保留同一块板。"
+      },
+      {
+        "title": "潮汐蓄电站",
+        "days": 1,
+        "keep": "在眼前的改造和稍后的稳定收入之间分配资源。",
+        "change": "三次潮汐后灯塔必须亮起。每轮可把电送进储能箱，下一轮多一小格，也可以留给维修工调整叶片，去接预报里更强的一股浪。",
+        "build": "三座水轮、两档浪高和一盏灯。每次只做一个选择，结算时把额外电量单独画在电池边。",
+        "playtest": "换两张潮汐预报重玩，看玩家第一次就把全部电存下的比例是否改变。"
+      }
+    ],
+    "pickStudy": {
+      "group": "街机与冲分",
+      "order": 65,
+      "edition": "先改规则再转一轮",
+      "rule": "选中一个常见符号。买护符后，追踪它是出现得更频繁、单次更值钱，还是开始触发另一笔奖励。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 90.0,
+      "count": 25823,
+      "positive": 23235,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3314790/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#281A1A",
+        "#953422",
+        "#EDB459",
+        "#95A76F"
+      ],
+      "styles": [
+        "复古艺术",
+        "风格化 3D",
+        "霓虹光效"
+      ],
+      "composition": "狭小铁屋中，机器的亮屏、电话和提款机各有醒目的轮廓。拉近时图案占据视野，回头看房间时，刚才藏在边缘的道具才变成下一步的目标。",
+      "motion": "留意图案停下、连线亮起、总数跳高的先后。随后镜头从明亮面板转向电话或提款机，几秒钟的安静给下一轮选择留出空间。",
+      "solo": "用固定视角画一间值班室，只给主机屏幕、电话和储物柜上三种不同颜色。点物品时放大局部，结算按连线顺序逐段点亮。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/3314790/",
+      "sourceLabel": "Steam ·《四叶草深渊》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314790/10162d11d37ae75c0e6b1fcd5d7fc3806dceace6/ss_10162d11d37ae75c0e6b1fcd5d7fc3806dceace6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314790/ac11eb89224c5cdd3648e1483643f9c87ef5908b/ss_ac11eb89224c5cdd3648e1483643f9c87ef5908b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314790/dc21c545892b5c1ab9eaf8b11e2355f5f092cd2f/ss_dc21c545892b5c1ab9eaf8b11e2355f5f092cd2f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314790/8a3aadca1381ed31ff5781bf101bffc2fc0730e4/ss_8a3aadca1381ed31ff5781bf101bffc2fc0730e4.1920x1080.jpg"
+      ],
+      "captions": [
+        "近景里能同时看见拉杆和转轮图案，操作处紧挨着结果。",
+        "红色电话从暗色墙面前突出，房间里多出一处值得回头看的目标。",
+        "提款机和商店分在不同位置，储存与采购各自占据一处空间。",
+        "大奖结算点亮机器面板，周围房间仍留在暗处。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314790/10162d11d37ae75c0e6b1fcd5d7fc3806dceace6/ss_10162d11d37ae75c0e6b1fcd5d7fc3806dceace6.1920x1080.jpg",
+    "video": {
+      "id": "BV1qoxQzxEXd",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1qoxQzxEXd/",
+      "provider": "bilibili",
+      "creator": "迷雾游戏区",
+      "title": "拉杆前，玩家已经决定了什么？",
+      "format": "道具与回合 · 实机",
+      "segment": {
+        "start": 480,
+        "end": 510,
+        "cue": "从护符柜转向机器，先选能转几次。盯住左上的余额和剩余转数，别只看图案。两处数字一增一减，让每次拉动旁边的红球都有了不同的分量。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 480,
+            "end": 488,
+            "label": "查看护符效果"
+          },
+          {
+            "start": 488,
+            "end": 496,
+            "label": "比较本轮次数"
+          },
+          {
+            "start": 496,
+            "end": 510,
+            "label": "跟着余额和余次看结果"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-brotato",
+    "title": "土豆兄弟",
+    "titleEn": "Brotato",
+    "year": 2023,
+    "releaseDate": "2023-06-23",
+    "yearNote": "按 Steam 1.0 正式版发售日收录，图集含后续加入的多人画面。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1942280/",
+    "genres": [
+      "射击",
+      "Roguelike",
+      "极简操作",
+      "短平快",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "土豆兄弟",
+      "幸存者",
+      "竞技场",
+      "自动射击",
+      "波次生存",
+      "六把武器",
+      "材料",
+      "商店",
+      "本地合作"
+    ],
+    "mechanics": [
+      "自动开火",
+      "贴边拾取",
+      "波间换装"
+    ],
+    "sourceLabel": "Steam ·《土豆兄弟》",
+    "sourceUrl": "https://store.steampowered.com/app/1942280/",
+    "url": "https://store.steampowered.com/app/1942280/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "让一颗土豆同时带上最多六件武器，在小场地里躲开敌群。武器默认自己开火，玩家要靠走位把敌人送进射程，顺路捡起材料。每波二十到九十秒，结束后再逛商店，为下一波换一套打法。",
+    "lesson": "买一件近战武器，再看玩家愿意靠敌人多近。走位从远远带着怪绕圈，变成贴近打一下又退开。把选装备和亲手试效果隔得足够近，玩家就能把刚花的钱换算成一次具体动作。",
+    "criticNote": {
+      "label": "Games Asylum ·《土豆兄弟》评测",
+      "url": "https://www.gamesasylum.com/2024/02/06/brotato-review/",
+      "text": "Games Asylum 认为它在拥挤时仍然好读，红色敌弹够醒目，冲锋前也留了预警。商店里还能查看每件武器上一波打出的伤害，换装时有了实战依据。"
+    },
+    "designNote": {
+      "title": "枪会自己开，双手还在忙什么？",
+      "sections": [
+        {
+          "heading": "用脚步给武器瞄准",
+          "text": "武器有近有远。先看最近的敌人离角色多远，再看玩家开始转弯的时刻。手里是短兵器还是枪，会改变他想让敌群靠到什么位置。",
+          "sources": [
+            {
+              "label": "Steam ·《土豆兄弟》",
+              "url": "https://store.steampowered.com/app/1942280/"
+            },
+            {
+              "label": "Games Asylum ·《土豆兄弟》评测",
+              "url": "https://www.gamesasylum.com/2024/02/06/brotato-review/"
+            }
+          ]
+        },
+        {
+          "heading": "掉落物让安全路线拐个弯",
+          "text": "打掉敌人会留下绿色材料，捡起它既能积累经验，也给波次间的购物备下本钱。观察一堆材料留在怪群后方时，玩家会立刻折返，还是先绕半圈把怪引走。",
+          "sources": [
+            {
+              "label": "Steam ·《土豆兄弟》",
+              "url": "https://store.steampowered.com/app/1942280/"
+            },
+            {
+              "label": "GIGAZINE · 初期版本的材料拾取和商店演示",
+              "url": "https://gigazine.net/gsc_news/en/20230325-brotato"
+            }
+          ]
+        },
+        {
+          "heading": "用上一波结果做下一次购买",
+          "text": "波次之间可以看武器刚打出的伤害。若一件近战武器几乎没出力，先回想上一波自己贴过几次身，再决定是卖掉它，还是下一波换个走法。",
+          "sources": [
+            {
+              "label": "Steam ·《土豆兄弟》",
+              "url": "https://store.steampowered.com/app/1942280/"
+            },
+            {
+              "label": "Games Asylum ·《土豆兄弟》评测",
+              "url": "https://www.gamesasylum.com/2024/02/06/brotato-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "敌人铺满屏幕时，玩家还能提前看见自己要走的空隙吗？",
+      "impact": "子弹、掉落物和自动攻击的特效抢同一块地方。若预警被武器遮住，玩家会反复受伤，却很难知道自己该提前往哪走。",
+      "test": "固定四十秒刷怪顺序，一版所有元素同等鲜亮，另一版把友方攻击压暗并让冲锋前的敌人亮边。比较预警出现后多久开始变向，再问受伤者看清了什么。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "扫街磁车",
+        "days": 1,
+        "keep": "用移动同时解决躲避和收集。",
+        "change": "扫街车自动把前方垃圾卷成球，球越大越能撞散纸箱，也越难转弯。随时驶进回收站交货，车身立刻轻下来。",
+        "build": "一张十字路口、两座回收站、三档球重。单指拖动控制方向，三轮各三十秒，交货后才得分。",
+        "playtest": "观察第一次撞墙后，玩家会不会主动提早交货。若都只攒最大球，缩窄一个近路入口。"
+      },
+      {
+        "title": "环轨护航",
+        "days": 2,
+        "keep": "换上装备以后，下一波立刻换一种走法。",
+        "change": "救生舱沿圆轨滑动，外圈的长钩能碰远处碎片，内圈的短盾能弹开近身杂物。拖动改变方向和速度，每波结束只能挪动一件装备。",
+        "build": "一条圆轨、两个装备槽和从三处飞来的碎片。每波二十秒，结算只显示两件装备各挡了几次。",
+        "playtest": "让同一人装两面盾、再换一钩一盾，比较他开始反向移动的时刻和每轮漏过的碎片数。"
+      }
+    ],
+    "pickStudy": {
+      "group": "街机与冲分",
+      "order": 66,
+      "edition": "换把武器试试走位",
+      "rule": "盯一堆落在敌群旁的绿色材料。玩家什么时候才敢折返捡，手中哪件武器帮他打开了缺口？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.7,
+      "count": 117161,
+      "positive": 112179,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1942280/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#C19776",
+        "#FAEDD3",
+        "#82C44B",
+        "#C9424F"
+      ],
+      "styles": [
+        "卡通造型",
+        "手绘插画"
+      ],
+      "composition": "土色场地上铺着轮廓粗短的角色。敌群、武器和绿色材料即使挤在一处也有不同形状，红色危险信号优先从浅色地面上跳出来。",
+      "motion": "先看怪群外沿，找玩家准备穿过去的缺口。武器自动转向和敌人靠近同时发生时，角色突然折返往往比弹道更值得盯。",
+      "solo": "用一个椭圆主角和两种敌人做四十秒小场。先让预警、掉落物和攻击各有一种轮廓，再逐步加怪，直到玩家开始分不清能捡的和要躲的。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1942280/",
+      "sourceLabel": "Steam ·《土豆兄弟》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/ss_9d7d1532397e65d39a3b63e3b25bd3adf7a81b37.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/ss_d4b4c0b552e655169719e35c964765bd27d05900.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/ss_496fe994035e600eed101dea3e1c0482b4dac8e6.1920x1080.jpg"
+      ],
+      "captions": [
+        "成群的小怪围向主角，空隙勾出了还可以绕行的方向。",
+        "体形更大的敌人占掉一块场地，周围可走的位置跟着变窄。",
+        "弹道穿过怪群，试着同时分清周围的敌人和散在地面的材料。",
+        "多人角色一起出现在竞技场，看武器和怪群之间还剩多少能穿过的空地。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.1920x1080.jpg",
+    "video": {
+      "id": "BV158411x75v",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV158411x75v/",
+      "provider": "bilibili",
+      "creator": "七七七某人",
+      "title": "被围住之前，为什么还要往怪堆里挤？",
+      "format": "早期版本 · 第六波 · 实机",
+      "segment": {
+        "start": 198,
+        "end": 228,
+        "cue": "倒计时从 35 秒走到个位数。先绕一圈让散兵挤成团，贴着边擦过去收材料，再从新怪出现前的红叉旁溜走。武器自己出手，走哪条线仍然要你亲自拍板。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 198,
+            "end": 211,
+            "label": "用红叉预判刷新"
+          },
+          {
+            "start": 211,
+            "end": 220,
+            "label": "擦过挤作一团的敌人"
+          },
+          {
+            "start": 220,
+            "end": 228,
+            "label": "绕回另一面找空隙"
+          }
+        ]
+      }
+    }
   }
 ]
