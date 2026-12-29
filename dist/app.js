@@ -785,6 +785,7 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
+  const rts = issue.rtsStudy || (issue === issues[0] && issues.find(entry => entry.rtsStudy)?.rtsStudy);
   const defense = issue.defenseStudy || (issue === issues[0] && issues.find(entry => entry.defenseStudy)?.defenseStudy);
   const duel = issue.cardStudy || (issue === issues[0] && issues.find(entry => entry.cardStudy)?.cardStudy);
   const auto = issue.autoStudy || (issue === issues[0] && issues.find(entry => entry.autoStudy)?.autoStudy);
@@ -792,10 +793,11 @@ function weekly() {
   const stealth = issue.stealth || (issue === issues[0] && issues.find(entry => entry.stealth)?.stealth);
   const simulation = issue.simulation || (issue === issues[0] && issues.find(entry => entry.simulation)?.simulation);
   const racingSelection = issue.racingSelection || (issue === issues[0] && issues.find(entry => entry.racingSelection)?.racingSelection);
-  for (const [note, label, className] of [
-    [defense, "塔防专题", "weekly-tabletop"],
-    [duel, "卡牌专题", "weekly-tabletop"],
-    [auto, "自走棋专题", "weekly-tabletop"],
+  for (const [note, label, className, gameName, gameRoute] of [
+    [rts, "即时战略专题", "weekly-tabletop", "两分钟坦克大战", "#tank-rush"],
+    [defense, "塔防专题", "weekly-tabletop", "边拆边守", "#break-guard"],
+    [duel, "卡牌专题", "weekly-tabletop", "三路对决", "#lane-duel"],
+    [auto, "自走棋专题", "weekly-tabletop", "两分钟自走棋", "#auto-arena"],
     [tabletop, "棋牌专题", "weekly-tabletop"],
     [stealth, "潜行专题", "weekly-stealth"],
     [simulation, "载具手感", "weekly-simulation"],
@@ -814,12 +816,12 @@ function weekly() {
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));
-    if (note === defense || note === duel || note === auto) {
+    if (gameRoute) {
       const links = element("div", "tabletop-links");
       const gallery = element("a","race-launch","查看专题画廊");
       gallery.href = libraryUrl({genre:note.genre,view:"art"});
-      const play = element("a","race-launch",note === defense ? "试玩《边拆边守》" : note === duel ? "试玩《三路对决》" : "试玩《两分钟自走棋》");
-      play.href = note === defense ? "#break-guard" : note === duel ? "#lane-duel" : "#auto-arena";
+      const play = element("a", "race-launch", "试玩《" + gameName + "》");
+      play.href = gameRoute;
       links.append(gallery,play);
       section.append(links);
     }
@@ -907,7 +909,7 @@ function inCsComparison() {
 }
 
 function updateNavigation() {
-  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush", "#dice-town", "#auto-arena", "#lane-duel", "#break-guard"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush", "#dice-town", "#auto-arena", "#lane-duel", "#break-guard", "#tank-rush"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -923,6 +925,7 @@ function render() {
   const lab = simulationRoute();
   if (!lab || main.firstElementChild?.dataset.sim !== lab) window.stopSimLab?.();
   if (location.hash !== "#mahjong-rush") window.stopMahjongRush?.();
+  if (location.hash !== "#tank-rush") window.stopTankRush?.();
   if (location.hash !== "#break-guard") window.stopBreakGuard?.();
   if (location.hash !== "#lane-duel") window.stopLaneDuel?.();
   if (location.hash !== "#auto-arena") window.stopAutoArena?.();
@@ -934,6 +937,12 @@ function render() {
     return;
   }
   window.stopMudJump?.();
+  if (location.hash === "#tank-rush") {
+    stopVideo();
+    if (main.firstElementChild?.id !== "tank-rush") main.replaceChildren(tankRush());
+    document.title = "两分钟坦克大战 · 游感周刊";
+    return;
+  }
   if (location.hash === "#break-guard") {
     stopVideo();
     if (main.firstElementChild?.id !== "break-guard") main.replaceChildren(breakGuard());

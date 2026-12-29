@@ -1,5 +1,6 @@
 "use strict";
 
+const rtsTag = "即时战略 RTS";
 const defenseTag = "塔防与阵地防守";
 const cardTag = "卡牌对战";
 const autoTag = "自走棋与自动战斗";
@@ -103,10 +104,10 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", defenseTag, slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", cardTag, deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
-const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre], ["TD", defenseTag]]);
-const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
-const genreAliases = new Map([...genreByCode, ["塔防", defenseTag], ["TOWER DEFENSE", defenseTag], ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
+const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", rtsTag, defenseTag, slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", cardTag, deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
+const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre], ["TD", defenseTag], ["RTS", rtsTag]]);
+const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name === rtsTag ? name : name + "（" + code + "）"]));
+const genreAliases = new Map([...genreByCode, ["即时战略", rtsTag], ["即时策略", rtsTag], ["REAL-TIME STRATEGY", rtsTag], ["REAL TIME STRATEGY", rtsTag], ["塔防", defenseTag], ["TOWER DEFENSE", defenseTag], ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
 const genreIntros = new Map([
   [quickGenre, "《One Finger Death Punch 2》让你用左右两键打出一串动作，《瓦力欧制造》让你几秒换一个任务，《超级食肉男孩》让你失误后立刻再跳。挑一段实机，看看从按键到下一次决定，中间等了多久。"],
   [slgGenre, "《文明 V》里，看前排换防时有没有给伤兵留出退路。《陷阵之志》里，试着预判敌人被推开一格后会打中哪里。《超越光速》里，留意护盾掉线时，玩家从哪个系统调电、派谁去修。"],
@@ -119,6 +120,7 @@ const referenceFiles = [
   { name: "award-selections", label: "奖项选游" },
   { name: "action-studies", label: "动作手感选游" },
   { name: "art-studies", label: "美术与画风" },
+  { name: "rts-studies", label: rtsTag },
   { name: "defense-studies", label: defenseTag },
   { name: "card-studies", label: cardTag },
   { name: "auto-studies", label: autoTag },
@@ -173,6 +175,7 @@ function genresOf(game) {
     ? game.genres.filter(genre => typeof genre === "string" && genre.trim()).map(genre => genre.trim())
     : tagsOf(game).filter(tag => libraryGenres.includes(tag));
   if (genres.includes(racingTag) || genres.includes(simulationTag)) genres.push(vehicleTag);
+  if (game.rtsStudy) genres.push(rtsTag);
   if (game.defenseStudy) genres.push(defenseTag);
   return genres.length ? [...new Set(genres.map(g => g === "塔防" ? defenseTag : g))] : ["其他"];
 }
@@ -266,6 +269,7 @@ function rebuildLibrary() {
       row.reference = game;
       row.referenceLabel = source.name === "award-selections" ? "奖项选游" : "历年参考";
     }
+    if (game.rtsStudy) row.rtsStudy = game.rtsStudy;
     if (game.defenseStudy) row.defenseStudy = game.defenseStudy;
     if (game.cardStudy) row.cardStudy = game.cardStudy;
     if (game.autoStudy) row.autoStudy = game.autoStudy;
@@ -893,7 +897,7 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
 function filteredLibrary(filters) {
   const query = filters.q.normalize("NFKC").toLocaleLowerCase().trim();
   const terms = genreAliases.has(query.toUpperCase()) ? [query] : query.split(/\s+/).filter(Boolean);
-  const defenseGroup = defenseQuestions.has(query);
+  const exactGroup = rtsQuestions.has(query) ? "rtsStudy" : defenseQuestions.has(query) ? "defenseStudy" : null;
   return libraryRows.filter(game => {
     const year = releaseYear(game);
     const genres = genresOf(game);
@@ -911,13 +915,14 @@ function filteredLibrary(filters) {
       const [start, end] = filters.period.split("-").map(Number);
       if (!year || !Number.isInteger(start) || !Number.isInteger(end) || year < start || year > end) return false;
     }
-    if (defenseGroup) return game.defenseStudy?.group === query;
+    if (exactGroup) return game[exactGroup]?.group === query;
     if (!terms.length) return true;
     const reference = game.reference || {};
     const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
       ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
       game.video?.title, game.video?.segment?.cue,
+      game.rtsStudy?.group, game.rtsStudy?.edition, game.rtsStudy?.rule,
       game.defenseStudy?.group, game.defenseStudy?.rule, game.defenseStudy?.edition,
       game.defenseStudy?.video?.title, game.defenseStudy?.video?.segment?.cue,
       game.cardStudy?.group, game.cardStudy?.rule, game.cardStudy?.edition,
@@ -942,6 +947,13 @@ const stealthQuestions = new Map([
   ["声响与调查", "二代悄悄跟在巡逻兵身后，《幻痛》主动把守卫引到自己身边。什么时候值得打破安静，让对方改变路线？"],
   ["路径与撤离", "《和平行者》要靠近倒地的敌人才能回收，《原爆点》需要把人带出去。返程路线会怎样影响进场选择？"],
   ["接敌与反击", "《食蛇者》里等前路露出空当，《崛起》里等对手准备出招。两种等待各看哪个动作？"]
+]);
+
+const rtsQuestions = new Map([
+  ["经典基地建设", "前线刚接敌，你敢把镜头移回基地吗？从窄路上的坦克到栈桥边的舰队，看看队伍哪一刻最需要指挥，哪一刻能腾出手补兵。"],
+  ["英雄与微操", "同样的兵力，换一个移动落点会怎样？看山丘之王从包围圈里脱身、飞龙在矿线边折返，再数一数绕到敌人身后的跳虫。"],
+  ["经济与文明", "出门侦察、推冲车攻城、越过边境，都要家里有人接应。镜头回到城镇时，试着找出接下来最需要干活的那个人。"],
+  ["战术与创新", "从《英雄连 2》的一处掩体看到《最高指挥官》的整张地图，再试着跟住《Tooth and Tail》的旗手。指挥的范围变了，最值得下的那道命令也变了吗？"]
 ]);
 
 const defenseQuestions = new Map([
@@ -972,6 +984,7 @@ const tabletopQuestions = new Map([
 ]);
 
 const studyCollections = new Map([
+  [rtsTag, { field: "rtsStudy", questions: rtsQuestions, back: "返回即时战略专题" }],
   [defenseTag, { field: "defenseStudy", questions: defenseQuestions, back: "返回塔防专题" }],
   [cardTag, { field: "cardStudy", questions: cardQuestions, back: "返回卡牌专题" }],
   [autoTag, { field: "autoStudy", questions: autoQuestions, back: "返回自走棋专题" }],
@@ -992,6 +1005,7 @@ function collectionNavigation(nav, filters, { field, questions, back }) {
   const gallery = element("a", "race-launch", filters.view ? back : "查看专题画廊");
   gallery.href = libraryUrl({...filters, view:filters.view ? "" : "art", style:"", level:"", focus:""});
   nav.replaceChildren();
+  if (filters.genre === rtsTag && !filters.view) nav.append(tankRushFeature());
   if (filters.genre === defenseTag && !filters.view) nav.append(breakGuardFeature());
   if (filters.genre === cardTag && !filters.view) nav.append(laneDuelFeature());
   if (filters.genre === autoTag && !filters.view) nav.append(autoArenaFeature());
@@ -1083,6 +1097,7 @@ function refreshLibraryResults() {
     document.getElementById("library-genres").hidden = true;
     results.classList.add("art-grid");
     intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
+      filters.genre === rtsTag ? "12 款游戏，四组对照。看半分钟实机，找出哪道命令改变了局势。再到《两分钟坦克大战》里，试试先抢矿还是直冲基地。" :
       filters.genre === defenseTag ? "16 款游戏，四组对照。先猜哪一路会漏怪，再看半分钟实机。试试《边拆边守》，亲手决定炮塔何时从障碍物转向敌人。" :
       filters.genre === cardTag ? "10 款游戏，三组对照。出牌前先猜对手下一步，再看半分钟实机。点游戏名读玩法、测评和原型点子。" :
       filters.genre === autoTag ? "9 款游戏，三组对照。先猜谁会吃到第一击，再用半分钟看答案。点游戏名可读玩法、测评和原型点子。" :

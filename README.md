@@ -47,7 +47,11 @@
 
 ## 十二月选读
 
-[塔防与阵地防守](https://zmperfect.github.io/playtrace-weekly/#library?genre=塔防与阵地防守) 新增 11 款，回看 5 款。每款有半分钟实机、三个回看点和两个原型点子。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=塔防与阵地防守&view=art) 共 63 张实机画面，可以按画风交叉筛选。11 款新游戏保存在 `dist/data/defense-studies.json`，其余沿用原条目。游戏库合计 262 款。
+[即时战略 RTS](https://zmperfect.github.io/playtrace-weekly/#library?genre=即时战略+RTS) 新收录 12 款，分为经典基地建设、英雄与微操、经济与文明、战术与创新四组。每款都有半分钟实机、三个回看点、设计难点和两个原型点子。部分微操片段选用自定义测试或练习。B 站视频会从选段起点播放，30 秒后可以继续看原片。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=即时战略+RTS&view=art) 收录 48 张实机截图。条目存放在 `dist/data/rts-studies.json`。游戏库合计 274 款。
+
+[试玩《两分钟坦克大战》](https://zmperfect.github.io/playtrace-weekly/#tank-rush) 用一根手指指挥蓝方。点矿区占矿，点下方按钮造车，拖动带队、松手自动射击。试试先用重坦和火箭车守住左矿，再点红方基地集火。首次下令或造车后开始计时。运行 `node tools/check_tank_rush.js` 可验证指令、经济、交火、增援和胜负结算。
+
+[塔防与阵地防守](https://zmperfect.github.io/playtrace-weekly/#library?genre=塔防与阵地防守) 新增 11 款，回看 5 款。每款有半分钟实机、三个回看点和两个原型点子。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=塔防与阵地防守&view=art) 共 63 张实机画面，可以按画风交叉筛选。11 款新游戏保存在 `dist/data/defense-studies.json`，其余沿用原条目。当期游戏库合计 262 款。
 
 | 分组 | 对照游戏 | 看实机时试着回答 |
 | --- | --- | --- |

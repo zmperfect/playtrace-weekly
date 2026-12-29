@@ -1,0 +1,2203 @@
+[
+  {
+    "id": "ref-red-alert-2",
+    "title": "红色警戒2",
+    "titleEn": "Command & Conquer: Red Alert 2",
+    "year": 2000,
+    "releaseDate": "2000-10-25",
+    "yearNote": "按原版在美国发行的日期收录。商店链接是包含《尤里的复仇》的合集，这里看原版的采矿和坦克战。",
+    "yearSourceUrl": "https://cncnz.com/games/red-alert-2/",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "即时战略",
+      "即时策略",
+      "红警",
+      "红警2",
+      "红警二",
+      "红色警戒 2",
+      "RA2",
+      "命令与征服",
+      "犀牛",
+      "灰熊",
+      "矿车",
+      "坦克大战",
+      "红色警戒二"
+    ],
+    "mechanics": [
+      "矿车往返采矿",
+      "战车工厂持续出兵",
+      "集群移动",
+      "集火与拉扯"
+    ],
+    "sourceLabel": "CNCNZ · 苏军矿车、犀牛坦克与恐怖机器人",
+    "sourceUrl": "https://cncnz.com/games/red-alert-2/soviet-units/",
+    "url": "https://store.steampowered.com/app/2229850/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "矿车把矿送回精炼厂，到账的钱用来扩建基地、生产部队。框起一群坦克去拦对手的矿车，你可能切断下一批援军的经费，也可能把自己的车队引到敌方工厂门口，正撞上刚出厂的坦克。",
+    "lesson": "选一辆离交火最远的坦克，等它开第一炮。前排已经挨了几下？同样一队车，排成长蛇和从两侧散开，能在第一轮打出完全不同的火力。",
+    "criticNote": {
+      "label": "PC Gamer · Phil Savage 回看原版《红色警戒 2》",
+      "url": "https://www.pcgamer.com/funny-self-aware-and-still-fun-today-command-conquer-red-alert-2-holds-up/",
+      "text": "Phil Savage 回看原作时特别看重它明快的节奏，也指出系列向来仰赖持续生产。看坦克对冲时，可以先猜哪边会赢，再把视线挪到后方，看看下一辆新车离战场多远。"
+    },
+    "designNote": {
+      "title": "为什么打赢第一轮，反而不敢追了？",
+      "sections": [
+        {
+          "heading": "矿车也是会开火的诱饵",
+          "text": "苏军武装采矿车能开枪自卫，还能碾压步兵。追矿车的收益要等它不能再交矿才明显，追击的代价却立刻出现。高速车冲到了前面，后排炮口可能还差一截。",
+          "sources": [
+            {
+              "label": "CNCNZ · 苏军矿车、犀牛坦克与恐怖机器人",
+              "url": "https://cncnz.com/games/red-alert-2/soviet-units/"
+            }
+          ]
+        },
+        {
+          "heading": "同一声命令，第一炮有先后",
+          "text": "犀牛坦克比灰熊坦克慢，装甲更厚，射程也略长。遇敌时留意是谁先停下开火，谁还得往前多挪一步。再看撤退时，哪一方更容易把双方距离拉开。",
+          "sources": [
+            {
+              "label": "CNCNZ · 苏军矿车、犀牛坦克与恐怖机器人",
+              "url": "https://cncnz.com/games/red-alert-2/soviet-units/"
+            }
+          ]
+        },
+        {
+          "heading": "追到工厂门口再算一次",
+          "text": "在地图中间，两家新车到场需要的时间相近。越往一方的基地推进，守方的援军越快接上，进攻方的后续车辆却越拉越长。试着用援军到场次数解释一次追击失败。",
+          "sources": [
+            {
+              "label": "PC Gamer · Phil Savage 回看原版《红色警戒 2》",
+              "url": "https://www.pcgamer.com/funny-self-aware-and-still-fun-today-command-conquer-red-alert-2-holds-up/"
+            },
+            {
+              "label": "CNCNZ · 苏军矿车、犀牛坦克与恐怖机器人",
+              "url": "https://cncnz.com/games/red-alert-2/soviet-units/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "几十辆车赶到同一点，怎样让后排也能及时开火？",
+      "impact": "如果所有车都挤向指尖，前车停住会把后车堵在射程外。若车辆互相穿过，绕行和卡位又失去了作用。",
+      "test": "用十二辆车冲过一处窄口。第一版全部直奔同一目标，第二版让近处的车先占据目标周围的空位。记录首车开火后一秒内实际开过炮的车辆数，再让玩家判断队伍是否听话。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "车队过闸",
+        "days": 1,
+        "keep": "一群车同时抵达、一起开火的满足感。",
+        "change": "只管何时抬起闸门。每秒来一辆小车，攒满六辆可打成一排，等太久会错过移动靶。",
+        "build": "一条直路、一个闸口、三个横向移动的靶。点一次放出当前所有小车，一分钟计分。",
+        "playtest": "把最后一个靶的速度提高，看玩家会不会提前放走小队。"
+      },
+      {
+        "title": "抢最后一车",
+        "days": 2,
+        "keep": "暴露在路上的收入会改变交战地点。",
+        "change": "两辆运输车同时出发，护卫队只能跟着其中一辆。点另一辆就转移护卫，切换期间两边都没人保护。",
+        "build": "画两条矿道、一队护卫和可提前看到的障碍。送到五箱就赢。",
+        "playtest": "故意让高价值货车晚两秒起步，观察玩家何时换边。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#386738",
+        "#B38B57",
+        "#B12E28",
+        "#2A4674"
+      ],
+      "styles": [
+        "复古艺术",
+        "微缩景观",
+        "科幻工业"
+      ],
+      "composition": "等距街道切出整齐的纵深，车辆在浅色路面上留下成列的深影。坦克炮管、飞艇尾翼和舰艇船头比阵营色块更早告诉你它们要往哪去。",
+      "motion": "盯住一辆车的炮管，再看车身。车队的移动方向和火炮指向可以分开读，齐射时几条炮线在同一个落点相交。",
+      "solo": "画四个方向的底盘，叠一根独立旋转的炮管，再加一小块队色。齐射时把炮口白闪和落点尘土错开几帧。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2229850/?l=schinese",
+      "sourceLabel": "Steam · 原版与资料片合集，选《红色警戒 2》本篇画面",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229850/ss_ebcf7169e1f226f973924b0692daccdc4a24a23c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229850/ss_e46d63df85e3c001e8488d48dba44a0d9e0869b0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229850/ss_e6f7543bfce5fa186216daef9b6c73adea4af5e1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229850/ss_6989970b179d823c0e8a837629fedbeb373c2901.1920x1080.jpg"
+      ],
+      "captions": [
+        "棱镜塔的光束跨过草坪，在路口拦截车队",
+        "海湾里的舰队向岸边的绿色基地发射导弹",
+        "雪岸的红色建筑旁，机群掠过蓝色海面",
+        "自由女神像旁，一排飞艇逼近岛上防线"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229850/ss_ebcf7169e1f226f973924b0692daccdc4a24a23c.1920x1080.jpg",
+    "rtsStudy": {
+      "group": "经典基地建设",
+      "order": 1,
+      "edition": "原版 · 采矿与坦克集群",
+      "rule": "两边的坦克在窄口进退时，先看排头挨了几炮，再看队尾有没有机会还击。退一步后，第一排能同时开火的车辆变多了吗？"
+    },
+    "video": {
+      "id": "BV1u87XzsEFr",
+      "url": "https://www.bilibili.com/video/BV1u87XzsEFr/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "红警HBK08",
+      "title": "战车排成一列时，有几辆能同时开火？",
+      "format": "多方对战 · 路口争夺 · 实机",
+      "segment": {
+        "start": 512,
+        "end": 542,
+        "cue": "从左上沿浅色窄路找那列坦克。第一辆已经到了路口，后排还在过弯。再看右侧基地前的守军出击时，哪一边先把队伍摊开？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 512,
+            "end": 521,
+            "label": "车队沿水面之间的窄路前进"
+          },
+          {
+            "start": 521,
+            "end": 533,
+            "label": "第一批战车接敌，后车在路口聚拢"
+          },
+          {
+            "start": 533,
+            "end": 542,
+            "label": "两边重新靠近，右侧路上出现爆炸"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-red-alert-3",
+    "title": "红色警戒3",
+    "titleEn": "Command & Conquer: Red Alert 3",
+    "year": 2008,
+    "releaseDate": "2008-10-28",
+    "yearNote": "按美国 Windows 原版首发日收录。Steam 版于 2009 年上线，另有独立资料片《起义时刻》。",
+    "yearSourceUrl": "https://cncnz.com/games/red-alert-3/",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "即时战略",
+      "即时策略",
+      "红警3",
+      "红警三",
+      "红色警戒 3",
+      "RA3",
+      "命令与征服",
+      "海战",
+      "海陆空",
+      "盟军",
+      "苏军",
+      "旭日帝国",
+      "副武器",
+      "红色警戒三",
+      "兵种克制"
+    ],
+    "mechanics": [
+      "水上建造",
+      "两栖机动",
+      "单位能力切换",
+      "海空协同"
+    ],
+    "sourceLabel": "CNCNZ · 盟军两栖单位与副武器",
+    "sourceUrl": "https://cncnz.com/games/red-alert-3/allied-units/",
+    "url": "https://store.steampowered.com/app/17480/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "把建筑铺到水面，抢近海矿点，同时派出舰船和飞机保护航线。许多单位还有一项要手动使用的能力。盟军的水翼船能对空射击，也能切换到干扰模式，让敌方一件武器暂时失效。",
+    "lesson": "同一片海可以是采矿场、建造空间和绕后路线。试着把视角拉回岸边，找出哪座建筑让你不得不派兵到水上去。",
+    "criticNote": {
+      "label": "GamesRadar+ · Xbox 360 版评测",
+      "url": "https://www.gamesradar.com/command-conquer-red-alert-3-review/",
+      "text": "GamesRadar+ 在主机版评测里称赞三方的鲜明差异，也觉得部分合作任务把两名玩家隔得太远。设计海陆协同时，可以问一句，舰队开这一炮，岸上的部队能立刻做什么？"
+    },
+    "designNote": {
+      "title": "多一片海，怎样让陆军也在意它？",
+      "sections": [
+        {
+          "heading": "水面也有需要守住的建筑",
+          "text": "水上基地让舰船有了具体目标。岸边的火力若只照顾陆地，建在水里的设施就可能成了最容易被摸到的地方。试着沿岸画出两条绕行路线。",
+          "sources": [
+            {
+              "label": "Steam · EA 官方游戏介绍",
+              "url": "https://store.steampowered.com/app/17480/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "一条船有两个互斥的工作",
+          "text": "敌机接近时，水翼船的防空炮很有价值。遇到敌方重火力，干扰模式又能替友军争取时间。每切一次模式，玩家都要重新判断身边有没有别的单位能接手原来的任务。",
+          "sources": [
+            {
+              "label": "CNCNZ · 盟军两栖单位与副武器",
+              "url": "https://cncnz.com/games/red-alert-3/allied-units/"
+            }
+          ]
+        },
+        {
+          "heading": "一辆矿车还能把前线往外挪",
+          "text": "盟军勘探车能渡水采矿，也能永久展开成指挥中心，允许在附近扩建。为了更早拿到一块新的落脚点，玩家有时愿意先停掉这一趟运矿。",
+          "sources": [
+            {
+              "label": "CNCNZ · 盟军两栖单位与副武器",
+              "url": "https://cncnz.com/games/red-alert-3/allied-units/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让人看清海面上哪些目标受到保护，哪些正在失去掩护？",
+      "impact": "船身、浪花和电弧会在相同区域闪动。切换能力后如果只有角落里的图标变色，玩家往往要等到下一轮挨打才知道自己漏了防空。",
+      "test": "让一艘护卫艇在拦截飞行物和保护运输船间切换。先只换按钮图标，再给护卫艇换轮廓、给受保护的船套细圈。观察玩家能否在敌机出现前说对当前模式。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "灯塔两用",
+        "days": 1,
+        "keep": "两项都重要的任务共用一个开关。",
+        "change": "灯塔照天能驱散乌云，照海能让小船避开暗礁，两种危险会错开一秒到达。",
+        "build": "做一条航道和会变暗的天幕，点灯塔切换光束方向。送走六艘船过关。",
+        "playtest": "把一艘小船放在云影下面，看看玩家会先看船的位置，还是一直盯着开关。"
+      },
+      {
+        "title": "会搬家的港口",
+        "days": 2,
+        "keep": "放弃一趟短期收益，换一个更好的出发点。",
+        "change": "运输艇可以永久变成小码头。此后新船从码头出发，原船的货物却全部作废。",
+        "build": "三座小岛、一条固定航线、三个建港点，九十秒内运够十五箱。",
+        "playtest": "让近处的小岛逐渐缺货，记录玩家第一次建港时还剩多少时间。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#105969",
+        "#E9D26A",
+        "#C74732",
+        "#75E5FF"
+      ],
+      "styles": [
+        "风格化 3D",
+        "科幻工业"
+      ],
+      "composition": "海面把阵营色块衬得格外清楚。舰船在平台之间保留了大片深色水隙，白色尾流像短箭头一样提示运动方向。",
+      "motion": "从尾流读船的转向，再沿导弹烟迹寻找目标。舰队还没靠岸，火力已经越过海陆边界。",
+      "solo": "用两种蓝色画水深，给每艘小艇加三角形尾流。建筑画成方形浮台，切换干扰时让船头的双炮收成一根天线。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/17480/?l=schinese",
+      "sourceLabel": "Steam · 《红色警戒 3》官方图集",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17480/0000006501.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17480/0000006502.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17480/0000006512.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17480/0000006504.1920x1080.jpg"
+      ],
+      "captions": [
+        "岸边烟迹越过水道，平台之间的船只拉出白色尾流",
+        "红星建筑旁的双炮战车和步兵有不同的俯视轮廓",
+        "游乐场彩棚旁，电弧和车炮指向不同目标",
+        "蓝色电光横穿港湾，右侧几座水面建筑已冒黑烟"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17480/0000006501.1920x1080.jpg",
+    "rtsStudy": {
+      "group": "经典基地建设",
+      "order": 2,
+      "edition": "本篇 · 水上基地与海空协同",
+      "rule": "先记住港口里正在交战的位置。镜头转到陆地时，谁还在保护水面？画面切回去后，海上那条战线发生了什么变化？"
+    },
+    "video": {
+      "id": "BV1nBw6ziEMN",
+      "url": "https://www.bilibili.com/video/BV1nBw6ziEMN/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "蓝天上的流云",
+      "title": "舰队贴到港口时，为什么还要回头看陆地？",
+      "format": "海战 · 栈桥与船厂 · 实机",
+      "segment": {
+        "start": 954,
+        "end": 984,
+        "cue": "先盯住栈桥边的船和水面航迹。镜头短暂切到陆上，切回来时，看右边选中了几艘船，再沿绿色弹道找海面上新的交火位置。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 954,
+            "end": 961,
+            "label": "舰艇驶近栈桥边的建筑"
+          },
+          {
+            "start": 961,
+            "end": 970,
+            "label": "切到陆上交火，再回到港口"
+          },
+          {
+            "start": 970,
+            "end": 984,
+            "label": "舰队调整位置，火力移向外海"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-command-and-conquer-3-tiberium-wars",
+    "title": "命令与征服3：泰伯利亚战争",
+    "titleEn": "Command & Conquer 3: Tiberium Wars",
+    "year": 2007,
+    "releaseDate": "2007-03-26",
+    "yearNote": "按 CNCNZ 记录的美国 Windows 版首发日收录。这里选本篇，资料片《凯恩之怒》有独立战役和单位。",
+    "yearSourceUrl": "https://cncnz.com/games/tiberium-wars/",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "即时战略",
+      "即时策略",
+      "命令与征服 3",
+      "命令与征服3",
+      "命令与征服3泰伯利亚战争",
+      "泰伯利亚之战",
+      "泰伯利亚矿",
+      "C&C3",
+      "CNC3",
+      "Tiberium",
+      "GDI",
+      "Nod",
+      "思金人",
+      "猛犸坦克",
+      "矿车",
+      "泰伯利亚战争"
+    ],
+    "mechanics": [
+      "泰伯利亚矿采集",
+      "前哨站扩张",
+      "兵种互补",
+      "科技升级"
+    ],
+    "sourceLabel": "CNCNZ · GDI 建筑与科技升级",
+    "sourceUrl": "https://cncnz.com/games/tiberium-wars/gdi-structures/",
+    "url": "https://store.steampowered.com/app/24790/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "采集车往返矿区和精炼厂，把泰伯利亚矿变成建造与生产经费。一边让工厂出兵，一边考虑把前哨站架到下一片矿旁。手里的钱够多造几辆车，也可能够给已经出门的整支车队换武器。",
+    "lesson": "先辨认车队中跑得最快的单位。它能先到矿区，但未必能在正面交火中撑下来。把它单独拉出去侦察一圈，重型部队就有机会在接敌前换一条路。",
+    "criticNote": {
+      "label": "GamesRadar+ · 《泰伯利亚战争》评测",
+      "url": "https://www.gamesradar.com/command-conquer-3-tiberium-wars-review/",
+      "text": "GamesRadar+ 指出有些单位乍看很像。遮住选中面板，试着从轮廓挑出负责防空和对付装甲的车辆。第一次需要点开面板确认身份的地方，就值得回头检查美术和交互。"
+    },
+    "designNote": {
+      "title": "下一笔钱，加一辆车，还是升级整支部队？",
+      "sections": [
+        {
+          "heading": "从一趟矿车看懂一座基地",
+          "text": "GDI 精炼厂自带一辆采集车，附近有矿就会自动采集。把精炼厂盖远一点，采集车每趟都要多跑一段路。收入变慢后，前线感受到的可能只是援军迟迟不来。",
+          "sources": [
+            {
+              "label": "CNCNZ · GDI 建筑与科技升级",
+              "url": "https://cncnz.com/games/tiberium-wars/gdi-structures/"
+            },
+            {
+              "label": "CNCNZ · GDI 采集车、侦察车与装甲单位",
+              "url": "https://cncnz.com/games/tiberium-wars/gdi-units/"
+            }
+          ]
+        },
+        {
+          "heading": "同一笔升级，受益的车辆会变多",
+          "text": "科技中心可研发轨道炮，增强捕食者与猛犸坦克的攻击。场上相关车辆越多，一次升级能影响的炮口就越多。研究期间若先折损半队，原来算好的收益也跟着变了。",
+          "sources": [
+            {
+              "label": "CNCNZ · GDI 建筑与科技升级",
+              "url": "https://cncnz.com/games/tiberium-wars/gdi-structures/"
+            }
+          ]
+        },
+        {
+          "heading": "重甲解决不了天空的问题",
+          "text": "捕食者擅长攻击装甲和建筑，却不能对空。斗犬轻型车能侦察和对空，但在正面交火中比较脆。混编部队开进战场时，先看轻车是不是因速度快跑到了最危险的位置。",
+          "sources": [
+            {
+              "label": "CNCNZ · GDI 采集车、侦察车与装甲单位",
+              "url": "https://cncnz.com/games/tiberium-wars/gdi-units/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "一眼都像装甲车，怎样让玩家认出哪一辆能防空？",
+      "impact": "把功能只写进说明会迫使玩家在交战时来回点选。若靠车身颜色表示职业，又会挤占区分敌我的颜色。",
+      "test": "做同色的轻、重两种车。一版只改炮管长度，一版让防空车的双管始终斜指天空。显示两秒后让玩家选出要留下护矿的车，对比误选次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "全队换炮",
+        "days": 1,
+        "keep": "一笔支出可以同时改变一批老单位的价值。",
+        "change": "传送带每五秒送来一枚齿轮。点左边添一辆小车，点右边存够三枚让现有小车一起换成双管。",
+        "build": "固定三排车道，敌人按顺序出现。只做两种弹道和一分钟倒计时。",
+        "playtest": "将第一只重甲虫提前十秒，看玩家是否会改变攒齿轮的顺序。"
+      },
+      {
+        "title": "护送最后一趟",
+        "days": 2,
+        "keep": "抢到远处的资源，运回来还要再冒一次险。",
+        "change": "三条货运线共用一支护卫队。每次点轨道，护卫队就去跟着那条线上的矿车，半路换线要绕回车站。",
+        "build": "做三条长短不同的轨道，亮灯预告风险。九十秒内带回八箱能源。",
+        "playtest": "保持资源总量不变，把远线的奖励集中到最后两趟，看玩家何时放弃近线。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#7F8742",
+        "#412D28",
+        "#B55C34",
+        "#89DA4F"
+      ],
+      "styles": [
+        "科幻工业",
+        "科幻写实",
+        "写实风格"
+      ],
+      "composition": "灰色厂房和土红地面压低了底色，矿物绿和武器光束才有足够的亮度差。装甲单位靠轮廓和炮管数量区分，建筑则有更大的底座。",
+      "motion": "追一发重炮从炮口闪光到落点冒烟的过程，再看持续的能量束。两种火力落在同一处时，哪一种更容易追溯来源？",
+      "solo": "同一底盘换三套炮架，先用单色检查轮廓，再加阵营色条。背景灰度降低一档，只让矿区和正在开火的单位发亮。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/24790/?l=schinese",
+      "sourceLabel": "Steam · 《泰伯利亚战争》官方图集，首图标注 GDI 建筑",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24790/ss_7f5d898e36a7de7a289aef6d3cd73e605b096d0c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24790/ss_cfbf661309858bdd91145a1ce82815abd9582d06.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24790/ss_222cf9b01cc76c5e1d889188c7a67edff365a34a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24790/ss_96102f94ee507a11841c3aa64dce7de7ba37a1d6.1920x1080.jpg"
+      ],
+      "captions": [
+        "官方标注图里，右下角精炼厂的绿池紧挨着战车工厂",
+        "红色光束从建筑群前沿斜切进装甲队列",
+        "钟楼边的紫色光环和地面展开的多足机械",
+        "两辆双炮管重车从画面下方驶向交火点"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24790/ss_7f5d898e36a7de7a289aef6d3cd73e605b096d0c.1920x1080.jpg",
+    "rtsStudy": {
+      "group": "经典基地建设",
+      "order": 3,
+      "edition": "本篇 · GDI 与矿区扩张",
+      "rule": "记住车队停下的路口。镜头切回基地时，前线还在自己运转。等视角再回到路口，第一辆车和队尾各挪了多远？"
+    },
+    "video": {
+      "id": "BV12x5rz2EED",
+      "url": "https://www.bilibili.com/video/BV12x5rz2EED/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "一条关白",
+      "title": "前线刚站稳，镜头为什么立刻回了基地？",
+      "format": "GDI 战役 · 白宫 · 实机",
+      "segment": {
+        "start": 989,
+        "end": 1019,
+        "cue": "跟着装甲车越过路口，记住车队停下时围住的圆形建筑。视角回到绿色发光的设施后，右边的生产栏也换了。再回到街上，找出刚才那队车。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 989,
+            "end": 1004,
+            "label": "装甲纵队过街，在建筑旁展开"
+          },
+          {
+            "start": 1004,
+            "end": 1015,
+            "label": "切回后方，查看生产和建筑选项"
+          },
+          {
+            "start": 1015,
+            "end": 1019,
+            "label": "重新选中前线车队，镜头移向下一处路口"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-warcraft-3-the-frozen-throne",
+    "title": "魔兽争霸3：冰封王座",
+    "titleEn": "Warcraft III: The Frozen Throne",
+    "year": 2003,
+    "releaseDate": "2003-07-01",
+    "yearNote": "按经典版资料片《冰封王座》的首发日收录。图集是当年的经典画面，视频用玩家测试地图对比英雄脱围，官网链接指向现在的重制版。",
+    "yearSourceUrl": "https://www.4gamer.net/games/008/G000824/20030815160441/",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "即时战略",
+      "即时策略",
+      "魔兽争霸3",
+      "魔兽争霸III",
+      "魔兽争霸 III",
+      "魔兽争霸 3",
+      "魔兽3",
+      "魔兽三",
+      "魔兽争霸Ⅲ",
+      "War3",
+      "WC3",
+      "TFT",
+      "Warcraft 3",
+      "Warcraft III",
+      "冰封王座",
+      "大法师",
+      "山丘之王",
+      "围杀",
+      "微操",
+      "拉兵",
+      "魔兽争霸3冰封王座",
+      "魔兽争霸三",
+      "warcraft3"
+    ],
+    "mechanics": [
+      "英雄升级与道具",
+      "野怪争夺",
+      "围杀与脱围",
+      "技能配合集火"
+    ],
+    "sourceLabel": "Warcraft3.Info · 亡灵的单点爆发与控制",
+    "sourceUrl": "https://warcraft3.info/articles/224/how-to-basic-undead",
+    "url": "https://warcraft3.blizzard.com/en-us/",
+    "action": "查看暴雪重制版官网",
+    "awards": [],
+    "core": "经营基地和组建部队之外，还要带英雄去打野怪、拿经验和物品。交战时，普通士兵站成一圈就能堵住英雄的退路。技能交给谁、先打哪一名步兵，以及缺口出现后能不能及时走出去，都可能比再补一刀更关键。",
+    "lesson": "先看脚下的空隙，再看血条。围住目标时，只要有一名士兵为了追击走偏，合围就可能松开。被围的一方也许只需要争取一个身位。",
+    "criticNote": {
+      "label": "4Gamer · TAITAI 评《魔兽争霸 III》本篇",
+      "url": "https://www.4gamer.net/review/wc3/wc3.html",
+      "text": "4Gamer 的 TAITAI 在本篇评测里把几位英雄接连施法的手感比作格斗连招。看一场小规模遭遇战时，把镜头里最重要的几个动作按先后次序念出来，看看把其中两步对调会怎样。"
+    },
+    "designNote": {
+      "title": "为什么四名普通步兵就能逼出英雄的关键操作？",
+      "sections": [
+        {
+          "heading": "普通兵占住了英雄要走的地方",
+          "text": "单个士兵伤害有限，但他可以站在对手的撤退路线上。围杀时先看最靠近出口的人有没有继续追。停在原地堵住缺口，有时候比多挥一次剑更有用。",
+          "sources": [
+            {
+              "label": "Warcraft3.Info · 兽族前排与围杀风险",
+              "url": "https://warcraft3.info/articles/227/how-to-basic-orc-updated-to-patch-1311"
+            }
+          ]
+        },
+        {
+          "heading": "同一圈人，把英雄换掉再试",
+          "text": "这段素材来自玩家自制测试地图。固定步兵的起始位置，比较大法师和山丘之王，重点看哪一名步兵先离开原位、英雄的移动路线何时改变。一次测试的结果不能直接推到完整对局。",
+          "sources": [
+            {
+              "label": "公孙雅量 · 一级英雄十字围杀测试",
+              "url": "https://www.bilibili.com/video/BV1uB4y1f7SV/?t=102"
+            }
+          ]
+        },
+        {
+          "heading": "另一种办法是缩短救援时间",
+          "text": "亡灵常用死亡缠绕接霜冻新星集中攻击同一个目标。站位决定目标能不能跑，技能衔接则决定队友还有多少时间救人。把两次施法间隔稍微拉开，眼前这名英雄是否还有机会得到治疗？",
+          "sources": [
+            {
+              "label": "Warcraft3.Info · 亡灵的单点爆发与控制",
+              "url": "https://warcraft3.info/articles/224/how-to-basic-undead"
+            },
+            {
+              "label": "4Gamer · TAITAI 评《魔兽争霸 III》本篇",
+              "url": "https://www.4gamer.net/review/wc3/wc3.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "英雄看起来已经挤出了人群，为什么点地之后还在原地打转？",
+      "impact": "模型的肩膀和武器比真正占据的范围大。出口差半步时，玩家很难分清自己点错位置，还是路确实太窄。",
+      "test": "四名守卫围住一个圆形角色，每次只改变出口宽度。分别用完整角色模型和带脚底圆圈的模型试玩，统计玩家以为能通过却卡住的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "差一个身位",
+        "days": 1,
+        "keep": "眼看就要被围住，抓住转瞬即逝的缺口。",
+        "change": "四个守门人交替往前一步，点其中一人让他停半秒，再点空地冲出包围。连续逃出五圈获胜。",
+        "build": "五个圆和一个外圈，做简单碰撞与脚底影子。每轮只改守门人的移动顺序。",
+        "playtest": "把可通过的缝从一个半身位缩到刚好一个身位，看玩家能否凭阴影判断时机。"
+      },
+      {
+        "title": "把队友拽回来",
+        "days": 2,
+        "keep": "用一次及时的操作救回一名残血单位。",
+        "change": "三名快递员自动前进，点谁就把他拉回后排。拉人有冷却，被拉回的人会把货物掉在原地。",
+        "build": "一条路、三条生命条和六次预告落石。抵达终点时至少带回两箱货。",
+        "playtest": "把生命条换成角色脸上的表情，比较玩家是更早救人，还是更常错过最后一刻。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#5A713C",
+        "#654282",
+        "#D69C42",
+        "#4DCAFF"
+      ],
+      "styles": [
+        "风格化 3D",
+        "复古艺术",
+        "微缩景观"
+      ],
+      "composition": "厚实的肩甲、醒目的武器和脚底光圈让英雄从小兵中跳出来。下方头像和技能格始终留在原位，视线能迅速从混战回到手上的能力。",
+      "motion": "注意光圈先移动还是模型先转身。技能闪光覆盖人群时，沿脚底的颜色和血条重新找到正在撤离的角色。",
+      "solo": "用两个不同尺寸的剪影区分英雄和步兵，影子按实际占地画。大招只在中心亮一下，让边缘的退路始终可见。",
+      "difficulty": "适中",
+      "source": "https://www.4gamer.net/games/008/G000824/screenshot.html",
+      "sourceLabel": "4Gamer · 《冰封王座》经典画面图集",
+      "shots": [
+        "https://www.4gamer.net/games/008/G000824/SS/020.jpg",
+        "https://www.4gamer.net/games/008/G000824/SS/015.jpg",
+        "https://www.4gamer.net/games/008/G000824/SS/016.jpg",
+        "https://www.4gamer.net/games/008/G000824/SS/014.jpg"
+      ],
+      "captions": [
+        "蓝色法术围着中立单位展开，下方头像标出当前英雄",
+        "紫色盾牌夹住前排，后方施法者头顶亮着金光",
+        "血法师施法时，右侧火柱盖住一小片战场",
+        "绿色箭头在混战中标出目标，蓝色光环显出受影响的单位"
+      ]
+    },
+    "image": "https://www.4gamer.net/games/008/G000824/SS/020.jpg",
+    "rtsStudy": {
+      "group": "英雄与微操",
+      "order": 4,
+      "edition": "冰封王座 · 英雄脱围测试",
+      "rule": "看四名步兵脚下的十字。大法师没能脱身，换成山丘之王时，先从哪一侧打开了缺口？试着指出第一步能走出去的时刻。"
+    },
+    "video": {
+      "id": "BV1uB4y1f7SV",
+      "url": "https://www.bilibili.com/video/BV1uB4y1f7SV/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "公孙雅量",
+      "title": "同样四名步兵，山丘之王能挤出去吗？",
+      "format": "自定义测试 · 一级英雄脱围 · 实机",
+      "segment": {
+        "start": 102,
+        "end": 132,
+        "cue": "先看大法师挑战收尾，记住四面步兵的站位。山丘之王登场后，只盯一名血条快空的步兵。包围圈出现缺口时，英雄离外面还有几步？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 102,
+            "end": 117,
+            "label": "大法师挑战结束，四个方向仍有人"
+          },
+          {
+            "start": 117,
+            "end": 125,
+            "label": "山丘之王被围，步兵血量下降"
+          },
+          {
+            "start": 125,
+            "end": 132,
+            "label": "包围出现缺口，山丘之王脱身"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-starcraft-brood-war",
+    "title": "星际争霸：母巢之战",
+    "titleEn": "StarCraft: Brood War",
+    "year": 1998,
+    "yearNote": "按暴雪回顾中初代同年推出的资料片计。画廊取自原版人族战役，操作分析也参考了暴雪为重制版整理的虫族指南。",
+    "yearSourceUrl": "https://news.blizzard.com/en-us/article/9369230/fifteen-years-in-the-koprulu-sector",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "星际争霸1",
+      "星际1",
+      "星际争霸重制版",
+      "母巢之战",
+      "星海争霸",
+      "SC1",
+      "BW",
+      "星际争霸：重制版",
+      "飞龙甩尾",
+      "聚团",
+      "矿区骚扰",
+      "星际争霸母巢之战"
+    ],
+    "mechanics": [
+      "三族非对称生产",
+      "飞龙聚团",
+      "集火撤离",
+      "矿区骚扰"
+    ],
+    "sourceLabel": "暴雪 · 虫族兵种与飞龙聚团",
+    "sourceUrl": "https://news.blizzard.com/en-gb/article/20852855/unit-spotlight-zerg",
+    "url": "https://eu.shop.battle.net/en-gb/product/starcraft-remastered",
+    "action": "查看暴雪官网",
+    "awards": [],
+    "core": "采水晶、抽气、出兵，再把战线推到对方的矿区。虫族基地里的幼虫既可以变工蜂，也可以孵成作战单位。把幼虫投给飞龙之后，得靠反复骚扰让对方也少采一会儿矿。",
+    "lesson": "挑一架飞龙盯着看。打完一轮就往外拉，等下次能开火时再贴回去。同一群飞龙能回来几趟，往往取决于你愿不愿意放弃眼前那个只差一下的目标。",
+    "criticNote": {
+      "label": "Ars Technica · 《星际争霸》重制版评测",
+      "url": "https://arstechnica.com/gaming/2017/08/starcraft-remastered-review-brood-war-keeps-on-ticking-clicking/",
+      "text": "评测作者指挥一队刺蛇攻击一台歌利亚，结果它们绕过星港时分成了单列，挨个送到对手面前。换成能越过建筑的飞龙再看，同一时间能打到目标的单位数量，比框进来多少只更值得数。"
+    },
+    "designNote": {
+      "title": "为什么飞龙要挤成一团，打完又立刻往回飞？",
+      "sections": [
+        {
+          "heading": "先让最后一只跟上",
+          "text": "队伍拖成一条线时，前几只到了射程边缘，尾巴还在赶路。把飞龙聚拢，整队才有机会同时向一个目标开火。暂停在第一发出手前，数一数有几只已经够得着。",
+          "sources": [
+            {
+              "label": "暴雪 · 虫族兵种与飞龙聚团",
+              "url": "https://news.blizzard.com/en-gb/article/20852855/unit-spotlight-zerg"
+            }
+          ]
+        },
+        {
+          "heading": "给下一轮射击留退路",
+          "text": "试着把视线从击中的火花挪到矿区边缘。飞龙要靠近才能攻击，打完后却可以趁下一轮攻击还没准备好先往外撤。这段折返距离决定它们还要在防空火力里待多久。",
+          "sources": [
+            {
+              "label": "暴雪 · 虫族兵种与飞龙聚团",
+              "url": "https://news.blizzard.com/en-gb/article/20852855/unit-spotlight-zerg"
+            },
+            {
+              "label": "独孤求败星际 · 飞龙甩尾基础篇",
+              "url": "https://www.bilibili.com/video/BV1VU4y1i7ot/"
+            }
+          ]
+        },
+        {
+          "heading": "扎堆也会给对手送机会",
+          "text": "面对单体攻击，聚团方便整队快速点掉一个目标。换成能打到一片的攻击，一次命中就可能让整队一起掉血。让玩家先看到对面的兵种，才有机会决定收拢还是散开。",
+          "sources": [
+            {
+              "label": "暴雪 · 虫族兵种与飞龙聚团",
+              "url": "https://news.blizzard.com/en-gb/article/20852855/unit-spotlight-zerg"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让一团重叠的小单位读得出进攻节奏？",
+      "impact": "如果只能看到最上面一只，玩家既看不出整队是否跟上，也分不清下一次齐射还要等多久。",
+      "test": "固定六只飞行单位和两座警戒塔。第二版在队伍边缘标出掉队数量，齐射时亮一下外圈。对比玩家能否连续三次打完就撤。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "蜂群采蜜",
+        "days": 1,
+        "keep": "聚到一起才有机会抢完就走。",
+        "change": "按住花朵让六只蜜蜂靠拢采蜜，松开一起返巢。花朵每隔几秒合拢，留下的蜜蜂要等下次开花才能回来。",
+        "build": "一个蜂巢、三朵花和六个圆点。每只蜜蜂有独立距离，花瓣提前收紧示警。",
+        "playtest": "最后一只还没到时，玩家会不会为了保住前五只提前松手？"
+      },
+      {
+        "title": "挤进光圈",
+        "days": 2,
+        "keep": "同一种密集队形在不同威胁下有不同价值。",
+        "change": "一队萤火虫自动穿过树林。按住聚拢钻过窄门，松开散开躲开落果。",
+        "build": "横向卷轴上交替放四道门和六片落果阴影，过门按通过的虫数计分。",
+        "playtest": "把第一片阴影挪到门后，看看玩家能否从上一轮吃亏中学会提前松手。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#25232A",
+        "#68456F",
+        "#42A4EB",
+        "#71EF4C"
+      ],
+      "styles": [
+        "复古艺术",
+        "科幻工业"
+      ],
+      "composition": "地面压成暗褐和灰紫色，矿脉用亮蓝，选中的部队用绿框。把视线移到底部，亮绿剪影能帮你数清画面上叠在一起的作战单位。",
+      "motion": "一片深色轮廓里，先找齐射时冒出的亮点，再找火花散去后往外退的队尾。",
+      "solo": "只画一张暗地表和两种机体，靠底圈分阵营。让头像栏按实际存活数量删减图标。",
+      "difficulty": "适中",
+      "source": "https://dandago.wordpress.com/2009/11/01/starcraft-expansion-terran-level-8/",
+      "sourceLabel": "Gigi on Games · 人族战役第八关实机",
+      "shots": [
+        "https://dandago.wordpress.com/wp-content/uploads/2009/11/11.png",
+        "https://dandago.wordpress.com/wp-content/uploads/2009/11/18.png",
+        "https://dandago.wordpress.com/wp-content/uploads/2009/11/24.png",
+        "https://dandago.wordpress.com/wp-content/uploads/2009/11/37.png"
+      ],
+      "captions": [
+        "工人在蓝色矿脉和基地间往返，左下方的新建筑还在施工",
+        "编队面板里多架飞船同时被选中，火力向右上方集中",
+        "多艘战舰在右边挤成一列，逐艘血条仍能分辨",
+        "亮蓝色弹道穿过前排，顺着光点找后方的飞行部队"
+      ]
+    },
+    "image": "https://dandago.wordpress.com/wp-content/uploads/2009/11/11.png",
+    "rtsStudy": {
+      "order": 5,
+      "group": "英雄与微操",
+      "edition": "母巢之战 · 飞龙甩尾",
+      "rule": "先找矿区边缘的转弯点。飞龙在靠近时聚拢，打完又往外撤。第二趟折返时，队尾和第一只离得多远？"
+    },
+    "video": {
+      "id": "BV1VU4y1i7ot",
+      "url": "https://www.bilibili.com/video/BV1VU4y1i7ot/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "独孤求败星际",
+      "title": "飞龙明明在后退，下一轮为什么还来得及出手？",
+      "format": "飞龙甩尾 · 矿线练习 · 实机",
+      "segment": {
+        "start": 192,
+        "end": 222,
+        "cue": "盯住蓝色矿石下方的悬崖。绿色选中圈看起来像一个，转向时却散成好几个。注意鼠标落点何时越过崖边，又何时回到下方。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 192,
+            "end": 201,
+            "label": "飞龙从崖下聚到矿线边缘"
+          },
+          {
+            "start": 201,
+            "end": 210,
+            "label": "指令落点变化，叠在一起的飞龙转向"
+          },
+          {
+            "start": 210,
+            "end": 222,
+            "label": "退回低处，重新靠近矿线"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-starcraft-ii",
+    "title": "星际争霸2",
+    "titleEn": "StarCraft II",
+    "year": 2010,
+    "releaseDate": "2010-07-27",
+    "yearNote": "按《自由之翼》发售日收录整个二代。画廊选用《自由之翼》画面，微操课展示二代对战中的跳虫包抄。",
+    "yearSourceUrl": "https://news.blizzard.com/en-us/article/19831343/5th-anniversary-of-starcraft-ii",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "星际争霸 2",
+      "星际争霸II",
+      "星际2",
+      "星际争霸二",
+      "星海争霸II",
+      "SC2",
+      "StarCraft 2",
+      "自由之翼",
+      "虫群之心",
+      "虚空之遗",
+      "跳虫",
+      "小狗",
+      "包夹",
+      "starcraft2"
+    ],
+    "mechanics": [
+      "分矿运营",
+      "侦察与转兵",
+      "分队包抄",
+      "隘口防守"
+    ],
+    "sourceLabel": "暴雪 · 大师的作战秘诀",
+    "sourceUrl": "https://news.blizzard.com/en-us/article/994840/starcraft-ii-secrets-of-the-masters",
+    "url": "https://starcraft2.blizzard.com/en-us/",
+    "action": "查看暴雪官网",
+    "awards": [],
+    "core": "一边采矿、扩张、补充兵力，一边侦察对方的兵种和行军路线。远程部队可以隔着前排射击，近战单位要挤到敌人旁边才能动手。遇见同样多的敌人，在哪儿接战、从几面接战都能改变结果。",
+    "lesson": "盯住最外圈那只跳虫。它如果一直在同伴背后跑，兵力数字再大也帮不上忙。让它提前绕到另一侧，第一排扑上去时就能一起咬，还能挡住对手后退的路。",
+    "criticNote": {
+      "label": "PC Gamer · Ken Serra 的执政官模式体验",
+      "url": "https://www.pcgamer.com/how-to-break-down-starcraft-iis-learning-curve-with-archon-mode/",
+      "text": "Ken Serra 描述了两人共用一支部队时的分工。除了一个人管经济、一个人管战斗，还可以让一人带整队走位，另一人专门释放技能。自己单排时，试着找出这两项操作最容易撞在一起的那一秒。"
+    },
+    "designNote": {
+      "title": "同一批跳虫，为什么绕远路反而先咬到人？",
+      "sections": [
+        {
+          "heading": "前排挡住了自己人",
+          "text": "把战斗暂停在两军接触的一瞬间。正面只有几个人宽，后排跳虫得先绕开同伴才能攻击。陆战队员却能隔着自己人开火。多打一轮的优势，可能在出发前就已经由地形决定。",
+          "sources": [
+            {
+              "label": "暴雪 · 大师的作战秘诀",
+              "url": "https://news.blizzard.com/en-us/article/994840/starcraft-ii-secrets-of-the-masters"
+            },
+            {
+              "label": "暴雪 · 部队站位与隘口",
+              "url": "https://news.blizzard.com/en-us/article/6640646/game-guide-unit-positioning"
+            }
+          ]
+        },
+        {
+          "heading": "绕路最怕先到的那队独自挨打",
+          "text": "暴雪拿相同的跳虫演示过正面冲锋和分三路包围。关键是让不同方向的跳虫尽快同时接敌。如果第一队提前冲进去，远处的队友还没绕到，它就已经吃完一轮火力。",
+          "sources": [
+            {
+              "label": "暴雪 · 大师的作战秘诀",
+              "url": "https://news.blizzard.com/en-us/article/994840/starcraft-ii-secrets-of-the-masters"
+            }
+          ]
+        },
+        {
+          "heading": "什么时候该把镜头切回家？",
+          "text": "把整队送上正确的路后，玩家还能继续点杀，也能回去补兵。试着记住切走时前排的血量，再看镜头回来时的损失。这就是一次回家操作要付的代价。",
+          "sources": [
+            {
+              "label": "暴雪 · 大师的作战秘诀",
+              "url": "https://news.blizzard.com/en-us/article/994840/starcraft-ii-secrets-of-the-masters"
+            },
+            {
+              "label": "PC Gamer · Ken Serra 的执政官模式体验",
+              "url": "https://www.pcgamer.com/how-to-break-down-starcraft-iis-learning-curve-with-archon-mode/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让包围奖励提前选路，同时避免小兵原地打转？",
+      "impact": "大量近战单位争抢同一个攻击点时，后排可能左右反复改道。玩家看见自己的包抄变成堵车，很难判断是时机错了还是寻路出了问题。",
+      "test": "固定十二个近战单位和四个远程单位。比较所有人追最近目标与优先分配空闲攻击位置两种方案，记录开战两秒内真正打出攻击的近战人数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "合围一秒",
+        "days": 1,
+        "keep": "两路同时赶到比先后撞上去更有效。",
+        "change": "两条弧线上各有一队小球，点各自的起点放行。两队抵达终点的时间差小于半秒，就能夹住会逃的目标。",
+        "build": "做三种弧长，途中只有一块减速区。每局连续六轮，成功后短暂定格。",
+        "playtest": "拿掉到达倒计时，只留下球速和路长，看看玩家能不能主动先放远的一队。"
+      },
+      {
+        "title": "守住窄门",
+        "days": 2,
+        "keep": "用地形限制同一时间能攻击的敌人数。",
+        "change": "一队弓手自动开火。点一下就集体退到下个窄门，退路只有三段，跑动时不能射击。",
+        "build": "画三处宽窄不同的门和四波近战小怪。门口按实际宽度限制并排通过的数量。",
+        "playtest": "最后一道门变窄后，玩家会提前退守，还是等更密的一波到来？"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#1D253D",
+        "#326BE2",
+        "#D64F42",
+        "#58EBBE"
+      ],
+      "styles": [
+        "科幻工业",
+        "风格化 3D"
+      ],
+      "composition": "红蓝阵营色集中在装甲和建筑边上，草地、矿脉和菌毯各有一片连续底色。拉远镜头时，先读两军的接触面，再认单个兵种。",
+      "motion": "先找第一处爆炸，接着看两翼有没有继续往前兜。几道火线汇到一处时，外围空隙也会跟着改变。",
+      "solo": "只做近战圆点和远程三角，出手时让轮廓亮一下。看录像时数亮过的圆点，就能比较两种阵形。",
+      "difficulty": "适中",
+      "source": "https://www.4gamer.net/games/040/G004002/screenshot.html",
+      "sourceLabel": "4Gamer ·《自由之翼》游戏图集",
+      "shots": [
+        "https://www.4gamer.net/games/040/G004002/SS/036.jpg",
+        "https://www.4gamer.net/games/040/G004002/SS/038.jpg",
+        "https://www.4gamer.net/games/040/G004002/SS/033.jpg",
+        "https://www.4gamer.net/games/040/G004002/SS/039.jpg"
+      ],
+      "captions": [
+        "蓝色矿脉横穿画面，左下小地图和下方指令栏同时可见",
+        "矿区左侧挤满地面部队，绿光落在交战最密的地方",
+        "左侧部队绕着坡地展开，右侧光束向中央交叉",
+        "红色飞行编队从上方集火，蓝色一方的地面单位挤在窄路上"
+      ]
+    },
+    "image": "https://www.4gamer.net/games/040/G004002/SS/036.jpg",
+    "rtsStudy": {
+      "order": 6,
+      "group": "英雄与微操",
+      "edition": "二代 · 跳虫包抄",
+      "rule": "只追一只在队尾的跳虫。看它什么时候绕到侧面，再数第一轮攻击时有几只真正贴到了对手。"
+    },
+    "video": {
+      "id": "BV1nt411H73P",
+      "url": "https://www.bilibili.com/video/BV1nt411H73P/?p=21",
+      "page": 21,
+      "provider": "bilibili",
+      "creator": "总在摸鱼的EJoY",
+      "title": "同一群跳虫，先点敌人和先点敌人身后差多少？",
+      "format": "Printf 微操课 · 跳虫包抄 · 实机",
+      "segment": {
+        "start": 10,
+        "end": 40,
+        "cue": "第一次接触时数数能贴上去的跳虫，特别留意后排。第二次别看火焰，先找队伍右侧的移动落点，再看有几只跳虫绕到了对手背后。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 10,
+            "end": 21,
+            "label": "从正面冲，后排挤在一起"
+          },
+          {
+            "start": 21,
+            "end": 30,
+            "label": "先往敌人身后走，跳虫从两边绕开"
+          },
+          {
+            "start": 30,
+            "end": 40,
+            "label": "比较剩余兵力，再看右侧指令箭头"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-age-of-empires-ii-definitive-edition",
+    "title": "帝国时代2：决定版",
+    "titleEn": "Age of Empires II: Definitive Edition",
+    "year": 2019,
+    "releaseDate": "2019-11-14",
+    "yearNote": "按决定版在 PC 上发售的日期收录。实机采用玩家操作的开局训练模组，侧重斥候快攻的前期调配。",
+    "yearSourceUrl": "https://store.steampowered.com/app/813780/",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "帝国时代2",
+      "帝国时代 2",
+      "帝国2",
+      "帝国时代II",
+      "帝国时代二",
+      "世纪帝国2",
+      "Age of Empires 2",
+      "AOE2",
+      "AOE2DE",
+      "斥候快攻",
+      "黑暗时代",
+      "村民调配",
+      "帝国时代2决定版",
+      "帝国时代Ⅱ"
+    ],
+    "mechanics": [
+      "四种资源",
+      "村民分工",
+      "斥候探图",
+      "推进时代"
+    ],
+    "sourceLabel": "帝国时代官网 · 探图与开局",
+    "sourceUrl": "https://www.ageofempires.com/learn-to-play/expanding-your-empire-aoe2/",
+    "url": "https://store.steampowered.com/app/813780/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "城镇中心训练村民，村民去找食物、伐木、挖金、采石。食物既能训练下一名村民，也得留给时代升级。斥候在外面探到的树林、矿脉和敌人位置，又会改变家里下一批工人的去向。",
+    "lesson": "观察村民离开城镇中心那一刻。今天的仓库里还不缺木材，等到要起马厩、补农田时再让人往林地走就晚了。把一个人提前调过去，几分钟后就能从第一匹马的出发时间看出差别。",
+    "criticNote": {
+      "label": "Erik Twice ·《帝国时代2：决定版》评测",
+      "url": "https://eriktwice.com/en/2023/11/14/age-of-empires-ii-definitive-edition-review/",
+      "text": "Erik Twice 写到，打仗时还要决定要不要腾出时间把农田排好。拿这段开局试一次，斥候刚进黑雾时，先猜留在家里的村民会不会闲下来，再看玩家隔了多久切回家。"
+    },
+    "designNote": {
+      "title": "先把谁派去伐木，才赶得上第一波快攻？",
+      "sections": [
+        {
+          "heading": "先想下一笔要花什么",
+          "text": "木材、食物、黄金和石头各有用场。开局要先出斥候，把过多村民派去采石，就会有一堆暂时花不出去的石头。试着看一次资源栏，猜猜哪项会最先见底。",
+          "sources": [
+            {
+              "label": "帝国时代官网 · 军事与经济",
+              "url": "https://www.ageofempires.com/learn-to-play/military-and-economy-aoe2/"
+            }
+          ]
+        },
+        {
+          "heading": "别漏算脚程",
+          "text": "村民被派到树林后还要走过去、砍树、送回木材。把伐木场贴着林缘建，后面每一趟都能少走几步。等树砍到更深处，原来合适的落点又会离树越来越远。",
+          "sources": [
+            {
+              "label": "帝国时代官网 · 探图与开局",
+              "url": "https://www.ageofempires.com/learn-to-play/expanding-your-empire-aoe2/"
+            },
+            {
+              "label": "帝国时代官网 · 军事与经济",
+              "url": "https://www.ageofempires.com/learn-to-play/military-and-economy-aoe2/"
+            }
+          ]
+        },
+        {
+          "heading": "镜头切走以后，工作还在继续",
+          "text": "斥候跑向黑雾时，家里的村民仍会接着手头的命令。提前设好城镇中心的集结点，就可以把下一位村民的工作也安排好，腾出一小段时间去查看新发现的资源。",
+          "sources": [
+            {
+              "label": "帝国时代官网 · 探图与开局",
+              "url": "https://www.ageofempires.com/learn-to-play/expanding-your-empire-aoe2/"
+            },
+            {
+              "label": "Erik Twice ·《帝国时代2：决定版》评测",
+              "url": "https://eriktwice.com/en/2023/11/14/age-of-empires-ii-definitive-edition-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让一次调动在几十秒后仍能看出效果？",
+      "impact": "同时显示四个资源总量，玩家往往只知道缺木头，却不知道是人手不足、路太远，还是几个人正在送货。",
+      "test": "同一局面试玩两次。第二次在库存旁增加正在运回的木材数量。看玩家会不会少调一名村民，并更准确地猜到下一间房何时能开工。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "木头在路上",
+        "days": 1,
+        "keep": "眼前缺的东西要靠之前的调度来补。",
+        "change": "六名工人自动往返果园和林场。点一下某处就调一人过去。每十五秒有一艘船来收货，超出的货物留到下一轮。",
+        "build": "两条长短不同的路，六个小点，三份提前公布的订单。让小点背着货物回仓。",
+        "playtest": "第三轮交换两条路的长度，观察玩家会不会比上一轮更早调人。"
+      },
+      {
+        "title": "探路的小铃铛",
+        "days": 2,
+        "keep": "外面的发现会改变家里的生产安排。",
+        "change": "按住看远方路线，松开回村派工。下一座桥需要木头还是石头，只有斥候走近才知道。",
+        "build": "一条自动前进的车队路线、两个资源点和四座桥。村民即使不在画面里也继续工作。",
+        "playtest": "给每次发现配一声不同的铃响，看看玩家能否减少来回查看的次数。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#AB8654",
+        "#466032",
+        "#BD5842",
+        "#448FCE"
+      ],
+      "styles": [
+        "微缩景观",
+        "历史写实",
+        "复古艺术",
+        "写实风格"
+      ],
+      "composition": "开局的城镇中心是空地上的单个焦点，远处被黑雾盖住。后期田埂、桥和城墙把建筑分成小块，屋顶的阵营色让人看得出边界。",
+      "motion": "随着斥候前进，黑雾边缘向外退开。切回基地时，看村民的往返路线怎样从一小圈延伸到林地。",
+      "solo": "用三种屋顶区分住宅、仓库和兵营。把路留得足够宽，让背着资源往回走的小人始终露出轮廓。",
+      "difficulty": "适中",
+      "source": "https://www.ageofempires.com/learn-to-play/expanding-your-empire-aoe2/",
+      "sourceLabel": "图 1、2 · 官方开局教程",
+      "shotSources": [
+        {
+          "label": "图 3、4 · Steam 决定版画廊",
+          "url": "https://store.steampowered.com/app/813780/"
+        }
+      ],
+      "shots": [
+        "https://cdn.ageofempires.com/aoe/wp-content/uploads/2021/06/Start-of-Random-Map.webp",
+        "https://cdn.ageofempires.com/aoe/wp-content/uploads/2021/06/Focusing-Your-Economy1.webp",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813780/ss_ea0429a12f9d65f3e6b5384e0117fceef2109e45.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813780/ss_b42dec99b197fea9882abc333e2cfb0a77dd3ed2.1920x1080.jpg"
+      ],
+      "captions": [
+        "城镇中心两侧刚铺下地基，右半边仍藏在黑雾里",
+        "北侧树林旁建起伐木场，城镇中心旁出现第一片农田",
+        "风车之间铺满农田，沿田埂可以找出村民走向哪里",
+        "两座桥通往同一片城镇，桥头的部队被水面分开"
+      ]
+    },
+    "image": "https://cdn.ageofempires.com/aoe/wp-content/uploads/2021/06/Start-of-Random-Map.webp",
+    "rtsStudy": {
+      "order": 7,
+      "group": "经济与文明",
+      "edition": "决定版 · 斥候开局训练",
+      "rule": "从城镇中心跟着村民往右侧树林走。镜头切去探图时，先猜家里还有谁在采集，切回来再看刚才的村民到了哪里。"
+    },
+    "video": {
+      "id": "BV1WJ411b7qJ",
+      "url": "https://www.bilibili.com/video/BV1WJ411b7qJ/?p=2",
+      "page": 2,
+      "provider": "bilibili",
+      "creator": "灵梦の蝴蝶结",
+      "title": "侦察兵出门时，家里的村民在忙什么？",
+      "format": "决定版 · 斥候快攻开局 · 实机",
+      "segment": {
+        "start": 282,
+        "end": 312,
+        "cue": "看城镇中心下方的黄色血条，顺着画面向右找到林边的伐木点。镜头切到黑色迷雾边缘后又切回家，试着在这几秒里记住食物和木材分别在哪儿采。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 282,
+            "end": 292,
+            "label": "城镇中心下方选中村民"
+          },
+          {
+            "start": 292,
+            "end": 304,
+            "label": "视角扫向林地，检查伐木与食物"
+          },
+          {
+            "start": 304,
+            "end": 312,
+            "label": "斥候探开迷雾，镜头回到城镇中心"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-age-of-empires-iv",
+    "title": "帝国时代4",
+    "titleEn": "Age of Empires IV",
+    "year": 2021,
+    "releaseDate": "2021-10-28",
+    "yearNote": "按 PC 首发日收录。这里选的是英格兰的长弓与冲车配合，录像来自首发时期，版本更新会调整研究耗时和兵种数值。",
+    "yearSourceUrl": "https://www.ageofempires.com/news/age-of-empires-iv-is-available-now/",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "帝国时代 4",
+      "帝国时代IV",
+      "帝国时代四",
+      "帝国4",
+      "世纪帝国4",
+      "Age of Empires 4",
+      "AOE4",
+      "英格兰",
+      "长弓兵",
+      "冲车",
+      "议会厅",
+      "封建时代",
+      "帝国时代Ⅳ",
+      "兵种克制"
+    ],
+    "mechanics": [
+      "文明专属经济",
+      "建造地标升级",
+      "长弓掩护",
+      "攻城推进"
+    ],
+    "sourceLabel": "帝国时代官网 · 英格兰文明",
+    "sourceUrl": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/english/",
+    "url": "https://store.steampowered.com/app/1466860/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "采集资源、建起地标，带着文明特有的优势进入下一个时代。英格兰可以选议会厅进入封建时代，尽早生产长弓兵。弓兵能逼退对方的村民，想趁机拆掉建筑，还得给能贴近目标的冲车留出一条路。",
+    "lesson": "弓箭能飞过去，冲车却得慢慢走过去。把两种部队一起框起来，往往有一边先到。先看冲车什么时候进场，再看长弓兵究竟站在谁和谁之间。",
+    "criticNote": {
+      "label": "TechRadar · Josephine Watson 的四代评测",
+      "url": "https://www.techradar.com/reviews/age-of-empires-iv",
+      "text": "Josephine Watson 注意到，升级时能选的地标各有用途，还会随文明变化。她也提到长弓兵与弩手是不同单位。看这场英格兰快攻时，可以反过来想，既然长弓已经能压住步兵，眼下最缺的是更多弓箭，还是一辆能拆建筑的冲车？"
+    },
+    "designNote": {
+      "title": "为什么有一排长弓，还要停下来造冲车？",
+      "sections": [
+        {
+          "heading": "选地标时已经在挑第一波兵",
+          "text": "想尽早打出去，英格兰可以让村民建造议会厅，进入封建时代后就有了快速训练长弓兵的地方。此时还要检查木材和食物能否接得上，否则速度更快的生产队列也会空着。",
+          "sources": [
+            {
+              "label": "帝国时代官网 · 英格兰文明",
+              "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/english/"
+            },
+            {
+              "label": "TechRadar · Josephine Watson 的四代评测",
+              "url": "https://www.techradar.com/reviews/age-of-empires-iv"
+            }
+          ]
+        },
+        {
+          "heading": "多等一辆车，对手也多一段时间",
+          "text": "早期攻城要先投入资源、研究技术，再让步兵在前线造车。这段准备时间里，对面也在补兵。若对手刚刚退回家，值得马上去压矿区，还是等下一辆冲车一起推进？",
+          "sources": [
+            {
+              "label": "官方更新说明 · 攻城工程与冲车时机",
+              "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/"
+            }
+          ]
+        },
+        {
+          "heading": "拆建筑与保护冲车各要一个落点",
+          "text": "冲车要一直贴着建筑，弓手则希望离近战部队远一些。给冲车下令后，马上切回长弓兵，留意敌方能从哪一侧靠近。弓手退得太远，即使自身安全，也可能来不及保护冲车。",
+          "sources": [
+            {
+              "label": "官方更新说明 · 攻城工程与冲车时机",
+              "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/"
+            },
+            {
+              "label": "El_Shadoll_Winda · 英格兰长弓冲车实战",
+              "url": "https://www.bilibili.com/video/BV1HS4y1M7qY/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让快慢不同的单位能一起推进，又不让玩家一直修正队形？",
+      "impact": "弓兵抢先走到门口会先挨打，全队跟着最慢的冲车走又显得迟钝。一次点地命令很难同时表达赶路和掩护。",
+      "test": "固定三辆车、八名弓手和两条侧路。第一局各走各的，第二局让弓手优先停在能覆盖车头的位置。比较玩家补点地面的次数和第一辆车能抵达的距离。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "慢车过桥",
+        "days": 2,
+        "keep": "最慢的伙伴决定整队的前进节奏。",
+        "change": "三辆运货车自动向前，拖动一个光圈指挥护卫。护卫停下才会射击，两侧岔路不时冒出抢货的小怪。",
+        "build": "一座桥、三处岔口、三辆间距渐大的车。六十秒内送到两辆就赢。",
+        "playtest": "让最后一辆车中途停三秒，看玩家是先保车头，还是把护卫留在两车之间。"
+      },
+      {
+        "title": "钟楼还是马厩",
+        "days": 1,
+        "keep": "升级选项立刻改变下一轮的打法。",
+        "change": "每次扩建只能选一座建筑。钟楼让周围工人加快采集，马厩让运输车多跑一趟。倒计时结束前送够物资过关。",
+        "build": "一座仓库、两个采集点和一条运货路。先做工人不足、再做道路太长的两关。",
+        "playtest": "第二关只把路线拉长，看玩家会不会主动换一种建筑。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#B3A46A",
+        "#6C8248",
+        "#D0BDA0",
+        "#355C99"
+      ],
+      "styles": [
+        "历史写实",
+        "微缩景观",
+        "风格化 3D",
+        "写实风格"
+      ],
+      "composition": "麦田、土路和草地的颜色彼此接近，旗帜和衣服上的蓝色却很清楚。地标靠长屋顶和高墙从居民区里凸出来，镜头一拉远仍然能找到。",
+      "motion": "先看步兵整队转向的速度，再看冲车沿土路转弯。长弓兵停下射击时，车头还在向前挪。",
+      "solo": "用两层屋顶和一面旗区别地标与民居。步兵允许快转，车辆沿小弧线转身，远看就有轻重之分。",
+      "difficulty": "适中",
+      "source": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/english/",
+      "sourceLabel": "图 2、3 · 英格兰文明官方图集",
+      "shotSources": [
+        {
+          "label": "图 1、4 · Steam 四代画廊",
+          "url": "https://store.steampowered.com/app/1466860/"
+        }
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466860/ss_5384805fa5d365b069f197498269fabd7143cb4c.1920x1080.jpg",
+        "https://cdn.ageofempires.com/aoe/wp-content/uploads/2021/06/WS_eng_councilhall_crop.webp",
+        "https://cdn.ageofempires.com/aoe/wp-content/uploads/2021/06/WS_eng_longbowmen_crop.webp",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466860/ss_211aff1f8fc934d486c017920dfce676abb06a52.1920x1080.jpg"
+      ],
+      "captions": [
+        "麦田、风车和成排房屋围住村道，屋顶边缘带着红色标识",
+        "英格兰议会厅用狭长的高屋顶从旁边小屋中突出来",
+        "蓝衣长弓兵列队拉弓，身前一排木桩斜指外侧",
+        "临水的城堡截住狭窄陆路，沿岸可以看见骑兵和步兵"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466860/ss_5384805fa5d365b069f197498269fabd7143cb4c.1920x1080.jpg",
+    "rtsStudy": {
+      "order": 8,
+      "group": "经济与文明",
+      "edition": "英格兰 · 长弓掩护冲车",
+      "rule": "先数出三辆冲车，再找长弓兵。第一辆车贴到建筑时，最后一辆还有多远？这段空当里，弓手站在哪里才能保护车头？"
+    },
+    "video": {
+      "id": "BV1HS4y1M7qY",
+      "url": "https://www.bilibili.com/video/BV1HS4y1M7qY/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "El_Shadoll_Winda",
+      "title": "冲车在前面拆房，弓手为什么停得那么远？",
+      "format": "英格兰 · 长弓与冲车 · 实机",
+      "segment": {
+        "start": 634,
+        "end": 664,
+        "cue": "先认准三台蓝顶冲车。镜头回了一趟家，再切到前线，长弓手已经和冲车分开。留意建筑附近跑出来的单位，哪群兵现在够得着它们？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 634,
+            "end": 642,
+            "label": "三台冲车在前，步兵跟在后面"
+          },
+          {
+            "start": 642,
+            "end": 652,
+            "label": "回看城镇建设，再切到攻城队"
+          },
+          {
+            "start": 652,
+            "end": 664,
+            "label": "冲车贴到建筑旁，后队保持距离"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-northgard",
+    "title": "北境之地",
+    "titleEn": "Northgard",
+    "year": 2018,
+    "releaseDate": "2018-03-07",
+    "yearNote": "按 PC 正式版首发日收录。Steam 商店现名 Northgard: Definitive Edition，图集取自该版本。",
+    "yearSourceUrl": "https://store.steampowered.com/app/466560/?l=schinese",
+    "genres": [
+      "策略",
+      "即时战略 RTS",
+      "模拟经营"
+    ],
+    "tags": [
+      "RTS",
+      "北加尔",
+      "北境之地决定版",
+      "Northgard: Definitive Edition",
+      "维京",
+      "鹿族",
+      "冬季",
+      "拓地",
+      "北欧神话",
+      "村民分工"
+    ],
+    "mechanics": [
+      "侦察相邻地块",
+      "用粮食拓地",
+      "村民换岗",
+      "提前储备过冬"
+    ],
+    "sourceLabel": "Daedalus · 村民分工、领地与过冬",
+    "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2196396042",
+    "url": "https://store.steampowered.com/app/466560/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "侦察兵揭开相邻地块，清掉威胁，花粮食把地盘纳入村庄。新地能提供猎物、农田或木材，却还得派人去干活。每派一个村民去砍树，就少一双采食的手。入冬后收成下降，屋里还要烧柴取暖。",
+    "lesson": "看见一块好地时，先把开拓的粮食和调走的村民都算进去。春天抢下的农田能有好几个月收成，第一场雪前拿下它，可能先把村子吃空。同一块地，季节改变了出价。",
+    "criticNote": {
+      "label": "PC Gamer · Fraser Brown 评《北境之地》",
+      "url": "https://www.pcgamer.com/northgard-review/",
+      "text": "Fraser Brown 写到，冬雪才化、粮仓刚开始回升，他已经在盘算下次大雪。闲着的战士能转去打猎捕鱼，留着这支队伍也可能趁别人缺粮时打过去。四季让同一批人的用处不断变化。"
+    },
+    "designNote": {
+      "title": "为什么一块能产粮的土地，反而会让村子挨饿？",
+      "sections": [
+        {
+          "heading": "拓地要先动用口粮",
+          "text": "粮食同时管着村民的肚子和村庄的边界。缺木材时，旁边的森林很诱人，可如果先花掉一笔粮，再让几个村民改去伐木，库存和收入就会一起掉。下一块地何时能拿下也跟着变了。",
+          "sources": [
+            {
+              "label": "Daedalus · 村民分工、领地与过冬",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2196396042"
+            },
+            {
+              "label": "PC Gamer · Fraser Brown 评《北境之地》",
+              "url": "https://www.pcgamer.com/northgard-review/"
+            }
+          ]
+        },
+        {
+          "heading": "每栋房子都在跟别的房子抢人",
+          "text": "新建伐木场增加了岗位，斧子要等人来拿。把一个村民派进去，木材开始进账，食物的增长跟着变慢。观察这两个数字什么时候变，能看出人手紧张时再建一座楼有没有用。",
+          "sources": [
+            {
+              "label": "Daedalus · 村民分工、领地与过冬",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2196396042"
+            }
+          ]
+        },
+        {
+          "heading": "开春才能给去年的决定打分",
+          "text": "能不能熬到雪化，比某一天的产量高低更有说服力。入冬前记下粮食、柴火和几个还没投入生产的兵，开春看哪样先见底。下一局只改一次换岗时间，就能看出差别。",
+          "sources": [
+            {
+              "label": "PC Gamer · Fraser Brown 评《北境之地》",
+              "url": "https://www.pcgamer.com/northgard-review/"
+            },
+            {
+              "label": "Daedalus · 村民分工、领地与过冬",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2196396042"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让玩家在拓地前就能估出下一场雪有多危险。",
+      "impact": "点下拓地立即多了土地，缺粮却可能很久才发生。玩家容易把问题归到冬天太长，忘了秋天派走的两个采集者。",
+      "test": "让两组玩家面对同一块猎场。甲版只列开拓费用，乙版在粮仓下加一条按当前分工估算的入冬库存线。看谁能在确认前说出该不该先调一个人回来。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雪前最后一班",
+        "days": 1,
+        "keep": "让季节把一笔划算的投资变成冒险。",
+        "change": "山顶旅店要在六十秒后闭山。每派一人去修缆车就少一人备餐，修好后能接到山下的补给。",
+        "build": "画三名工人、一个粮仓和一根维修条，点头像在厨房和索道间换岗。暴雪时索道停运，最后十五秒只能吃库存。",
+        "playtest": "把暴雪预报提前五秒，看看玩家会不会主动放弃已经修了一半的缆车。"
+      },
+      {
+        "title": "围炉新邻居",
+        "days": 2,
+        "keep": "地盘和生存争用同一种资源。",
+        "change": "用木柴点亮隔壁小屋就能请来一名帮手。白天帮手能捡柴，夜里每间屋都得持续添火。",
+        "build": "只画五间相连的小屋，白昼二十秒、黑夜十秒，撑过三晚。点屋扩张，点人切换捡柴或添火。",
+        "playtest": "只调整日落前最后一间屋的距离，看看玩家何时决定把那捆柴带回家。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#648F51",
+        "#B57839",
+        "#E7F0F2",
+        "#385368"
+      ],
+      "composition": "坡地像一张铺开的立体地图。小屋的斜顶比人更醒目，林地、石堆和海岸划开地块，细线标明归属。雾气把远处还没探索的部分压暗。",
+      "motion": "先找工人从哪间小屋走出来，再看边界内外的亮度差。下雪后草地颜色消失，暖色屋顶和海岸轮廓还在，适合用来辨认老地标。",
+      "solo": "用同一块六边形地面换三套季节色。屋顶保留原色，只给树冠和草地加积雪，缩小画面后试试还能不能找到伐木场。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/466560/?l=schinese",
+      "sourceLabel": "Steam · 实机图集",
+      "styles": [
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/466560/ss_eb6ecfd37f68dc5cadabf603c4ab890d2a545730.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/466560/ss_13fc33e3ad933bac47419d80892ebaabfe502d8b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/466560/e2677588df00827df20758e56f96a825f0f741fd/ss_e2677588df00827df20758e56f96a825f0f741fd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/466560/ss_d55c0b95e12e233ea529c1eb7d2b89a5af7ea1e4.1920x1080.jpg"
+      ],
+      "captions": [
+        "绿色边界绕过海岸木屋，码头伸向深色海面",
+        "秋林里的鹿群地块被选中，右下角摊开村民分工",
+        "雪盖住林间空地，码头和棕屋顶依然容易定位",
+        "红树林间的石地与亮色圆环，右侧两条边界并行"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/466560/ss_eb6ecfd37f68dc5cadabf603c4ab890d2a545730.1920x1080.jpg",
+    "rtsStudy": {
+      "group": "经济与文明",
+      "order": 9,
+      "edition": "村落经营 · 季节与拓地",
+      "rule": "森林边上和野兽打完，镜头回到营火旁。先找木桩围出来的新工地，再看是谁走过去盖房子。假如让这个人一直留在边境，家里哪件事会往后拖？"
+    },
+    "video": {
+      "id": "BV14E411k7gQ",
+      "url": "https://www.bilibili.com/video/BV14E411k7gQ/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "qyzuoj",
+      "title": "红线外还有野兽，这名族人该不该继续往前走？",
+      "format": "鹿族 · 发展根基 · 实机",
+      "segment": {
+        "start": 232,
+        "end": 262,
+        "cue": "盯住林边有白色轮廓的那个人。与野兽接触后，他沿着虚线回到领地。把目光移到营火下方，看看那几根木桩什么时候有了屋架。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 232,
+            "end": 242,
+            "label": "越过领地边缘，在林中接敌"
+          },
+          {
+            "start": 242,
+            "end": 251,
+            "label": "退到红线内，营火附近立起木桩"
+          },
+          {
+            "start": 251,
+            "end": 262,
+            "label": "林边仍有动静，领地内的屋架成形"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-company-of-heroes-2",
+    "title": "英雄连2",
+    "titleEn": "Company of Heroes 2",
+    "year": 2013,
+    "releaseDate": "2013-06-25",
+    "yearNote": "按 PC 本体发售日收录。侧重多人对局中通用的掩体、压制和撤退规则。",
+    "yearSourceUrl": "https://store.steampowered.com/app/231430/?l=schinese",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "英雄连 2",
+      "英雄连二",
+      "COH2",
+      "二战",
+      "东线",
+      "小队战术",
+      "掩体",
+      "压制",
+      "占点",
+      "侧翼",
+      "撤退"
+    ],
+    "mechanics": [
+      "步兵小队占领据点",
+      "方向性掩体",
+      "机枪压制",
+      "撤退补员保留老兵等级"
+    ],
+    "sourceLabel": "Feral Interactive · 《英雄连2》游戏手册",
+    "sourceUrl": "https://www.feralinteractive.com/en/manuals/companyofheroes2/latest/steam/",
+    "url": "https://store.steampowered.com/app/231430/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "派小队占据地图上的据点，给部队找能挡住来火的掩体。重机枪能压得步兵走不动，另一队可以绕出射界，或者用烟雾挡住视线。趁还有人活着撤回去补员，就能把积累的经验带回来。",
+    "lesson": "同一堵矮墙，敌人绕到侧面之后就不再可靠。最值得看的是阵地易手前几秒，先动的那支小队也许只绕了半条街，却替被压住的队友争到了离开的机会。",
+    "criticNote": {
+      "label": "PC Gamer · Rich McCormick 评《英雄连2》",
+      "url": "https://www.pcgamer.com/company-of-heroes-2-review/",
+      "text": "Rich McCormick 形容同时照顾三场遭遇战很费神。镜头装不下全部战场，偏偏紧要关头还得认出哪一队有合适的技能。往回看一次撤退，先找队标和状态图形，体会这几个符号替玩家省掉了多少次切镜头。"
+    },
+    "designNote": {
+      "title": "为什么保住两名老兵，可能比多站一会儿据点更值？",
+      "sections": [
+        {
+          "heading": "掩体有方向，也会消失",
+          "text": "沿着来火方向看沙袋。隔在两队之间时能挡子弹，敌人从墙头绕过来，保护就弱了。炮火还能摧毁障碍，留下的弹坑和残骸又可能给下一队提供掩护。昨天的安全路线，下一次经过得重新判断。",
+          "sources": [
+            {
+              "label": "Feral Interactive · 《英雄连2》游戏手册",
+              "url": "https://www.feralinteractive.com/en/manuals/companyofheroes2/latest/steam/"
+            }
+          ]
+        },
+        {
+          "heading": "比较队标上的盾和三角",
+          "text": "盾牌说的是站位，三角说的是压制。黄三角下小队走得慢、打得也不准，变红后基本只能撤退或等队友解围。把另一队也塞到这个位置，可能让两队一起抬不起头。",
+          "sources": [
+            {
+              "label": "Feral Interactive · 《英雄连2》游戏手册",
+              "url": "https://www.feralinteractive.com/en/manuals/companyofheroes2/latest/steam/"
+            }
+          ]
+        },
+        {
+          "heading": "把返程算进守点成本",
+          "text": "下达撤退命令后，小队快速离开，玩家暂时无法改令。及时撤回能省补兵的钱，老兵等级和升级也还在。代价是这队人暂时帮不上忙。看最后一个队员离开时，有没有另一队能填上这段空档。",
+          "sources": [
+            {
+              "label": "Feral Interactive · 《英雄连2》游戏手册",
+              "url": "https://www.feralinteractive.com/en/manuals/companyofheroes2/latest/steam/"
+            },
+            {
+              "label": "PC Gamer · Rich McCormick 评《英雄连2》",
+              "url": "https://www.pcgamer.com/company-of-heroes-2-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "在混战中分清站位不利、受到压制和已经无法移动。",
+      "impact": "枪声和爆炸会抢走注意力。如果状态变化太像普通掉血，玩家就会反复下达无效的移动命令，以为输入失灵。",
+      "test": "让两队靠同一堵矮墙，来火方向固定改变一次。甲版只画血条，乙版另画掩体盾和压制三角。比较玩家重复点地的次数，以及是否能主动派第二队绕开。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "推车护跑",
+        "days": 1,
+        "keep": "一个掩护物只挡得住一个方向。",
+        "change": "两名快递员要穿过广场，吹风机轮流从不同方向吹来。拖动一辆餐车挡风，护送至少一人送达。",
+        "build": "画两条错开的跑道和一辆矩形餐车。风向提前一秒亮起，车后的快递员继续走，其余人被吹退。",
+        "playtest": "固定风向顺序，第二次只缩短车身。看看玩家会不会主动让两人在转角碰头。"
+      },
+      {
+        "title": "接力守灯",
+        "days": 2,
+        "keep": "主动交出一个位置，换一支队伍完整归来。",
+        "change": "两队萤火虫轮流照亮灯塔，留得越久越亮，耗尽就散。提前回巢能保住亮度等级，但返程期间无法召回。",
+        "build": "做两枚队伍按钮、一条充能槽和三次大风。按下撤回后自动回巢，补满再出发，九十秒内累计亮灯六十秒获胜。",
+        "playtest": "让大风总在交接前两秒出现。看玩家愿不愿意留一段黑暗，换来下一轮更亮的灯。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#625B4A",
+        "#858B82",
+        "#DDE6EF",
+        "#E88137"
+      ],
+      "composition": "俯视时道路和建筑废墟把战场切成小块。低饱和军服很容易融进地表，队标、火光、曳光线和爆炸扬起的尘土把接触点重新勾出来。",
+      "motion": "先沿火线找到交火的两端，再看步兵移动时是否挪到了矮墙的另一侧。尘土遮住人物后，试试仅靠队标判断哪个小队还在移动。",
+      "solo": "先做一条灰街、两道断墙和两队色块。用俯视投影标出掩护面，短线表示来火，最上层单独画队标。",
+      "difficulty": "较难",
+      "realismNote": "积雪、履带痕和散落的砖石交代了车辆经过哪里，也提醒人去找街口尚能遮住步兵的半截墙。",
+      "source": "https://store.steampowered.com/app/231430/?l=schinese",
+      "sourceLabel": "Steam · 实机图集",
+      "styles": [
+        "写实风格",
+        "历史写实",
+        "电影写实"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231430/ss_d5ddee5f77bc6075cc13a87c43a322e00830918d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231430/ss_dfa394caee01bcfe8daafd6fcbed43287b16114b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231430/ss_57852edc2f40cb5c3faaaa6b74f2209a794216b2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231430/ss_714dbe4aab2d4aeedc147dc472ece500712182b9.1920x1080.jpg"
+      ],
+      "captions": [
+        "雪地木屋旁，一排士兵沿着矮墙展开，左侧腾起火球",
+        "降低视角看沙袋后的士兵和跨过公路的炮火",
+        "街角两辆装甲车隔着废墟向纵深开火",
+        "夜林中坦克藏在前景，林间亮光照出一小片空地"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231430/ss_d5ddee5f77bc6075cc13a87c43a322e00830918d.1920x1080.jpg",
+    "rtsStudy": {
+      "group": "战术与创新",
+      "order": 10,
+      "edition": "小队战术 · 掩体与压制",
+      "rule": "从红圈里的步兵开始看。装甲车加入交火后，哪一队还留在圈里？等画面换到白圈，试着找一处既能争点又能利用掩体的位置。"
+    },
+    "video": {
+      "id": "BV1v9NJz1ERg",
+      "url": "https://www.bilibili.com/video/BV1v9NJz1ERg/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "宠物乐园园长",
+      "title": "炮弹已经打进圈里，为什么还得让步兵上去？",
+      "format": "苏军 1 对 1 · 争夺据点 · 实机",
+      "segment": {
+        "start": 629,
+        "end": 659,
+        "cue": "先记住红圈边的道路和灌木。装甲车在路上移动时，看看步兵在往哪里走。最后盯住旗杆旁的圆形进度，比较能打到据点和能占住据点的距离。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 629,
+            "end": 637,
+            "label": "红圈旁交火，路口冒起烟尘"
+          },
+          {
+            "start": 637,
+            "end": 649,
+            "label": "装甲车靠向路口，步兵接近旗区"
+          },
+          {
+            "start": 649,
+            "end": 659,
+            "label": "火力扫过白圈，旗边出现占领进度"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-supreme-commander-forged-alliance",
+    "title": "最高指挥官：钢铁联盟",
+    "titleEn": "Supreme Commander: Forged Alliance",
+    "year": 2007,
+    "releaseDate": "2007-11-06",
+    "yearNote": "按独立资料片的 PC 首发日收录。Steam 商店所列的 2011 年是后续上架时间。",
+    "yearSourceUrl": "https://www.gamingexcellence.com/pc/games/supreme-commander-forged-alliance/review",
+    "genres": [
+      "策略",
+      "即时战略 RTS"
+    ],
+    "tags": [
+      "RTS",
+      "最高指挥官",
+      "最高指挥官钢铁联盟",
+      "钢铁同盟",
+      "最高指挥官FA",
+      "SupCom FA",
+      "SCFA",
+      "战略缩放",
+      "战术图标",
+      "实验级单位",
+      "质量与能源",
+      "海陆空"
+    ],
+    "mechanics": [
+      "滚轮切换战役全貌与单位细节",
+      "大批单位协同作战",
+      "持续消耗质量和能源",
+      "工程师协助建造"
+    ],
+    "sourceLabel": "goldfries · 战场缩放与战役地图",
+    "sourceUrl": "https://www.goldfries.com/game-reviews/supreme-commander-forged-alliance-game-review/",
+    "url": "https://store.steampowered.com/app/9420/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "用指挥官和工程师搭建生产线，持续供给质量和能源，让大批陆军、飞机和舰船协同作战。滚轮把局部交火拉远成整张战场，部队变成代表各自类型的图标。找到另一条战线，再放大到需要改令的位置。",
+    "lesson": "看近景时想的是这一队能不能打赢，拉远一层才发现还有一整队在路上。同一场交火，缩放一次就可能把问题改成要不要等援军。先猜会往哪儿调兵，再看看镜头在哪个位置停下来。",
+    "criticNote": {
+      "label": "GamingExcellence · Nicholas Bale 评《钢铁联盟》",
+      "url": "https://www.gamingexcellence.com/pc/games/supreme-commander-forged-alliance/review",
+      "text": "Nicholas Bale 发现，明明能拉近看清每台机器，指挥时却常常只看得到蚂蚁大小的模型，甚至整屏的图标。这些图标好不好辨认，直接关系到玩家能不能同时照看多条战线。"
+    },
+    "designNote": {
+      "title": "地图上已经有几百个图标，为什么还敢继续放大？",
+      "sections": [
+        {
+          "heading": "拉远时先认队形",
+          "text": "近处能看出一台机器朝哪儿开火，远处要看的是几团图标正往哪里合拢。缩放前先挑一队靠海岸的单位，缩放后沿同一道海岸去找它。能很快接上，镜头变化才不会打断刚才的命令。",
+          "sources": [
+            {
+              "label": "goldfries · 战场缩放与战役地图",
+              "url": "https://www.goldfries.com/game-reviews/supreme-commander-forged-alliance-game-review/"
+            },
+            {
+              "label": "GamingExcellence · Nicholas Bale 评《钢铁联盟》",
+              "url": "https://www.gamingexcellence.com/pc/games/supreme-commander-forged-alliance/review"
+            }
+          ]
+        },
+        {
+          "heading": "再派一名工程师，账单怎么变",
+          "text": "假设两名效率相同的工程师合建一栋楼，资源充足时，完工时间可以减半。总价没变，每秒消耗却翻倍。赶造一件大家伙前，最好看一眼还有几座工厂在同时扣资源。",
+          "sources": [
+            {
+              "label": "Steam 社区 · Bolt 解答建造速度与资源消耗",
+              "url": "https://steamcommunity.com/app/9420/discussions/0/1733210552685891971/"
+            }
+          ]
+        },
+        {
+          "heading": "打赢一仗以后把镜头再拉远",
+          "text": "战役里完成一个目标后，原本封住的地图边缘可能展开，露出更远处的敌方基地。旧部队会留下来。刚才还准备拿去收尾的预备队，此刻可能是唯一能及时赶到新战线的力量。",
+          "sources": [
+            {
+              "label": "GamingExcellence · Nicholas Bale 评《钢铁联盟》",
+              "url": "https://www.gamingexcellence.com/pc/games/supreme-commander-forged-alliance/review"
+            },
+            {
+              "label": "goldfries · 战场缩放与战役地图",
+              "url": "https://www.goldfries.com/game-reviews/supreme-commander-forged-alliance-game-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "缩放过程中别让玩家丢掉刚才选中的那支队伍。",
+      "impact": "单位从模型变成图标时，尺寸、轮廓和密度会一起变。两团图标叠在一起，很容易把护送队的命令发给旁边的主力。",
+      "test": "让两列车在路口交错，要求玩家拉远看出口，再拉近给一列改道。比较只换图标与额外保留队伍色环、行进轨迹两版的误选次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "俯瞰快递队",
+        "days": 2,
+        "keep": "一次缩放就能把眼前的堵车变成全城的调度问题。",
+        "change": "三队送餐车一起出发。远景只看堵点和订单，近景能给某队切换车道。九十秒内完成八单。",
+        "build": "画三条固定线路、两处岔口。点车队切近景，再点岔路改道，双击空地回全景。切换时留住车队颜色和轨迹。",
+        "playtest": "让两队在同一岔口重叠经过，检查玩家切回近景后第一次点的是否还是原来那一队。"
+      },
+      {
+        "title": "一起抢电",
+        "days": 1,
+        "keep": "赶工越快，其他生产线越容易挨饿。",
+        "change": "三台机器共用一块电池。每台都可临时加速，电池耗尽后三台一起降速。六十秒里按交货顺序完成五个包裹。",
+        "build": "三根进度条加一格电量，按住某台加速，松手恢复。每单到期时播一个短提示，显示还差多少。",
+        "playtest": "给最后两单相近的期限，看看玩家会不会在第一单做完前就松手，留电给第二单。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#386060",
+        "#78A0BD",
+        "#7E8151",
+        "#DF6844"
+      ],
+      "composition": "从蓝绿色浅海到深色陆地，地形给编队提供了定位参照。机尾拖出的白线把队形画了出来，红色射程圈又把注意力从单台机器拉到整块区域。",
+      "motion": "拉远时顺着一队飞机的尾迹找到队形，等图标接替模型后，继续追着原先的方向看。再拉近，核对哪一团图标已经进了射程。",
+      "solo": "做两档镜头。近处用带方向的三角车身，远处换成圆、方两类图标。保持队色和选中描边，在同一坐标短暂叠画两种轮廓。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/9420/?l=schinese",
+      "sourceLabel": "图 1、2 · Steam 实机图集",
+      "sourceExtra": {
+        "label": "图 3、4 · goldfries 实机评测",
+        "url": "https://www.goldfries.com/game-reviews/supreme-commander-forged-alliance-game-review/"
+      },
+      "styles": [
+        "科幻工业",
+        "风格化 3D"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9420/ss_cfdced4d9a2087cfe5834696ceb53a0ecf84751b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9420/ss_3a1e5871d376a7775751c49acc81f7dfc836321a.1920x1080.jpg",
+        "https://www.goldfries.com/images/reviews/supcommfa/reviews_supcommfa_03.jpg",
+        "https://www.goldfries.com/images/reviews/supcommfa/reviews_supcommfa_05.jpg"
+      ],
+      "captions": [
+        "机群掠过海岸，成排白色尾迹勾出编队方向",
+        "巨型步行单位发出光束，脚下散开多队小型车辆",
+        "两条红色范围圆交叠，大型单位与成群小目标交火",
+        "镜头拉到战区全貌，左侧蓝色图标群和右上方标记遥相对照"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9420/ss_cfdced4d9a2087cfe5834696ceb53a0ecf84751b.1920x1080.jpg",
+    "rtsStudy": {
+      "group": "战术与创新",
+      "order": 11,
+      "edition": "独立资料片 · 战略缩放",
+      "rule": "先挑一队正在移动的单位，记住旁边的地形。拉远到只剩图标时还能认出它吗？再拉近之前，你最想给哪一队改一道命令？"
+    },
+    "video": {
+      "id": "BV1Fx411A77N",
+      "url": "https://www.bilibili.com/video/BV1Fx411A77N/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "Little正太",
+      "title": "一地爆炸拉远以后，在大地图上有多大？",
+      "format": "多人对战 · 战略缩放 · 实机",
+      "segment": {
+        "start": 2035,
+        "end": 2065,
+        "cue": "先看近景里的爆炸。画面拉到全图，找到中间山脊和右边的紫色小点。等小点重新变成战车，再看镜头怎么跳到另一片战场。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 2035,
+            "end": 2041,
+            "label": "近距离看火力和爆炸"
+          },
+          {
+            "start": 2041,
+            "end": 2053,
+            "label": "镜头拉远，沿山脊辨认各色部队"
+          },
+          {
+            "start": 2053,
+            "end": 2065,
+            "label": "放大看紫色战车，再换到护盾附近"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-tooth-and-tail",
+    "title": "Tooth and Tail",
+    "titleEn": "Tooth and Tail",
+    "year": 2017,
+    "releaseDate": "2017-09-12",
+    "yearNote": "按 PC 版首发日收录。以常规对战的旗手、农场和兽群集结为主。",
+    "yearSourceUrl": "https://store.steampowered.com/app/286000/?l=schinese",
+    "genres": [
+      "策略",
+      "即时战略 RTS",
+      "短平快"
+    ],
+    "tags": [
+      "RTS",
+      "Tooth & Tail",
+      "牙齿与尾巴",
+      "牙齿和尾巴",
+      "牙与尾",
+      "齿与尾",
+      "牙尾战争",
+      "动物军团",
+      "旗手",
+      "集结",
+      "极简操作",
+      "像素"
+    ],
+    "mechanics": [
+      "操控旗手探路",
+      "举旗集结部队",
+      "用粮食养兵",
+      "兽穴自动补兵"
+    ],
+    "sourceLabel": "Pocketwatch Games · Andy Schatz 谈旗手指挥",
+    "sourceUrl": "https://blog.playstation.com/2016/11/03/real-time-strategy-game-tooth-and-tail-coming-to-ps4/",
+    "url": "https://store.steampowered.com/app/286000/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "你操控举旗的指挥官，亲自找敌人、选建造地点、把部队召集到身边。农场供粮，兽穴在食物充足、名额空出时自动补兵。带队冲上去前，先跑一趟看看对面是忙着盖农场，还是已经有兵等在路口。",
+    "lesson": "旗手就是会跑的鼠标。敌人已经露头，队伍还在半个屏幕外，接下来几秒要不要继续往前走？指令很短，队友赶到之前的那段路却要玩家自己掂量。",
+    "criticNote": {
+      "label": "PC Gamer · Fraser Brown 评 Tooth and Tail",
+      "url": "https://www.pcgamer.com/tooth-and-tail-review/",
+      "text": "Fraser Brown 喜欢把指挥官跑到目标旁、再按键集结的顺手感。可一旦大群动物混战，他又盼着能细管几只。这种落差很值得试，少掉的每一步操作，都得有一条足够可靠的自动行为接手。"
+    },
+    "designNote": {
+      "title": "只操控一面旗，怎样让玩家觉得整支队伍都听自己的？",
+      "sections": [
+        {
+          "heading": "侦察要把自己送过去",
+          "text": "地图每局会变，先跑出去找对手的位置很有价值。开发者建议先起农场再探路，弄清对手动向后再决定要不要早出兵。先把防御堆满，可能白白送给对方一段安心发展的时间。",
+          "sources": [
+            {
+              "label": "PlayStation.Blog · Andy Schatz 的开局建议",
+              "url": "https://blog.playstation.com/?p=194583"
+            }
+          ]
+        },
+        {
+          "heading": "让落后的那一只也能看见",
+          "text": "举旗后，离得近的部队先到，队尾还要跑一截。看一眼最慢的那只，决定旗手是再往前冲，还是停半秒等它跟上。比起在按钮上写集结耗时，队伍拉长、收拢的过程本身就很好读。",
+          "sources": [
+            {
+              "label": "Pocketwatch Games · Andy Schatz 谈旗手指挥",
+              "url": "https://blog.playstation.com/2016/11/03/real-time-strategy-game-tooth-and-tail-coming-to-ps4/"
+            },
+            {
+              "label": "PC Gamer · Fraser Brown 评 Tooth and Tail",
+              "url": "https://www.pcgamer.com/tooth-and-tail-review/"
+            }
+          ]
+        },
+        {
+          "heading": "自动补员也得吃饭",
+          "text": "兽穴能自己补足缺额，前提是还有粮。造更多农场要用钱，损失的队伍也会消耗新产出的食物。派一队出去试探后，可以先回头看家里补了多少，再决定要不要马上打第二次。",
+          "sources": [
+            {
+              "label": "PC Gamer · Fraser Brown 评 Tooth and Tail",
+              "url": "https://www.pcgamer.com/tooth-and-tail-review/"
+            },
+            {
+              "label": "PlayStation.Blog · 农场与早期进攻",
+              "url": "https://blog.playstation.com/?p=194583"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让玩家能区分部队正在赶来、已经到位和中途停下交战。",
+      "impact": "只给旗手一个集结动作时，前排很快就会挤住旗杆。玩家一旦看不见后排，往往会重复发令，反而带着前排更早撞上对手。",
+      "test": "让快慢两队分处桥两端。甲版只在举旗时闪光，乙版给还没到位的队员加短尾迹，并在旗边显示到达数量。比较玩家在第二队过桥前反复集结的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "跟上那盏灯",
+        "days": 1,
+        "keep": "用自己的位置带动整支队伍。",
+        "change": "拖着萤火灯穿过果园，松手就让附近的小虫去搬最近的果子。六十秒内把十二颗果子带回树洞。",
+        "build": "一盏灯、两种速度的小虫和三个果堆。按住时跟随，松开时采集。载货后速度减半，回到树洞自动交货。",
+        "playtest": "把大果堆放在远端，观察玩家会不会在拐角停一停，等慢虫吃到灯光再出发。"
+      },
+      {
+        "title": "面包车出发",
+        "days": 2,
+        "keep": "队伍能自动补齐，但消耗的是下一次扩张的本钱。",
+        "change": "小镇用面包招募送货员，也用面包开新烤箱。拖小车带队穿街送单，超时的送货员会离队，厨房自动招人填空。",
+        "build": "只画两条街、四个订单点和一间厨房。每五秒出一个面包，点厨房切换自动招募，攒够三个就能再开一台烤箱。",
+        "playtest": "在第二十秒同时送来两笔远单，看看玩家会不会停掉自动招募，先让一笔订单过期。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#DAA147",
+        "#9C4A2B",
+        "#394439",
+        "#4D7C9A"
+      ],
+      "composition": "麦田、泥路和火光铺成暖色背景，队伍靠高出头顶的旗帜分色。小动物身体只有几笔，散开时认轮廓，挤在一起时就看旗杆往哪儿移动。",
+      "motion": "先盯蓝旗，再找紧跟在后面的第一只和最后一只。旗帜转向时，前排先拐弯，后排拖着长尾跟上，画面里自然就有了进攻和收队的节拍。",
+      "solo": "地面压低明暗反差，给两队分别插上蓝旗、红旗。动物只画两帧跑动，旗子加一帧转向，队员的跟随间距稍微错开。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/286000/?l=schinese",
+      "sourceLabel": "Steam · 实机图集",
+      "styles": [
+        "像素艺术",
+        "卡通造型"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286000/ss_48bc6f037ef20807707918b5d364fb7b5c30b2f0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286000/ss_dba91b3d83088448427a0d010f79294673ef1bfd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286000/ss_2047b426fb329b362849952e944a7f62ed3967c4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286000/ss_6abde7644f03dadfca8074f7e3c5fbe390b2182e.1920x1080.jpg"
+      ],
+      "captions": [
+        "红旗立在麦田和池塘之间，左下方小地图标着各处队伍",
+        "两面不同颜色的旗隔水相望，动物在岸边排开",
+        "分屏对局中，两边的指挥官分别带队穿过金色田地",
+        "花园小径交叉的地方，黄旗旁的小动物停下来交谈"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286000/ss_48bc6f037ef20807707918b5d364fb7b5c30b2f0.1920x1080.jpg",
+    "rtsStudy": {
+      "group": "战术与创新",
+      "order": 12,
+      "edition": "旗手带队 · 单键集结",
+      "rule": "盯住麦田里的蓝旗。旗子先到，还是大部队先到？第一只动物开始交火时，最后一只还落在什么地方？"
+    },
+    "video": {
+      "id": "BV1mx411Q7Ve",
+      "url": "https://www.bilibili.com/video/BV1mx411Q7Ve/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "逆风笑",
+      "title": "不用框选，一面旗子怎么把整队人带出农场？",
+      "format": "旗手指挥 · 农田突击 · 实机",
+      "segment": {
+        "start": 692,
+        "end": 722,
+        "cue": "先找到麦田旁边那面小蓝旗。跟着它跑出己方建筑群，看队伍什么时候跟上，什么时候转火。进入下一片田后，观察火焰旁的蓝色标记聚到了哪里。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 692,
+            "end": 701,
+            "label": "蓝旗在己方建筑和农田间移动"
+          },
+          {
+            "start": 701,
+            "end": 712,
+            "label": "旗手穿过小路，队伍跟上接敌"
+          },
+          {
+            "start": 712,
+            "end": 722,
+            "label": "冲入下一片麦田，火力集中起来"
+          }
+        ]
+      }
+    }
+  }
+]
