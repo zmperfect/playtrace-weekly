@@ -49,7 +49,11 @@
 
 画廊中的横图可点缩略图切换，竖图并排展示。点开大图后，可点击按钮、按左右方向键或在手机上左右滑动。每张卡片附截图出处。Steam 图片按需加载预览，放大时才请求大图。《Admin》和《Riba》使用本刊实录帧，《Seam》目前只有一张已核实的作者截图。后续 Steam 周刊条目会保留原有接口返回的最多四张商店截图，标注「商店自动选图」，手选图集优先。
 
-[美术与画风 · 本期精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=美术与画风) 收录 10 款作品。点主图放大，点色块查看近似色值，播放 30 秒实机，对照配色、构图与操作提示。每段有三个可跳转的观察点。
+[美术与画风 · 美术精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=美术与画风) 收录 18 款作品。点主图放大，点色块查看近似色值，播放 30 秒实机，对照配色、构图与操作提示。每段有三个可跳转的观察点。
+
+[写实的八种风景](https://zmperfect.github.io/playtrace-weekly/#library?view=art&focus=real) 收录 8 款，每款选了 3 张带图名的 Steam 商店截图，含场景和剧情镜头。实机从 B 站原视频指定位置起播，标出的半分钟结束后原视频可能继续播放。周刊首页沿用最近一次画风选题，往期保留各自的专题。
+
+[全部写实](https://zmperfect.github.io/playtrace-weekly/#library?view=art&style=写实风格) 可切换自然、东方、电影、科幻、历史与末世六类。标签按可观察的画面特征划分，一款可以有多种，包含具有写实光照、材质或镜头的幻想作品。点「全库写实」一栏的标签会离开精选范围，保留玩法、年份等条件。用画风下拉框则只筛当前范围。
 
 [全库画廊](https://zmperfect.github.io/playtrace-weekly/#library?view=art) 可组合筛选画风、玩法、个人美术小样难度、年份和奖项，例如[像素艺术 × 动作](https://zmperfect.github.io/playtrace-weekly/#library?genre=动作&view=art&style=像素艺术)。难度只估算一个人试做卡片所述视觉效果的工作量。画风和小样建议维护在 `dist/data/art-studies.json`，其中 `games` 保存精选，`archive` 按已有游戏 ID 补充标签和练习。
 

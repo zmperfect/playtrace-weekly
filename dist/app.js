@@ -784,8 +784,9 @@ function weekly() {
   showGenreOptions(categories, {}, libraryRows);
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
+  const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
   for (const [note, label, className] of [
-    [issue.artSelection, "画风专题", "weekly-art-selection"],
+    [artSelection, "画风专题", "weekly-art-selection"],
     [issue.extraSelection, "本期加选", "weekly-extra-selection"],
     [issue.designNote, "本期设计手记", "weekly-design-note"],
     [issue.seriesSelection, "系列选读", "weekly-series-selection"]
@@ -795,7 +796,7 @@ function weekly() {
     section.append(element("span", "review-label", note.label || label));
     const title = element("h2");
     const link = element("a", "", note.title);
-    link.href = libraryUrl({ genre: note.genre, q: note.query });
+    link.href = libraryUrl({ genre: note.genre, q: note.query, view: note.view, focus: note.focus });
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));

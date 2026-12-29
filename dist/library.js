@@ -119,6 +119,8 @@ const awardEvents = new Map([
   ["The Game Awards", "The Game Awards（TGA）"]
 ]);
 const awardCategories = new Map([
+  ["Best Art Direction", "最佳美术指导"], ["Best Ongoing", "最佳持续运营游戏"],
+  ["Artistic Achievement", "美术成就"], ["Technical Achievement", "技术成就"],
   ["Animation", "最佳动画"], ["Players' Voice", "玩家之声"],
   ["Best Mobile Game", "最佳移动游戏"], ["Best RPG", "最佳角色扮演游戏"],
   ["Best Action Game", "最佳动作游戏"], ["Best Multiplayer", "最佳多人游戏"],
@@ -311,10 +313,12 @@ function libraryFilters() {
   const params = new URLSearchParams(inLibrary() ? location.hash.split("?")[1] : "");
   const status = params.get("awardStatus");
   const genre = params.get("genre") || "";
+  const gallery = genre === artTag || params.get("view") === "art";
+  const focus = genre === artTag ? "1" : params.get("focus");
   return {
     genre: genre === artTag ? "" : genreAliases.get(genre.toUpperCase()) || genre,
-    view: genre === artTag || params.get("view") === "art" ? "art" : "",
-    focus: genre === artTag || params.get("focus") === "1" ? "1" : "",
+    view: gallery ? "art" : "",
+    focus: gallery && ["1", "real"].includes(focus) ? focus : "",
     style: params.get("style") || "",
     level: params.get("level") || "",
     year: params.get("year") || "",
@@ -865,6 +869,7 @@ function filteredLibrary(filters) {
     if (filters.style && !art?.styles.includes(filters.style)) return false;
     if (filters.level && filters.level !== art?.difficulty) return false;
     if (filters.focus && !art?.order) return false;
+    if (filters.focus === "real" && art?.collection !== "real") return false;
     if (filters.genre && !genres.includes(filters.genre)) return false;
     if (filters.award && !game.awards.some(record =>
       (filters.award === "all" || record.event === filters.award) &&
@@ -878,7 +883,8 @@ function filteredLibrary(filters) {
     const reference = game.reference || {};
     const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
-      ...(art?.styles || []), art?.composition, art?.motion, art?.solo,
+      ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
+      game.video?.title, game.video?.segment?.cue,
       game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
       reference.designChallenge?.focus, reference.designChallenge?.impact, reference.designChallenge?.test,
       ...(Array.isArray(game.prototypeIdeas) ? game.prototypeIdeas.map(idea => idea?.title) : []),
@@ -922,7 +928,8 @@ function refreshLibraryResults() {
   const series = !gallery && selectionFilters.has(filters.genre);
   const selection = designPicks || newGames || series;
   const genreTitle = selection ? filters.genre || filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
-  const heading = gallery ? artTag : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
+  const galleryHeading = filters.focus === "real" ? "写实的八种风景" : artTag;
+  const heading = gallery ? galleryHeading : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   const intro = document.getElementById("library-intro");
   intro.textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";

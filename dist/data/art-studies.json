@@ -1,6 +1,1376 @@
 {
   "games": [
     {
+      "id": "ref-ghost-of-tsushima",
+      "title": "对马岛之魂",
+      "titleEn": "Ghost of Tsushima Director’s Cut",
+      "year": 2020,
+      "releaseDate": "2020-07-17",
+      "yearNote": "按原版 2020 年 7 月 17 日首发收录。导演剪辑版于 2021 年 8 月 20 日登陆 PS4 和 PS5，2024 年 5 月 16 日登陆 PC。 图集与实机采用导演剪辑版。",
+      "yearSourceUrl": "https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/",
+      "genres": [
+        "动作",
+        "潜行",
+        "叙事冒险",
+        "美术与画风"
+      ],
+      "tags": [
+        "对马岛之魂",
+        "对马战鬼",
+        "导演剪辑版",
+        "花田决斗",
+        "境井仁",
+        "开放世界",
+        "风向导航",
+        "芒草",
+        "骑马",
+        "武士",
+        "美术与画风"
+      ],
+      "mechanics": [
+        "召风辨向",
+        "绕过地形障碍",
+        "潜入或正面对决"
+      ],
+      "core": "扮演境井仁，骑马走访被占领的村落，抵达据点后可以拔刀对峙，也能绕到侧面潜入。在地图上选好下一站，召来一阵风，顺着草穗和落叶判断目标在哪边。",
+      "lesson": "风告诉你村子在哪个方向。到了崖边，你还得自己看山势，选近处的山口或远处的桥。找路时多看了一眼风景，也就多了一次改主意的机会。",
+      "sourceLabel": "Sucker Punch 特效负责人 Matt Vainio · 风如何指路",
+      "sourceUrl": "https://blog.playstation.com/2021/01/12/how-stunning-visual-effects-bring-ghost-of-tsushima-to-life/",
+      "url": "https://store.steampowered.com/app/2215430/",
+      "action": "查看 Steam 商店",
+      "criticNote": {
+        "label": "《卫报》Keza MacDonald · 用风找路的好处与局限",
+        "url": "https://www.theguardian.com/games/2020/jul/14/ghost-of-tsushima-review-samurai-thrills-kurosawa-cinematic-combat",
+        "text": "Keza MacDonald 喜欢滑过触控板就能让长草起伏、抬眼认路的设计。她也指出，沿途据点的重复感依然存在。试玩时可以分开问，能否找到路？到了下个路口还想不想绕过去看看？"
+      },
+      "designNote": {
+        "title": "同一阵风，怎样既能指路，又能留给人选路的余地？",
+        "sections": [
+          {
+            "heading": "大片草地上读出一个方向",
+            "text": "先盯近处的几株白芒草，再看整片亮色怎样越过坡面。环境团队减少了同一区域里植物的种类和纹理细节。草穗连续成片，远处的起伏就比单片叶子的朝向容易辨认。",
+            "sources": [
+              {
+                "label": "Sucker Punch 环境美术负责人 Joanna Wang · 芒草与色彩",
+                "url": "https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/"
+              }
+            ]
+          },
+          {
+            "heading": "把目的地和脚下的路分开",
+            "text": "特效团队让风直指目标，遇到岩壁也不会替玩家改道。转动镜头时，可以先看飞叶掠过哪棵树，再对照远处坡口的位置，判断沿哪条小路绕过去。",
+            "sources": [
+              {
+                "label": "Sucker Punch 特效负责人 Matt Vainio · 风如何指路",
+                "url": "https://blog.playstation.com/2021/01/12/how-stunning-visual-effects-bring-ghost-of-tsushima-to-life/"
+              },
+              {
+                "label": "《卫报》Keza MacDonald · 用风找路的好处与局限",
+                "url": "https://www.theguardian.com/games/2020/jul/14/ghost-of-tsushima-review-samurai-thrills-kurosawa-cinematic-combat"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "骑马穿过草丛时，怎样分清马蹄压倒的草和指路的风？",
+        "impact": "两种动静叠在脚边，玩家可能把自己刚跑过的方向误认成目标方向，越加速越容易错过岔路。",
+        "test": "同一条岔路跑两次。一次让草只在马身周围倒伏，另一次让远处草浪和飞叶也沿目标方向移动。比较首次转向的正确率和停马次数。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "三岔坡",
+          "days": 1,
+          "keep": "从连续摆动的草穗判断方向。",
+          "change": "每到岔路只能召风一次，选错路会绕回原点。",
+          "build": "做一张俯视小图、三个岔口、一簇反复排列的草。按键后让草按距离依次倾斜，三次选对就能送达信件。",
+          "playtest": "第一局关掉箭头，观察玩家会顺着草浪走，还是朝最近的一株草走。"
+        },
+        {
+          "title": "隔岸寻灯",
+          "days": 2,
+          "keep": "环境透露目标方位，过河路线由玩家挑。",
+          "change": "渡船只能在码头停靠，河上的漂叶指向对岸灯塔，最近的码头未必有路上山。",
+          "build": "画两岸、两个码头和一段断崖。按左右键选码头，靠岸后步行，限时一分钟点亮灯塔。",
+          "playtest": "看第二局玩家是否先沿崖边找缺口，再决定在哪儿靠岸。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#992733",
+          "#50583D",
+          "#B9B4AD",
+          "#29252C"
+        ],
+        "composition": "红花铺满脚下，远处只留一道灰白水面。暗色肩膀和刀尖越过水平线，起手就露出来了。对照第一张图，红色从头顶的树冠换到了地面。",
+        "motion": "交错时身形会重叠，分开时两人之间重新露出花田。看那条红缝的宽窄，往往比追着刀尖更容易判断间距。",
+        "solo": "画两个人形、一片红地和一条浅色水线。只做举刀、跨步、收刀三帧。把水线分别放在肩膀和脚边，请人猜出刀方向。",
+        "difficulty": "适中",
+        "source": "https://store.steampowered.com/app/2215430/",
+        "order": 1,
+        "collection": "real",
+        "styles": [
+          "写实风格",
+          "东方写实",
+          "历史写实",
+          "东方美学"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/ss_21d0dcbd4c37f7d3fadfafad3c6cd729d616ec7d.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/ss_b94e296457324be29466facc1fd93a91b6189a9b.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/ss_bd593bab36968778b95ed4a1a12ec82d2350d351.1920x1080.jpg"
+        ],
+        "captions": [
+          "红枫下的对峙",
+          "临海白草",
+          "雪中交锋"
+        ]
+      },
+      "awards": [
+        {
+          "event": "The Game Awards",
+          "year": 2020,
+          "category": "Best Art Direction",
+          "status": "winner",
+          "url": "https://thegameawards.com/rewind/year-2020"
+        }
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/ss_21d0dcbd4c37f7d3fadfafad3c6cd729d616ec7d.1920x1080.jpg",
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1DA411c7BK",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1DA411c7BK/",
+        "creator": "KG-Area21 · 原作者 The Gamer Eyes",
+        "title": "花田这么红，还能看清下一刀从哪边来吗？",
+        "format": "实机",
+        "segment": {
+          "start": 222,
+          "end": 252,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "盯住黑衣对手举刀的手。两人从水边移到青苔石旁，刀身短暂贴在一起，分开后又立刻转身追击。第二遍只看两人中间那片红花，试着预判哪一步会进入刀的距离。",
+          "moments": [
+            {
+              "start": 222,
+              "end": 233,
+              "label": "水边举刀"
+            },
+            {
+              "start": 233,
+              "end": 243,
+              "label": "交锋换位"
+            },
+            {
+              "start": 243,
+              "end": 252,
+              "label": "转身追击"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-red-dead-redemption-2",
+      "title": "荒野大镖客：救赎 2",
+      "titleEn": "Red Dead Redemption 2",
+      "year": 2018,
+      "releaseDate": "2018-10-26",
+      "yearNote": "2018 年 10 月 26 日在 PS4 和 Xbox One 首发。PC 版于 2019 年 11 月 5 日推出，同年 12 月 5 日登陆 Steam。",
+      "yearSourceUrl": "https://www.rockstargames.com/newswire/article/75o941131a48o4/Red-Dead-Redemption-2-Is-Coming-October-26th-2018",
+      "genres": [
+        "叙事冒险",
+        "动作",
+        "射击",
+        "美术与画风"
+      ],
+      "tags": [
+        "荒野大镖客2",
+        "荒野大镖客 救赎2",
+        "大表哥2",
+        "RDR2",
+        "开放世界",
+        "西部",
+        "骑马",
+        "野外遭遇",
+        "远景",
+        "美术与画风"
+      ],
+      "mechanics": [
+        "骑马探索",
+        "在马背上换装备",
+        "途中介入偶遇事件"
+      ],
+      "core": "亚瑟从帮派营地出发，骑马去镇上接活、追猎或参加抢劫。路旁一场冲突就可能打断原来的行程。可以继续赶路，也可以靠近看个究竟，先从马鞍上挑好随身武器再下马。",
+      "lesson": "远处的山口帮人记住原来的去向，近处突然出现的人或车又让人愿意停下。哪怕只偏离大路一小段，下一场追逐和当晚的落脚处都可能跟着变。",
+      "sourceLabel": "History Hit 访谈 · Rockstar 美术总监 Joshua Bass 谈城镇间距与地形",
+      "sourceUrl": "https://www.historyhit.com/gaming/red-dead-redemption-2-interview-bringing-the-frontier-to-life/",
+      "url": "https://store.steampowered.com/app/1174180/",
+      "action": "查看 Steam 商店",
+      "criticNote": {
+        "label": "《卫报》Keza MacDonald · 一次没能按计划完成的狩猎",
+        "url": "https://www.theguardian.com/games/2018/oct/25/red-dead-redemption-2-review-western-playstation-xbox-rockstar",
+        "text": "Keza MacDonald 原本想去猎一头公羊，半路碰上劫火车，后来被一路追到陌生地带，索性在铁路旁扎营。看这段经历，值得记下每一次改道的原因，以及改道以后还能做什么。"
+      },
+      "designNote": {
+        "title": "骑马翻过一道坡，玩家为什么会主动放慢速度？",
+        "sections": [
+          {
+            "heading": "先让远山露出来，再让近路消失",
+            "text": "Joshua Bass 提到，团队反复调整城镇之间的间隔与地势起伏。看骑手下坡时，近处的路怎样被草坡截断，远处山脊又能保留多久。只要还认得那道山口，暂时离开道路也有方向感。",
+            "sources": [
+              {
+                "label": "History Hit 访谈 · Rockstar 美术总监 Joshua Bass 谈城镇间距与地形",
+                "url": "https://www.historyhit.com/gaming/red-dead-redemption-2-interview-bringing-the-frontier-to-life/"
+              }
+            ]
+          },
+          {
+            "heading": "给路边的事留出反应时间",
+            "text": "骑马时，近处树干很快滑出画面，远处的人影却能停留好几秒。试着从第一次看见人影数到策马经过。玩家得在这段时间里看清动静，决定要不要下马、带什么过去。",
+            "sources": [
+              {
+                "label": "GamesBeat 访谈 · Rob Nelson 谈马背上的装备和行动节奏",
+                "url": "https://gamesbeat.com/red-dead-redemption-a-deep-dive-into-rockstars-game-design/"
+              },
+              {
+                "label": "《卫报》Keza MacDonald · 一次没能按计划完成的狩猎",
+                "url": "https://www.theguardian.com/games/2018/oct/25/red-dead-redemption-2-review-western-playstation-xbox-rockstar"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "同一个路边事件，怎样让慢骑的人觉得自然，快马经过的人也来得及停下？",
+        "impact": "出现太迟时，玩家刚看出路边有人，马已经冲过岔路。事件放得太远又会变成一团难辨的暗点。",
+        "test": "在同一段山路放一辆受困的货车。让玩家慢骑和疾驰各过一次，记下首次松开加速的位置。再把车前的弯道拉直一小段，看疾驰时能否在岔路前停住。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "最后一班邮车",
+          "days": 1,
+          "keep": "疾驰途中自己决定是否为陌生人停下。",
+          "change": "骑手要在日落前送到一封信。三处路口都有人招手，只有一位能指出近道。",
+          "build": "画一条横向滚动的路、三个人影和一座远山。按住加速，松开滑行，停在人物身边打听，计时四十五秒。",
+          "playtest": "记录玩家在哪一处开始减速。把招手提前半秒，看冲过头的次数是否减少。"
+        },
+        {
+          "title": "山口照相馆",
+          "days": 2,
+          "keep": "借远景辨认方向，离开主路去寻找沿途景物。",
+          "change": "出发前只能看一次山景照片。沿途选择上坡或下坡，找到两座山峰恰好夹住钟楼的机位。",
+          "build": "用三层剪影做横向视差，两个岔口切换观察高度，按快门比对山峰和塔尖的位置。",
+          "playtest": "第一次拍偏后，玩家会主动换高度还是原地反复按快门？观察他能否说出哪一层景物移得最快。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#B8CBD0",
+          "#778888",
+          "#B08C54",
+          "#332820"
+        ],
+        "composition": "远山偏蓝灰，近处草坡和土路偏暖。马背和骑手在画面下方形成一块深色，前面留出大片天空和将要经过的路。",
+        "motion": "镜头随马背起伏，近处树干滑得很快，远处的亮坡却一直留在视野里。靠近以后，鹿角从背景里分出来，追踪也变成了近身操作。",
+        "solo": "做横向赶路小样，用三层剪影画山、坡和栅栏，远山淡、近栏移动快。先让小车赶路，省去马匹步态动画。",
+        "difficulty": "友好",
+        "source": "https://store.steampowered.com/app/1174180/",
+        "order": 2,
+        "collection": "real",
+        "styles": [
+          "写实风格",
+          "自然写实",
+          "历史写实"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg"
+        ],
+        "captions": [
+          "金色田野",
+          "夜河灯火",
+          "风雪追踪"
+        ]
+      },
+      "awards": [
+        {
+          "event": "The Game Awards",
+          "year": 2018,
+          "category": "Best Narrative",
+          "status": "winner",
+          "url": "https://thegameawards.com/rewind/year-2018"
+        }
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg",
+      "video": {
+        "provider": "bilibili",
+        "id": "BV11a4y1s7CW",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV11a4y1s7CW/",
+        "creator": "鸡龜蓇滚羹",
+        "title": "从树荫骑到亮坡，什么时候能认出驼鹿？",
+        "format": "实机",
+        "segment": {
+          "start": 65,
+          "end": 95,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "从骑手前面那块亮草地找起。穿过树影，切出工具轮盘，再往坡下看。先找一对分叉的角，再看骑手怎样拉近距离，下马朝驼鹿靠近。",
+          "moments": [
+            {
+              "start": 65,
+              "end": 74,
+              "label": "沿林坡下行"
+            },
+            {
+              "start": 74,
+              "end": 83,
+              "label": "切换工具"
+            },
+            {
+              "start": 83,
+              "end": 95,
+              "label": "近看鹿角"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-where-winds-meet",
+      "title": "燕云十六声",
+      "titleEn": "Where Winds Meet",
+      "year": 2024,
+      "releaseDate": "2024-12-27",
+      "yearNote": "按国服 PC 版 2024 年 12 月 27 日公测收录。国际版于 2025 年 11 月 14 日登陆 Steam 和 PS5。",
+      "yearSourceUrl": "https://www.yysls.cn/news/official/20241227/37780_1202836.html",
+      "genres": [
+        "动作",
+        "角色扮演",
+        "动作角色扮演",
+        "叙事冒险",
+        "美术与画风"
+      ],
+      "tags": [
+        "燕云",
+        "武侠",
+        "开放世界",
+        "轻功",
+        "飞檐走壁",
+        "清河",
+        "开封",
+        "屋脊",
+        "美术与画风"
+      ],
+      "mechanics": [
+        "轻功越障",
+        "沿墙跑动",
+        "探索偷师学武"
+      ],
+      "core": "从清河走进开封，循线索访人、探洞、偷师学武，再用学来的招式应付江湖对手。赶路也能动手选路线，沿街走进院门，或借墙起身，翻过屋脊直接落进院内。",
+      "lesson": "同一排屋子，从街面看是挡路的院墙，登高之后就成了一串可以接着跑的屋顶。学会走壁后，回到旧街也能发现新的走法。",
+      "sourceLabel": "EverStone Studio · 清河旷野与开封街市",
+      "sourceUrl": "https://blog.playstation.com/2025/11/07/where-winds-meet-dive-deeper-into-gameplay-and-story-details/",
+      "url": "https://store.steampowered.com/app/3564740/",
+      "action": "查看 Steam 商店",
+      "criticNote": {
+        "label": "GamesRadar+ 的 James Daly · 试飞、走壁与屋顶任务",
+        "url": "https://www.gamesradar.com/games/action-rpg/i-played-where-winds-meet-and-fell-in-love-with-the-rpgs-open-world-so-fast-i-could-barely-pay-attention-to-any-of-the-missions/",
+        "text": "James Daly 试玩时总想离开任务路线去爬墙、飞越城镇。有个支线恰好要求飞过一座小屋，够到能打碎的物件。做小关卡时，可以把目标放在越过屋脊的一刻才看得见的位置。"
+      },
+      "designNote": {
+        "title": "从清河飞入城镇，眼睛该追着哪条线走？",
+        "sections": [
+          {
+            "heading": "在旷野里先选一个想去的地方",
+            "text": "清河的平地和村落之间有大片空隙。远山颜色浅，树丛和村舍的轮廓更深。起身前先选一个伸出树冠的屋顶，等视点升高，再看河岸和院落怎样围住它。",
+            "sources": [
+              {
+                "label": "EverStone Studio · 清河旷野与开封街市",
+                "url": "https://blog.playstation.com/2025/11/07/where-winds-meet-dive-deeper-into-gameplay-and-story-details/"
+              },
+              {
+                "label": "《燕云十六声》官网 · 清河探索、偷师与武学奇术",
+                "url": "https://www.yysls.cn/news/official/20241227/37780_1202836.html"
+              }
+            ]
+          },
+          {
+            "heading": "到了街里，把视线从远楼移到近檐",
+            "text": "开封屋顶密集，远处较高的楼能帮人记住大方向，下一步却取决于近处檐口的高度。观察一次飞越，最有用的是刚过屋脊、前方落点第一次露出来的那一刻。",
+            "sources": [
+              {
+                "label": "EverStone Studio · 清河旷野与开封街市",
+                "url": "https://blog.playstation.com/2025/11/07/where-winds-meet-dive-deeper-into-gameplay-and-story-details/"
+              },
+              {
+                "label": "GamesRadar+ 的 James Daly · 试飞、走壁与屋顶任务",
+                "url": "https://www.gamesradar.com/games/action-rpg/i-played-where-winds-meet-and-fell-in-love-with-the-rpgs-open-world-so-fast-i-could-barely-pay-attention-to-any-of-the-missions/"
+              },
+              {
+                "label": "Steam 商店 · 屋顶跑酷与轻功移动",
+                "url": "https://store.steampowered.com/app/3564740/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "两层深色瓦顶在镜头里连成一片时，怎样在起跳前看清屋顶之间的空隙？",
+        "impact": "玩家以为能直接跑过去，迈出一步才发现脚下是巷子。高速移动时，等镜头越过檐口再补跳往往已经太晚。",
+        "test": "固定相机和跳距，先让相邻瓦面一样暗，再只给近侧檐口留一线亮边、把巷底压暗。请试玩者在起跳前指出落点，记录误踩空隙的次数。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "飞檐送帖",
+          "days": 1,
+          "keep": "先看屋脊的间距，再决定什么时候起跳。",
+          "change": "屋顶自动向左移动，每次落地只恢复一次空中借力。短巷直接跳，宽巷要把借力留到半空。",
+          "build": "做六段高矮不同的瓦顶和一个跑动剪影，按键起跳，再按一次向前冲，落到最后一座灯楼送出帖子。",
+          "playtest": "去掉落点标记，比较有无檐口亮边时，玩家第一次跨过宽巷的成功率。"
+        },
+        {
+          "title": "隔墙听铃",
+          "days": 2,
+          "keep": "切换街面和屋顶视角，发现原来被遮住的院落。",
+          "change": "三处庭院只有一处挂了风铃。站在街上只能听到铃声，登上屋顶才能看见哪串红穗在动。",
+          "build": "做一张斜俯视街景，三堵院墙和两个登高点。按键切换视点，每个高点只看清两处院落，选一处跳入。",
+          "playtest": "关掉任务箭头，观察玩家第一次没看见红穗时，能否主动换到另一个高点。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#DADAC9",
+          "#869684",
+          "#394B47",
+          "#A65336"
+        ],
+        "composition": "远山被雾压成几层浅灰，近处的崖石和草木更深。图集从水面、雨雾切到夜市，试着在三种明暗里找出人物的轮廓。",
+        "motion": "飞行前半程靠远山定朝向，镜头下压以后，土路的宽度和草地纹理开始提示高度。落地前留意草叶在画面里变大的速度。",
+        "solo": "用三层山影和一条弯路做滑翔小样。接近地面时才显示草丛，试试只靠这个变化，玩家能否把人落到路边。",
+        "difficulty": "适中",
+        "source": "https://store.steampowered.com/app/3564740/",
+        "order": 3,
+        "collection": "real",
+        "styles": [
+          "写实风格",
+          "东方写实",
+          "自然写实",
+          "东方美学"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/e17be0634853afcf964396a676685bc7ac0c66e1/ss_e17be0634853afcf964396a676685bc7ac0c66e1.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/d5b95cde85b34780cff0acae35b6415a812a315e/ss_d5b95cde85b34780cff0acae35b6415a812a315e.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/d93800481243abbdb900ef7a38f521a2d81efb0c/ss_d93800481243abbdb900ef7a38f521a2d81efb0c.1920x1080.jpg"
+        ],
+        "captions": [
+          "踏水而行",
+          "烟雨渡口",
+          "灯市夜游"
+        ]
+      },
+      "awards": [],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/e17be0634853afcf964396a676685bc7ac0c66e1/ss_e17be0634853afcf964396a676685bc7ac0c66e1.1920x1080.jpg",
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1aFqvYnEoC",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1aFqvYnEoC/",
+        "creator": "Tsuliu",
+        "title": "轻功飞得这么高，什么时候开始找落脚点？",
+        "format": "实机",
+        "segment": {
+          "start": 48,
+          "end": 78,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "先看远处的山脊，再看身边掠过的石壁和花树。角色张开双臂，镜头从平视压到俯视，水边那条土路一下子近了，最后落进草里。",
+          "moments": [
+            {
+              "start": 48,
+              "end": 59,
+              "label": "掠过山崖"
+            },
+            {
+              "start": 59,
+              "end": 68,
+              "label": "展臂滑行"
+            },
+            {
+              "start": 68,
+              "end": 78,
+              "label": "俯冲落草"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-death-stranding-2",
+      "title": "死亡搁浅 2：冥滩之上",
+      "titleEn": "Death Stranding 2: On the Beach",
+      "year": 2025,
+      "releaseDate": "2025-06-26",
+      "yearNote": "2025 年 6 月 26 日在 PS5 正式发售，PC 版于 2026 年 3 月 19 日推出。",
+      "yearSourceUrl": "https://www.playstation.com/en-us/games/death-stranding-2-on-the-beach/",
+      "genres": [
+        "动作",
+        "叙事冒险",
+        "潜行",
+        "美术与画风"
+      ],
+      "tags": [
+        "死亡搁浅2",
+        "小岛秀夫",
+        "小岛工作室",
+        "山地徒步",
+        "负重平衡",
+        "路线规划",
+        "自然景观",
+        "地形扫描",
+        "异步协作",
+        "写实风格",
+        "美术与画风"
+      ],
+      "mechanics": [
+        "分配负重",
+        "扫描地形",
+        "搭桥通行",
+        "共享设施"
+      ],
+      "core": "接单后先决定带多少货、怎么摆，再选一条能把货完好送到的路。徒步时扫描脚下的碎石与河床，背包往一边倒就要稳住。把沿途的据点接入网络，还能用上其他玩家建的桥和充电设施。",
+      "lesson": "去的时候，光过一条河就得沿岸找半天浅滩。回头再来，桥已经架好了。玩家知道这座桥省了多少力气，也就有理由替下一位路人修一段路。",
+      "sourceLabel": "PlayStation 入门指南 · 扫描地形、分配负重与共享设施",
+      "sourceUrl": "https://www.playstation.com/en-gb/games/death-stranding-2-on-the-beach/death-stranding-2-on-the-beach-guide/",
+      "url": "https://store.steampowered.com/app/3280350/",
+      "action": "查看 Steam 商店",
+      "criticNote": {
+        "label": "PC Gamer · Wes Fenlon 的 PC 版评测",
+        "url": "https://www.pcgamer.com/games/action/death-stranding-2-on-the-beach-review/",
+        "text": "Wes Fenlon 写道，他在黄昏把卡车停到据点，接入网络后，刚走过的荒地上突然出现了其他玩家造的桥、发电机和避雨亭。可以留意一下，接通前后，自己看向远处时最先找的东西变了没有。"
+      },
+      "designNote": {
+        "title": "同一段山路，为什么去程和回程会选两条线？",
+        "sections": [
+          {
+            "heading": "远看山口，近看脚下",
+            "text": "先沿着山脊的轮廓找一处低口，再把视线移到脚边。背着高高一摞货箱走到碎石坡前，原本很短的一段直线可能得拐好几个弯。可以先猜哪里容易失足，再开扫描核对。",
+            "sources": [
+              {
+                "label": "PlayStation 实机试玩 · 墨西哥山脊、落石与涨水",
+                "url": "https://blog.playstation.com/2025/05/08/death-stranding-2-on-the-beach-hands-on-report/"
+              },
+              {
+                "label": "PlayStation 入门指南 · 扫描地形、分配负重与共享设施",
+                "url": "https://www.playstation.com/en-gb/games/death-stranding-2-on-the-beach/death-stranding-2-on-the-beach-guide/"
+              }
+            ]
+          },
+          {
+            "heading": "让修桥的价值留在地形上",
+            "text": "记住第一次绕开河道时，自己多走了哪一截。等网络连通，再从同样的高度看过去，桥面把两处原本分开的岸坡连成了一条路。试着估计一下，现在多背两箱货值不值。",
+            "sources": [
+              {
+                "label": "PC Gamer · Wes Fenlon 的 PC 版评测",
+                "url": "https://www.pcgamer.com/games/action/death-stranding-2-on-the-beach-review/"
+              },
+              {
+                "label": "小岛工作室 · PC 版发行说明",
+                "url": "https://blog.playstation.com/2026/02/12/death-stranding-2-on-the-beach-launches-on-pc-march-19/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "山坡上到处都是碎石，怎样让玩家看出哪一段真的会绊倒人？",
+        "impact": "如果长得相似的两块石头，一块能踩，一块会让人摔倒，玩家只好一路反复扫描，很难抬头看远处的路线。",
+        "test": "在同一段斜坡上固定三处险点。一版让所有石头都露出尖角，另一版只给险点加明显的高低差和投影。先关掉扫描请人指路，再开放扫描，比较误判次数。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "端水下坡",
+          "days": 1,
+          "keep": "远处看着很近，走到脚下才发现要为负重绕路。",
+          "change": "端一盆水下坡，转向太急或压过石头都会洒水。终点只按剩水量计分，但四十秒后关门。",
+          "build": "俯视画两条长度不同的山道，方向键移动，给水面一个会回摆的倾角。摆三块石头和一个急弯，过线时量剩水。",
+          "playtest": "让同一个人端半盆和满盆各走一次，观察他会在哪个弯口主动换路。"
+        },
+        {
+          "title": "返程便桥",
+          "days": 2,
+          "keep": "走过一次难路，才知道设施放在哪里最省事。",
+          "change": "只带一块木板，去程可以把它架在任意一条窄沟上。回程要推一辆过不了台阶的小车，木板也不能搬走。",
+          "build": "用方格铺两条沟、一段台阶和一条远路。空手走到仓库后自动换成推车，两趟合计步数越少越好。",
+          "playtest": "第二局看玩家会不会放弃离起点最近的空隙，先替返程留好能推车的路。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#B6CFD3",
+          "#DEAF3F",
+          "#715C47",
+          "#24363C"
+        ],
+        "composition": "大块灰蓝山体和褐色岩面把人衬得很小。截图里先用背上的货箱量山有多高，播放时再看亮黄色边箱怎样把视线拉回车身。",
+        "motion": "蓝色扫描标记沿着地形铺开，坡度一下就显出来。入水后轮边的白浪接替了标记，告诉你车轮还没回到干地。",
+        "solo": "搭一块有石滩和浅水的斜坡。小车按键发出一圈贴地的亮点，轮子进水时加两道白线。关掉小地图，让人挑一条能上岸的路。",
+        "difficulty": "适中",
+        "source": "https://store.steampowered.com/app/3280350/",
+        "order": 4,
+        "collection": "real",
+        "styles": [
+          "写实风格",
+          "自然写实",
+          "科幻写实",
+          "末世写实",
+          "科幻工业"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/bd110a9cea11491856671de276441b37449734b6/ss_bd110a9cea11491856671de276441b37449734b6.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/99082fa59d440ef484fe832278e66058510dd54c/ss_99082fa59d440ef484fe832278e66058510dd54c.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/702c9ed8dc25f26be07539cd5cfb9f08046d210a/ss_702c9ed8dc25f26be07539cd5cfb9f08046d210a.1920x1080.jpg"
+        ],
+        "captions": [
+          "雪山跋涉",
+          "水岸远途",
+          "巨物压境"
+        ]
+      },
+      "awards": [
+        {
+          "event": "BAFTA Games Awards",
+          "year": 2026,
+          "category": "Artistic Achievement",
+          "status": "winner",
+          "url": "https://www.bafta.org/awards/games/?award-year=2026"
+        }
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/bd110a9cea11491856671de276441b37449734b6/ss_bd110a9cea11491856671de276441b37449734b6.1920x1080.jpg",
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1TV3qzbERd",
+        "page": 2,
+        "url": "https://www.bilibili.com/video/BV1TV3qzbERd/?p=2",
+        "creator": "pan0112",
+        "title": "载着一车货，怎么边骑边看出河岸哪段好走？",
+        "format": "第 2 集 · 实机",
+        "segment": {
+          "start": 566,
+          "end": 596,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "盯住车尾两侧的黄箱。摩托离开遮蔽处，蓝色扫描波扫过碎石和坡面。顺着地上的点线看车头怎么转，再看轮边白色水花何时消失。",
+          "moments": [
+            {
+              "start": 566,
+              "end": 573,
+              "label": "载货出发"
+            },
+            {
+              "start": 573,
+              "end": 587,
+              "label": "扫描坡地"
+            },
+            {
+              "start": 587,
+              "end": 596,
+              "label": "涉水上岸"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-cyberpunk-2077",
+      "title": "赛博朋克 2077",
+      "titleEn": "Cyberpunk 2077",
+      "year": 2020,
+      "releaseDate": "2020-12-10",
+      "yearNote": "本篇收录 2020 年 12 月 10 日发行的本体。2023 年推出的《往日之影》是资料片。",
+      "yearSourceUrl": "https://www.cdprojekt.com/en/media/news/cyberpunk-2077-is-out-now/",
+      "genres": [
+        "角色扮演",
+        "动作角色扮演",
+        "射击",
+        "潜行",
+        "美术与画风"
+      ],
+      "tags": [
+        "赛博朋克2077",
+        "夜之城",
+        "第一人称",
+        "开放世界",
+        "义体",
+        "快速破解",
+        "霓虹光效",
+        "城市夜景",
+        "写实风格",
+        "美术与画风"
+      ],
+      "mechanics": [
+        "接取委托",
+        "改装义体",
+        "快速破解",
+        "多路线潜入"
+      ],
+      "core": "在夜之城扮演雇佣兵 V，接委托、打听线索，用报酬更换武器和义体。进入一处戒备森严的仓库，可以先找侧门，装了网络接入仓还能让监控停机、干扰守卫视线，或者直接持枪突入。",
+      "lesson": "第一次经过路口，你也许只记得楼上的霓虹广告。接到潜入委托后再回来，才发现招牌下的巷子通向后门，拐角还有能被你利用的摄像头。熟悉一个街区也能帮你完成任务。",
+      "sourceLabel": "CD PROJEKT RED · 关卡设计师谈路线选择和环境引导",
+      "sourceUrl": "https://www.cdprojektred.com/en/blog/188/paths-and-possibilities-the-art-of-level-design-transcript-included",
+      "url": "https://store.steampowered.com/app/1091500/",
+      "action": "查看 Steam 商店",
+      "criticNote": {
+        "label": "PC Gamer · James Davenport 的首发版评测",
+        "url": "https://www.pcgamer.com/cyberpunk-2077-review/",
+        "text": "James Davenport 写过自己在日本街闲逛的经历，从高楼上的动态广告一路看到高架桥下的摊位。他也发现，一旦习惯了关摄像头、干扰敌人视线再近身，目标不同的委托也容易打得很像。"
+      },
+      "designNote": {
+        "title": "满街都是发光招牌，怎么让玩家看见一扇侧门？",
+        "sections": [
+          {
+            "heading": "同一个路口，分两次看",
+            "text": "第一次抬头找最醒目的大招牌，用它记住自己在哪条街。第二次把视线压到行人的高度，沿雨棚下的灯和店面之间的空隙找入口。试着转身走远，再凭那块招牌找回来。",
+            "sources": [
+              {
+                "label": "PC Gamer · James Davenport 的首发版评测",
+                "url": "https://www.pcgamer.com/cyberpunk-2077-review/"
+              },
+              {
+                "label": "CD PROJEKT RED · 关卡设计师谈路线选择和环境引导",
+                "url": "https://www.cdprojektred.com/en/blog/188/paths-and-possibilities-the-art-of-level-design-transcript-included"
+              }
+            ]
+          },
+          {
+            "heading": "摄像头既会暴露你，也给你一个机会",
+            "text": "先从墙角看摄像头朝向，估计从哪里经过会被发现。再打开扫描，看看哪些设备能被破解。原本要避开的那一角，现在可能是发起潜入最方便的位置。",
+            "sources": [
+              {
+                "label": "PC Gamer · James Davenport 的首发版评测",
+                "url": "https://www.pcgamer.com/cyberpunk-2077-review/"
+              },
+              {
+                "label": "CD PROJEKT RED · 2.0 更新中的快速破解调整",
+                "url": "https://www.cyberpunk.net/en/news/49060/update-2-0"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "同一条街既要让人想停下来看，又要能在追逐中迅速辨认入口，灯该放在哪里？",
+        "impact": "如果出入口和广告一样大、一样亮，玩家跑近以后容易错过拐弯。把入口孤零零地打亮，又会让其他店面失去可信度。",
+        "test": "用同一段街道跑两次。第一版把灯都挂在楼上，第二版沿可通行的门框补一圈窄光，保持总亮度接近。记录玩家错过入口几次，再问他靠什么认出了这条街。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "雨夜找店",
+          "days": 1,
+          "keep": "远处用大招牌辨方向，走近靠店面细节定位。",
+          "change": "只给看三秒钟顾客拍的门口照片，随后要从六间店里找到送餐地点。相邻两家共用一块大灯牌。",
+          "build": "两条横向街道加一个路口，画三种楼顶标志和六种门灯。左右移动，路口按上换街，三十秒内按键交餐。",
+          "playtest": "第一轮结束后打乱店招文字，保留颜色和位置，看玩家能否靠远近两层线索走回去。"
+        },
+        {
+          "title": "临时熄灯",
+          "days": 2,
+          "keep": "找到街边的设备，就能主动改变潜入路线。",
+          "change": "关掉一段电路能让摄像头停机五秒，出口指示灯也会跟着灭。玩家得先记住路，再决定何时断电。",
+          "build": "用俯视方格画一间仓库，两台旋转摄像头、一处开关和两道外观相似的门。记住亮灯的门，断电后带着包裹从那里撤离。进入监控范围就重来。",
+          "playtest": "让出口每局换边。记录玩家第一次按开关之前，有没有先绕到能看到两扇门的角落。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#101A2A",
+          "#156C81",
+          "#FC427F",
+          "#FFBE59"
+        ],
+        "composition": "夜之城的街景里，冷蓝色高楼挤在街道两侧，洋红招牌和橙黄店灯分布在不同高度。地面的反光把视线从高处拉回行人脚边。",
+        "motion": "扫描把烈日下的路面压成青色，目标轮廓亮红，菜单退到两侧。切回正常视野后尘土、阳光和车身一起抢眼，重新扫描就能体会这层颜色替你省了多少搜索时间。",
+        "solo": "画一条逆光公路，放三个移动的人影和两辆车。按住扫描键时只换底色、描红目标，松开恢复。比较开关扫描后再次点中同一个人的用时。",
+        "difficulty": "适中",
+        "source": "https://store.steampowered.com/app/1091500/",
+        "order": 5,
+        "collection": "real",
+        "styles": [
+          "写实风格",
+          "科幻写实",
+          "霓虹光效",
+          "科幻工业"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/ss_b529b0abc43f55fc23fe8058eddb6e37c9629a6a.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/ss_429db1d013a0366417d650d84f1eff02d1a18c2d.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/ss_9284d1c5b248726760233a933dbb83757d7d5d95.1920x1080.jpg"
+        ],
+        "captions": [
+          "霓虹街巷",
+          "低角度日光",
+          "夜行机车"
+        ]
+      },
+      "awards": [
+        {
+          "event": "The Game Awards",
+          "year": 2023,
+          "category": "Best Ongoing",
+          "status": "winner",
+          "url": "https://thegameawards.com/rewind/year-2023"
+        }
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/ss_b529b0abc43f55fc23fe8058eddb6e37c9629a6a.1920x1080.jpg",
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1wr421G7Ji",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1wr421G7Ji/",
+        "creator": "谢谢休息阿瓦隆",
+        "title": "同一条公路，打开扫描器以后你会先看哪里？",
+        "format": "实机",
+        "segment": {
+          "start": 24,
+          "end": 54,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "先看路中间的敌人，红色标记随准星换目标，左栏是可选的快速破解。扫描界面退去的瞬间，车辆翻起，路面又变成暖色。再进扫描，试着立刻找回刚才的人。",
+          "moments": [
+            {
+              "start": 24,
+              "end": 33,
+              "label": "扫描公路"
+            },
+            {
+              "start": 33,
+              "end": 43,
+              "label": "切换破解目标"
+            },
+            {
+              "start": 43,
+              "end": 54,
+              "label": "退出再扫描"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-the-last-of-us-part-i",
+      "title": "最后生还者 第一部",
+      "titleEn": "The Last of Us Part I",
+      "year": 2022,
+      "releaseDate": "2022-09-02",
+      "yearNote": "本篇收录 2013 年原作的重制版《第一部》，2022 年 9 月 2 日先在 PS5 发售，2023 年 3 月 28 日登陆 PC。",
+      "yearSourceUrl": "https://www.playstation.com/en-us/games/the-last-of-us-part-i/",
+      "genres": [
+        "动作",
+        "潜行",
+        "射击",
+        "叙事冒险",
+        "美术与画风"
+      ],
+      "tags": [
+        "最后生还者",
+        "美国末日",
+        "顽皮狗",
+        "生存冒险",
+        "末日废墟",
+        "投掷诱敌",
+        "自然光",
+        "环境叙事",
+        "写实风格",
+        "美术与画风"
+      ],
+      "mechanics": [
+        "搜集物资",
+        "投掷诱敌",
+        "借掩体潜行",
+        "临时制作"
+      ],
+      "core": "乔尔护送艾莉穿过废弃城区，沿途翻找物资、制作工具。遇到靠声音追踪的循声者，先听它在哪儿，再把瓶子扔向远处，趁它转身摸过去。要是绕去搜旁边那间屋，就得再想一条安全的退路。",
+      "lesson": "扔出一个瓶子能换来几秒空当。穿过走廊就能离开，可窗边那只还没翻过的抽屉离你也只有两步。越是缺物资，越容易在已经安全的时候冒一次险。",
+      "sourceLabel": "顽皮狗美术总监 Erick Pangilinan · 隔离区与比尔小镇的光线",
+      "sourceUrl": "https://www.naughtydog.com/blog/the_last_of_us_part_i_hbo_show_bills_town_boston_qz",
+      "url": "https://store.steampowered.com/app/1888930/",
+      "action": "查看 Steam 商店",
+      "criticNote": {
+        "label": "Ars Technica · Sam Machkovech 的 PS5 重制版评测",
+        "url": "https://arstechnica.com/gaming/2022/08/the-last-of-us-pt-1-remake-review-higher-fidelity-blood-sweat-and-tears/",
+        "text": "Sam Machkovech 注意到，重制版里感染者的声音和身体反应更容易对应起来。慢慢靠近时，玩家能从对方的反应中察觉，再挪一步可能就会暴露。"
+      },
+      "designNote": {
+        "title": "看上去很安静的街道，怎么让人主动放慢脚步？",
+        "sections": [
+          {
+            "heading": "树长进街道以后",
+            "text": "隔离区有硬直的墙面和偏冷的天光。到了比尔的小镇，暖光穿过树木照进街道。留意藤蔓、围墙和车身之间的缝隙，绿色把地方衬得很安静，也让你没法一眼看清拐角。",
+            "sources": [
+              {
+                "label": "顽皮狗美术总监 Erick Pangilinan · 隔离区与比尔小镇的光线",
+                "url": "https://www.naughtydog.com/blog/the_last_of_us_part_i_hbo_show_bills_town_boston_qz"
+              },
+              {
+                "label": "PlayStation · 重制版场景、动画与掩体行为",
+                "url": "https://blog.playstation.com/2022/07/21/how-naughty-dog-rebuilt-the-last-of-us-part-i/"
+              }
+            ]
+          },
+          {
+            "heading": "等它真的转身",
+            "text": "瓶子落地时，先别急着冲。听碎裂声来自哪一边，再看感染者的肩膀和脚步转向哪里。把“听见了”和“已经让开路了”分成两个时刻，玩家就能自己选出发的那一秒。",
+            "sources": [
+              {
+                "label": "PlayStation 原作试玩 · 用玻璃瓶引开循声者",
+                "url": "https://blog.playstation.com/archive/2013/02/06/hands-on-with-the-last-of-us/"
+              },
+              {
+                "label": "Ars Technica · Sam Machkovech 的 PS5 重制版评测",
+                "url": "https://arstechnica.com/gaming/2022/08/the-last-of-us-pt-1-remake-review-higher-fidelity-blood-sweat-and-tears/"
+              },
+              {
+                "label": "PlayStation · PC 版的搜刮与空间音效",
+                "url": "https://blog.playstation.com/?p=376915"
+              },
+              {
+                "label": "顽皮狗 · 2013 年原作首发公告",
+                "url": "https://www.naughtydog.com/blog/the_last_of_us_launch_day_and_midnight_openings"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "室内很暗，怎么让人看清敌人刚刚是停下来听，还是已经朝声音走去？",
+        "impact": "如果转身动作被暗处的家具挡住，玩家会在瓶子碎掉时立刻冲出去。失误后，他很难判断自己是动早了，还是把瓶子扔近了。",
+        "test": "固定巡逻路线和瓶子落点，先让敌人从一面暗墙前经过，再在它转身的位置加一条窗光。让试玩者在自己认为能穿过走廊时按键，比较提前出发的次数。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "走廊里的回声",
+          "days": 1,
+          "keep": "用声音把守卫引开，还要等它真正让出通道。",
+          "change": "守卫会先转头，听见第二次响声才走过去。你只有两颗弹珠，要让它离开走廊足够久。",
+          "build": "俯视画一条走廊和两间侧室，鼠标点地扔弹珠，方向键走路。守卫用扇形表示朝向，停一步再跟着第二声走，碰到视野就重试。",
+          "playtest": "第二轮隐藏扇形，只留头部朝向和脚步，观察玩家能否在守卫转身后多等一拍。"
+        },
+        {
+          "title": "停电前的药柜",
+          "days": 2,
+          "keep": "出口已经能走，搜一间侧室还能多带走一点物资。",
+          "change": "窗外的灯每四秒扫过药柜一次。亮时能看清药品标签，巡逻员也看得见你，得先记下位置再摸黑取药。",
+          "build": "画一排六只抽屉、两处遮挡和一道移动光带。站在遮挡后能看标签，走到柜前按键取药，二十秒内带至少一瓶指定药品离开。",
+          "playtest": "第一次拿对后提前打开出口，看玩家会不会再等一轮灯光拿第二瓶，并问他下次敢多走几步。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#242D2B",
+          "#606949",
+          "#9C8871",
+          "#EBD9AF"
+        ],
+        "composition": "小镇街道上，灰褐墙面和旧车被深浅不一的绿色切开，阳光落在草地和窗沿，阴影里的门洞仍保留清晰的轮廓。",
+        "motion": "木桌挡住了近处的大半画面，窗光却把远处的空地照得很清楚。刚从桌角探出去时，留意镜头里多出来的那段路。它提示暴露的距离。",
+        "solo": "只做一间废屋，用暗墙、暖色窗光和两丛叶影分层。让守卫转身时经过亮墙，优先画清肩线和脚步。",
+        "difficulty": "适中",
+        "source": "https://store.steampowered.com/app/1888930/",
+        "order": 6,
+        "collection": "real",
+        "styles": [
+          "写实风格",
+          "末世写实",
+          "电影写实"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_8cd55ab975b2e47f4d4d9a0da4ae6948040ef807.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_f4829000d3677a9b5b2f234482a7deff12b31ac9.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_98b476104b239764ba2a3280b1a9e09a24701041.1920x1080.jpg"
+        ],
+        "captions": [
+          "城市绿洲",
+          "暗处微光",
+          "雪地掩体"
+        ]
+      },
+      "awards": [],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/ss_8cd55ab975b2e47f4d4d9a0da4ae6948040ef807.1920x1080.jpg",
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1ZCY1zxEto",
+        "page": 9,
+        "url": "https://www.bilibili.com/video/BV1ZCY1zxEto/?p=9",
+        "creator": "小月饼1号",
+        "title": "窗格把地板照亮时，乔尔从哪儿绕到守卫背后？",
+        "format": "第 9 集 · 实机",
+        "segment": {
+          "start": 588,
+          "end": 618,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "视线先放在右侧那块有格子的日光上。乔尔蹲在桌后等，离开桌沿后从侧后方接近守卫，抓住他，又压低身子回到掩体附近。",
+          "moments": [
+            {
+              "start": 588,
+              "end": 598,
+              "label": "桌后观察"
+            },
+            {
+              "start": 598,
+              "end": 606,
+              "label": "绕过桌沿"
+            },
+            {
+              "start": 606,
+              "end": 618,
+              "label": "背后制伏"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-kingdom-come-deliverance-2",
+      "title": "天国：拯救 2",
+      "titleEn": "Kingdom Come: Deliverance II",
+      "year": 2025,
+      "releaseDate": "2025-02-04",
+      "yearNote": "续作本篇于 2025 年 2 月 4 日首发。锻造在本篇就能体验。",
+      "yearSourceUrl": "https://news.xbox.com/en-us/2025/02/04/building-an-authentic-bohemia-in-kingdom-come-deliverance-2/",
+      "genres": [
+        "角色扮演",
+        "动作角色扮演",
+        "美术与画风"
+      ],
+      "tags": [
+        "中世纪",
+        "波希米亚",
+        "第一人称",
+        "方向剑斗",
+        "锻造",
+        "美术与画风"
+      ],
+      "mechanics": [
+        "调整站位与出剑方向",
+        "按火候逐段锻打",
+        "练习提升专长"
+      ],
+      "core": "亨利在 1403 年的波希米亚四处奔走。遇到拦路的人，可以先绕到侧面，也可以正面拔剑，边挪步边换出剑角度。想给自己添件趁手的兵器，还能亲手加热铁坯、逐段锻打，再淬火成形。",
+      "lesson": "看着铁坯从亮黄暗回橙红，你会惦记这一炉还来得及敲几锤。熟练之后，省下一次回炉就是自己手上功夫长进的证据。",
+      "sourceLabel": "Xbox Wire 访谈 · Warhorse 高级设计师 Ondřej Bittner 谈波希米亚的地形与城镇",
+      "sourceUrl": "https://news.xbox.com/en-us/2025/02/04/building-an-authentic-bohemia-in-kingdom-come-deliverance-2/",
+      "url": "https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/",
+      "action": "查看 Steam 商店",
+      "criticNote": {
+        "label": "PC Gamer · Joshua Wolens 评剑斗、锻造与角色成长",
+        "url": "https://www.pcgamer.com/games/rpg/kingdom-come-deliverance-2-review/",
+        "text": "Joshua Wolens 觉得后期能以少胜多，一半靠亨利的技能点，一半靠自己终于看懂了出剑角度和站位。他也喜欢亲手锻造，换到步骤更繁琐的炼金，自己却常弄不清哪里出了错。"
+      },
+      "designNote": {
+        "title": "怎样让人从一片林子、一块铁里读出下一步？",
+        "sections": [
+          {
+            "heading": "先让地貌换一种节奏",
+            "text": "Warhorse 以山谷、河流等地理资料定下地形，再借旧地图安排村落。留意林间开阔处与砂岩夹道的差别。前者能远远选路，到了后者，视线在石壁处被截断，拐弯前就会想慢一步。",
+            "sources": [
+              {
+                "label": "Xbox Wire 访谈 · Warhorse 高级设计师 Ondřej Bittner 谈波希米亚的地形与城镇",
+                "url": "https://news.xbox.com/en-us/2025/02/04/building-an-authentic-bohemia-in-kingdom-come-deliverance-2/"
+              }
+            ]
+          },
+          {
+            "heading": "看铁坯的颜色判断热度，看火星判断落点",
+            "text": "沿炉火移动长铁坯，等整段发亮再上砧。每锤过后挪一点，观察火星有没有飞出来。整块铁渐暗是在催你回炉，只有落锤处不出火星，就该先试着换个位置。",
+            "sources": [
+              {
+                "label": "Destructoid · 铁坯颜色、落锤位置与火星",
+                "url": "https://www.destructoid.com/kingdom-come-deliverance-2-blacksmithing-guide-and-tips/"
+              },
+              {
+                "label": "PC Gamer · Joshua Wolens 评剑斗、锻造与角色成长",
+                "url": "https://www.pcgamer.com/games/rpg/kingdom-come-deliverance-2-review/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "炉火和铁坯都在发光，怎样让人看出哪一段还不够热？",
+        "impact": "一片亮黄容易抹平温差。敲不动时，玩家分不清该换落点、加重力道，还是把铁坯送回炉里。",
+        "test": "把同一根铁坯分成三段，让其中一段偏冷。对比全屏泛光和仅炉口泛光两版，记录玩家第一锤选在哪、失手后先挪锤还是回炉。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "一炉三环",
+          "days": 1,
+          "keep": "凭金属的亮度判断还能加工多久。",
+          "change": "三只铜环同时出炉，越薄的冷得越快。每次只能夹起一只，敲圆后立即交货。",
+          "build": "画粗细不同的三个圆，设三条降温曲线。点击选环，按空格敲击，每只需要两到四锤，允许整批回炉一次。",
+          "playtest": "第二轮交换铜环的位置，看玩家会不会先找薄环，试着一炉交齐。"
+        },
+        {
+          "title": "雾谷送信",
+          "days": 2,
+          "keep": "开阔地能定方向，狭道会把地标藏起来。",
+          "change": "信使只有在坡顶能看见收信人点亮哪一座塔。下坡后，得靠河弯与岩壁认路。",
+          "build": "用俯视色块搭三座塔、两处分岔和一条河。离开高地就收窄视野，走错可折回，限时一分钟。",
+          "playtest": "第二局换亮灯的塔，观察玩家会不会在坡顶先找对应河弯再下山。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#B7C5C0",
+          "#939855",
+          "#344A30",
+          "#845A3B"
+        ],
+        "composition": "低饱和的灰蓝天空压在树梢上方，深绿林缘把浅褐土路夹成一条亮带。隔着草坡看聚落，先找屋顶和塔楼切出的天际线。",
+        "motion": "屋外的土路把人引向聚落，进了铁匠铺，最亮的线变成了铁坯。它的颜色连续变化，火星却只闪一下，分别告诉你整块铁的热度和刚才的落点。",
+        "solo": "把一根铁条分成五段，各自从黄白慢慢冷到暗红。玩家移动铁条、按键落锤，只在命中热段时喷一小簇火星。试试去掉进度条还能不能打完整根。",
+        "difficulty": "适中",
+        "source": "https://store.steampowered.com/app/1771300/",
+        "order": 7,
+        "collection": "real",
+        "styles": [
+          "写实风格",
+          "历史写实",
+          "自然写实"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/b9bcd4b25618aca994d7b9a4707e33cd2822bf03/ss_b9bcd4b25618aca994d7b9a4707e33cd2822bf03.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/ss_27e006df1aef43380ae7db0d0b08538b26b49daa.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.1920x1080.jpg"
+        ],
+        "captions": [
+          "村镇浅溪",
+          "林间弩猎",
+          "近身交锋"
+        ]
+      },
+      "awards": [
+        {
+          "event": "BAFTA Games Awards",
+          "year": 2026,
+          "category": "Narrative",
+          "status": "winner",
+          "url": "https://www.bafta.org/awards/games/?award-year=2026"
+        }
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/b9bcd4b25618aca994d7b9a4707e33cd2822bf03/ss_b9bcd4b25618aca994d7b9a4707e33cd2822bf03.1920x1080.jpg",
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1WWN5eHE6k",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1WWN5eHE6k/",
+        "creator": "OS_HANABI",
+        "title": "铁什么时候够热，锤子又该往哪里落？",
+        "format": "实机",
+        "segment": {
+          "start": 52,
+          "end": 82,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "盯着火里的铁坯，先看亮色怎样沿长度铺开。移到砧面后，锤头一次次遮住亮带。看火星从哪个点迸出，再看下一锤的位置有没有挪动。",
+          "moments": [
+            {
+              "start": 52,
+              "end": 61,
+              "label": "炉中加热"
+            },
+            {
+              "start": 61,
+              "end": 68,
+              "label": "移上铁砧"
+            },
+            {
+              "start": 68,
+              "end": 82,
+              "label": "移位落锤"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-hellblade-2",
+      "title": "地狱之刃 2：塞娜的史诗",
+      "titleEn": "Senua’s Saga: Hellblade II",
+      "year": 2024,
+      "releaseDate": "2024-05-21",
+      "yearNote": "本篇于 2024 年 5 月 21 日登陆 Xbox Series X|S 和 PC。2025 年 8 月 12 日原平台免费更新增强版，同日推出 PS5 版。",
+      "yearSourceUrl": "https://news.xbox.com/en-us/2024/05/21/hellblade-2-launch-blog/",
+      "genres": [
+        "动作",
+        "叙事冒险",
+        "解谜",
+        "美术与画风"
+      ],
+      "tags": [
+        "冰岛",
+        "表演捕捉",
+        "近身镜头",
+        "一对一",
+        "环境解谜",
+        "美术与画风"
+      ],
+      "mechanics": [
+        "改变视角寻找通路",
+        "格挡或闪避后反击",
+        "专注减速"
+      ],
+      "core": "塞娜沿冰岛海岸深入内陆，换个观察位置找出藏在环境里的路。遇敌后镜头贴到肩旁，一次正面迎战一人。看清起手，选择格挡、闪避或发动专注让时间变慢，再用轻重击还手。",
+      "lesson": "明明眼前只有一个对手，刚挡下这一刀，画面外又有人撞进来。你在一个个很小的空隙里找机会喘息，周围的混战因此有了压迫感。",
+      "sourceLabel": "Xbox Wire 访谈 · Ninja Theory 战斗总监 Benoit Macon 谈贴身交锋",
+      "sourceUrl": "https://news.xbox.com/en-us/2024/05/16/hellblade-2-performance-capture-next-level-combat-design/",
+      "url": "https://store.steampowered.com/app/2461850/Senuas_Saga_Hellblade_II/",
+      "action": "查看 Steam 商店",
+      "criticNote": {
+        "label": "PC Gamer · Robin Valentine 评一对一战斗的取舍",
+        "url": "https://www.pcgamer.com/games/adventure/senuas-saga-hellblade-2-review/",
+        "text": "Robin Valentine 认为常用的轻重击、招架、闪避和减速就能应付大多数交锋，摸熟几类敌人的招式后变化有限。回看时可以分开数一数，镜头里换了几种险境，自己实际换了几种应对。"
+      },
+      "designNote": {
+        "title": "镜头贴得这么近，怎样让人还看得清来招？",
+        "sections": [
+          {
+            "heading": "用真的岩石托住不寻常的景象",
+            "text": "团队扫描了冰岛的岩石等实物。看海岸时，先找近处碎石参差的断口，再看远处褪进雾里的崖壁。两层岩体的明暗和清晰度拉开后，夹在中间的人影就有了尺度。",
+            "sources": [
+              {
+                "label": "Xbox Wire 访谈 · 环境美术总监 Dan Attwell 谈冰岛取景与实物扫描",
+                "url": "https://news.xbox.com/en-us/2024/05/20/hellblade-2-environmental-design-inspired-by-iceland/"
+              },
+              {
+                "label": "Ninja Theory · 2025 年增强版与 PS5 版说明",
+                "url": "https://news.xbox.com/en-us/2025/06/25/senuas-saga-hellblade-ii-enhanced-update/"
+              }
+            ]
+          },
+          {
+            "heading": "把多人混战拆成连续的两人戏",
+            "text": "战斗团队为近身动作安排了成对的表演。当前对手占着画面中间，旁边的人还在厮打。观察上一人退出时镜头朝哪儿转，下一人的肩膀和武器尖端何时进入视野，留给你多少时间反应。",
+            "sources": [
+              {
+                "label": "Xbox Wire 访谈 · Ninja Theory 战斗总监 Benoit Macon 谈贴身交锋",
+                "url": "https://news.xbox.com/en-us/2024/05/16/hellblade-2-performance-capture-next-level-combat-design/"
+              },
+              {
+                "label": "PC Gamer · Robin Valentine 评一对一战斗的取舍",
+                "url": "https://www.pcgamer.com/games/adventure/senuas-saga-hellblade-2-review/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "交手换人时，什么时候把控制权和视线一起交还给玩家？",
+        "impact": "镜头还在追上一个人的倒地动作，下一刀已经起手。玩家即使按对了闪避，也很难说清是自己慢了，还是压根没看到。",
+        "test": "固定敌人出刀速度。甲版从对手入画就开始起手，乙版等肩膀和武器都露出来再起手，比较第一次换人时的受击率和玩家复述的来招方向。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "灯下接招",
+          "days": 1,
+          "keep": "每次只应付一个对手，换人时仍有被围住的感觉。",
+          "change": "站在路灯下守住包裹。对手从暗处伸手，抬肘时按相应方向键拨开，提前按会扑空。",
+          "build": "画一圈灯光和左右两只手，各用伸入、抬肘、抓取三张姿势。二十秒守八次，后半段让上一只手退场与下一只入场重叠。",
+          "playtest": "只改两只手重叠的时长，找出既紧张又能说清自己漏看哪一侧的版本。"
+        },
+        {
+          "title": "潮间石桥",
+          "days": 2,
+          "keep": "沿真实感强的地形找出视角变化带来的新通路。",
+          "change": "左右移动灯塔光源，让两层礁石的影子接成桥。松手后光束继续扫动，得趁桥还连着时过海。",
+          "build": "两层不规则石片、三个断口和一名自动行走的旅人。按左右键调整光束，空格放行，掉水只重试当前断口。",
+          "playtest": "撤掉对齐提示，观察玩家会先看影子是否连通，还是只盯着灯塔来回试按。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#A7B3B3",
+          "#526269",
+          "#252B2D",
+          "#BC7950"
+        ],
+        "composition": "灰蓝雾气压低远山的反差，近处的湿岩与衣料几乎沉进黑色。火光只擦过脸侧和剑缘，近景里仍能看清两个人之间的缝隙。",
+        "motion": "近处的肩膀遮掉一部分视野，对手一抬臂，手肘和躯干之间就露出一点冷色背景。剑刃反光出现得更晚，正好拿来检查刚才读到的动作。",
+        "solo": "只做肩以上的双人剪影，画三张起手姿势，用一道侧光分开手臂和躯干。省掉面部表演，先把换人时的遮挡调顺。",
+        "difficulty": "适中",
+        "source": "https://store.steampowered.com/app/2461850/",
+        "order": 8,
+        "collection": "real",
+        "styles": [
+          "写实风格",
+          "电影写实",
+          "自然写实"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2461850/ss_b794c2a9bcef64ff626ae726c19ceed94d15a234.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2461850/ss_3a6935dd5e7a92b21d73521d9c0ca13b88bafa7d.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2461850/ss_10c82e3cc0f38c433975168679e93a91310ef466.1920x1080.jpg"
+        ],
+        "captions": [
+          "夕阳远景",
+          "火光近景",
+          "冷色山谷"
+        ]
+      },
+      "awards": [
+        {
+          "event": "BAFTA Games Awards",
+          "year": 2025,
+          "category": "Technical Achievement",
+          "status": "winner",
+          "url": "https://www.bafta.org/awards/games/?award-year=2025"
+        },
+        {
+          "event": "BAFTA Games Awards",
+          "year": 2025,
+          "category": "Artistic Achievement",
+          "status": "nominee",
+          "url": "https://www.bafta.org/awards/games/?award-year=2025"
+        }
+      ],
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2461850/ss_b794c2a9bcef64ff626ae726c19ceed94d15a234.1920x1080.jpg",
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1C1421i7X1",
+        "page": 4,
+        "url": "https://www.bilibili.com/video/BV1C1421i7X1/?p=4",
+        "creator": "無名-Eisregen",
+        "title": "镜头贴着肩膀，还能提前看出对方要挥剑吗？",
+        "format": "第 4 集 · 实机",
+        "segment": {
+          "start": 1934,
+          "end": 1964,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "先看火光勾出的背影，再把视线移到对手持剑那侧的肩膀。两人拉开后，亮刃从暗处扫来。再次贴身时留意肩线和剑光哪一个先动。",
+          "moments": [
+            {
+              "start": 1934,
+              "end": 1943,
+              "label": "火边转身"
+            },
+            {
+              "start": 1943,
+              "end": 1954,
+              "label": "拉开看起手"
+            },
+            {
+              "start": 1954,
+              "end": 1964,
+              "label": "贴身还击"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "ref-gris",
       "title": "GRIS",
       "titleEn": "GRIS",
@@ -103,7 +1473,7 @@
         "motion": "细桥和拱门都用硬边，红色风暴则是晕开的色块。哪怕整片背景被重新染色，眼睛还能沿着硬边追到落脚点。",
         "solo": "做一屏抗风原型，只画两种角色剪影。用一层浅色纸纹和两层速度不同的沙线表现风，保住平台的硬边。",
         "difficulty": "友好",
-        "order": 1,
+        "order": 9,
         "styles": [
           "水彩绘本",
           "手绘插画",
@@ -270,7 +1640,7 @@
         "motion": "把目光放在白狼和红衣人之间。黑影压近时，白狼沿着地面跑，红衣人跳上高处，两道轮廓让你看清彼此相隔多远。",
         "solo": "只做一场双目标战斗。用两片剪影和一条扑击弧线代替整套四足动画，先调好同伴停在哪里、停多久。",
         "difficulty": "适中",
-        "order": 2,
+        "order": 10,
         "styles": [
           "手绘插画",
           "水彩绘本",
@@ -437,7 +1807,7 @@
         "motion": "土豆鼓嘴把视线引向地面，洋葱揉眼又把注意力引向上方。敌人变个表情，玩家就在下一波弹幕前换了观察方向。",
         "solo": "做一个首领的一招，先画蓄力、出手和收势三张关键姿势，用独立的碰撞框校准伤害时点。逐帧补间很费工，先省去胶片颗粒。",
         "difficulty": "较难",
-        "order": 3,
+        "order": 11,
         "styles": [
           "复古艺术",
           "手绘插画",
@@ -595,7 +1965,7 @@
         "motion": "一排粉色细柱先各自露头，升到同一高度才像一座桥。让角色走过去，才能验证刚刚看到的那条线是否真能通行。",
         "solo": "用二维菱形拼出一座桥，只保留四个固定角度。每个角度手工列出可行路线，先试玩家能否看出哪一面连通。",
         "difficulty": "友好",
-        "order": 4,
+        "order": 12,
         "styles": [
           "几何抽象",
           "极简艺术",
@@ -759,7 +2129,7 @@
         "motion": "近枝和远树以不同速度滑过。猛击瞄准时动作停住，松手后角色与弹丸朝两端拉开，眼睛先追最亮的那一端。",
         "solo": "用三层剪影、一个白色小点和一圈柔光做一屏跳跃。把背景压暗后再加两层视差，最后才考虑手绘细节。",
         "difficulty": "适中",
-        "order": 5,
+        "order": 13,
         "styles": [
           "手绘插画",
           "剪影光影"
@@ -913,7 +2283,7 @@
         "motion": "落笔时彩色战场整个变成浅色纸面。黑色笔锋盖住敌人的瞬间，交互从移动角色切换成画线。颜色恢复，攻击结果才出现。",
         "solo": "只做一幅纸上的小场景。按住时暂停动作、压低饱和度，用一条粗细变化的墨线记录手势，松手沿线切开纸片。",
         "difficulty": "友好",
-        "order": 6,
+        "order": 14,
         "styles": [
           "东方美学",
           "手绘插画"
@@ -1070,7 +2440,7 @@
         "motion": "木筏经过冷色水面，角色的白发和岸上的暖光分处两端。随着两点靠近，视线从操纵木筏转到寻找上岸的缺口。",
         "solo": "只做一条短街。复用三种墙砖，把招牌和杂物换位置，再叠一层夜色和几块暖光。控制住场景范围，先不做逐件光照。",
         "difficulty": "适中",
-        "order": 7,
+        "order": 15,
         "styles": [
           "像素艺术",
           "复古艺术"
@@ -1219,7 +2589,7 @@
         "motion": "轮到右侧队员选招时，金色光点先围住脚下。攻击一出，最亮的区域移到左侧巨兽身上，数字也跟着落到目标附近。",
         "solo": "只做一个固定机位的战斗台。两张像素角色图配一块有纵深的地面，先试光斑和假投影，暂不做自由镜头。",
         "difficulty": "适中",
-        "order": 8,
+        "order": 16,
         "styles": [
           "像素艺术",
           "微缩景观"
@@ -1375,7 +2745,7 @@
         "motion": "车尾拖出一条红线，转弯时能看到刚才的轨迹。近处石柱迅速划出画面，远山移动得慢，大片纯色也能传达速度。",
         "solo": "用三种剪影搭一小段沙谷，保持纯色材质。先在远近两个距离检查轮廓，过细的线条容易在移动时闪烁。",
         "difficulty": "适中",
-        "order": 9,
+        "order": 17,
         "styles": [
           "漫画风格",
           "风格化 3D"
@@ -1524,7 +2894,7 @@
         "motion": "从高墙退回机器旁，再跑回来，场景只多出一个方块。上沿那道亮边让人重新估算自己够不够得着墙头。",
         "solo": "固定横向镜头，用三层灰色剪影、一束棚灯和一条落脚亮边做一间仓库。先保证低亮度下看得清台阶，再加雾。",
         "difficulty": "友好",
-        "order": 10,
+        "order": 18,
         "styles": [
           "剪影光影",
           "极简艺术",
@@ -1591,7 +2961,8 @@
     },
     "steam-3932890": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "自然写实"
       ],
       "difficulty": "适中",
       "solo": "看背包里枪械轮廓占了几格。用同一角度画六件物品，让长宽和缺口直接决定能塞在哪里。",
@@ -1601,7 +2972,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/acfacde1c2a9dfd7f892f2cbe6e03814136f639e/ss_acfacde1c2a9dfd7f892f2cbe6e03814136f639e.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671/ss_1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "林地里背光的树干和远处亮斑相互交错。看深色人影从树后挪出多少，才会跟背景分开。"
     },
     "steam-3527290": {
       "styles": [
@@ -1621,7 +2993,8 @@
     },
     "steam-2807960": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "电影写实"
       ],
       "difficulty": "较难",
       "solo": "留意爆炸前后窗洞还能看见什么。搭一面能切换完整和破损状态的墙，用两层烟尘遮住切换。",
@@ -1630,11 +3003,13 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/539f35d16112e907d311b98ba01be7dd82806dd8/ss_539f35d16112e907d311b98ba01be7dd82806dd8.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/77dfbb04be38fd599aeba306f4d989d864dba114/ss_77dfbb04be38fd599aeba306f4d989d864dba114.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/0ce4ca2fe278fa33a9b6da52386f877eefdd947d/ss_0ce4ca2fe278fa33a9b6da52386f877eefdd947d.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "从窗框往外看，爆炸的亮光很短，烟尘却会在视野里停留。试着判断什么时候能重新看清对面。"
     },
     "steam-578080": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "自然写实"
       ],
       "difficulty": "适中",
       "solo": "枪身颠动时，底部余弹数字仍稳稳停着。用一张写实枪侧图做后坐动画，最后一发只把余弹染红。",
@@ -1644,12 +3019,15 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/eb19c1ce924ff4689105242257b6d377ffe2e264/ss_eb19c1ce924ff4689105242257b6d377ffe2e264.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/c16e2f2d122cae77a1cbaca19263df0f2d2214fa/ss_c16e2f2d122cae77a1cbaca19263df0f2d2214fa.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/dfbecb503265d4ba705f7ffb60eff2460c936d70/ss_dfbecb503265d4ba705f7ffb60eff2460c936d70.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "丘陵的坡脊遮住了远处半片地面。对照草地和岩石的阴影，找一条移动时不容易露出上半身的路线。"
     },
     "steam-1245620": {
       "styles": [
         "黑暗奇幻",
-        "写实风格"
+        "写实风格",
+        "自然写实",
+        "末世写实"
       ],
       "difficulty": "较难",
       "solo": "骑兵转身时，长兵器会先划出一大片危险区域。只搭坡地和骑手剪影，把抬手、掉头、横扫分成三段练习。",
@@ -1659,7 +3037,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_fa6b881ef7c30522012ab2b2b83001e79baee093.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "隔着雾看断桥和高塔，石块的细节逐渐消失，缺口却还在。试着从缺了一半的轮廓推想原来的道路通向哪里。"
     },
     "steam-413150": {
       "styles": [
@@ -1710,7 +3089,8 @@
     "steam-4530370": {
       "styles": [
         "写实风格",
-        "微缩景观"
+        "微缩景观",
+        "电影写实"
       ],
       "difficulty": "友好",
       "solo": "俯视球场时，阵型的空隙比球衣细节更醒目。用两色圆片和一条传球线演出边路空当。",
@@ -1720,7 +3100,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/8d06811a44d96e3a9e496131c7a0f1d5fb7cb8d4/ss_8d06811a44d96e3a9e496131c7a0f1d5fb7cb8d4.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/cdf9b7284171c68a66f187e8af0ed95f60d960cb/ss_cdf9b7284171c68a66f187e8af0ed95f60d960cb.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/d50352e868e9341e15682a0c307295b4d2a71b6d/ss_d50352e868e9341e15682a0c307295b4d2a71b6d.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "把比赛当成体育转播来看。高机位能同时看到持球者和远端队友，低机位更容易看清两人争球时谁先迈步。"
     },
     "steam-1361210": {
       "styles": [
@@ -1756,7 +3137,8 @@
     "steam-1304930": {
       "styles": [
         "写实风格",
-        "剪影光影"
+        "剪影光影",
+        "电影写实"
       ],
       "difficulty": "适中",
       "solo": "夜视镜把杂乱房间压成几档明暗。只做一张灰阶室内图，切换绿色滤镜，测试哪些符号会露出来。",
@@ -1766,7 +3148,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/d80e566919c23a612437ec6699747273ddf58a51/ss_d80e566919c23a612437ec6699747273ddf58a51.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/0afee34656f42ee49dba865b2e4a897a418454b9/ss_0afee34656f42ee49dba865b2e4a897a418454b9.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/cf0143e4088325fd5afd2e77808c6002c2f4a4be/ss_cf0143e4088325fd5afd2e77808c6002c2f4a4be.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "同一间屋子在普通视野和夜视镜里，谁是最亮的东西？观察光源变化会不会把你的视线从门口移走。"
     },
     "steam-1818450": {
       "styles": [
@@ -1786,7 +3169,8 @@
     "steam-553850": {
       "styles": [
         "科幻工业",
-        "写实风格"
+        "写实风格",
+        "科幻写实"
       ],
       "difficulty": "适中",
       "solo": "远处的光柱在烟尘里仍然显眼。给俯视撤离点加一道竖光，试着让玩家从爆炸里找回集合方向。",
@@ -1796,12 +3180,15 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/ss_d0ac3830833a68d19d4a97c70aef0fba20bf0761.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/ss_cb276fe9f0b09683bdbc496f82b405dbe0ffa1f1.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/ss_3d075daf49e21731cd768ee2ea3adf63857f798c.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "浓烟、金属装甲和泥地使战场看起来很重。细长的支援光柱穿过烟尘，让人隔得很远也能判断投放位置。"
     },
     "steam-552990": {
       "styles": [
         "写实风格",
-        "微缩景观"
+        "微缩景观",
+        "历史写实",
+        "自然写实"
       ],
       "difficulty": "适中",
       "solo": "海面浮标在远处排成一条边界。用单色海面、红色小点和船尾白浪，试着判断船身何时越线。",
@@ -1811,7 +3198,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/408fb3694f2f93dbf31953ea787d5c72bd5a0142/ss_408fb3694f2f93dbf31953ea787d5c72bd5a0142.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/69cf32a1a275c1db00b7892cc2e723308737cbfd/ss_69cf32a1a275c1db00b7892cc2e723308737cbfd.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/dd539e8cf724c6f13aadc9d4cbb405746179605f/ss_dd539e8cf724c6f13aadc9d4cbb405746179605f.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "先看炮塔、桅杆和烟囱的相对位置，再看船尾白浪。一个提示舰船轮廓，另一个提示它正在往哪儿转。"
     },
     "steam-4019220": {
       "styles": [
@@ -1831,7 +3219,9 @@
     },
     "steam-252490": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "自然写实",
+        "末世写实"
       ],
       "difficulty": "友好",
       "solo": "蓝色地基预览浮在草地上，边界一目了然。让半透明方块吸附到网格，遇到障碍就换色并加斜纹。",
@@ -1841,7 +3231,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_d0fdacaeef5a28a7cee525fd73376adfe083c964.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_1c2d0d1eefee54f0c67626c74eb21699bbb0ef52.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "树林与草坡之间冒出锈铁皮和水泥构筑物。对照两种材质的边缘，看看人工遮蔽物从多远就能认出来。"
     },
     "steam-2767030": {
       "styles": [
@@ -1908,7 +3299,8 @@
     "steam-1086940": {
       "styles": [
         "写实风格",
-        "黑暗奇幻"
+        "黑暗奇幻",
+        "电影写实"
       ],
       "difficulty": "适中",
       "solo": "获得优势时，金骰从一颗变成两颗。用两张多面体图和短促的数字滚动表现双骰，停下后只照亮生效那颗。",
@@ -1918,7 +3310,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_cf936d31061b58e98e0c646aee00e6030c410cda.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_6b8faba0f6831a406ce015648958da9612d14dbb.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_8fc5eba770b4a1639b31666908bdd2bbc1aa2ae4.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "俯瞰时靠站位看清谁包围了谁，切到对话近景后，眼神和微小的嘴角变化开始左右你的判断。"
     },
     "steam-438100": {
       "styles": [
@@ -2044,7 +3437,9 @@
     "ref-metal-gear-solid-4": {
       "styles": [
         "写实风格",
-        "科幻工业"
+        "科幻工业",
+        "科幻写实",
+        "电影写实"
       ],
       "difficulty": "适中",
       "solo": "盯着深色衣袖怎样沾上墙面的砂灰色。用两张纹理渐变替换角色外套，观察轮廓何时融进背景。",
@@ -2053,7 +3448,8 @@
         "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/img/11_03.png",
         "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/img/11_01.png",
         "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/img/11_02.png"
-      ]
+      ],
+      "realismNote": "观察伪装服贴上墙面后的明暗变化。镜头靠近时看得清纹理，拉开后最容易露馅的是人体外轮廓。"
     },
     "ref-world-of-goo": {
       "styles": [
@@ -2074,7 +3470,8 @@
     "ref-left-4-dead": {
       "styles": [
         "写实风格",
-        "剪影光影"
+        "剪影光影",
+        "末世写实"
       ],
       "difficulty": "适中",
       "solo": "车身挡住视线后，队友轮廓依然醒目。用两盏车灯和一道穿墙描边，测试绕过障碍能否找到伤员。",
@@ -2084,7 +3481,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/500/0000006036.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/500/0000006032.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/500/0000006038.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "街道被弃车切成窄道。试着沿车顶和灯光之间的空隙，预判下一群感染者会从哪边涌来。"
     },
     "ref-plants-vs-zombies": {
       "styles": [
@@ -2180,7 +3578,8 @@
     "ref-civilization-v": {
       "styles": [
         "微缩景观",
-        "写实风格"
+        "写实风格",
+        "历史写实"
       ],
       "difficulty": "适中",
       "solo": "六角地块上，城墙和成排士兵像桌面棋子。让三枚同色小旗代表一队兵，用旗子多少表现剩余兵力。",
@@ -2190,7 +3589,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_e6f9ef54f06ffebc9445d8b29d8d2054fa3185d4.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_aa383406a5f2979598b543d8f272d3ac145e357a.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_5dfcd65b611b35a9dc126335dca2d48ef8180106.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "同一块地格里的房屋、城墙和道路随时代改变。缩远后，还有哪些建筑形状能透露这座城发展到了哪一步？"
     },
     "ref-minecraft": {
       "styles": [
@@ -2335,7 +3735,8 @@
       "styles": [
         "手绘插画",
         "剪影光影",
-        "写实风格"
+        "写实风格",
+        "历史写实"
       ],
       "difficulty": "适中",
       "solo": "房屋剖面像被炭笔擦过，微光勾出人影。用一层斜线纹理压暗整栋楼，只给有人活动的房间开灯。",
@@ -2345,12 +3746,14 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282070/ss_2aebf3f26978369655c9d4316e627b084fa0a69e.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282070/ss_60caf1baf885322cd45c0f6a84a19b112316b04f.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282070/ss_b65e44e1c5aa6ac2ea2d2b8f0eb94ff55c3cbd75.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "战时住宅像被剖开一样。把缺掉的外墙和保留下来的床、灶台放在一起看，就能读出这间屋原先的用途。"
     },
     "ref-the-talos-principle": {
       "styles": [
         "写实风格",
-        "科幻工业"
+        "科幻工业",
+        "科幻写实"
       ],
       "difficulty": "适中",
       "solo": "红色光束横穿浅色石墙，交点比机关更抢眼。用三个石柱遮挡细线，让玩家挪动镜架找出通路。",
@@ -2360,7 +3763,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257510/ss_ded5cd1a34df5b4d9015f71caf35db247b2579c4.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257510/ss_8061dc63743404a7829eabdd47590421652c318d.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257510/ss_b42acabe63d45a11580a2949e34f305e1bd10fc7.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "阳光在旧石墙上留下斑驳的阴影，激光却保持笔直和鲜亮。先遮住界面，试试能不能顺着颜色看懂连接关系。"
     },
     "ref-undertale": {
       "styles": [
@@ -2396,7 +3800,10 @@
     "ref-metal-gear-solid-v-the-phantom-pain": {
       "styles": [
         "写实风格",
-        "科幻工业"
+        "科幻工业",
+        "自然写实",
+        "历史写实",
+        "科幻写实"
       ],
       "difficulty": "适中",
       "solo": "看气球图标变成实物时，目标怎样从草地升到天际。用拴绳拉直和地面影子缩小表现物体突然离地。",
@@ -2406,7 +3813,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/ss_f83d03ec1b41455865af33b6c9d77a42b252cc16.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/ss_4c0c00d2dc3c0b154f097f12c263b7a1d4452281.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/ss_09c11fffa963cdeee8dba42c5a8f53a95b64dbf3.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "旧式哨塔、军车和机械义手放在同一片日光下。留意沙土怎样改变它们的颜色，再看傍晚的长影能遮住多大一片地面。"
     },
     "ref-honor-of-kings": {
       "styles": [
@@ -2472,7 +3880,8 @@
     "ref-titanfall-2": {
       "styles": [
         "科幻工业",
-        "写实风格"
+        "写实风格",
+        "科幻写实"
       ],
       "difficulty": "适中",
       "solo": "贴墙跑时镜头倾斜，远处通道仍指向出口。用一排等距墙灯和轻微侧倾，做一段可以判断速度的走廊。",
@@ -2482,7 +3891,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/ss_18550193debe4e3461e9f5daac9eb4e399dcebab.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/ss_9ed56a85aef47554156999dfbd4091d225da2a47.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/ss_9e89b335e17df4e5049ffd30a558ddf50a8e36af.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "对照步行和进入驾驶舱的视野。看同一堵墙升到哪里，体会舱框和机身颠动怎样交代机器的体量。"
     },
     "ref-downwell": {
       "styles": [
@@ -2562,7 +3972,8 @@
     "ref-monster-hunter-world": {
       "styles": [
         "写实风格",
-        "风格化 3D"
+        "风格化 3D",
+        "自然写实"
       ],
       "difficulty": "较难",
       "solo": "蓄力时留意肩膀下沉和剑尖的高度。只搭木桩与重剑，先用三张关键姿势拉开压低、抡起和砸地的差别。",
@@ -2572,7 +3983,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_681cc5358ec55a997aee9f757ffe8b418dc79a32.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_0dfb20f6f09c196bfc317bd517dc430ed6e6a2a4.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_25902a9ae6977d6d10ebff20b87e8739e51c5b8b.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "巨兽穿过灌木时，看枝叶被挤开的范围和地上留下的痕迹。把怪物挡掉一半，仍能猜到它有多大。"
     },
     "ref-mahjong-soul": {
       "styles": [
@@ -2762,7 +4174,9 @@
     "ref-elden-ring": {
       "styles": [
         "黑暗奇幻",
-        "写实风格"
+        "写实风格",
+        "自然写实",
+        "末世写实"
       ],
       "difficulty": "较难",
       "solo": "骑兵转身时，长兵器会先划出一大片危险区域。只搭坡地和骑手剪影，把抬手、掉头、横扫分成三段练习。",
@@ -2772,7 +4186,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_fa6b881ef7c30522012ab2b2b83001e79baee093.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "隔着雾看断桥和高塔，石块的细节逐渐消失，缺口却还在。试着从缺了一半的轮廓推想原来的道路通向哪里。"
     },
     "ref-vampire-survivors": {
       "styles": [
@@ -2793,7 +4208,8 @@
     "ref-baldurs-gate-3": {
       "styles": [
         "写实风格",
-        "黑暗奇幻"
+        "黑暗奇幻",
+        "电影写实"
       ],
       "difficulty": "适中",
       "solo": "获得优势时，金骰从一颗变成两颗。用两张多面体图和短促的数字滚动表现双骰，停下后只照亮生效那颗。",
@@ -2803,7 +4219,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_cf936d31061b58e98e0c646aee00e6030c410cda.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_6b8faba0f6831a406ce015648958da9612d14dbb.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_8fc5eba770b4a1639b31666908bdd2bbc1aa2ae4.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "俯瞰时靠站位看清谁包围了谁，切到对话近景后，眼神和微小的嘴角变化开始左右你的判断。"
     },
     "ref-cocoon": {
       "styles": [
@@ -2899,7 +4316,9 @@
     },
     "ref-metal-gear-solid-delta": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "自然写实",
+        "历史写实"
       ],
       "difficulty": "较难",
       "solo": "林地迷彩让人物轮廓融进枝叶。只做一块草丛和两种斑纹，固定镜头观察静止和移动时哪一刻最容易被发现。",
@@ -2909,11 +4328,13 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/ss_d8384cbc19684210c75fefd77bc2481d25db3f21.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/0f9faaccc09eb94693b59abb0926c8663b99039f/ss_0f9faaccc09eb94693b59abb0926c8663b99039f.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/ss_067293ab0472c8701d8eda13e1a870484aedb7e4.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "先看冷战装备的硬边，再看潮湿枝叶的碎影。伏下身体时，注意背包、枪管和肩膀哪一处最难藏。"
     },
     "ref-forza-horizon-6": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "自然写实"
       ],
       "difficulty": "较难",
       "solo": "驶离公路时，田埂、草地和柏油的纹理先变。用三条不同粗细的地面纹样搭一处岔路，试试高速下还能否辨路。",
@@ -2923,7 +4344,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/041b9a2854dc647bf54d7d8b36d2f4186ed72c13/ss_041b9a2854dc647bf54d7d8b36d2f4186ed72c13.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/0824558c70b2e5ed67fe239d577434929f157a26/ss_0824558c70b2e5ed67fe239d577434929f157a26.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "近处的护栏飞快掠过，远山却很稳。入弯时把视线从路面反光移到远处山脊，比较速度感和方向感。"
     },
     "ref-mewgenics": {
       "styles": [
@@ -3018,7 +4440,8 @@
     "ref-path-of-exile-2": {
       "styles": [
         "黑暗奇幻",
-        "写实风格"
+        "写实风格",
+        "末世写实"
       ],
       "difficulty": "较难",
       "solo": "冷蓝冰晶在红土地上格外醒目。做一块暗红地面，让一排半透明三角冰棱依次升起，最后一根单独放大。",
@@ -3028,12 +4451,14 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/29a8f70e50291aa9fab22a51ec8334f3eedeb267/ss_29a8f70e50291aa9fab22a51ec8334f3eedeb267.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/07c21f3e884059d85bc2ed0213d71cd99a5499b5/ss_07c21f3e884059d85bc2ed0213d71cd99a5499b5.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/f4676d0b868f78aef63d15833a1d96afc76dc8d2/ss_f4676d0b868f78aef63d15833a1d96afc76dc8d2.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "俯视废墟时，先找断墙、裂开的地面和枯木。辨认这些破碎边缘，能帮你在技能特效铺开前记住退路。"
     },
     "ref-guns-of-eschaton": {
       "styles": [
         "黑暗奇幻",
-        "写实风格"
+        "写实风格",
+        "末世写实"
       ],
       "difficulty": "适中",
       "solo": "火圈和尘土把战场染暖，准星变黄时容易混入背景。做一面火墙和一个移动靶，给弱点准星再加一圈深边。",
@@ -3043,7 +4468,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "灰尘让远处的残垣变得模糊，近处火光又把地面染亮。注意敌人的轮廓什么时候最难从背景里分出来。"
     },
     "ref-beatblock": {
       "styles": [
@@ -3109,7 +4535,8 @@
     "ref-devil-may-cry-5": {
       "styles": [
         "写实风格",
-        "黑暗奇幻"
+        "黑暗奇幻",
+        "电影写实"
       ],
       "difficulty": "较难",
       "solo": "空中追击时，刀光把两人之间的高度差画了出来。先让两个简模完成挑起、追上、下劈，只给最后一刀留长尾。",
@@ -3119,13 +4546,16 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/ss_4ce180ed8979a51c72de51f985e9e9ba13500508.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/ss_d1e0b403f593f17ad195c5382a7788d71c6f406a.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/ss_e2be70565f94a7f6c392cccddce08c67f2f87612.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "连击时留意镜头离角色有多远。大动作需要腾出空间给轨迹，贴近时则能看见武器和衣料表面的高光。"
     },
     "ref-black-myth-wukong": {
       "styles": [
         "东方美学",
         "写实风格",
-        "黑暗奇幻"
+        "黑暗奇幻",
+        "东方写实",
+        "电影写实"
       ],
       "difficulty": "较难",
       "solo": "长棍和大刀交错时，兵器轮廓比衣纹更要紧。搭一处背光院落，用两根粗细不同的长杆测试横扫前的辨认距离。",
@@ -3135,7 +4565,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/ss_524a39da392ee83dde091033562bc719d46b5838.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/ss_63477e8ce2c0582b81c6ed576377d78e692b5642.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/ss_968bbc9caceb7d798bd0c393e1e9b4c44ed6d835.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "树荫下的石雕和木构件保留了凹凸明暗。看镜头从檐下转向开阔地时，金箍棒的轮廓怎样从背景里跳出来。"
     },
     "ref-dead-cells": {
       "styles": [
@@ -3281,7 +4712,8 @@
       "styles": [
         "写实风格",
         "黑暗奇幻",
-        "复古艺术"
+        "复古艺术",
+        "电影写实"
       ],
       "difficulty": "较难",
       "solo": "敌人举剑到落剑之间，姿势本身就提示闪避时机。用一尊逆光人偶练两种挥剑速度，让剑尖始终离开身体轮廓。",
@@ -3291,7 +4723,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_ec16f873c7d14fc4a4f17966b25f9712dc486b4a.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_9e050e6a61a4d9f4fe54bc62c8c73da38e9a63b0.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "美术把建筑和地形夸张地折叠起来，人物近景却保留了皮肤、布料和眼睛里的微光。注意镜头切近时最先看见什么。"
     },
     "ref-starfall-samurai": {
       "styles": [
@@ -3463,7 +4896,8 @@
     "ref-no-such-person": {
       "styles": [
         "复古艺术",
-        "写实风格"
+        "写实风格",
+        "历史写实"
       ],
       "difficulty": "友好",
       "solo": "黑白旧照和彩色合影里藏着同一张脸。用三张自摄照片改变裁切和褪色程度，做认人谜题。",
@@ -3473,7 +4907,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/369ab8abd87e76a69fc995b2002b578219de7488/ss_369ab8abd87e76a69fc995b2002b578219de7488.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/66acea3b7f1154c594323e53d9486a309ce6a3d1/ss_66acea3b7f1154c594323e53d9486a309ce6a3d1.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/6f4d96a377e72aadefe1e06721dc3291dfffcfe7/ss_6f4d96a377e72aadefe1e06721dc3291dfffcfe7.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "先看照片里的服装、纸张和色偏，再认脸。试着判断一张照片属于哪个年代，哪些细节能帮你排除不可能的人选。"
     },
     "ref-witch-the-showdown": {
       "styles": [
@@ -3720,7 +5155,8 @@
     "ref-pawn-shift": {
       "styles": [
         "写实风格",
-        "复古艺术"
+        "复古艺术",
+        "电影写实"
       ],
       "difficulty": "适中",
       "solo": "红裙玩偶在黑底上格外显眼。自摄几件旧物，给柜台叠一层旧灯色，鉴定时只留物品和侧光。",
@@ -3730,7 +5166,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/d9829562c2bc01176d52ecb195be6c466ab6cf57/ss_d9829562c2bc01176d52ecb195be6c466ab6cf57.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/902c88947ece68303b415aa54f7ab47140bcb624/ss_902c88947ece68303b415aa54f7ab47140bcb624.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/b73d54d95ad19ef418ee1a1d8db8a28075699a89/ss_b73d54d95ad19ef418ee1a1d8db8a28075699a89.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "柜台像一个小摄影棚。留意同一束侧光照在金属、木头和布料上时，亮斑的形状有什么不同。"
     },
     "ref-oneshot-the-pancake-episode": {
       "styles": [
@@ -3971,7 +5408,8 @@
     "ref-her-story": {
       "styles": [
         "写实风格",
-        "复古艺术"
+        "复古艺术",
+        "电影写实"
       ],
       "difficulty": "友好",
       "solo": "老电脑窗口把注意力锁在一张真人脸上。用固定机位自拍三段口供，套窄屏边框，靠字幕关键词串联。",
@@ -3981,7 +5419,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_0d88d85f2797f769c51a56d236ed4449d103401e.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_9a5538329a233de7c86e14e331c3894a942b1693.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_eb901afe41d8680530960809e7a7196288f29793.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "固定机位把注意力留给真人的视线和停顿。对照两段访谈，看看人偏过头的时机能不能改变一句话的含义。"
     },
     "ref-nidhogg": {
       "styles": [
@@ -4155,7 +5594,9 @@
       "styles": [
         "东方美学",
         "黑暗奇幻",
-        "写实风格"
+        "写实风格",
+        "东方写实",
+        "电影写实"
       ],
       "difficulty": "较难",
       "solo": "暗色车厢里，暖火星和冷蓝刀光交替出现。只画一次双人交锋，让两种颜色分别标出碰撞和反击。",
@@ -4165,7 +5606,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/c6399f479abbecfd9d691705adc7c262f8b5bb86/ss_c6399f479abbecfd9d691705adc7c262f8b5bb86.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/90f17b4095bdd04874edb954e9cfa9b97f8aa0f0/ss_90f17b4095bdd04874edb954e9cfa9b97f8aa0f0.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/f478e4ba5f5ba2e6c733be3a351c0b3e48af159d/ss_f478e4ba5f5ba2e6c733be3a351c0b3e48af159d.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "密集刀光里先看深色衣摆和肩背，再追兵器。侧光划出的边缘能帮你分辨这一步是在蓄力还是已经转身。"
     },
     "ref-denshattack": {
       "styles": [
@@ -4202,7 +5644,8 @@
       "styles": [
         "东方美学",
         "写实风格",
-        "黑暗奇幻"
+        "黑暗奇幻",
+        "东方写实"
       ],
       "difficulty": "较难",
       "solo": "普通格挡的小火星和弹反的橙色亮环差别很大。只画两把刀，按触碰时机改变火花半径和散开速度。",
@@ -4212,7 +5655,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/ss_3d6b38c382c0eafb02dc90d22f33fd292e4e5cf3.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "屋檐的斜线把视线引到上一层，横伸的树枝又提供新的落点。试着在钩索提示亮起前，先找一条能上屋顶的路线。"
     },
     "ref-hollow-knight": {
       "styles": [
@@ -4248,7 +5692,8 @@
     "ref-dark-souls-3": {
       "styles": [
         "黑暗奇幻",
-        "写实风格"
+        "写实风格",
+        "末世写实"
       ],
       "difficulty": "较难",
       "solo": "举过头顶的长枪会停住，落地才炸出雷光。简化成斗篷和长杆剪影，着重画清慢抬、悬停、急落三段。",
@@ -4258,7 +5703,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_61524dee9ebf72d462638f21adbbbea4c93d791d.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_da36c88ae35d4f20c9d221a79592b31c080521d2.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "城墙和塔楼层层挤在灰白天空下。沿着残缺的石阶向上看，试着分辨哪些建筑只是远景，哪些地方还能走过去。"
     },
     "ref-street-fighter-6": {
       "styles": [
@@ -4295,7 +5741,8 @@
       "styles": [
         "写实风格",
         "复古艺术",
-        "低多边形"
+        "低多边形",
+        "自然写实"
       ],
       "difficulty": "适中",
       "solo": "枪口亮光已经灭了，枪身还在往回落。用低面数拱门作远景，把单帧火光和枪身回弹分开播放。",
@@ -4305,11 +5752,13 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10/0000000136.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10/0000002540.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10/0000000133.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "看老地图里阳光照亮的墙面和背阴的门洞。即使贴图分辨率很低，两块明暗也足以把对手的身体衬出来。"
     },
     "ref-counter-strike-global-offensive": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "自然写实"
       ],
       "difficulty": "适中",
       "solo": "连射时小船和栏杆会一起下移。用静态港口照片做背景，在前面叠一层枪模，分别调镜头与枪口回弹。",
@@ -4319,11 +5768,13 @@
         "https://blog.asgaard.co.uk/assets/media/03-11/csgo-aztec.jpg",
         "https://blog.asgaard.co.uk/assets/media/03-11/csgo-italy.jpg",
         "https://blog.asgaard.co.uk/assets/media/03-11/csgo-sas.jpg"
-      ]
+      ],
+      "realismNote": "留意港口阳光下船身和栏杆的水平线。枪口火光很短，背景的亮边却能一直给镜头抬升提供参照。"
     },
     "ref-counter-strike-2": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "自然写实"
       ],
       "difficulty": "适中",
       "solo": "看蓝天与亮墙的交界，就知道连射时镜头抬了多高。搭一面有砖缝的浅墙，用固定准星看停火后回稳多快。",
@@ -4333,7 +5784,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_ef98db5d5a4d877531a5567df082b0fb62d75c80.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_13bb35638c0267759276f511ee97064773b37a51.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_1b3b5fd437939a7ed00a2155269e78994cb998d3.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "把蓝天和日照下的浅墙当作两块色面。盯住交界处那道亮边，比较开火时镜头上移和松开后回稳的幅度。"
     },
     "ref-apex-legends": {
       "styles": [
@@ -4351,7 +5803,8 @@
     },
     "ref-pubg": {
       "styles": [
-        "写实风格"
+        "写实风格",
+        "自然写实"
       ],
       "difficulty": "适中",
       "solo": "枪身颠动时，底部余弹数字仍稳稳停着。用一张写实枪侧图做后坐动画，最后一发只把余弹染红。",
@@ -4361,7 +5814,8 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/eb19c1ce924ff4689105242257b6d377ffe2e264/ss_eb19c1ce924ff4689105242257b6d377ffe2e264.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/c16e2f2d122cae77a1cbaca19263df0f2d2214fa/ss_c16e2f2d122cae77a1cbaca19263df0f2d2214fa.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/dfbecb503265d4ba705f7ffb60eff2460c936d70/ss_dfbecb503265d4ba705f7ffb60eff2460c936d70.1920x1080.jpg"
-      ]
+      ],
+      "realismNote": "丘陵的坡脊遮住了远处半片地面。对照草地和岩石的阴影，找一条移动时不容易露出上半身的路线。"
     }
   }
 }

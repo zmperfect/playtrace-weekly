@@ -5,6 +5,10 @@
 .art-scopes a{color:#455136;font-size:13px;font-weight:700;border-radius:5px;background:#fffefa;padding:8px 13px;border:1px solid #bdc9ae}
 .art-scopes a:hover,.art-scopes a[aria-current]{background:var(--lime);border-color:#849962;color:#252a22}
 .art-scopes a:last-child{background:none;border-color:transparent;text-decoration:underline;text-underline-offset:3px}
+.art-realism{display:flex;flex:0 0 100%;align-items:center;gap:7px;flex-wrap:wrap;border-top:1px solid #ccd4c1;padding-top:12px;color:#465635;font-size:13px}
+.art-realism strong{margin-right:6px}
+.art-realism a{color:#38452c;font-weight:600;padding:6px 10px;border:1px solid #bdc9ae;border-radius:20px;background:#fffefa;white-space:nowrap}
+.art-realism a:hover,.art-realism a[aria-current]{color:#fff;background:#405337;border-color:#405337}
 .art-tools .art-fields{grid-template-columns:repeat(2,minmax(145px,1fr));flex:1;max-width:495px}
 .art-tools.in-gallery .art-fields{grid-template-columns:repeat(3,minmax(145px,1fr));max-width:655px}
 .art-labels{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:8px;font-size:12px;line-height:1.5}
@@ -56,13 +60,15 @@
 .art-lightbox button{font-size:14px;padding:8px;border:1px solid #868879;border-radius:5px}
 .art-lightbox button:hover{color:var(--lime)}
 .art-lightbox::backdrop{background:#10130fe6}
-@media(max-width:940px){.art-tools .art-fields,.art-tools.in-gallery .art-fields{max-width:none;flex-basis:100%}.art-grid{gap:14px}}
+@media(max-width:1140px){.art-tools .art-fields,.art-tools.in-gallery .art-fields{max-width:none;flex-basis:100%}.art-grid{gap:14px}}
 @media(max-width:790px){.library-results.art-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:610px){
   .art-tools{padding:10px;gap:9px}
   .art-tools .art-fields,.art-tools.in-gallery .art-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
   .art-tools.in-gallery .art-fields label:last-child{grid-column:1/-1}
   .art-scopes{gap:5px}
+  .art-realism{gap:5px;padding-top:9px;font-size:12px}
+  .art-realism a{padding:6px 8px}
   .art-scopes a{padding:7px 8px;font-size:12px}
   .art-tools .art-fields select{font-size:13px;padding:6px}
   .art-card{padding:0 13px 13px}

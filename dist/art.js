@@ -1,12 +1,21 @@
 "use strict";
 
 const artTag = "美术与画风";
+const realismStyles = new Map([
+  ["写实风格", "同一款游戏可以从几个角度看。各类数量有重叠。"],
+  ["自然写实", "留意日光、天气和地形怎样提示距离与路线。"],
+  ["东方写实", "看山水、建筑和人物身段怎样引导视线。"],
+  ["电影写实", "看实拍感、镜头位置与布光怎样引导注意力。"],
+  ["科幻写实", "观察虚构设备、材质和界面怎样融入实景。"],
+  ["历史写实", "从建筑、衣装和器物里找时代线索。"],
+  ["末世写实", "观察废墟、残留的生活痕迹和重新生长的植被。"]
+]);
 
 function artFilters() {
   const root = element("section", "art-tools");
   root.id = "art-tools";
   const scopes = element("div", "art-scopes");
-  for (const name of ["精选", "全库", "列表"]) scopes.append(element("a", "", name));
+  for (const name of ["精选", "写实新选", "全库", "列表"]) scopes.append(element("a", "", name));
   const fields = element("div", "library-filters art-fields");
   for (const [key, label] of [["style","画风"], ["genre","玩法分类"], ["level","个人美术小样"]]) {
     const field = element("label");
@@ -20,33 +29,44 @@ function artFilters() {
     });
     fields.append(field);
   }
-  root.append(scopes, fields);
+  const realism = element("nav", "art-realism");
+  realism.setAttribute("aria-label", "在全库中按写实风格筛选");
+  root.append(scopes, fields, realism);
   return root;
 }
 
 function refreshArtFilters(filters, results, intro, options) {
   const gallery = filters.view === "art";
   const root = document.getElementById("art-tools");
-  const [featured, all, list] = root.querySelectorAll(".art-scopes a");
+  const [featured, real, all, list] = root.querySelectorAll(".art-scopes a");
   const count = libraryRows.filter(g => g.artBrief?.order).length;
   root.classList.toggle("in-gallery", gallery);
   results.classList.toggle("art-grid", gallery);
   document.getElementById("library-genres").hidden = gallery;
   options.querySelector("summary").textContent = gallery ? "按游戏名、年份或奖项筛选" : "筛选这组游戏";
   if (gallery) {
-    intro.textContent = filters.focus
-      ? "先看构图，再播放 30 秒实机。点大图可放大，点色块可看近似色值。"
-      : "点缩略图切换，点大图放大。放大后可左右滑动或按方向键翻图。小样难度按一个人试做卡片里的视觉效果估算。";
+    if (filters.focus === "real") {
+      intro.textContent = "每款三张图，点大图可左右翻看。播放半分钟实机，点时间重看关键动作。下方写实标签可跳到全库对照。";
+    } else if (filters.focus) {
+      intro.textContent = "先看构图，再播放 30 秒实机。点大图可放大，点色块可看近似色值。";
+    } else {
+      intro.textContent = "点缩略图切换，点大图放大。放大后可左右滑动或按方向键翻图。小样难度按一个人试做卡片里的视觉效果估算。";
+    }
   }
-  featured.textContent = "本期精选" + (count ? " · " + count : "");
+  featured.textContent = "美术精选" + (count ? " · " + count : "");
+  const realCount = libraryRows.filter(g => g.artBrief?.collection === "real").length;
+  real.textContent = "写实新选 · " + realCount;
+  real.hidden = !realCount;
+  real.href = libraryUrl({ view: "art", focus: "real" });
   all.textContent = "全库画廊 · " + libraryRows.length;
   list.textContent = "回到游戏库";
   featured.href = libraryUrl({ genre: artTag });
-  all.href = libraryUrl({ ...filters, view:"art", focus:"" });
+  all.href = libraryUrl(gallery && !filters.focus ? { view:"art" } : { ...filters, view:"art", focus:"" });
   list.href = libraryUrl({ ...filters, view:"", focus:"" });
   list.hidden = !gallery;
-  for (const link of [featured, all]) {
-    if (gallery && Boolean(filters.focus) === (link === featured)) link.setAttribute("aria-current", "page");
+  const scope = filters.focus === "real" ? real : filters.focus ? featured : all;
+  for (const link of [featured, real, all]) {
+    if (gallery && link === scope) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   }
   const style = document.getElementById("art-style");
@@ -73,9 +93,26 @@ function refreshArtFilters(filters, results, intro, options) {
   const styles = [...new Set(libraryRows.flatMap(g => g.artBrief?.styles || []))].sort((a,b) => a.localeCompare(b,"zh-CN"));
   fill(style, "style", "全部画风", styles, g => g.artBrief?.styles || []);
   fill(level, "level", "不限难度", ["友好","适中","较难"], g => g.artBrief ? [g.artBrief.difficulty] : []);
+  const realism = root.querySelector(".art-realism");
+  realism.hidden = !gallery;
   if (gallery) {
     const genres = [...new Set([...libraryGenres, ...libraryRows.flatMap(genresOf)])].filter(g => g !== artTag);
     fill(play, "genre", "全部玩法", genres, genresOf);
+    const base = { ...filters, focus: "", style: "" };
+    const pool = filteredLibrary(base);
+    realism.replaceChildren(element("strong", "", "全库写实"));
+    for (const [name, hint] of realismStyles) {
+      const count = pool.filter(g => g.artBrief?.styles.includes(name)).length;
+      const active = !filters.focus && filters.style === name;
+      if (!count && !active) continue;
+      const link = element("a", "", (name === "写实风格" ? "全部写实" : name) + " · " + count);
+      link.href = libraryUrl({ ...base, style: active ? "" : name });
+      link.title = hint;
+      if (active) link.setAttribute("aria-current", "page");
+      realism.append(link);
+    }
+    realism.hidden = realism.childElementCount === 1;
+    if (!filters.focus && realismStyles.has(filters.style)) intro.textContent = realismStyles.get(filters.style) + " 点大图翻看截图，或叠加玩法和难度筛选。";
   }
 }
 
@@ -116,7 +153,7 @@ function artNotes(game, full = false) {
     note.append(element("h3", "", artTag), artLabels(game));
     if (brief.palette) note.append(artPalette(brief.palette));
   }
-  for (const [label, text] of [["配色与构图",brief.composition], ["画面与操作",brief.motion], ["一个人试做",brief.solo]]) {
+  for (const [label, text] of [["写实看点",brief.realismNote], ["配色与构图",brief.composition], ["画面与操作",brief.motion], ["一个人试做",brief.solo]]) {
     if (!text) continue;
     const p = element("p");
     p.append(element("strong", "", label), document.createTextNode(text));
@@ -161,7 +198,8 @@ function inspectArt(game, shots, index) {
     status.hidden = true;
     image.hidden = false;
     image.src = shots[index];
-    title.textContent = game.title + " · " + (index + 1) + " / " + shots.length;
+    const caption = game.artBrief?.captions?.[game.artBrief.shots.indexOf(shots[index])];
+    title.textContent = [game.title, caption, (index + 1) + " / " + shots.length].filter(Boolean).join(" · ");
     image.alt = title.textContent;
   }
   let start;
@@ -216,6 +254,7 @@ function artPictures(game, media) {
   const show = i => {
     current = i;
     preview.alt = game.title + " · 图 " + (i + 1);
+    if (brief?.captions?.[i]) preview.alt += " · " + brief.captions[i];
     preview.src = artPreview(shots[i]);
     for (const [n, thumb] of [...strip.children].entries()) thumb.setAttribute("aria-pressed", String(n === current));
   };
@@ -246,6 +285,7 @@ function artPictures(game, media) {
         else show(n);
       });
       thumb.setAttribute("aria-label", game.title + " · 图 " + (n + 1));
+      if (brief?.captions?.[n]) thumb.title = brief.captions[n];
       const img = element("img");
       img.alt = "";
       img.referrerPolicy = "no-referrer";
