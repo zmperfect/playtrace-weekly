@@ -15953,5 +15953,2356 @@
         ]
       }
     }
+  },
+  {
+    "id": "ref-fields-of-mistria",
+    "title": "米斯特里亚牧场",
+    "titleEn": "Fields of Mistria",
+    "year": 2026,
+    "releaseDate": "2026-08-05",
+    "yearNote": "2024 年开启抢先体验，2026 年 8 月 5 日推出 1.0 正式版。",
+    "yearSourceUrl": "https://www.fieldsofmistria.com/post/fields-of-mistria-s-1-0-update-patch-notes-are-here",
+    "genres": [
+      "模拟经营",
+      "角色扮演",
+      "休闲",
+      "口碑精选"
+    ],
+    "tags": [
+      "农场与养成",
+      "米斯特里亚田园",
+      "米斯特里亚的田野",
+      "种田",
+      "牧场",
+      "小镇",
+      "好感度",
+      "农场模拟",
+      "魔法",
+      "像素",
+      "恋爱",
+      "村民对话",
+      "送礼"
+    ],
+    "mechanics": [
+      "农场日程",
+      "小镇重建",
+      "礼物反馈",
+      "每周聚会"
+    ],
+    "sourceLabel": "Steam ·《米斯特里亚牧场》",
+    "sourceUrl": "https://store.steampowered.com/app/2142790/",
+    "url": "https://store.steampowered.com/app/2142790/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在受地震破坏的小镇接手一片荒地。种菜、养动物、下矿洞，逐渐学会帮忙干活的魔法。把收成卖掉换钱，或给某位邻居留一份，周五晚上再去旅店看看大家这次在忙什么。",
+    "lesson": "地里长出来的是蔬菜，玩家盘算的可能是晚点去找谁。同一份食物，卖掉能换一笔钱，送给熟悉这道菜的人却能换来一段家里的旧事。农场和小镇就这样有了来往。",
+    "criticNote": {
+      "label": "PC Gamer ·《Fields of Mistria》正式版评测",
+      "url": "https://www.pcgamer.com/games/life-sim/fields-of-mistria-review/",
+      "text": "作者特别记得两份礼物。厨师收到一道鱼料理会想起母亲的做法，爱石头的铁匠连收到普通石块也有好几种反应。每天出门想找邻居说两句，成了作者继续打理农场的动力。"
+    },
+    "designNote": {
+      "title": "一份原本要卖掉的收成，怎么变成一次拜访？",
+      "sections": [
+        {
+          "heading": "在卖掉之前想起一个人",
+          "text": "作物留在背包里时，能换来的钱很容易计算。要让人舍得留下一份，可以先让村民在闲聊中露出偏好，再让他们收到特定礼物时说出这件物品的来历。",
+          "sources": [
+            {
+              "label": "Steam ·《米斯特里亚牧场》",
+              "url": "https://store.steampowered.com/app/2142790/"
+            },
+            {
+              "label": "PC Gamer ·《Fields of Mistria》正式版评测",
+              "url": "https://www.pcgamer.com/games/life-sim/fields-of-mistria-review/"
+            }
+          ]
+        },
+        {
+          "heading": "用固定时间聚起不同的人",
+          "text": "周五晚上走进旅店，能看见大家玩桌游、画画、聊书。玩家记住一个约定，就能陆续认识好几个小圈子，还能看见熟人在朋友面前的另一面。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Fields of Mistria》正式版评测",
+              "url": "https://www.pcgamer.com/games/life-sim/fields-of-mistria-review/"
+            }
+          ]
+        },
+        {
+          "heading": "给长期关系看得见的变化",
+          "text": "换季有新的节庆和村民装束，正式版又能结婚、养育孩子。田里的作物换了一茬，回到镇上也能从穿着和家人身上看见时间走了多远。",
+          "sources": [
+            {
+              "label": "Steam ·《米斯特里亚牧场》",
+              "url": "https://store.steampowered.com/app/2142790/"
+            },
+            {
+              "label": "NPC Studio · 1.0 更新说明",
+              "url": "https://www.fieldsofmistria.com/post/fields-of-mistria-s-1-0-update-patch-notes-are-here"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样用很少的台词，让人觉得村民记得收到的东西？",
+      "impact": "如果每一种礼物都换来同一句谢谢，玩家只会记哪件礼物涨好感最快。让所有人对所有物品逐条作答，一个人又很难写完。",
+      "test": "给三个邻居各写一件特别在意的物品。第一版收到时只报好感，第二版让邻居提起一件往事。下一轮藏住偏好图标，看玩家记得把哪份收成给谁。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "门口那一篮",
+        "days": 1,
+        "keep": "收成既能换钱，也能换来一段个人故事。",
+        "change": "每天只够烤三块面包。得卖掉至少一块，剩下的可以送人或留着明天摆摊。邻居收下喜欢的口味，会把下一位邻居的喜好悄悄写回纸袋。",
+        "build": "画三个摊位、三个口味和五张纸条。拖面包上门，营业三天，等第二天开摊再翻开回信。",
+        "playtest": "最后一晚去掉价格和心形图标，看看玩家还会不会给某位邻居特意留下一块。"
+      },
+      {
+        "title": "星期五的空椅",
+        "days": 2,
+        "keep": "固定聚会让熟悉的角色之间生出新故事。",
+        "change": "每周茶桌旁只有一把空椅，你能拉来一位路过的人。新客人和左右邻座各有一件共同爱好，凑对就能听到一段旧事。",
+        "build": "只做四名常客、六张爱好牌和一张三座茶桌。点头像换座，玩三轮，记下已经听过的故事。",
+        "playtest": "第一轮只给客人说一句话，第二轮看看玩家能否据此安排两个愿意聊同一件事的人坐在一起。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#96C66E",
+        "#F7BDCB",
+        "#EAB069",
+        "#767AAD"
+      ],
+      "styles": [
+        "像素艺术",
+        "二次元渲染"
+      ],
+      "composition": "俯视农地用规整的小格子排出秧苗和路径，人物对话时换成细致的大头像。明快的粉色、浅绿和暖黄把农场日常与复古动画式的人物神情放到一起。",
+      "motion": "留意从走路切入对话的一刻。刚才还只有一小团轮廓的村民，忽然露出能看清眼神的头像。看完这句台词，视线又回到小镇。",
+      "solo": "给三块田各画发芽和成熟两帧。全村共享一套小人行走动作，把省下来的笔数留给三张能看出表情的对话头像。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2142790/",
+      "sourceLabel": "Steam ·《米斯特里亚牧场》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2142790/da8367fe734a77cc4d400199a9661eeea84170b1/ss_da8367fe734a77cc4d400199a9661eeea84170b1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2142790/9933944638583f30c37fc4a51977de639f86624c/ss_9933944638583f30c37fc4a51977de639f86624c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2142790/72a83ad1fd494bca5a01d876137f545d562ee735/ss_72a83ad1fd494bca5a01d876137f545d562ee735.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2142790/18b1d725d22cd2196da6701113c9ebeaea14e8bc/ss_18b1d725d22cd2196da6701113c9ebeaea14e8bc.1920x1080.jpg"
+      ],
+      "captions": [
+        "春天的田地里一格格下种，嫩绿和翻过的泥土交替排开",
+        "秋色把小镇换成一片暖色，沿着熟悉的路径再认一遍景物",
+        "雪地里停下来对话，小小的人物和近处的对话立绘形成对照",
+        "走进矿洞，岩壁和通道把农场上的开阔视野收窄"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2142790/da8367fe734a77cc4d400199a9661eeea84170b1/ss_da8367fe734a77cc4d400199a9661eeea84170b1.1920x1080.jpg",
+    "pickStudy": {
+      "group": "农场与养成",
+      "order": 79,
+      "edition": "把收成送给一个人",
+      "rule": "选一份今天拿到的东西。除了卖钱和制作，你会想到把它留给谁？这个念头来自哪次交谈？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.2,
+      "count": 38275,
+      "positive": 37188,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/2142790/"
+    },
+    "video": {
+      "id": "BV1sRYx6TEXp",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1sRYx6TEXp/",
+      "provider": "bilibili",
+      "creator": "不正常的古德亨特",
+      "title": "地块还没清干净，先种在哪儿？",
+      "format": "第一天 · 田间 · 实机",
+      "segment": {
+        "start": 2010,
+        "end": 2040,
+        "cue": "看白框沿着杂草和石头间的空位挪动。切换工具以后，刚刚锄开的深色泥土又多了一层紫色小点。用两种地表变化就能告诉玩家，哪块已经播了种。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 2010,
+            "end": 2024,
+            "label": "用白框瞄空地"
+          },
+          {
+            "start": 2024,
+            "end": 2032,
+            "label": "从锄头切到种子"
+          },
+          {
+            "start": 2032,
+            "end": 2040,
+            "label": "看种子落在哪几格"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-slime-rancher",
+    "title": "史莱姆牧场",
+    "titleEn": "Slime Rancher",
+    "year": 2017,
+    "releaseDate": "2017-08-01",
+    "yearNote": "按初代《Slime Rancher》的 Steam 正式版归档。",
+    "yearSourceUrl": "https://store.steampowered.com/app/433340/",
+    "genres": [
+      "模拟经营",
+      "生存建造",
+      "休闲",
+      "口碑精选"
+    ],
+    "tags": [
+      "农场与养成",
+      "史莱姆牧场主",
+      "养殖",
+      "第一人称",
+      "真空枪",
+      "混种",
+      "结晶",
+      "弹跳",
+      "异星牧场",
+      "收集",
+      "农场"
+    ],
+    "mechanics": [
+      "吸入与发射",
+      "按口味投喂",
+      "混种养殖",
+      "结晶市场"
+    ],
+    "sourceLabel": "Game Informer ·《Slime Rancher》评测",
+    "sourceUrl": "https://gameinformer.com/games/slime_rancher/b/pc/archive/2017/08/02/slime-rancher-review-game-informer",
+    "url": "https://store.steampowered.com/app/433340/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2018,
+        "category": "Debut Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2018"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2017,
+        "category": "Best Debut Indie Game",
+        "status": "nominee",
+        "url": "https://www.shacknews.com/article/102422/the-game-awards-2017-full-list-of-winners"
+      }
+    ],
+    "core": "端着真空枪出门，把小史莱姆和食物吸进背包，回家瞄准围栏发射。喂食后收走它们吐出的结晶，卖钱扩建牧场，也可以留一颗给另一种史莱姆吃，看看会变出什么模样。",
+    "lesson": "投喂的下一刻就看得到结果。食物飞进圈里，史莱姆扑上去，结晶跟着弹出来。等大家挤成一团，刚才还在挣钱的那一圈小家伙也可能一起蹦过围墙，逼你端起枪去追。",
+    "criticNote": {
+      "label": "Game Informer ·《Slime Rancher》评测",
+      "url": "https://gameinformer.com/games/slime_rancher/b/pc/archive/2017/08/02/slime-rancher-review-game-informer",
+      "text": "作者先追过跳出围栏的史莱姆，又因把不同混种关在一起险些赔掉整座牧场。他觉得这些小意外让人记住了饲养经验，还能在牧场扩建以后继续派上用场。"
+    },
+    "designNote": {
+      "title": "养一群会自己翻墙的小家伙，手里一把枪够吗？",
+      "sections": [
+        {
+          "heading": "让同一套操作管好几件事",
+          "text": "吸回飞走的小家伙、捡起结晶、装一筐食物都用吸入。放回围栏、瞄准投喂又都用发射。手上记住一吸一放，就能接着学不同品种需要什么。",
+          "sources": [
+            {
+              "label": "Steam ·《史莱姆牧场》",
+              "url": "https://store.steampowered.com/app/433340/"
+            },
+            {
+              "label": "Game Informer ·《Slime Rancher》评测",
+              "url": "https://gameinformer.com/games/slime_rancher/b/pc/archive/2017/08/02/slime-rancher-review-game-informer"
+            }
+          ]
+        },
+        {
+          "heading": "每顿饭就能试出一点偏好",
+          "text": "喂对食物就能看到结晶，碰上最爱吃的还有加倍收获。带一份新食物回家，很快就能回答该不该在牧场多种一片。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Slime Rancher》评测",
+              "url": "https://gameinformer.com/games/slime_rancher/b/pc/archive/2017/08/02/slime-rancher-review-game-informer"
+            },
+            {
+              "label": "New Game Network · 围栏、混种与结晶售价",
+              "url": "https://www.newgamenetwork.com/article/1752/slime-rancher-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让好处和麻烦一起长大",
+          "text": "混种能产出两类结晶，身体也会变得更大，没法像小个子那样整只吸回背包。再吃错别种结晶还可能酿出大麻烦，分栏和及时收集才有了价值。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Slime Rancher》评测",
+              "url": "https://gameinformer.com/games/slime_rancher/b/pc/archive/2017/08/02/slime-rancher-review-game-informer"
+            },
+            {
+              "label": "New Game Network · 围栏、混种与结晶售价",
+              "url": "https://www.newgamenetwork.com/article/1752/slime-rancher-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "满屏都在弹跳时，怎样知道刚才是谁吃了什么？",
+      "impact": "如果食物刚进圈就被别的角色挡住，玩家分不清双份结晶来自食物、品种还是碰巧抢得快。连喂几次，观察口味这件事就消失了。",
+      "test": "同一圈放五只小动物。只给第二版加吃到食物时的短暂停顿、嘴边的小图标和两枚结晶先后弹出的动作。喂三次后，请玩家把最后一颗果子交给最喜欢它的那只。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "泡泡点心车",
+        "days": 1,
+        "keep": "抛一次食物，立刻看见谁喜欢它。",
+        "change": "三只会弹的泡泡排队进站。点心从挡板反弹，喂对口味的泡泡会吐出一颗同色新点心，接住就能继续连投。",
+        "build": "画三张会张嘴的圆脸、两块挡板和一辆接球车。左右拖动车，松手出球。四十五秒内只补三颗球。",
+        "playtest": "测试同色连投时，玩家会不会提前移动到下一颗球的落点。试着把弹出方向固定，再比较连投次数。"
+      },
+      {
+        "title": "会挤的花房",
+        "days": 2,
+        "keep": "提高产量的做法也会占掉更多位置。",
+        "change": "小花吃到邻居的花粉能结两种果实，花冠也会变宽一格。挤到旁边的花就会遮住它的阳光。每天只能移栽一次。",
+        "build": "做两排各五格的花盆、三种花粉和固定方向的日照。拖动授粉，松手后预览明天的阴影。三天后收果。",
+        "playtest": "把第一株杂交花种在正中间，观察下一局会不会有人主动把它移到日照的末端。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#F58DBB",
+        "#70C6E8",
+        "#A8CF73",
+        "#FEC76E"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型",
+        "霓虹光效"
+      ],
+      "composition": "画面一角始终留给真空枪，前方用透明围栏隔开大团圆润的角色。纯色身体、脸上的小点和突出的耳朵让不同品种挤在一起时也能辨认。",
+      "motion": "盯住一只史莱姆落地时变扁、弹起时拉长的几个瞬间，再看它被吸向枪口。主动乱跳和突然被拉向同一点，方向上的反差很清楚。",
+      "solo": "用圆和两颗眼睛做角色，落地时压扁、离地时拉长。吸入阶段让小球沿弧线向准星靠拢，最后缩进枪口。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/433340/",
+      "sourceLabel": "Steam ·《史莱姆牧场》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433340/ss_5339a74c4563d40a1d8a5638db2a9ed59c5b883b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433340/ss_e03a3526536a7da15dc1b89dc4e6285a87e8e2db.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433340/ss_e43a384a5d5ab9bcb943423c1e264a54ce840c43.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433340/ss_e1d6bd4263c77432a77a4e2daed6d46f7dd269ee.1920x1080.jpg"
+      ],
+      "captions": [
+        "从真空枪旁看向围栏，圈里圈外的距离都能用来估计落点",
+        "粉色和蓝色的圆团挤在同一幅画面中，靠色块就能分清彼此",
+        "金色的小家伙在周围景物中亮得突出，先看它的外轮廓",
+        "光线变暗后，带荧光的身体仍能从周围环境里跳出来"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433340/ss_5339a74c4563d40a1d8a5638db2a9ed59c5b883b.1920x1080.jpg",
+    "pickStudy": {
+      "group": "农场与养成",
+      "order": 80,
+      "edition": "一吸一放就能养一群",
+      "rule": "跟着一颗食物，从枪口看到它落进谁嘴里。哪一个动作最先告诉你，这一口喂对了？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 98.0,
+      "count": 143196,
+      "positive": 140365,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/433340/"
+    },
+    "video": {
+      "id": "BV1C44y157Wa",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1C44y157Wa/",
+      "provider": "bilibili",
+      "creator": "墓鱼希",
+      "title": "同一根管子怎么能包办一整天的活？",
+      "format": "牧场 · 采收与出售 · 实机",
+      "segment": {
+        "start": 260,
+        "end": 290,
+        "cue": "看牧场里的粉色团子挤到枪口，底下的格子跟着变化。把史莱姆喷回围栏后，带着收到的结晶跑去价格板，瞄准入口卖出去。手势很少，物品的去向却一直在变。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 260,
+            "end": 274,
+            "label": "收起结晶和史莱姆"
+          },
+          {
+            "start": 274,
+            "end": 283,
+            "label": "分开背包里的两类东西"
+          },
+          {
+            "start": 283,
+            "end": 290,
+            "label": "奔向价目板出售结晶"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-my-time-at-sandrock",
+    "title": "沙石镇时光",
+    "titleEn": "My Time at Sandrock",
+    "year": 2023,
+    "releaseDate": "2023-11-02",
+    "yearNote": "按 PC 正式版归档，重点放在单人工坊的制作委托和遗迹探索。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1084600/",
+    "genres": [
+      "模拟经营",
+      "角色扮演",
+      "生存建造",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "农场与养成",
+      "工坊",
+      "小镇生活",
+      "沙漠",
+      "回收",
+      "建造委托",
+      "遗迹",
+      "废品加工",
+      "种田",
+      "国产",
+      "养成"
+    ],
+    "mechanics": [
+      "委托排期",
+      "废料回收",
+      "机器并行加工",
+      "遗迹扫描"
+    ],
+    "sourceLabel": "Noisy Pixel ·《My Time at Sandrock》评测",
+    "sourceUrl": "https://noisypixel.net/my-time-at-sandrock-review/",
+    "url": "https://store.steampowered.com/app/1084600/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在沙漠小镇经营工坊，早晨看看委托，给加工设备添上水和燃料。机器在家干活的工夫，自己出去捡废料、进遗迹找零件、拜访居民，回来把各道工序的产物装成需要的东西。",
+    "lesson": "把第一批废料送进机器，玩家立刻有了一段属于自己的空闲。够去矿洞找一块零件，还是顺路给邻居送份礼物？等回到院子，看见早上排进去的那批货已经做好，就知道自己把一天用得很值。",
+    "criticNote": {
+      "label": "Noisy Pixel ·《My Time at Sandrock》评测",
+      "url": "https://noisypixel.net/my-time-at-sandrock-review/",
+      "text": "作者会先接一份委托、安排好机器，再决定当天去哪儿。最让他忘了时间的，是在遗迹里一层层扫描，偶尔找齐一件文物缺的最后一块，或者挖出急着交货的零件。"
+    },
+    "designNote": {
+      "title": "让机器先开工，会怎样改变出门的顺序？",
+      "sections": [
+        {
+          "heading": "先给今天的搜索定个方向",
+          "text": "一份委托把原本抽象的备料变成具体的缺口。看完需要的材料，先把手头已经有的放进机器，背包里就只剩下要外出解决的几样问题。",
+          "sources": [
+            {
+              "label": "Steam ·《沙石镇时光》",
+              "url": "https://store.steampowered.com/app/1084600/"
+            },
+            {
+              "label": "Noisy Pixel ·《My Time at Sandrock》评测",
+              "url": "https://noisypixel.net/my-time-at-sandrock-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让水和废料一起回到院子",
+          "text": "沙漠里的废料要经过回收设备才能变成有用的材料，机器还会消耗水和燃料。捡回满满一包废铁，却发现水不够开工，下次出门就会把补给也列进路线。",
+          "sources": [
+            {
+              "label": "Noisy Pixel ·《My Time at Sandrock》评测",
+              "url": "https://noisypixel.net/my-time-at-sandrock-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让一趟外出有两种收获",
+          "text": "遗迹的矿石能推进眼前的订单，数据光盘又和后续研究有关。再捡到一件文物残片，玩家没有把当天的工作丢下，也多了一个明天想回来的理由。",
+          "sources": [
+            {
+              "label": "Steam ·《沙石镇时光》",
+              "url": "https://store.steampowered.com/app/1084600/"
+            },
+            {
+              "label": "Noisy Pixel ·《My Time at Sandrock》评测",
+              "url": "https://noisypixel.net/my-time-at-sandrock-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "加工需要多久，才能让玩家放心去做另一件事？",
+      "impact": "机器太快，出门两步就想回头收货。机器太慢，跑完一圈还要站在旁边等。不同玩家去同一座遗迹的时间又不一样。",
+      "test": "先做一条短街和一个有岔路的废料场。记录玩家往返所需的时间，再把首批加工时长分别设为中位数的一半和一倍。观察玩家是直接出门，还是围着机器打转。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "修伞小铺",
+        "days": 1,
+        "keep": "让机器忙着，人就有空跑一趟。",
+        "change": "补伞机一次能缝两把伞。缝线时你骑车去取下一位客人的伞，回程可以绕到染坊换线，让下一批同色伞一次缝好三把。",
+        "build": "一张环形街图、两种伞色、一台机器。点街口选方向，回到店里自动装卸，两分钟看能交多少把。",
+        "playtest": "把染坊放在近路和远路各试一遍，看玩家是否会先看机上的剩余时间，再决定绕不绕。"
+      },
+      {
+        "title": "失物拼装局",
+        "days": 2,
+        "keep": "一趟搜寻能同时推进订单和私人收藏。",
+        "change": "在旧货箱里找客户缺的小齿轮，顺手拼一座自己的钟。每件旧货只能拆一次，大件能交差，拆出的碎片适合留给自己。",
+        "build": "画四只箱子，每只三件旧货。点开查看拆分轮廓，拖向委托台或拆件台。三轮后看大钟能不能走起来。",
+        "playtest": "最后一轮让一只旧闹钟同时满足两种需求，看看玩家会不会为了留住它，回头再翻之前放弃的箱子。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#D49A60",
+        "#A95E3A",
+        "#79B7C3",
+        "#82924F"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "composition": "暖色的沙土和岩石把小镇铺成一整片，工坊里的金属、管道和冷色零件在上面格外突出。镜头移近以后，机台的轮廓就成了辨认用途的线索。",
+      "motion": "在院子里看一圈不同机器的位置，再对照挥动工具和打开放大图纸时视野的变化。身体动作、场地规划和看配方各有一段不同的停顿。",
+      "solo": "给三台机具各画一件明显的活动部件。用齿轮转动表示加工，用出料口堆起来的色块表示完成，从院子门口就能判断先去哪台。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1084600/",
+      "sourceLabel": "Steam ·《沙石镇时光》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1084600/ss_9a8c323b1aaa8a2d8618557c371f782d37877f3f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1084600/ss_9f8c7034285882bf9cfb8928215e8b8959e2f04b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1084600/ss_070e8400c4de493b6e98bd081958e882c69c4dc1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1084600/ss_bd5199c6a183093b04da93b3efcc38c1f78e54a6.1920x1080.jpg"
+      ],
+      "captions": [
+        "从院子里看工坊，机器的高度和间隔让人看清可以穿行的地方",
+        "角色举起工具砸向岩石，注意落点和脚下的站位",
+        "图纸把复杂器件拆成轮廓和所需材料，可以与院里的机器对照",
+        "田地和牧场并排铺开，绿色作物把荒漠中的生活区标了出来"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1084600/ss_9a8c323b1aaa8a2d8618557c371f782d37877f3f.1920x1080.jpg",
+    "pickStudy": {
+      "group": "农场与养成",
+      "order": 81,
+      "edition": "机器开工，自己出门",
+      "rule": "从早上定下一份委托开始，找出哪些事能交给机器，哪些事需要玩家自己出门去做。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 88.0,
+      "count": 24411,
+      "positive": 21488,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1084600/"
+    },
+    "video": {
+      "id": "BV1C341137Fp",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1C341137Fp/",
+      "provider": "bilibili",
+      "creator": "星火510",
+      "title": "出门一趟回来，先看哪台机器？",
+      "format": "工坊 · 水箱与机床 · 实机",
+      "segment": {
+        "start": 478,
+        "end": 508,
+        "cue": "先从铁路边骑回院子，停在蓝色水箱前。盯住右侧的 5% 和左侧设备清单，再看玩家转身走向机床。接到一张加工单前，得先摸清全院还能运转多久。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 478,
+            "end": 487,
+            "label": "沿铁轨回工坊"
+          },
+          {
+            "start": 487,
+            "end": 499,
+            "label": "查看水箱和各台设备"
+          },
+          {
+            "start": 499,
+            "end": 508,
+            "label": "在机床挑选加工项"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-powerwash-simulator",
+    "title": "冲就完事模拟器",
+    "titleEn": "PowerWash Simulator",
+    "year": 2022,
+    "releaseDate": "2022-07-14",
+    "yearNote": "收录初代正式版，观察本体的职业模式和挑战模式。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1290000/",
+    "genres": [
+      "模拟经营",
+      "休闲",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "职业模拟",
+      "高压水枪模拟器",
+      "清洗",
+      "解压",
+      "合作",
+      "第一人称",
+      "清洁",
+      "水枪",
+      "声音反馈",
+      "完美主义"
+    ],
+    "mechanics": [
+      "喷嘴切换",
+      "轨迹擦除",
+      "分件结算",
+      "污渍高亮"
+    ],
+    "sourceLabel": "Games and Junk ·《PowerWash Simulator》评测",
+    "sourceUrl": "https://gamesandjunk.net/powerwash-simulator-review/",
+    "url": "https://store.steampowered.com/app/1290000/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "给车、院子和游乐设施做清洗。宽喷嘴扫掉一大片浮灰，窄喷嘴对付顽固污渍。每洗好一个部件都有一声提示，剩下几处难找的角落可以点开清单，或让污渍短暂亮起来。",
+    "lesson": "往脏车上划出第一道干净的长线，就已经让人想把旁边那道也补齐。水枪划过时眼睛看着颜色变亮，整扇车门洗完又听见一声清响。半秒和半分钟的满足感正好接在一起。",
+    "criticNote": {
+      "label": "Games and Junk ·《PowerWash Simulator》评测",
+      "url": "https://gamesandjunk.net/powerwash-simulator-review/",
+      "text": "作者很喜欢看自己一点点恢复物件原貌，尤其享受一个部件完成时闪蓝光、响一声、清单勾掉一项的过程。换成限时或限水挑战，他反而觉得丢掉了原本的放松感。"
+    },
+    "designNote": {
+      "title": "洗一辆车，为什么每扇门都值得单独响一声？",
+      "sections": [
+        {
+          "heading": "一道水痕先回答手上的动作",
+          "text": "宽喷嘴一次能扫过更多面积，窄喷嘴水压更高。污迹有厚薄，玩家只要观察刚才那一笔有没有露出底色，就能决定下一笔是平移、停留还是换喷嘴。",
+          "sources": [
+            {
+              "label": "Steam ·《冲就完事模拟器》",
+              "url": "https://store.steampowered.com/app/1290000/"
+            },
+            {
+              "label": "Games and Junk ·《PowerWash Simulator》评测",
+              "url": "https://gamesandjunk.net/powerwash-simulator-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让一个大任务有许多小终点",
+          "text": "整座游乐场的总进度挪动很慢，一根栏杆却很快能冲完。闪光、提示音和清单更新同时出现，玩家不用频繁回看数字，也知道这块可以放心放下了。",
+          "sources": [
+            {
+              "label": "Games and Junk ·《PowerWash Simulator》评测",
+              "url": "https://gamesandjunk.net/powerwash-simulator-review/"
+            }
+          ]
+        },
+        {
+          "heading": "困难时再把答案亮出来",
+          "text": "扫到最后，玩家能让残留污迹发亮，也能从清单反查漏掉的部件。前一种提示回答还有哪里脏，后一种帮人找到那块不容易注意到的东西。",
+          "sources": [
+            {
+              "label": "Games and Junk ·《PowerWash Simulator》评测",
+              "url": "https://gamesandjunk.net/powerwash-simulator-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "最后一点污渍要小到什么程度才算洗完？",
+      "impact": "只剩几个像素还不结算，玩家会反复冲过同一条缝。整块污泥还在眼前就响起完成提示，又会让人怀疑自己的操作是否有用。",
+      "test": "画一扇带把手和细窗框的门。第一版要求完全清零，第二版只宽免已经散开的小点。量一量最后一成进度花了多长时间，再问玩家响声出现时哪里还显得脏。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "刮开一座岛",
+        "days": 1,
+        "keep": "手指扫过就能露出底下的颜色，每块区域另有完成提示。",
+        "change": "一张航海图被白雾遮住。横向滑动用宽刷揭开海面，按住不动会缩成细刷，能刷出窄窄的航道。找到三座岛就能让船启航。",
+        "build": "铺一张可擦除的半透明遮罩和三块岛屿轮廓。每座岛显露九成就竖起小旗，最后画出航线。",
+        "playtest": "分别给三座岛加独立亮光与只显示总进度，观察哪一版更容易让人主动补完一整座岛。"
+      },
+      {
+        "title": "夜市擦招牌",
+        "days": 2,
+        "keep": "每次划动都留下痕迹，最后一笔还有额外回报。",
+        "change": "招牌上覆盖了泥，擦出一个完整的字就亮起一盏灯。亮起的字会照亮相邻招牌几秒，玩家可以趁机看清最难找的笔画。",
+        "build": "只画六块招牌，用星星、圆月等简单图形代字。手指拖动擦除，点一次可查看尚未点亮的区域。",
+        "playtest": "让中间一块同时照亮两侧，看第二局会不会有人改变从左到右的清洁顺序。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#36719A",
+        "#C7E4EC",
+        "#7D694F",
+        "#EEB54A"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "composition": "普通车身、地砖和金属支架都有清晰的边界，泥垢把它们暂时糊在一起。水流经过，下面的饱和颜色重新显出来，一张画面就能同时看见清洗前和清洗后。",
+      "motion": "把视线放在喷流最前端，水雾很快散开，干净的轨迹却会留在原地。部件洗完时整片闪光，和局部的水花在大小上分得很清楚。",
+      "solo": "用底色图和一张可擦去的泥点遮罩。指尖加少量短命水花，分块完成时只闪这一块的边界，别盖过手刚画好的干净线。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1290000/",
+      "sourceLabel": "Steam ·《冲就完事模拟器》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1290000/ss_8782c713c59761ebaacabb214672655a1599ce79.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1290000/ss_fdb99469c33092c9eeb564f8c00e05f7dbc298c8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1290000/ss_49aeb7a5528416c4e830740f0258206ec04510e2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1290000/ss_4598c670e3a988145425d3097aa1ce0571b81229.1920x1080.jpg"
+      ],
+      "captions": [
+        "面包车上能看见彼此相接的车门、玻璃和车身，适合逐块收尾",
+        "低头扫过地面，比较水流两边的颜色和污渍边界",
+        "火车侧面有大块平面和许多突出的部件，喷嘴得跟着换方向",
+        "把目标换成摩天轮，抬头才能看清高处那些交叉的细支架"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1290000/ss_8782c713c59761ebaacabb214672655a1599ce79.1920x1080.jpg",
+    "pickStudy": {
+      "group": "职业模拟",
+      "order": 82,
+      "edition": "一扇门，一声清响",
+      "rule": "只盯住一个部件，从第一笔扫过到它亮起，看看清洗轨迹和完成提示各自让你想做哪一步。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.8,
+      "count": 51273,
+      "positive": 49634,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1290000/"
+    },
+    "video": {
+      "id": "BV1Le4y1d7xj",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Le4y1d7xj/",
+      "provider": "bilibili",
+      "creator": "11的游戏世界",
+      "title": "为什么只洗一块车门也停不下来？",
+      "format": "面包车 · 换喷头 · 实机",
+      "segment": {
+        "start": 106,
+        "end": 136,
+        "cue": "先看工作明细把一辆车拆成多少处小目标。换到扇形水流，车身蓝漆一片片露出来。再切到细水柱，比较同样扫一次，冲干净的宽度和深度有什么区别。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 106,
+            "end": 118,
+            "label": "按部件查看进度"
+          },
+          {
+            "start": 118,
+            "end": 129,
+            "label": "扇形喷水露出底色"
+          },
+          {
+            "start": 129,
+            "end": 136,
+            "label": "切窄喷头追小块污渍"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-car-mechanic-simulator-2021",
+    "title": "汽车机械师模拟器 2021",
+    "titleEn": "Car Mechanic Simulator 2021",
+    "year": 2021,
+    "releaseDate": "2021-08-11",
+    "yearNote": "按 PC 版发行日收录，观察游戏中的修理订单、零件检查和旧车翻新。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1190000/",
+    "genres": [
+      "模拟经营",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "职业模拟",
+      "汽车修理工模拟器 2021",
+      "修车模拟器",
+      "汽车维修",
+      "拆装",
+      "装配",
+      "诊断",
+      "翻新",
+      "汽修",
+      "第一人称",
+      "CMS 2021"
+    ],
+    "mechanics": [
+      "按症状排查",
+      "零件状态显示",
+      "分层拆装",
+      "旧车翻新"
+    ],
+    "sourceLabel": "Gamepressure ·《Car Mechanic Simulator 2021》评测",
+    "sourceUrl": "https://www.gamepressure.com/editorials/reviews/car-mechanic-simulator-2021-review/zf46e",
+    "url": "https://store.steampowered.com/app/1190000/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在车间接下订单，检查车辆和零件状况。看不出问题时，换诊断工具或拆开外层部件继续查。找到目标后更换、复装、交车，攒下的钱还能用来扩建车间或买一辆旧车自己翻新。",
+    "lesson": "面对一整台引擎，第一眼只看见挤在一起的金属。拿走一层后，刚才看不见的部件露出来，终于能把客户说的症状和眼前的一块零件对上。下一辆车开来，玩家已经知道先往哪儿看。",
+    "criticNote": {
+      "label": "Gamepressure ·《Car Mechanic Simulator 2021》评测",
+      "url": "https://www.gamepressure.com/editorials/reviews/car-mechanic-simulator-2021-review/zf46e",
+      "text": "作者把游戏形容成一套和汽车有关的拼图。初玩时，反复拆装能帮助记住零件的位置。修过十几辆车后，几乎相同的点击步骤又成了他最容易厌倦的部分。"
+    },
+    "designNote": {
+      "title": "修第十辆车时，玩家还能自己判断什么？",
+      "sections": [
+        {
+          "heading": "让未知的部分先露出一点线索",
+          "text": "进入检查模式，能看到部分零件的颜色从待查的白色变成不同磨损状态。玩家可以先缩小范围，知道哪些地方暂时不用碰。",
+          "sources": [
+            {
+              "label": "Gamepressure · 游戏内检查模式与诊断工具",
+              "url": "https://www.gamepressure.com/car-mechanic-simulator-2021/malfunction-diagnostics/z1ebf4"
+            }
+          ]
+        },
+        {
+          "heading": "把看不见的故障藏在下一层",
+          "text": "有些部件靠外观就能检查，有些要借助游戏里的诊断工具，还有些要拆掉挡在外面的部分。每次多走一步，都应该能排除一个猜测。",
+          "sources": [
+            {
+              "label": "Gamepressure ·《Car Mechanic Simulator 2021》评测",
+              "url": "https://www.gamepressure.com/editorials/reviews/car-mechanic-simulator-2021-review/zf46e"
+            },
+            {
+              "label": "Gamepressure · 游戏内检查模式与诊断工具",
+              "url": "https://www.gamepressure.com/car-mechanic-simulator-2021/malfunction-diagnostics/z1ebf4"
+            }
+          ]
+        },
+        {
+          "heading": "让玩家挑一辆想留下的车",
+          "text": "按订单交差有明确终点。逛拍卖场或去谷仓寻车时，玩家自己挑一个破旧的起点，再决定把时间和赚来的钱花在车况、外观还是车间设施上。",
+          "sources": [
+            {
+              "label": "Steam ·《汽车机械师模拟器 2021》",
+              "url": "https://store.steampowered.com/app/1190000/"
+            },
+            {
+              "label": "Gamepressure ·《Car Mechanic Simulator 2021》评测",
+              "url": "https://www.gamepressure.com/editorials/reviews/car-mechanic-simulator-2021-review/zf46e"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "熟悉拆装次序后，哪些点击仍值得保留？",
+      "impact": "第一次看见外层零件移开，玩家能理解遮挡关系。已经确认过多次的相同步骤若还得逐个点完，真正要查的问题就埋在了重复劳动后面。",
+      "test": "用六块会互相遮挡的玩具零件做三张订单。第二版在首次完成整套拆装后，允许一次移走已经确认的外层。比较第三单的用时，再让玩家指出最初那块坏件藏在哪里。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "玩具医院",
+        "days": 1,
+        "keep": "先听症状，再决定从哪里拆开。",
+        "change": "坏掉的发条鸟会走偏、叫不响或原地打转。每开一个检修盖要花一枚贴纸，修好后剩下的贴纸都能拿来装饰它。",
+        "build": "画三块可翻开的盖板和一套六件玩具机构。点试跑看症状，点盖板查故障，换件后再跑一次。",
+        "playtest": "把两种故障做成相似的开场动作，看玩家会不会多看一次试跑的后半段再揭盖。"
+      },
+      {
+        "title": "照相馆的旧钟",
+        "days": 2,
+        "keep": "拆下来的每一层都提示下一步，也决定最后能否复原。",
+        "change": "委托人只留下一张老照片。先拆钟找回损坏的齿轮，装回去时要把指针、挂坠和窗内图案对到照片里的瞬间。",
+        "build": "用三层透明转盘和三个卡扣做一座钟。拆下时可以给一层做标记，复装后转一次旋钮检查图案。",
+        "playtest": "第二关换一张照片但沿用原来的钟，看看玩家会先观察图案的相对位置，还是照着上一关的顺序硬装。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#A8421B",
+        "#C9CDD2",
+        "#43494E",
+        "#20262A"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "composition": "整车的漆面反射出车间成片的亮光，镜头推进到引擎和轮毂时，金属边缘、橡胶和凹槽又把每个零件分开。光泽差异能帮眼睛认清重叠的结构。",
+      "motion": "远处看车形，靠近看连接处。零件从原位移开的一刻，注意原来那块阴影里多出了哪些轮廓，下一步能点哪里。",
+      "solo": "用三层有遮挡的灰色零件画一只玩具马达，给各层不同宽度的高光。拆掉前盖时让里面一层稍微变亮，示意现在可以检查。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1190000/",
+      "sourceLabel": "Steam ·《汽车机械师模拟器 2021》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190000/ss_c3204e3c330d57d42dbfccb7007503d9146f6735.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190000/ss_640ae3f1f1638aa40d95b561dd04d89366fa9ddd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190000/ss_b2dc4a959034d5ba7742f74b0880dd2981035a49.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190000/ss_dacb351dc978ecd5b407fd96b4fdd4ab41123657.1920x1080.jpg"
+      ],
+      "captions": [
+        "橙色车身在车间里很显眼，先看大块漆面的反光和轮廓",
+        "贴近引擎，层层叠起的零件靠材质和边缘高光分出前后",
+        "补充液体时镜头收紧，视线落在容器和加注口之间",
+        "轮毂正面露出一圈重复的金属构件，注意中心和外缘的连接"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190000/ss_c3204e3c330d57d42dbfccb7007503d9146f6735.1920x1080.jpg",
+    "pickStudy": {
+      "group": "职业模拟",
+      "order": 83,
+      "edition": "从症状找到零件",
+      "rule": "看一次检查和拆装，指出是哪一步让你排除了一个猜测。剩下的点击里，有哪些下次可以省掉？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.8,
+      "count": 38313,
+      "positive": 36693,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1190000/"
+    },
+    "video": {
+      "id": "BV1JL411x7uz",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1JL411x7uz/",
+      "provider": "bilibili",
+      "creator": "Abarat",
+      "title": "怎样知道零件应该装在哪儿？",
+      "format": "外观修复 · 装配 · 实机",
+      "segment": {
+        "start": 204,
+        "end": 234,
+        "cue": "从修好的尾灯开始，先在零件格里比对状态，再绕到车门旁。看那道透明轮廓把缺件的位置描出来，新件装上去，和旁边锈斑的反差就是修好的证据。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 204,
+            "end": 215,
+            "label": "核对待装尾灯"
+          },
+          {
+            "start": 215,
+            "end": 225,
+            "label": "绕到车身另一边"
+          },
+          {
+            "start": 225,
+            "end": 234,
+            "label": "对准虚影补上车门"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-hardspace-shipbreaker",
+    "title": "迷走深空：碎舰师",
+    "titleEn": "Hardspace: Shipbreaker",
+    "year": 2022,
+    "releaseDate": "2022-05-24",
+    "yearNote": "按 PC 正式版归档，聚焦职业模式中的失重拆船和分类回收。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1161580/",
+    "genres": [
+      "模拟经营",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "职业模拟",
+      "拆船模拟器",
+      "拆船",
+      "碎舰师",
+      "失重",
+      "太空船",
+      "回收",
+      "第一人称",
+      "科幻",
+      "物理",
+      "太空拆解"
+    ],
+    "mechanics": [
+      "扫描舱体",
+      "切开连接点",
+      "牵引漂移",
+      "分流回收"
+    ],
+    "sourceLabel": "PC Gamer ·《Hardspace: Shipbreaker》评测",
+    "sourceUrl": "https://www.pcgamer.com/hardspace-shipbreaker-review/",
+    "url": "https://store.steampowered.com/app/1161580/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "漂在失重船坞里，先用扫描器看飞船的隔舱、连接点和内部设备，再挑一块能安全挪走的外壳切开。用抓钩和牵引绳把材料、可复用设备与废料分别送去对应的回收区，按回收成果结算。",
+    "lesson": "刚来时看见的是一整艘船，熟悉以后看到的却是几大块能各自飘走的东西。最痛快的一刻，是最后一处连接断开，沉重的整片外壳终于按你预想的方向缓缓离开。",
+    "criticNote": {
+      "label": "PC Gamer ·《Hardspace: Shipbreaker》评测",
+      "url": "https://www.pcgamer.com/hardspace-shipbreaker-review/",
+      "text": "作者很享受对同一船型越来越熟的过程。起初要一块块拆，后来能一刀划过几处连接，也知道怎样把大型面板拉向回收区。熟练以后省下的动作，是这份虚拟工作最有成就感的地方。"
+    },
+    "designNote": {
+      "title": "一整艘飞船，先把哪块外壳送走？",
+      "sections": [
+        {
+          "heading": "切之前先认出里面的空间",
+          "text": "扫描器让玩家看见外壳后的分隔和压力状态。两块表面形状相似的板材，背后的空间不同，拆开以后会发生的事也可能完全不同。",
+          "sources": [
+            {
+              "label": "Steam ·《迷走深空：碎舰师》",
+              "url": "https://store.steampowered.com/app/1161580/"
+            },
+            {
+              "label": "PC Gamer ·《Hardspace: Shipbreaker》评测",
+              "url": "https://www.pcgamer.com/hardspace-shipbreaker-review/"
+            }
+          ]
+        },
+        {
+          "heading": "断开和运走是两道题",
+          "text": "一块大面板刚脱离船身时才算完成一半。手里的抓钩拖不动，就要考虑用牵引绳拉向哪边，沿途有没有还没拆掉的部件。",
+          "sources": [
+            {
+              "label": "Steam ·《迷走深空：碎舰师》",
+              "url": "https://store.steampowered.com/app/1161580/"
+            },
+            {
+              "label": "PC Gamer ·《Hardspace: Shipbreaker》评测",
+              "url": "https://www.pcgamer.com/hardspace-shipbreaker-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把回收区摆成几条看得见的路线",
+          "text": "可继续使用的设备、可处理的材料和废料各有去处。若几样东西还连在一起，整块送走会损失价值。要不要多切一次，就看分开以后值不值得多跑一趟。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Hardspace: Shipbreaker》评测",
+              "url": "https://www.pcgamer.com/hardspace-shipbreaker-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "失重场景里，怎样让玩家看懂究竟是哪一处还连着？",
+      "impact": "一块外壳纹丝不动，可能还有接点，也可能是太重拉不动，或者被另一块挡住。若三种情形看起来完全一样，玩家只能到处乱试。",
+      "test": "单屏做一块可分离的舱板。还连着时让接点受拉变亮，太重时只让绳子绷直，卡住时标出接触边。不给说明文字，记录玩家能否分别选择切开、加绳和换方向。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "拆云朵",
+        "days": 1,
+        "keep": "最后一处连接松开时，整块东西顺势漂走。",
+        "change": "几团彩云用细线系在一起，风每五秒换向。剪断最后一根线，云就飘进下风处的小瓶。要在一阵风里把同色云尽量一起送走。",
+        "build": "用六个圆、八根线和左右两个收集瓶。点线切断，检查连通的云团，脱离锚点后按当前风向匀速漂移。",
+        "playtest": "把两种颜色的云系在同一根主线上，观察玩家会先把它们剪开，还是等一次合适的风直接放走。"
+      },
+      {
+        "title": "太空包裹站",
+        "days": 2,
+        "keep": "切开容易，给大件货物找一条不碰撞的出路更有趣。",
+        "change": "货物以磁扣连成串。松开磁扣后，玩家只有两枚能单向拉货的磁铁。先让哪件包裹离开，会改变后面大箱子能不能转弯。",
+        "build": "做一间俯视货舱、两个出口和五个能滑动的箱子。拖放磁铁，松手后播放三秒，按错可回到上一手。",
+        "playtest": "让最值钱的货箱被两个小件夹住，看看玩家会不会先花一枚磁铁清路，再把剩下一枚留给大箱子。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#152838",
+        "#386979",
+        "#EDA045",
+        "#D7E5E3"
+      ],
+      "styles": [
+        "写实风格",
+        "科幻写实",
+        "科幻工业"
+      ],
+      "composition": "近处工具挡住一点视野，带分缝的舱壁和设备把画面切成一块块材料。扫描时半透明轮廓叠在实体上，切割时暖色亮点又把注意力拉回工具尖端。",
+      "motion": "最后一处接点松开，原来填满视野的板材开始相对背景漂移。多看一眼它的边缘，先前被遮住的舱内结构会一点点显出来。",
+      "solo": "用平面剖面表现三层壳板。给牵引索加一段绷直动作，让大板在断开后慢半拍偏转，背景放几根固定桁架供玩家判断漂移。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1161580/",
+      "sourceLabel": "Steam ·《迷走深空：碎舰师》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1161580/ss_21ab7c534689de8750d2a99ea33af94c78a5452a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1161580/ss_a6631597bfb9b9d2d3a0aa6353d45fae05e2caec.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1161580/ss_6944ae278284cede63618749c490b54aff4315cf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1161580/ss_801e017b7b53ee3928935490ff57e2d26520b5ff.1920x1080.jpg"
+      ],
+      "captions": [
+        "切割工具对准一处连接，亮色切口在暗色船体前特别醒目",
+        "切换扫描视野，外层背后不同部件的边界显现出来",
+        "钻进舱内以后，舱壁和设备把能通过的路线夹得很窄",
+        "爆炸照亮周围碎片，原本连在一起的结构向各处散开"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1161580/ss_21ab7c534689de8750d2a99ea33af94c78a5452a.1920x1080.jpg",
+    "pickStudy": {
+      "group": "职业模拟",
+      "order": 84,
+      "edition": "一刀松开一整块",
+      "rule": "先猜哪块板会先飘开，再看它离开时有没有碰到旁边的结构。你会把下一刀放在哪里？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 89.5,
+      "count": 19648,
+      "positive": 17578,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1161580/"
+    },
+    "video": {
+      "id": "BV1PL4y1T74u",
+      "page": 2,
+      "url": "https://www.bilibili.com/video/BV1PL4y1T74u/?p=2",
+      "provider": "bilibili",
+      "creator": "失眠的黄鱼",
+      "title": "工具松开了，拆下的东西还会去哪儿？",
+      "format": "失重舱 · 牵引 · 实机",
+      "segment": {
+        "start": 327,
+        "end": 357,
+        "cue": "从蓝色牵引线开始看，用舱口边缘做参照。人转身时浮在面前的部件还在动，到了外面才看清它有多大。想好下一次该从哪个方向拉，才能避开船壳。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 327,
+            "end": 338,
+            "label": "看蓝色牵引线"
+          },
+          {
+            "start": 338,
+            "end": 349,
+            "label": "借舱壁判断相对位置"
+          },
+          {
+            "start": 349,
+            "end": 357,
+            "label": "绕到外侧看惯性"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-plateup",
+    "title": "速速上菜！",
+    "titleEn": "PlateUp!",
+    "year": 2022,
+    "releaseDate": "2022-08-04",
+    "yearNote": "按 PC 正式版归档。引用的 Switch 版评测用于对照餐厅布局与多人操作。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1599600/",
+    "genres": [
+      "模拟经营",
+      "社交协作",
+      "Roguelike",
+      "休闲",
+      "口碑精选"
+    ],
+    "tags": [
+      "经营与服务",
+      "PlateUp",
+      "餐厅",
+      "合作",
+      "厨房",
+      "烹饪",
+      "上菜",
+      "服务",
+      "肉鸽",
+      "自动化",
+      "流水线"
+    ],
+    "mechanics": [
+      "开店前布局",
+      "限时接单",
+      "营业后升级",
+      "传送带自动化"
+    ],
+    "sourceLabel": "Steam ·《速速上菜！》",
+    "sourceUrl": "https://store.steampowered.com/app/1599600/",
+    "url": "https://store.steampowered.com/app/1599600/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "开门前摆炉子、水槽、柜台和餐桌。营业后接单、备菜、出餐、收盘，顾客等到失去耐心就可能让整家店重新来过。撑完一天，挑一件新设备，或者先把今天总撞到人的那张桌子挪开。",
+    "lesson": "高峰期最烦的一步，收摊后马上就能动手改。两个人总在门口相撞，第二天把盘子隔着柜台递过去就通了。看到昨天那条长队突然开始往前走，比多赚几枚金币还让人得意。",
+    "criticNote": {
+      "label": "Nintendo Life ·《PlateUp!》Switch 版评测",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/plateup",
+      "text": "作者喜欢营业结束后的随机升级和风格选择，它们能改变客人习惯，让每次重开都有新变化。他也提到，掌机上误抓冰箱、够不着盘子这种小失误，会让门外等待的客人更令人着急。"
+    },
+    "designNote": {
+      "title": "关店之后，怎么把今天手忙脚乱的一步省掉？",
+      "sections": [
+        {
+          "heading": "先看盘子回来走哪条路",
+          "text": "第一份菜送出去很顺手，吃完后的盘子却要从餐桌回到水槽，洗净后再接下一份菜。沿着一个盘子走完一圈，才会看清谁反复穿过同一个狭窄路口。",
+          "sources": [
+            {
+              "label": "Steam ·《速速上菜！》",
+              "url": "https://store.steampowered.com/app/1599600/"
+            },
+            {
+              "label": "Nintendo Life ·《PlateUp!》Switch 版评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/plateup"
+            }
+          ]
+        },
+        {
+          "heading": "在最挤的时候记住一个位置",
+          "text": "开门后客人不断进来，很难腾出手从头想布局。等营业结束，挪动一块柜台或改变交接方向，第二天就有机会验证昨天到底堵在哪里。",
+          "sources": [
+            {
+              "label": "Steam ·《速速上菜！》",
+              "url": "https://store.steampowered.com/app/1599600/"
+            },
+            {
+              "label": "Nintendo Life ·《PlateUp!》Switch 版评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/plateup"
+            }
+          ]
+        },
+        {
+          "heading": "买设备之前先看它替谁省事",
+          "text": "随机出现的设备有时能加快一件事，有时能直接把东西送过去。如果出餐口已经堆满盘子，再添炉灶只会让菜更多。传送带先替哪段路减负，要从刚才的忙乱里找答案。",
+          "sources": [
+            {
+              "label": "Steam ·《速速上菜！》",
+              "url": "https://store.steampowered.com/app/1599600/"
+            },
+            {
+              "label": "Nintendo Life ·《PlateUp!》Switch 版评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/plateup"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "多人挤进一间厨房，怎么让人知道手上会拿起哪件东西？",
+      "impact": "端着盘子擦过炉灶和水槽的交界，拿错一件就得多走两个来回。玩家若连动作为什么落错地方都看不懂，很容易把每次失败都归给操作。",
+      "test": "只做餐桌、盘架、洗碗槽三站。第一版按最近距离，第二版让人物正前方的目标提前亮边。比较两局各送十份餐时拿错东西和原地转身的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一格面馆",
+        "days": 1,
+        "keep": "先忙完一小轮，再亲手省掉最费时的一步。",
+        "change": "只有一个窗口可以移动。厨房里自动下面，顾客坐在三个方向，玩家要把出餐口转向合适的一桌，吃完的碗也从原路送回。",
+        "build": "画一个三向转盘、三位顾客和四只碗。点桌子转向，分三轮营业，每轮可把洗碗台平移一格。",
+        "playtest": "第一轮结束时不提示瓶颈，让玩家自己移动洗碗台。比较下一轮碗堆在桌上的总时间。"
+      },
+      {
+        "title": "烤箱罢工日",
+        "days": 2,
+        "keep": "随机升级迫使人改变已经熟悉的服务路线。",
+        "change": "面包店每天只能装一台会自己工作的机器，但它每烤三次就得停一次。玩家要趁停机时手动翻盘，或者接走旁边积压的订单。",
+        "build": "三条短滑轨、两种订单，点按取货，拖动交付。每天结束从两台机器里选一台，三天合计九十秒。",
+        "playtest": "观察玩家能不能在第三次开机前主动空出双手。让机器每做完一单亮起一格，再看误时率。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#DBAF77",
+        "#638FA2",
+        "#F6E9D2",
+        "#DA6045"
+      ],
+      "styles": [
+        "风格化 3D",
+        "极简艺术",
+        "卡通造型"
+      ],
+      "composition": "俯视空间把柜台排成清楚的格子，厨师和食客用很简单的体块区分。台面上的菜、盘子和提示符号都得在这个比例下辨认，地面的留白直接决定路线好不好读。",
+      "motion": "跟着一名厨师移动几秒，留意他拿起和放下东西时的朝向。等到两人迎面碰上，地图上原本不起眼的窄口会突然变得非常醒目。",
+      "solo": "用纯色方块做三种台面，手里拿的东西抬到头顶一点。先画出操作会落在哪一格，再增加起火、等待之类只在必要时出现的动效。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1599600/",
+      "sourceLabel": "Steam ·《速速上菜！》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599600/ss_833de2e09f19972bb9e7db021c793da6afdab8a0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599600/ss_5cdb7d8147767fece03a9a69a10af64a2e0c5e47.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599600/ss_022cd021471aa30b4522143b309243c33e2811b9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599600/ss_eda5d4d3ec3450638f06cffb7bc761fc6818efae.1920x1080.jpg"
+      ],
+      "captions": [
+        "大厨房里炉灶、台面和餐区摊开，可以顺着走道找出交接点",
+        "蓝图摆在营业空间里，选升级时还看得见原本的布局",
+        "小店里的桌子和操作台靠得很近，数一数端盘子要拐几次弯",
+        "火焰在规整的厨房里格外显眼，刚才那条出餐路也要重新考虑"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599600/ss_833de2e09f19972bb9e7db021c793da6afdab8a0.1920x1080.jpg",
+    "pickStudy": {
+      "group": "经营与服务",
+      "order": 85,
+      "edition": "把昨天的堵点挪开一格",
+      "rule": "跟一只盘子从出菜到收回，找出重复走得最多的那条路。关店后只准挪一样东西，你选什么？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.4,
+      "count": 19641,
+      "positive": 18546,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1599600/"
+    },
+    "video": {
+      "id": "BV15841147sf",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV15841147sf/",
+      "provider": "bilibili",
+      "creator": "-归归归归归零-",
+      "title": "只剩一个人动，为什么还能招呼整排客人？",
+      "format": "单人鱼餐 · 加班日 · 实机",
+      "segment": {
+        "start": 64,
+        "end": 94,
+        "cue": "沿着底下的餐桌横着看，先找客人头顶的需求，再沿传送带往上找盘子。观察蓝色小人在哪几处来回跑，自动化之后还得为哪种意外腾出手？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 64,
+            "end": 74,
+            "label": "对照订单和座位"
+          },
+          {
+            "start": 74,
+            "end": 85,
+            "label": "顺着传送带找餐盘"
+          },
+          {
+            "start": 85,
+            "end": 94,
+            "label": "看店员哪里需要补位"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-tcg-card-shop-simulator",
+    "title": "TCG卡牌店模拟器",
+    "titleEn": "TCG Card Shop Simulator",
+    "year": 2026,
+    "releaseDate": "2026-09-14",
+    "yearNote": "2024 年开启抢先体验，2026 年 9 月 14 日发布正式版。这里关注店铺经营和收藏。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3070070/",
+    "genres": [
+      "模拟经营",
+      "卡牌",
+      "休闲",
+      "口碑精选"
+    ],
+    "tags": [
+      "经营与服务",
+      "TCG Card Shop",
+      "卡店模拟器",
+      "卡牌店",
+      "集换式卡牌",
+      "集卡",
+      "开包",
+      "进货",
+      "开店",
+      "零售",
+      "收藏"
+    ],
+    "mechanics": [
+      "上架定价",
+      "拆包与收藏",
+      "单卡陈列",
+      "店内活动"
+    ],
+    "sourceLabel": "GameSpew ·《TCG Card Shop Simulator》正式版评测",
+    "sourceUrl": "https://www.gamespew.com/2026/09/tcg-card-shop-simulator-review/",
+    "url": "https://store.steampowered.com/app/3070070/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "从小卡店开始进货、补架、定价和收银。整包卡可以直接卖，也能自己拆开，把喜欢的卡收进册子，剩下的单张摆上柜台。攒到钱再扩店、雇店员，或摆几张桌子让常客留下来对战。",
+    "lesson": "拿起货架上最后一包卡，店主想卖，收藏者想拆。拆开后又有一次舍不得，把好看的那一张放进收藏册，明天扩店就少一笔收入。两种念头一直抢着决定同一件东西的去处。",
+    "criticNote": {
+      "label": "GameSpew ·《TCG Card Shop Simulator》正式版评测",
+      "url": "https://www.gamespew.com/2026/09/tcg-card-shop-simulator-review/",
+      "text": "作者发现，雇人收银补货以后，自己最期待的反而成了拆包。他还会认出总来光顾的那几个人，偶尔凑到柜台看看他们买了什么，新解锁的商品也会出现在客人的对战桌上。"
+    },
+    "designNote": {
+      "title": "为什么店员越多，老板越爱自己拆包？",
+      "sections": [
+        {
+          "heading": "让同一件货通往两个结果",
+          "text": "整包上架，价钱和库存都能直接看到。拆开后它就变成好几张用途不同的卡，有的填补图鉴，有的适合单卖。决定拆开的那一刻，就放弃了原本可以整包售出的选择。",
+          "sources": [
+            {
+              "label": "Steam ·《TCG卡牌店模拟器》",
+              "url": "https://store.steampowered.com/app/3070070/"
+            },
+            {
+              "label": "GameSpew ·《TCG Card Shop Simulator》正式版评测",
+              "url": "https://www.gamespew.com/2026/09/tcg-card-shop-simulator-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让做过的杂活慢慢腾出空位",
+          "text": "刚开店时得自己守柜台、补货、下订单。请到收银员和理货员以后，玩家多出了翻看收藏和整理柜台的时间。把日常工作交出去，另一种爱好才有机会占据下午。",
+          "sources": [
+            {
+              "label": "Steam ·《TCG卡牌店模拟器》",
+              "url": "https://store.steampowered.com/app/3070070/"
+            },
+            {
+              "label": "GameSpew ·《TCG Card Shop Simulator》正式版评测",
+              "url": "https://www.gamespew.com/2026/09/tcg-card-shop-simulator-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让卖出去的东西回到眼前",
+          "text": "对战桌占掉一部分货架空间，却能让客人坐下来。看见熟面孔用上店里新解锁的周边，玩家会感到这个房间里有人真的在使用自己卖的东西。",
+          "sources": [
+            {
+              "label": "Steam ·《TCG卡牌店模拟器》",
+              "url": "https://store.steampowered.com/app/3070070/"
+            },
+            {
+              "label": "GameSpew ·《TCG Card Shop Simulator》正式版评测",
+              "url": "https://www.gamespew.com/2026/09/tcg-card-shop-simulator-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "如果每一张卡都只看售价，收藏册还剩多少吸引力？",
+      "impact": "只把最高价印得最大，玩家会习惯性卖掉最稀有的一张。若所有新卡又必须留下，店铺进货的决策也变得单调。",
+      "test": "用十二张原创图案、三格展示柜做三天小店。同一张新卡，第一版只标售价，第二版额外画出它能补齐哪幅拼图。观察玩家第一次主动留下贵卡时给出的理由。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后一张明信片",
+        "days": 1,
+        "keep": "一件商品卖掉能扩店，留下能补全收藏。",
+        "change": "旅行小摊每天收到六张明信片，正面能拼成一座城市。每位游客只收一种风景，卖掉以后对应的街角就从自己的地图上空出来。",
+        "build": "用九宫格画一条小街，给三位顾客各一个需求图标。拖动出售或收藏，三天后并排展示营业额与拼图。",
+        "playtest": "让最贵的一张恰好能把断开的桥接起来，观察几人会把它留给自己。"
+      },
+      {
+        "title": "街角玩具试用会",
+        "days": 2,
+        "keep": "客人买到的东西能在店里继续产生变化。",
+        "change": "店里只有六格，放货架能卖玩具，放空桌能让孩子们拼轨道。每接通一段轨道，小车就会把路过的客人带向下一个货架。",
+        "build": "做一块二乘三的场地，三种拼轨和两类货物。每轮开店前挪一件家具，开店后自动跑二十秒。",
+        "playtest": "观察玩家会不会主动撤掉一个赚钱的架子，让整条轨道连上。再比较连通前后的来访路线。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#475F87",
+        "#C6BFB2",
+        "#EEE8D7",
+        "#C4744A"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实",
+        "卡通造型"
+      ],
+      "composition": "第一人称货架上，整排包装先靠颜色区分系列。到了开包和展示单卡时，视线从整间店缩到一幅插画，细节、边框和版面才成为主角。",
+      "motion": "从货架走到收银台时，货品在视野两侧掠过。等一张卡翻到正面，手上的动作突然集中在画面中央，给玩家留出辨认图案的时间。",
+      "solo": "用同一套图形画三种包装和十二张卡面。远看只分大色块，拿到手边再展开放大的插画与收藏缺口。先让两种尺度下能看清的东西不同。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/3070070/",
+      "sourceLabel": "Steam ·《TCG卡牌店模拟器》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3070070/ff1ce5336989835a4c5503a65a6d3e0b58f7cc69/ss_ff1ce5336989835a4c5503a65a6d3e0b58f7cc69.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3070070/ss_0d9a0f1633a9aaf57aa6244b9bef8cd4d1b3bbfe.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3070070/afca7f365bb6c9590a0b2d7038d78296d9497e1f/ss_afca7f365bb6c9590a0b2d7038d78296d9497e1f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3070070/b0d2200e01a96a6e699dac98564bac109ca55186/ss_b0d2200e01a96a6e699dac98564bac109ca55186.1920x1080.jpg"
+      ],
+      "captions": [
+        "从店内看整间卡店，货架、通道和桌子一起分走有限的面积",
+        "走到货架跟前，重复的小包装靠主色和排列分出不同系列",
+        "拆开卡包后，注意力从整排商品收拢到眼前的一张卡",
+        "单卡柜把卡片逐张摊开，顾客和店主都能直接比较它们"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3070070/ff1ce5336989835a4c5503a65a6d3e0b58f7cc69/ss_ff1ce5336989835a4c5503a65a6d3e0b58f7cc69.1920x1080.jpg",
+    "pickStudy": {
+      "group": "经营与服务",
+      "order": 86,
+      "edition": "最后一包，卖还是拆",
+      "rule": "看店主拿起一包卡的瞬间，想想你会整包卖掉、拆开卖单卡，还是留着补图鉴。哪个画面最影响你的决定？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.4,
+      "count": 50971,
+      "positive": 49124,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/3070070/"
+    },
+    "video": {
+      "id": "BV1kRbFeTEHt",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1kRbFeTEHt/",
+      "provider": "bilibili",
+      "creator": "Sephi色皮",
+      "title": "为什么收完钱第一件事是回头看货架？",
+      "format": "营业日 · 收银与货架 · 实机",
+      "segment": {
+        "start": 343,
+        "end": 373,
+        "cue": "对照收银台金额和手里的刷卡器，留意下一位客人来时要换什么操作。钱箱打开又合上，玩家还跟出门看了一眼，再转身检查架上剩下的几包卡。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 343,
+            "end": 355,
+            "label": "核对刷卡金额"
+          },
+          {
+            "start": 355,
+            "end": 364,
+            "label": "找零后让开柜台"
+          },
+          {
+            "start": 364,
+            "end": 373,
+            "label": "送走客人再查货架"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-two-point-museum",
+    "title": "双点博物馆",
+    "titleEn": "Two Point Museum",
+    "year": 2025,
+    "releaseDate": "2025-03-04",
+    "yearNote": "按 PC 正式版归档，观察本体的探险、策展和参观路线。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2185060/",
+    "genres": [
+      "模拟经营",
+      "策略",
+      "口碑精选"
+    ],
+    "tags": [
+      "经营与服务",
+      "博物馆",
+      "展览",
+      "双点系列",
+      "恐龙",
+      "文物",
+      "模拟经营",
+      "游客动线",
+      "策展",
+      "员工",
+      "探险"
+    ],
+    "mechanics": [
+      "跨区派遣",
+      "布置展区",
+      "导览路线",
+      "热议度与捐款"
+    ],
+    "sourceLabel": "Steam ·《双点博物馆》",
+    "sourceUrl": "https://store.steampowered.com/app/2185060/",
+    "url": "https://store.steampowered.com/app/2185060/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "British Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Family",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      }
+    ],
+    "core": "派专家外出探险，把带回来的展品放进馆里。搭配主题装饰、说明和导览路线，让游客看见、学到、愿意停留和捐款。展品还要维护，下一趟探险该派谁出去，得看看馆里能否抽得开人手。",
+    "lesson": "开箱拿到恐龙骨架只完成了一半。把它往入口挪一点，旁边留出站人的空位，再看第一批游客在什么地方停住。刚才辛苦布置的展区值不值得逛，游客会用脚步告诉你。",
+    "criticNote": {
+      "label": "TechRadar ·《Two Point Museum》评测",
+      "url": "https://www.techradar.com/gaming/two-point-museum-review",
+      "text": "作者最初派人出门只考虑馆里谁能暂时离岗。等探险队员患病、熟悉的员工又失踪以后，作者开始仔细挑选技能合适的人，尽量在出发前就处理掉途中可能碰上的麻烦。"
+    },
+    "designNote": {
+      "title": "一件好展品，怎样让游客愿意多走几步？",
+      "sections": [
+        {
+          "heading": "派出会做事的人，馆里就少了一双手",
+          "text": "专家可以出门找新展品，留在馆里也能照看已有收藏。探险地点越远，越要考虑队员能处理哪些突发事件，还要打算他们离开的这段时间由谁接班。",
+          "sources": [
+            {
+              "label": "Steam ·《双点博物馆》",
+              "url": "https://store.steampowered.com/app/2185060/"
+            },
+            {
+              "label": "TechRadar ·《Two Point Museum》评测",
+              "url": "https://www.techradar.com/gaming/two-point-museum-review"
+            }
+          ]
+        },
+        {
+          "heading": "给一个大物件配一圈理由",
+          "text": "高质量展品加上合适的装饰能抬高热议度，说明和互动设施让人有机会多学一点。给游客留出看清展品的地方，比单纯把展柜摆得更密更值得试。",
+          "sources": [
+            {
+              "label": "Steam ·《双点博物馆》",
+              "url": "https://store.steampowered.com/app/2185060/"
+            },
+            {
+              "label": "TechRadar ·《Two Point Museum》评测",
+              "url": "https://www.techradar.com/gaming/two-point-museum-review"
+            }
+          ]
+        },
+        {
+          "heading": "沿着游客的脚步再逛一遍",
+          "text": "安排专家带队，把感兴趣的展品串成导览路线。游客还要吃东西、休息、找洗手间。看一次人群从哪里散开，往往能发现下一个该补的是设施还是展示。",
+          "sources": [
+            {
+              "label": "Steam ·《双点博物馆》",
+              "url": "https://store.steampowered.com/app/2185060/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "游客没有停下时，怎样让馆长读懂原因？",
+      "impact": "游客想去别的展厅、急着上厕所和找不到路，远看都是从展品前匆匆走过。只给一个全馆满意度，玩家很容易反复给同一个展柜加装饰。",
+      "test": "搭两间展厅和三处设施。第一版只报入馆人数，第二版允许跟随一名游客，看见他下一个想去的位置。十分钟后让试玩者指出哪处布置最需要调整，再看他的下一次改动。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "三步小画廊",
+        "days": 1,
+        "keep": "展品放对位置，游客会自愿多停一会儿。",
+        "change": "游客入场时只有三步耐心。看见喜欢的颜色就多走一步，同一种颜色连看两次又会打哈欠。开馆前你只能换两幅画的位置。",
+        "build": "画六格长廊和红黄蓝三类画，三批游客头上各顶一块偏好色。点两幅画交换，放人进馆，留下脚印。",
+        "playtest": "第二批客人换一组颜色，观察玩家会不会拿前一批停下来的位置做参照来换画。"
+      },
+      {
+        "title": "夜班恐龙馆",
+        "days": 2,
+        "keep": "同一名员工能在馆内和外勤做两件重要的事。",
+        "change": "一位馆员能去挖新骨头，也能留在馆里给恐龙骨架讲故事。没人陪的骨架会偷偷换位置，第二天拼错的部分要占掉讲解时间。",
+        "build": "画三套各三块的骨架、两名馆员、四个夜晚。拖人到挖掘点或展柜，早晨再把混进来的骨头拖回去。",
+        "playtest": "让最后一块骨头需要两个人一起挖，看玩家是提前整理展柜，还是愿意用第二天的修复时间去换完整展品。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#B77B50",
+        "#90BDBB",
+        "#F0CA7D",
+        "#486670"
+      ],
+      "styles": [
+        "微缩景观",
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "composition": "俯看时展厅像被揭开屋顶的小模型，大件化石给出尺度，地板和装饰把区域隔开。拉近以后，游客的小动作才开始比墙面更值得观察。",
+      "motion": "先让视线停在一件大展品上，看人群怎样从入口散开、聚拢、停留，再顺着走道离开。建筑没有动，来回的人流却一直在重画参观路线。",
+      "solo": "一件高高的骨架加三座矮展柜就能分出主次。给游客只做走、停、抬头三种姿势，先不放满意度数字，看看是否能读出哪里最吸引人。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2185060/",
+      "sourceLabel": "Steam ·《双点博物馆》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2185060/9e6cbc42294ab41d4ebd29f89ec8796220f92293/ss_9e6cbc42294ab41d4ebd29f89ec8796220f92293.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2185060/04ea6066192b19166cf7ef0d9c1066cd265890f6/ss_04ea6066192b19166cf7ef0d9c1066cd265890f6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2185060/ba9cc635f554ddb31430d3c11817ce3a712c1ea7/ss_ba9cc635f554ddb31430d3c11817ce3a712c1ea7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2185060/c59f866451546cddb36383c54eb1ef8a7680a9a1/ss_c59f866451546cddb36383c54eb1ef8a7680a9a1.1920x1080.jpg"
+      ],
+      "captions": [
+        "恐龙骨架撑起展厅的高度，周围的小人让它的体量更明显",
+        "水族展区用整片蓝色和相邻展厅分开，隔着过道也能认出主题",
+        "从高处看多片展区如何拼在一起，主通道与小路的宽度很直观",
+        "靠近游客看停留的位置，观察人群给展品前方留下了多少空地"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2185060/9e6cbc42294ab41d4ebd29f89ec8796220f92293/ss_9e6cbc42294ab41d4ebd29f89ec8796220f92293.1920x1080.jpg",
+    "pickStudy": {
+      "group": "经营与服务",
+      "order": 87,
+      "edition": "一件展品能留人多久",
+      "rule": "挑一位游客，从他看见第一件展品开始追踪。哪一步让他停下？下一件吸引他的东西放在什么方向？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.4,
+      "count": 10445,
+      "positive": 9969,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/2185060/"
+    },
+    "video": {
+      "id": "BV1pH9SYnEHB",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1pH9SYnEHB/",
+      "provider": "bilibili",
+      "creator": "盛其示不做菜",
+      "title": "展厅有了空位，展品从哪里来？",
+      "format": "开馆 · 远征筹备 · 实机",
+      "segment": {
+        "start": 342,
+        "end": 372,
+        "cue": "从地图上的目的地开始，看一次探险需要哪些人员，再比较下方的行程设置。画面切回馆里，展厅的空地还在等着。你打算在队伍回来前先布置什么？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 342,
+            "end": 351,
+            "label": "定位远征点"
+          },
+          {
+            "start": 351,
+            "end": 364,
+            "label": "检查队员和行程"
+          },
+          {
+            "start": 364,
+            "end": 372,
+            "label": "回馆打开物品菜单"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-kerbal-space-program",
+    "title": "坎巴拉太空计划",
+    "titleEn": "Kerbal Space Program",
+    "year": 2015,
+    "releaseDate": "2015-04-27",
+    "yearNote": "按初代 1.0 正式版发售日归档，观察沙盒里的组装、试飞和后续任务。",
+    "yearSourceUrl": "https://store.steampowered.com/app/220200/",
+    "genres": [
+      "模拟经营",
+      "口碑精选"
+    ],
+    "tags": [
+      "太空与星球",
+      "KSP",
+      "航天",
+      "太空",
+      "物理模拟",
+      "火箭组装",
+      "轨道",
+      "登月",
+      "沙盒",
+      "飞行",
+      "空间站"
+    ],
+    "mechanics": [
+      "模块拼装",
+      "分级操作",
+      "轨道观察",
+      "持续任务"
+    ],
+    "sourceLabel": "PC Gamer ·《Kerbal Space Program》评测",
+    "sourceUrl": "https://www.pcgamer.com/kerbal-space-program-review/",
+    "url": "https://store.steampowered.com/app/220200/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "用零件拼出自己的航天器，走上跑道或发射台亲自试飞。看它能否平稳离地、进入预期轨道、抵达目标再回来。每一趟没飞完的任务，都会给下一张设计图留下一个很具体的问题。",
+    "lesson": "第一次能飞起来就足够高兴，下一次想绕星球一周。终于把人送到卫星表面，才发现还得想办法把他接回来。很少有游戏能让上一次没做完的事，自然长成下一次最想完成的目标。",
+    "criticNote": {
+      "label": "PC Gamer ·《Kerbal Space Program》评测",
+      "url": "https://www.pcgamer.com/kerbal-space-program-review/",
+      "text": "作者记得自己一次次试飞，直到一艘外形很别扭的飞船终于成功登上卫星。那种成就感来自自己定下、自己修正过许多次的目标。故事还没完，留在远处的乘员又给了他一个继续造船的理由。"
+    },
+    "designNote": {
+      "title": "一次没飞完的旅程，怎么变成下一场任务？",
+      "sections": [
+        {
+          "heading": "只让一个目标占住脑子",
+          "text": "零件菜单很长。先问自己这次能不能离地，再去看刚才最先失去控制的那一刻。一个小目标能让刚才还看不懂的零件有了具体用处。",
+          "sources": [
+            {
+              "label": "Steam ·《坎巴拉太空计划》",
+              "url": "https://store.steampowered.com/app/220200/"
+            },
+            {
+              "label": "PC Gamer ·《Kerbal Space Program》评测",
+              "url": "https://www.pcgamer.com/kerbal-space-program-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让玩家能把问题带回装配间",
+          "text": "试飞时，机体姿态、燃料余量和航迹都在变化。回到装配间前先挑一个最早偏离预想的信号，下次只改一个地方，才容易看清这次试验教了什么。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Kerbal Space Program》评测",
+              "url": "https://www.pcgamer.com/kerbal-space-program-review/"
+            },
+            {
+              "label": "PCWorld · 沙盒里的自定目标与飞行挑战",
+              "url": "https://www.pcworld.com/article/427461/kerbal-space-program-review-pc-gamings-new-paragon-reaches-the-heavens.html"
+            }
+          ]
+        },
+        {
+          "heading": "给还没回家的人留个位置",
+          "text": "在这个持续存在的世界里，先前发出的飞船和空间站还可能成为下一次行动的目标。玩家既可以回退试飞，也可以接受现状，把一场小失误留成一趟救援。",
+          "sources": [
+            {
+              "label": "Steam ·《坎巴拉太空计划》",
+              "url": "https://store.steampowered.com/app/220200/"
+            },
+            {
+              "label": "PC Gamer ·《Kerbal Space Program》评测",
+              "url": "https://www.pcgamer.com/kerbal-space-program-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "零件选择有几十种，怎样让新手知道第二次试飞该改什么？",
+      "impact": "失败画面最热闹的部分通常在最后，真正有用的线索却可能藏在起飞后的最初几秒。没有前后对照，玩家容易一次换掉半艘船。",
+      "test": "做一款二维玩具飞行器，只保留三种机身。第一版只显示飞行距离，第二版叠上上一趟的轨迹与首次偏航点。比较第二次试飞前，玩家能否说明自己只想改哪一件事。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "半途接力站",
+        "days": 1,
+        "keep": "飞不到终点的上一趟，能帮到下一趟。",
+        "change": "纸飞机落地会变成一座小风站。下一架飞过这座站就得到一次抬升，连飞三架，争取把最后一封信送上灯塔。",
+        "build": "侧视一张图、三座小山。长按选起飞角度，松开滑翔，落点画出固定宽度的上升气流。",
+        "playtest": "把一座山正好放在最远落点之前，看看玩家会不会有意让第一架提前落下，替第二架搭一条好路。"
+      },
+      {
+        "title": "星环接人",
+        "days": 2,
+        "keep": "抵达目标和把人带回来，是两次不同的成功。",
+        "change": "小艇沿三条同心环自动滑行，只有经过亮点才能换环。外环乘客每接走一位，艇身就长一格，回程得避开更窄的换乘口。",
+        "build": "三条旋转圆轨、两个宽窄缺口、一艘小艇。点一下预约下个换乘口，九十秒接回尽可能多的乘客。",
+        "playtest": "观察玩家第一次接满乘客受阻后，会不会在下一趟出发前先找好回来的宽口。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#183548",
+        "#E5E3D9",
+        "#709D4F",
+        "#E38243"
+      ],
+      "styles": [
+        "风格化 3D",
+        "科幻工业",
+        "卡通造型"
+      ],
+      "composition": "航天器是结构分明的几何体，太空里大面积的暗色托出明亮的星球弧面。近看能找出部件如何相连，切到远景才能看清这艘船究竟飞到了哪里。",
+      "motion": "离地前先拿跑道判断速度，离开地面以后再用星球边缘判断姿态。把参照从脚下的直线换成远处的弧线，飞行的尺度也跟着变了。",
+      "solo": "做一层缓慢移动的星球弧面、一层清楚的飞行器剪影和一条逐渐变淡的航迹。切换远近视角时保持飞行方向一致。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/220200/",
+      "sourceLabel": "Steam ·《坎巴拉太空计划》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220200/ss_d393792997ca01960a6843a5f6eb381895866662.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220200/ss_25cce0f89404bb3ddc4028644a040784082b0763.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220200/ss_9fc2032db736a2a9919aba739566a8353c2cd3cb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220200/ss_04fade61dd5ebce0f8cec9efe67e6e9d23d3b9a7.1920x1080.jpg"
+      ],
+      "captions": [
+        "把跑道两侧当成参照，观察飞行器机头朝向和地面方向是否一致",
+        "把视野拉到轨道尺度，星球的弧线和周围的空间一下子占据画面",
+        "近看飞船结构，尝试从几块不同形状的部件读出整艘船的方向",
+        "在陌生地表插下一面旗，角色和旗杆给空旷的地形添了尺度"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220200/ss_d393792997ca01960a6843a5f6eb381895866662.1920x1080.jpg",
+    "pickStudy": {
+      "group": "太空与星球",
+      "order": 88,
+      "edition": "一次试飞留下一个新目标",
+      "rule": "从这次飞行里挑一个最早偏离预想的瞬间。下次只允许改一个部件或一个动作，你先改什么？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.8,
+      "count": 123338,
+      "positive": 118194,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/220200/"
+    },
+    "video": {
+      "id": "BV15b411U7NZ",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV15b411U7NZ/",
+      "provider": "bilibili",
+      "creator": "坎星科研部",
+      "title": "火箭升了多高，和它飞向哪里是一回事吗？",
+      "format": "生涯 · 早期试飞 · 实机",
+      "segment": {
+        "start": 208,
+        "end": 238,
+        "cue": "先认清下方的跑道，再把视线放到姿态球。机身倾斜，地面换成一大片海，顶部的高度数字仍然在涨。只看其中一处，能判断这次试飞是否符合预期吗？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 208,
+            "end": 216,
+            "label": "从跑道认出发射方向"
+          },
+          {
+            "start": 216,
+            "end": 227,
+            "label": "对照尾焰与姿态球"
+          },
+          {
+            "start": 227,
+            "end": 238,
+            "label": "比较海岸线和高度表"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-the-planet-crafter",
+    "title": "星球工匠",
+    "titleEn": "The Planet Crafter",
+    "year": 2024,
+    "releaseDate": "2024-04-10",
+    "yearNote": "按 Steam 正式版归档，观察原始星球的地貌变化和基地建设。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1284190/",
+    "genres": [
+      "生存建造",
+      "模拟经营",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "太空与星球",
+      "星球改造",
+      "行星改造",
+      "生态",
+      "开放世界",
+      "外星生存",
+      "基地",
+      "建造",
+      "合作",
+      "科幻",
+      "探索",
+      "无战斗"
+    ],
+    "mechanics": [
+      "采集与建造",
+      "环境指标增长",
+      "地貌分期变化",
+      "旧路重访"
+    ],
+    "sourceLabel": "Steam ·《星球工匠》",
+    "sourceUrl": "https://store.steampowered.com/app/1284190/",
+    "url": "https://store.steampowered.com/app/1284190/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在荒凉星球上捡矿石、建基地和设备，逐步提升氧气、热量与气压。机器在运转，门外的天色、积水和植被也跟着变。以前被冰挡住的地方终于能进去，又能带回新资源继续改造。",
+    "lesson": "第一次出门看见的是一片橙色沙地。后来从同一个门出来，低处成了湖，石头旁边也冒出了绿色。每一次回家都像在翻看自己的施工记录，连走熟的老路都能再探一次。",
+    "criticNote": {
+      "label": "PC Gamer ·《The Planet Crafter》游玩手记",
+      "url": "https://www.pcgamer.com/games/survival-crafting/terraforming-one-ugly-world-in-survival-game-the-planet-crafter-is-infinitely-more-satisfying-than-trudging-across-a-billion-beautiful-planets-in-no-man-s-sky/",
+      "text": "作者最享受的时刻，是离开显示器，看外面已经变成什么样。融冰让原来封住的洞穴变得可通行，岩壁上的藤蔓又添了新去处。反复采集的旧地点，因此总会多一点值得再看的东西。"
+    },
+    "designNote": {
+      "title": "怎样把一条进度条变成一片湖？",
+      "sections": [
+        {
+          "heading": "进度要有两个观察距离",
+          "text": "站在机房里看仪表，能知道刚添的设备有没有工作。走到室外看天空和地表，才知道过去好几趟忙碌累积成了什么。一个回答当下，一个留给下次回家。",
+          "sources": [
+            {
+              "label": "Steam ·《星球工匠》",
+              "url": "https://store.steampowered.com/app/1284190/"
+            },
+            {
+              "label": "PC Gamer ·《The Planet Crafter》游玩手记",
+              "url": "https://www.pcgamer.com/games/survival-crafting/terraforming-one-ugly-world-in-survival-game-the-planet-crafter-is-infinitely-more-satisfying-than-trudging-across-a-billion-beautiful-planets-in-no-man-s-sky/"
+            }
+          ]
+        },
+        {
+          "heading": "让旧地标经历几次变化",
+          "text": "早期沙地上的一块大石头到了中期可能立在湖边。保留玩家熟悉的岩壁、山脊和基地，才有东西能和新出现的水面、草木做比较。",
+          "sources": [
+            {
+              "label": "Steam ·《星球工匠》",
+              "url": "https://store.steampowered.com/app/1284190/"
+            },
+            {
+              "label": "PC Gamer ·《The Planet Crafter》游玩手记",
+              "url": "https://www.pcgamer.com/games/survival-crafting/terraforming-one-ugly-world-in-survival-game-the-planet-crafter-is-infinitely-more-satisfying-than-trudging-across-a-billion-beautiful-planets-in-no-man-s-sky/"
+            }
+          ]
+        },
+        {
+          "heading": "让环境变化重新打开地图",
+          "text": "冰层融化以后，洞穴里的资源和通路可以接着探索。等峭壁上有了可以攀爬的藤蔓，玩家又能回到同一个地方试一条向上的路线。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《The Planet Crafter》游玩手记",
+              "url": "https://www.pcgamer.com/games/survival-crafting/terraforming-one-ugly-world-in-survival-game-the-planet-crafter-is-infinitely-more-satisfying-than-trudging-across-a-billion-beautiful-planets-in-no-man-s-sky/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "世界在玩家看不见时改变，怎么让他知道这是自己促成的？",
+      "impact": "任务完成时人可能还在矿洞里。刚好错过天空变色的瞬间，回来只觉得换了天气，就很难把外面的变化和之前造的机器联系起来。",
+      "test": "给同一张小地图放一座固定水塔。玩家离开后让低洼地积起水。第二版在基地门口保留上次出发时的照片，请两组人说出哪里变了、为什么变、现在最想去哪里。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "窗台上的雨季",
+        "days": 1,
+        "keep": "同一处景物随自己的几次操作慢慢改变。",
+        "change": "玻璃罐里有一块干土，玩家每天只选一件事，升温、遮光或引水。水雾凝成雨滴以后，小水道会接通原本干着的第二块田。",
+        "build": "用五层可切换的小景和三项简单计数。每过一天保留一张缩略图，七天后连起来回看。",
+        "playtest": "在中间留一根刻着水位的细木桩，比较有木桩和没有木桩时，玩家能否说对哪一天第一次积了水。"
+      },
+      {
+        "title": "冰河邮差",
+        "days": 2,
+        "keep": "同一次地形变化既能打开新路，也能改变旧路。",
+        "change": "送出一封暖信，周围的冰就会融一圈。河面化开后可以划船，但原来能走的冰桥会断。把四封信都送到，还得留出回家的路。",
+        "build": "画七乘七的冰河棋盘、一个码头和四户人家。点邻格移动，投递时显示下一圈融化范围，允许撤回上一步。",
+        "playtest": "把最远一户放在河中央，看玩家第二局会不会先送岸边的信，让水路先连到码头。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#BE7140",
+        "#E2B264",
+        "#3F96AB",
+        "#779851"
+      ],
+      "styles": [
+        "写实风格",
+        "科幻写实",
+        "科幻工业"
+      ],
+      "composition": "橙色山体和沙地铺满远景，基地的金属边缘、玻璃和冷色仪表集中在近处。等蓝色水面和绿色植被出现，同样的岩石轮廓就能衬出环境的改变。",
+      "motion": "在门口选一个固定角度，比较刚出发、第一次回家和设备运转一段时间后的景物。用移动时掠过的机器和不动的山脊，把远近两个变化速度分开。",
+      "solo": "固定一条山脊和一间小屋，用渐变调整天空颜色，再让低处水面缓慢上升。最后只给靠近水边的几块地添草，看看旧地标还认不认得出来。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1284190/",
+      "sourceLabel": "Steam ·《星球工匠》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284190/ss_4d9dc40278682339d3687ab7489935e2fc2ad2f8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284190/ss_2f2df5084b59f88a4cab552065a9618551a0a8ff.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284190/ss_36eda137febffc643aea3e2cfc3a2c0f20e594a3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284190/ss_fa893e550c816e6ac478a6909ea6b420d81dbc16.1920x1080.jpg"
+      ],
+      "captions": [
+        "橙色沙土一路铺到远处，先记住没有水和绿色时的地貌",
+        "一组机器立在地表上，冷色金属和周围暖色地形分得很开",
+        "湖水占据低处后，岸线把原本连成一片的地面分开",
+        "大片绿色铺开，回头对照第一张图，注意环境的主色怎样变化"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284190/ss_4d9dc40278682339d3687ab7489935e2fc2ad2f8.1920x1080.jpg",
+    "pickStudy": {
+      "group": "太空与星球",
+      "order": 89,
+      "edition": "让改造结果出现在窗外",
+      "rule": "在画廊里先看沙地，再看湖水和绿地。哪一种改变只影响颜色，哪一种会让你回老地方多走一趟？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.1,
+      "count": 71528,
+      "positive": 68717,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1284190/"
+    },
+    "video": {
+      "id": "BV12T4y1i7Xb",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV12T4y1i7Xb/",
+      "provider": "bilibili",
+      "creator": "若愚asfool",
+      "title": "背包还没满，为什么已经要看回程了？",
+      "format": "开局 · 荒地采矿 · 实机",
+      "segment": {
+        "start": 447,
+        "end": 477,
+        "cue": "把远处的白色舱体当作地标，顺着镜头数散落在红色地面上的矿石。瞄准一块时才会写出具体矿名。看一眼左下角的氧气，再决定要不要去更远的地方。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 447,
+            "end": 459,
+            "label": "记下白色舱体的位置"
+          },
+          {
+            "start": 459,
+            "end": 471,
+            "label": "沿地表寻找异色矿石"
+          },
+          {
+            "start": 471,
+            "end": 477,
+            "label": "靠近确认矿种并开采"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-universe-sandbox",
+    "title": "宇宙沙盘",
+    "titleEn": "Universe Sandbox",
+    "year": 2015,
+    "releaseDate": "2015-08-24",
+    "yearNote": "收录 Steam 版《Universe Sandbox》，2015 年 8 月 24 日为抢先体验起始日。采集时商店仍标注抢先体验，模拟内容可能继续调整。",
+    "yearSourceUrl": "https://store.steampowered.com/app/230290/",
+    "releaseStatus": "抢先体验",
+    "genres": [
+      "模拟经营",
+      "休闲",
+      "口碑精选"
+    ],
+    "tags": [
+      "太空与星球",
+      "宇宙沙盒",
+      "宇宙沙盘2",
+      "Universe Sandbox ²",
+      "模拟器",
+      "天体",
+      "沙盒",
+      "物理模拟",
+      "引力",
+      "行星环",
+      "气候",
+      "星球碰撞",
+      "抢先体验"
+    ],
+    "mechanics": [
+      "预设天体系统",
+      "即时改动参数",
+      "推演与观察",
+      "尺度切换"
+    ],
+    "sourceLabel": "Giant Army · 模拟内容与可调参数",
+    "sourceUrl": "https://universesandbox.com/",
+    "url": "https://store.steampowered.com/app/230290/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "打开一个现成的恒星系统，或者从一颗恒星开始自己添加行星、卫星和星环。暂停模拟，挪动一个天体或调整一项属性，再让时间继续走。看轨道怎样弯、行星表面怎么变，也能把时间放慢看一次相遇。",
+    "lesson": "只改一个地方，就能把脑子里的猜测摆到眼前。两颗天体会撞上还是擦身而过？先押一个答案，跑一遍，再把起点轻轻挪开一点。自己猜错的那一次，往往最想马上再试。",
+    "criticNote": {
+      "label": "Pixel Judge ·《Universe Sandbox ²》抢先体验试玩",
+      "url": "https://pixeljudge.com/previews/universe-sandbox-2/",
+      "text": "作者觉得，设好系统后只是盯着它运行，过一会儿可能就没了兴致。真正有意思的是随时伸手改动天体，让推演从新条件接着走。预设场景和教学也让初次尝试更容易开始。"
+    },
+    "designNote": {
+      "title": "没有关卡，怎样让人主动再跑一遍？",
+      "sections": [
+        {
+          "heading": "从熟悉的场景起步",
+          "text": "面对一张空白星图，第一颗星放哪儿都要犹豫。先打开能认出的地球和太阳，把地球挪远一些，下一步自然会想看表面的海冰有没有变化。",
+          "sources": [
+            {
+              "label": "Pixel Judge ·《Universe Sandbox ²》抢先体验试玩",
+              "url": "https://pixeljudge.com/previews/universe-sandbox-2/"
+            },
+            {
+              "label": "Giant Army · 模拟内容与可调参数",
+              "url": "https://universesandbox.com/"
+            }
+          ]
+        },
+        {
+          "heading": "把一次推演拆成两次观察",
+          "text": "拉远时看两条轨迹是否靠近，靠近以后再看表面的亮光和周围碎片。轨迹让人预测，局部变化让人回看刚才发生了什么。",
+          "sources": [
+            {
+              "label": "Steam ·《宇宙沙盘》",
+              "url": "https://store.steampowered.com/app/230290/"
+            },
+            {
+              "label": "Pixel Judge ·《Universe Sandbox ²》抢先体验试玩",
+              "url": "https://pixeljudge.com/previews/universe-sandbox-2/"
+            },
+            {
+              "label": "Giant Army · 模拟内容与可调参数",
+              "url": "https://universesandbox.com/"
+            }
+          ]
+        },
+        {
+          "heading": "把下一次问题留给玩家",
+          "text": "两颗天体即使没有正面相撞，近距离经过也可能使碎片留在周围。把起点换一点，试试这次能不能留下一圈碎片。一个值得比较的差别，就足以成为下次实验的目标。",
+          "sources": [
+            {
+              "label": "Pixel Judge ·《Universe Sandbox ²》抢先体验试玩",
+              "url": "https://pixeljudge.com/previews/universe-sandbox-2/"
+            },
+            {
+              "label": "Giant Army · 模拟内容与可调参数",
+              "url": "https://universesandbox.com/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让人看出刚才改的那一个条件造成了什么？",
+      "impact": "一旦把时间推得很快，几颗星同时跑出画面，玩家只知道结果变了。若对比时相机角度和时间也变了，又很难知道差别从哪一步开始。",
+      "test": "原型里只放两颗发光小球和一条弯曲轨迹。让玩家拖一个起点，保留旧版同一时刻的位置作淡色影子。比较有无影子时，他们能否预测下一次会更近还是更远。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "月亮别迟到",
+        "days": 1,
+        "keep": "先猜相遇的时刻，再动一个条件重试。",
+        "change": "两颗月亮沿各自的椭圆轨道匀速绕行。只有同时穿过两扇小窗才算拍到合影。玩家只准拖动其中一颗的起点，按下快门后时间自动跑十秒。",
+        "build": "做两条曲线、两个亮点和一个开始键。失败时把上次进窗的时刻留在时间轴上，三次内拍成。",
+        "playtest": "把两颗月亮的速度设得略有不同，看玩家会从试着对齐当前位置，转向比较两条时间标记。"
+      },
+      {
+        "title": "给小星球织围巾",
+        "days": 2,
+        "keep": "改变一个起点，观察许多小物件共同形成的图案。",
+        "change": "小星球会吸引一串彩珠。沿切线轻轻一拨，彩珠有的落到表面，有的飞远，留在一圈窄带里的珠子就能织成围巾。",
+        "build": "做一个固定圆心和二十四颗二维粒子，用简化向心力。拖出手势调整一项初速度，五秒后冻结画面，画出上一局留下的彩珠。",
+        "playtest": "先让玩家试两次，再请他预测下一次应该多用力还是少用力。观察轨迹残影是否有助于讲清原因。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#0C1422",
+        "#488EC4",
+        "#CFA16D",
+        "#EB673C"
+      ],
+      "styles": [
+        "写实风格",
+        "科幻写实",
+        "几何抽象"
+      ],
+      "composition": "黑色背景留出大块空间，远看靠亮点和轨迹线辨认相对位置，近看靠明暗分界、云层与剖面分辨不同材料。镜头尺度改变了同一颗星最显眼的信息。",
+      "motion": "在远处先看轨迹怎样靠拢，再把时间放慢看接触和碎片散开的过程。画面里留一段旧轨迹，就能区分正在靠近和已经飞离。",
+      "solo": "用深色画布、两颗带半边阴影的圆和渐淡尾迹。先加暂停和单步前进，再做近景的撞击亮光。每次改参数保留前一次运行的虚线。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/230290/",
+      "sourceLabel": "Steam ·《宇宙沙盘》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230290/0725d96f2fb6b74cc79eba09bbd6707dae05e523/ss_0725d96f2fb6b74cc79eba09bbd6707dae05e523.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230290/0093bf0d15a3a5598a4dca691769a5fcdb103a62/ss_0093bf0d15a3a5598a4dca691769a5fcdb103a62.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230290/1237a0e77292b04d79d029b9fd3f753adb2f48fa/ss_1237a0e77292b04d79d029b9fd3f753adb2f48fa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230290/7795a1ce7e661fd59dd119916be81162cbbe1eaf/ss_7795a1ce7e661fd59dd119916be81162cbbe1eaf.1920x1080.jpg"
+      ],
+      "captions": [
+        "带环行星的明暗面与细密环带交叠，注意环从球体后方露出的位置",
+        "剖面把地球内部的不同层次直接摊开，便于从表面切换到内部观察",
+        "拉远看轨道，细线比亮点自身更早提示它们会走向哪里",
+        "靠近看天体碰撞，明亮的接触区和飞散物在黑色背景前格外清晰"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230290/0725d96f2fb6b74cc79eba09bbd6707dae05e523/ss_0725d96f2fb6b74cc79eba09bbd6707dae05e523.1920x1080.jpg",
+    "pickStudy": {
+      "group": "太空与星球",
+      "order": 90,
+      "edition": "改一个条件再看一次",
+      "rule": "先遮住接触后的画面，猜两颗天体会相撞还是错开。若想让结果反过来，你准备先改哪一个条件？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.4,
+      "count": 28585,
+      "positive": 27551,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/230290/"
+    },
+    "video": {
+      "id": "BV1A54y1V7XP",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1A54y1V7XP/",
+      "provider": "bilibili",
+      "creator": "七星雪豹CD",
+      "title": "为什么要把一颗星缩到几乎看不见？",
+      "format": "多星系统 · 观察轨迹 · 实机",
+      "segment": {
+        "start": 64,
+        "end": 94,
+        "cue": "先贴近一颗发亮的天体，右边的数字告诉你它有多大。等镜头拉开，留意光点后面逐渐延伸的弧线。轨迹画出来以后，试着指出哪些天体正在彼此绕行。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 64,
+            "end": 72,
+            "label": "读单颗天体的参数"
+          },
+          {
+            "start": 72,
+            "end": 86,
+            "label": "缩到能看见同伴"
+          },
+          {
+            "start": 86,
+            "end": 94,
+            "label": "从曲线认出相互运动"
+          }
+        ]
+      }
+    }
   }
 ]
