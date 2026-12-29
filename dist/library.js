@@ -162,7 +162,7 @@ const awardCategories = new Map([
   ["Best Game Direction", "最佳游戏指导"], ["Best Family", "最佳家庭游戏"], ["Family", "家庭游戏奖"],
   ["Best Family Game", "最佳家庭游戏"], ["Best Role Playing Game", "最佳角色扮演游戏"],
   ["Best Action / Adventure", "最佳动作冒险游戏"], ["Technical Excellence", "卓越技术"],
-  ["Audio Achievement", "音效成就"], ["Best Audio", "最佳音效"], ["Best Score/Music", "最佳配乐与音乐"],
+  ["Audio Achievement", "音效成就"], ["Best Audio", "最佳音效"], ["Best Score/Music", "最佳配乐与音乐"], ["Best Score and Music", "最佳配乐与音乐"],
   ["Innovation in Game Design", "游戏设计创新奖"], ["Best Sim/Strategy Game", "最佳模拟或策略游戏"],
   ["Games for Change", "游戏改变世界奖"], ["Best Performance", "最佳表演"],
   ["Story", "故事奖"], ["Best Writing", "最佳编剧"],
@@ -925,7 +925,7 @@ function filteredLibrary(filters) {
     const year = releaseYear(game);
     const genres = genresOf(game);
     const art = game.artBrief;
-    if (filters.group && game.pickStudy?.group !== filters.group) return false;
+    if (filters.group && !matchesPickGroup(filters.group, game)) return false;
     if (filters.likes && !(game.reception?.positive >= Number(filters.likes))) return false;
     if (filters.style && !art?.styles.includes(filters.style)) return false;
     if (filters.level && filters.level !== art?.difficulty) return false;
@@ -947,7 +947,7 @@ function filteredLibrary(filters) {
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
       ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
       game.video?.title, game.video?.segment?.cue,
-      game.pickStudy?.group, game.pickStudy?.edition, game.pickStudy?.rule, game.reception?.label,
+      pickFamily(game.pickStudy?.group), game.pickStudy?.group, game.pickStudy?.edition, game.pickStudy?.rule, game.reception?.label,
       game.tbsStudy?.group, game.tbsStudy?.edition, game.tbsStudy?.rule,
       game.rtsStudy?.group, game.rtsStudy?.edition, game.rtsStudy?.rule,
       game.defenseStudy?.group, game.defenseStudy?.rule, game.defenseStudy?.edition,
@@ -1135,7 +1135,7 @@ function refreshLibraryResults() {
     document.getElementById("library-genres").hidden = true;
     results.classList.add("art-grid");
     intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
-      filters.genre === picksTag ? "每款看半分钟实机，试着找出最想自己动手做的那一刻。按好评数找多人推荐的游戏，按好评率找玩家评价最一致的作品。数据取自各卡片标注日期的 Steam 全语言购买者评测。" :
+      filters.genre === picksTag ? "点分类挑玩法，或随机看一组。每款有半分钟实机和两个原型点子。好评数和好评率取自 Steam 全语言购买者评测。" :
       filters.genre === tbsTag ? "12 款游戏，四组对照。点开半分钟实机，看看玩家把这一手留给了谁。也可以在《十回合征服》里，试试每回合只花 3 点行动攻下城堡。" :
       filters.genre === rtsTag ? "12 款游戏，四组对照。看半分钟实机，找出哪道命令改变了局势。再到《两分钟坦克大战》里，试试先抢矿还是直冲基地。" :
       filters.genre === defenseTag ? "16 款游戏，四组对照。先猜哪一路会漏怪，再看半分钟实机。试试《边拆边守》，亲手决定炮塔何时从障碍物转向敌人。" :

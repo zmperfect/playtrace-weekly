@@ -5876,5 +5876,2406 @@
         ]
       }
     }
+  },
+  {
+    "id": "ref-besiege",
+    "title": "围攻",
+    "titleEn": "Besiege",
+    "year": 2020,
+    "releaseDate": "2020-02-18",
+    "yearNote": "按 PC 正式版日期归档，核心观察放在原版的机械搭建和试车。",
+    "yearSourceUrl": "https://store.steampowered.com/app/346010/",
+    "genres": [
+      "解谜",
+      "动作",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "物理与破坏",
+      "物理沙盒",
+      "拼装",
+      "载具建造",
+      "物理模拟",
+      "中世纪",
+      "机械",
+      "碰撞",
+      "重心",
+      "创造",
+      "沙盒建造"
+    ],
+    "mechanics": [
+      "模块拼装",
+      "试车迭代",
+      "物理反馈",
+      "自由解法"
+    ],
+    "sourceLabel": "PC Gamer ·《Besiege》评测",
+    "sourceUrl": "https://www.pcgamer.com/besiege-review/",
+    "url": "https://store.steampowered.com/app/346010/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "目标就在眼前，动手前先决定开什么过去。把木块、车轮和转向零件拼在一起，启动模拟后自己操纵。第一趟可能只发现车会向一侧跑偏，回到建造状态改两块，再试着跨过同一道坎。",
+    "lesson": "装好的车在出发前看起来很威风，踩下第一脚却前轮离地。这一瞬的笑点和下一次修改的线索是同一件事。玩家很可能已经伸手去改车尾了。",
+    "criticNote": {
+      "label": "PC Gamer ·《Besiege》评测",
+      "url": "https://www.pcgamer.com/besiege-review/",
+      "text": "作者写到，纸面上结实的木结构一跑起来就会摇晃，前头堆了太多零件的车换向时还会翻过去。这些意外既有喜剧效果，也让人很快看懂零件是怎样互相影响的。"
+    },
+    "designNote": {
+      "title": "做坏的第一辆车，能不能直接教会人做第二辆？",
+      "sections": [
+        {
+          "heading": "把目标和拼装区摆在一起",
+          "text": "关卡里留下地形、障碍和要到达的位置。玩家造车时能直接拿眼前的门洞比宽窄，还没启动就已经在猜哪一部分会卡住。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Besiege》评测",
+              "url": "https://www.pcgamer.com/besiege-review/"
+            },
+            {
+              "label": "Steam ·《围攻》",
+              "url": "https://store.steampowered.com/app/346010/"
+            }
+          ]
+        },
+        {
+          "heading": "第一眼只看先动的那块",
+          "text": "刚切换到模拟模式，车子会先承受自己拼上去的重量。把注意力放在最早歪掉的轮子和开始晃动的连接处，整车散架的原因往往比散架的场面小得多。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Besiege》评测",
+              "url": "https://www.pcgamer.com/besiege-review/"
+            }
+          ]
+        },
+        {
+          "heading": "给同一个问题留两种改法",
+          "text": "过不了弯，可以把车做得短一点，也可以改变车轮的控制方式。前者改变轮廓，后者改变操作。下一次试车就能判断自己更喜欢哪一种。",
+          "sources": [
+            {
+              "label": "Steam ·《围攻》",
+              "url": "https://store.steampowered.com/app/346010/"
+            },
+            {
+              "label": "PC Gamer ·《Besiege》评测",
+              "url": "https://www.pcgamer.com/besiege-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样保留翻车的好笑，又让人记得该改哪块？",
+      "impact": "车盖、轮子和支架同时飞出去时，玩家只看见一地碎片。如果重试还得把整车从头搭起，这次有趣的失败就会变成负担。",
+      "test": "留住试车前的设计，重来时让第一处失衡位置闪一下。比较只有终场画面和补一秒慢放两版，统计玩家能否只动一个零件就过坎。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "早点别翻",
+        "days": 1,
+        "keep": "一开动就看得见重心偏在哪。",
+        "change": "在小车上给三碗豆浆选座位。自动过两道减速带，只有一次点按刹车的机会，到站按剩下的豆浆量结算。",
+        "build": "两只轮子、一块会摇的底板和三个带液面刻度的碗。模拟只算倾角，不做流体。",
+        "playtest": "同一条路重来，记录玩家先换碗的位置还是先改刹车时机。"
+      },
+      {
+        "title": "折叠搬家队",
+        "days": 2,
+        "keep": "组装和驾驶共同决定能不能通关。",
+        "change": "给一车纸箱加一块能翻起的托板。按住收窄车身，松手放平，过门洞要窄，接货时又要宽。",
+        "build": "俯视一条走廊，三个托板安装点、两个宽窄门。撞墙退回最近的门前，保留拼法。",
+        "playtest": "让一扇门紧靠取货区，看看玩家会不会改装托板方向来少按一次。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#B8CAD0",
+        "#885B3E",
+        "#38383C",
+        "#C34636"
+      ],
+      "styles": [
+        "微缩景观",
+        "风格化 3D"
+      ],
+      "composition": "浅色背景把可活动的小场景托了起来。重复的木梁和暗色轮子拼出整台机器的外形，远看也容易辨认哪一块刚从车身上掉下来。",
+      "motion": "先找车轮接地的那条线，再看车身上方的摆动幅度。把同一个镜头停在出发前后，往往能找出最先偏离预期的零件。",
+      "solo": "用几个木纹色方块搭车身，轮子画一根白色辐条。保留一个固定侧视镜头，重试时叠出上一趟的淡色轮廓。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/346010/",
+      "sourceLabel": "Steam ·《围攻》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/346010/ss_2918066b41e8c8ceea66422da5b078af0e01aab6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/346010/ss_593db819f544c49d7ec75284a3ce3e440a7ff31a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/346010/ss_a48225e9e81c864ab72443ed6ad96a62152783de.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/346010/ss_9fe75fccba08bfb18338f8833b030775a30b3685.1920x1080.jpg"
+      ],
+      "captions": [
+        "搭建界面里露出车架和车轮，先看轮子与底板的相对位置",
+        "两侧方阵迎面相撞，单个零件淹没在队列之间",
+        "投石机旁炸开一团火光，机器的大轮廓仍然分明",
+        "几艘庞大的飞行器组成浮空舰队，构件从地面延伸到了空中"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/346010/ss_2918066b41e8c8ceea66422da5b078af0e01aab6.1920x1080.jpg",
+    "pickStudy": {
+      "group": "物理与破坏",
+      "order": 31,
+      "edition": "拼装与失衡",
+      "rule": "按下启动前，先猜整台装置哪处会最先晃。试车后只许挪走一块，你会选哪里？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.2,
+      "count": 48382,
+      "positive": 46045,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/346010/"
+    },
+    "video": {
+      "id": "BV1d4411D77j",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1d4411D77j/",
+      "provider": "bilibili",
+      "creator": "zzzzzxxc",
+      "title": "长臂甩起来之后，底座还站得稳吗？",
+      "format": "模组机械演示 · 实机",
+      "segment": {
+        "start": 55,
+        "end": 85,
+        "cue": "先看镜头穿过支架，两边的连杆怎么接到转轴上。切到侧面后，长臂从贴近地面摆到直立。最后镜头拉远，看底下那几排轮子转向，这时就能理解为什么收起长臂才容易移动。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 55,
+            "end": 63,
+            "label": "看清转轴和支架"
+          },
+          {
+            "start": 63,
+            "end": 73,
+            "label": "侧面看长臂摆动"
+          },
+          {
+            "start": 73,
+            "end": 85,
+            "label": "拉远观察整机转向"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-teardown",
+    "title": "拆迁",
+    "titleEn": "Teardown",
+    "year": 2022,
+    "releaseDate": "2022-04-21",
+    "yearNote": "2020 年 10 月开启抢先体验，2022 年 4 月发布正式版。这里关注单人战役中有倒计时的任务。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1167630/",
+    "genres": [
+      "解谜",
+      "动作",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "物理与破坏",
+      "体素",
+      "可破坏环境",
+      "物理沙盒",
+      "关卡设计",
+      "限时挑战",
+      "路线规划",
+      "破坏模拟",
+      "第一人称",
+      "Tuxedo Labs",
+      "IGF"
+    ],
+    "mechanics": [
+      "改造地形",
+      "提前布置",
+      "路线排练",
+      "限时执行"
+    ],
+    "sourceLabel": "Steam ·《拆迁》",
+    "sourceUrl": "https://store.steampowered.com/app/1167630/",
+    "url": "https://store.steampowered.com/app/1167630/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2021,
+        "category": "Excellence in Design",
+        "status": "winner",
+        "url": "https://igf.com/archive-2021/"
+      },
+      {
+        "event": "IGF",
+        "year": 2021,
+        "category": "Seumas McNally Grand Prize",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2021/"
+      }
+    ],
+    "core": "先在体素场景里看遍目标位置，再挪车、铺板、改出一条可以一口气跑完的路。部分任务触发警报后只有一分钟。刚才随手留下的一堆碎块，现在可能正好卡在必经的拐角。",
+    "lesson": "最爽的一秒，是全速跑进自己刚刚改过的地方，发现一步也不用停。准备时花掉的几分钟，被压进冲刺时省下来的一个转身里。",
+    "criticNote": {
+      "label": "GamingTrend ·《Teardown》评测",
+      "url": "https://gamingtrend.com/reviews/teardown-review-restricted-genius/",
+      "text": "作者在码头任务中试着先挪动承载目标的船，把原本相距很远的目标凑到一起。他也抱怨有的拆除关只剩一点残块就得重来。两种体验的差别在于玩家能否看出还差什么。"
+    },
+    "designNote": {
+      "title": "把一整关交给玩家编辑，再让他亲自跑一遍会怎样？",
+      "sections": [
+        {
+          "heading": "先看目标之间的距离",
+          "text": "画面里隔着一栋楼的两处目标，沿路绕过去很远，直线却可能只有几步。建筑轮廓足够清楚时，玩家自然会在脑子里画出一条更短的线。",
+          "sources": [
+            {
+              "label": "Steam ·《拆迁》",
+              "url": "https://store.steampowered.com/app/1167630/"
+            },
+            {
+              "label": "GamingTrend ·《Teardown》评测",
+              "url": "https://gamingtrend.com/reviews/teardown-review-restricted-genius/"
+            }
+          ]
+        },
+        {
+          "heading": "用一次试跑挑出麻烦",
+          "text": "新的通道在远处看着足够宽，跑到跟前才发现脚下还得跳，落地后得回头找方向。只记最容易卡住的那一步，退回去想办法让它走得顺。",
+          "sources": [
+            {
+              "label": "Steam ·《拆迁》",
+              "url": "https://store.steampowered.com/app/1167630/"
+            },
+            {
+              "label": "GamingTrend ·《Teardown》评测",
+              "url": "https://gamingtrend.com/reviews/teardown-review-restricted-genius/"
+            }
+          ]
+        },
+        {
+          "heading": "让准备阶段有一场演出",
+          "text": "倒计时开始后，刚刚慢慢摆好的东西要在高速移动中接连派上用场。关卡只检查拿到哪些目标、能否及时结束，沿途怎么走就成了玩家自己的作品。",
+          "sources": [
+            {
+              "label": "GamingTrend ·《Teardown》评测",
+              "url": "https://gamingtrend.com/reviews/teardown-review-restricted-genius/"
+            },
+            {
+              "label": "IGF · 2021 年入围与获奖名单",
+              "url": "https://igf.com/archive-2021/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "碎屑看起来已经清掉了，为什么人还会卡住？",
+      "impact": "如果一块难以辨认的小碎片就能挡住脚步，整段排练会败给一个看不见的碰撞点。完全取消碎屑碰撞又会让改路失去分量。",
+      "test": "只搭一个纸盒拐角。比较碎块一律阻挡与薄片踩扁、整块阻挡两版，记录第一次全速经过时有几个人停下来找原因。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "彩排十五秒",
+        "days": 1,
+        "keep": "先改场地，再亲自限时跑一遍。",
+        "change": "给舞台送三束花。开演前能推两座活动花架，开场灯亮后按住滑动沿路线跑，十五秒收齐三处掌声。",
+        "build": "做一张俯视方格图，三位演员、两座可推花架和一条倒计时。保留上一次的跑线供对照。",
+        "playtest": "让一只花架既能挡路，也能垫脚跨过水池，看看第二次彩排有人会不会主动把它推回去。"
+      },
+      {
+        "title": "雪地印章",
+        "days": 2,
+        "keep": "准备工作会改变高速通过时的手感。",
+        "change": "一块雪地藏着三枚邮戳。先用一笔画出滑道，再让小雪橇自动出发。滑道上很快，碰上积雪就减速。",
+        "build": "只做一个带三个弯的场地。按经过的地格改变速度，用尾迹显示上一次慢下来的路段。",
+        "playtest": "同一关给两种滑道长度上限，观察玩家先省掉开头的直路，还是把雪留在需要减速的弯上。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#CEAB7D",
+        "#774132",
+        "#54626A",
+        "#FAA14B"
+      ],
+      "styles": [
+        "像素艺术",
+        "风格化 3D"
+      ],
+      "composition": "远处能读出完整厂房和道路，靠近才看见墙面由一小块一小块组成。光照把体积切得很清楚，哪面墙完整、哪里已经被掏空，能直接影响接下来的跑法。",
+      "motion": "碰撞后先看大块墙体往哪边倒，再看细碎方块停在哪儿。同一次破坏既会留下穿行的缺口，也可能让平整的地面多一道坎。",
+      "solo": "做一堵由十几块纸盒拼起的墙。只保留大块的碰撞，小碎纸落地就消失，用斜射光把背后的通道照出来。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1167630/",
+      "sourceLabel": "Steam ·《拆迁》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1167630/ss_9fd3e8de605efc42e29ba98f72432cb78a15d7ac.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1167630/f266c2457a6b183a89abce8659bac7419fdfc5f0/ss_f266c2457a6b183a89abce8659bac7419fdfc5f0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1167630/ss_dc08bfb0b8b381bc580d2599ad24462af4690a20.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1167630/123496e2e880b88162a8b79f5e620fd85beb744a/ss_123496e2e880b88162a8b79f5e620fd85beb744a.1920x1080.jpg"
+      ],
+      "captions": [
+        "从厂区全景找一条能穿过建筑群的路线",
+        "火光中货物向下坠，能看清大块物体和小碎片的尺寸差",
+        "起重臂贴近楼体，原来的外墙轮廓出现缺口",
+        "街道表面已经碎裂，路面上的残块改变了可以通过的区域"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1167630/ss_9fd3e8de605efc42e29ba98f72432cb78a15d7ac.1920x1080.jpg",
+    "pickStudy": {
+      "group": "物理与破坏",
+      "order": 32,
+      "edition": "可改造的限时路线",
+      "rule": "先把场景当成普通赛道。玩家改动环境后，再数一遍从这里到目标要拐几个弯。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.0,
+      "count": 130659,
+      "positive": 125407,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1167630/"
+    },
+    "video": {
+      "id": "BV1xh4y1K7i3",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1xh4y1K7i3/",
+      "provider": "bilibili",
+      "creator": "不帅没钱没人爱",
+      "title": "一面墙是怎么从障碍变成通道的？",
+      "format": "老旧建筑 · 拆除 · 实机",
+      "segment": {
+        "start": 160,
+        "end": 190,
+        "cue": "手电从草地转到砖墙，锤子第一次落下，墙上缺了一小块。沿着这个缺口继续敲，砖块和木框分开，屋内的家具一点点露出来。看玩家什么时候把视线从墙面移到了屋里。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 160,
+            "end": 167,
+            "label": "从屋外找落锤点"
+          },
+          {
+            "start": 167,
+            "end": 175,
+            "label": "把单个缺口敲大"
+          },
+          {
+            "start": 175,
+            "end": 190,
+            "label": "透过墙洞找下一处支撑"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-poly-bridge-2",
+    "title": "桥梁建造师 2",
+    "titleEn": "Poly Bridge 2",
+    "year": 2020,
+    "releaseDate": "2020-05-28",
+    "yearNote": "按《Poly Bridge 2》PC 版发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1062160/",
+    "genres": [
+      "解谜",
+      "休闲",
+      "口碑精选"
+    ],
+    "tags": [
+      "物理与破坏",
+      "Poly Bridge 2",
+      "桥梁建造师2",
+      "造桥",
+      "弹簧",
+      "桥梁模拟",
+      "物理建造",
+      "预算",
+      "液压",
+      "低多边形"
+    ],
+    "mechanics": [
+      "节点连线",
+      "受力模拟",
+      "首个断点",
+      "预算优化"
+    ],
+    "sourceLabel": "High Ground Gaming ·《Poly Bridge 2》评测",
+    "sourceUrl": "https://www.highgroundgaming.com/poly-bridge-2-review/",
+    "url": "https://store.steampowered.com/app/1062160/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "先把桥面、支杆和活动接点画在两岸之间，再让指定车辆自己跑一遍。车到了对岸，看看能否省下一根杆。桥塌了，就从第一个断点往回查，是车刚压上去时出了问题，还是桥自己先撑不住。",
+    "lesson": "车开到正中间，桥面往下一沉，轮子还在转。这一小段尚未分出成败的时间最有趣。玩家盯着自己刚刚省掉一根支撑的地方，心里已经在后悔了。",
+    "criticNote": {
+      "label": "High Ground Gaming ·《Poly Bridge 2》评测",
+      "url": "https://www.highgroundgaming.com/poly-bridge-2-review/",
+      "text": "评测作者喜欢预算带来的第二层目标，却觉得为省最后一点钱而反复微调长度很磨人。给优化留下余地很重要，也要让每次省钱都对应一个人眼看得出的变化。"
+    },
+    "designNote": {
+      "title": "车子掉水里以后，下一笔应该画在哪里？",
+      "sections": [
+        {
+          "heading": "第一趟只求通过",
+          "text": "先确认车走哪段路、船从哪儿过、是否需要留一块可开合的桥面。把钱花在解决路线上，等两种交通都通过，再动手精简。",
+          "sources": [
+            {
+              "label": "High Ground Gaming ·《Poly Bridge 2》评测",
+              "url": "https://www.highgroundgaming.com/poly-bridge-2-review/"
+            },
+            {
+              "label": "Steam ·《桥梁建造师 2》",
+              "url": "https://store.steampowered.com/app/1062160/"
+            }
+          ]
+        },
+        {
+          "heading": "盯第一根断杆",
+          "text": "桥面掉下去的一刻会扯动许多零件。游戏提供首个断裂点指示器，把一串撞击还原成一个可以着手修改的位置。把这里和车轮刚经过的地方对照看看。",
+          "sources": [
+            {
+              "label": "Steam ·《桥梁建造师 2》",
+              "url": "https://store.steampowered.com/app/1062160/"
+            }
+          ]
+        },
+        {
+          "heading": "给自己换个计分标准",
+          "text": "同一张图可以追更低的成本，也可以试着整趟不让任何构件断裂。游戏把通用和无坍塌成绩分开，恰好滑到终点和稳稳过去都值得再玩一次。",
+          "sources": [
+            {
+              "label": "Steam ·《桥梁建造师 2》",
+              "url": "https://store.steampowered.com/app/1062160/"
+            },
+            {
+              "label": "High Ground Gaming ·《Poly Bridge 2》评测",
+              "url": "https://www.highgroundgaming.com/poly-bridge-2-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家只挪一个接点，能否确信结果变化来自这一步？",
+      "impact": "若同一设计有时过、有时不过，玩家无法判断是修改有效还是碰巧走运。桥塌得太快，也很难看到最早出问题的地方。",
+      "test": "给小车固定出发速度，重复跑同一张图十次，记录首个断点和所在时刻。再只移动一个接点，请试玩者判断车能否多走一段。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "果冻站台",
+        "days": 1,
+        "keep": "承重不足时先出现一小段可见的变形。",
+        "change": "请三位胖瘦不同的旅客排队上果冻站台。只能在下方挪两个软垫，大家走到对面前不能碰到水。",
+        "build": "七段弹性平台，预先规定三位旅客的重量和步速。把下沉最多的那格标在重试画面上。",
+        "playtest": "把最重的旅客换到队尾，看看玩家还会不会把两个软垫都留在起点。"
+      },
+      {
+        "title": "省一枚扣子",
+        "days": 2,
+        "keep": "先求过关，再试着用更少零件。",
+        "change": "一块会晃动的长布要接住滚落的彩球。沿墙钉扣子改变布面弧度，球进篮后每少用一枚扣子多得一星，最多三星。",
+        "build": "侧视单屏，给八个可点位置。布面用折线加下垂近似，球只需沿线滚动或落下。",
+        "playtest": "通关后保留原来的弧线，让玩家猜能拿掉哪枚扣子。比较有没有旧轨迹时主动挑战三星的次数。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#69B9D2",
+        "#939D58",
+        "#D48A4B",
+        "#364552"
+      ],
+      "styles": [
+        "低多边形",
+        "微缩景观",
+        "几何抽象"
+      ],
+      "composition": "两岸像两块削平的模型，水面衬出中间的空白。桥面和支杆画成简单线段，车辆的颜色跳出来，视线自然沿着它扫过每一跨。",
+      "motion": "开车前先记住桥面的平直程度，等车轮驶过再比较最低点。桥体开始下垂与第一处真正断裂是两个不同的观察时刻。",
+      "solo": "侧视画出两岸和一条水平水线，给每段杆件留一点变形余地。首个断点用白圈标出，后续碎片只做下落。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1062160/",
+      "sourceLabel": "Steam ·《桥梁建造师 2》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062160/ss_012aca92b1cd1d026d24ce9087b0a67d5f9dabc3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062160/ss_cf09eb4489bec3934cccb9f045a6aeb31bec2b54.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062160/ss_92ea2adac25af77f9fa3908bbf0f6650add0812b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062160/ss_884b585e8c65b35464275c42ea8470daa8540d33.1920x1080.jpg"
+      ],
+      "captions": [
+        "在两岸之间连出三角形支撑，桥面和支杆分开读",
+        "卡车驶上弯曲的桥面，可以沿车轮追踪桥的弧度",
+        "结构蓝图露出各个接点，便于对照桥面上下的连接方式",
+        "断开的桥面中间留下缺口，车辆腾空飞向另一侧"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062160/ss_012aca92b1cd1d026d24ce9087b0a67d5f9dabc3.1920x1080.jpg",
+    "pickStudy": {
+      "group": "物理与破坏",
+      "order": 33,
+      "edition": "造桥与试车",
+      "rule": "第一遍只看车有没有过。第二遍把目光放在桥上，找最先弯下去的一段，猜它是不是最先断的。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.1,
+      "count": 7883,
+      "positive": 7497,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1062160/"
+    },
+    "video": {
+      "id": "BV1zV411z7Lh",
+      "page": 17,
+      "url": "https://www.bilibili.com/video/BV1zV411z7Lh/?p=17",
+      "provider": "bilibili",
+      "creator": "老蛮腰游戏解说",
+      "title": "校车过去了，为什么还要把桥拆开重试？",
+      "format": "第 1-16 关 · 试车 · 实机",
+      "segment": {
+        "start": 96,
+        "end": 126,
+        "cue": "先看两侧桥塔上的斜拉线和顶端预算。第一次校车顺利驶过去，造价却是红的。下一次试车，桥面直接折进河里。回到图纸再看一次，玩家怎么在两头补强，同时把造价压回去？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 96,
+            "end": 107,
+            "label": "看桥塔和造价"
+          },
+          {
+            "start": 107,
+            "end": 116,
+            "label": "通车后对照预算"
+          },
+          {
+            "start": 116,
+            "end": 126,
+            "label": "桥面塌落，回图纸补强"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-subnautica",
+    "title": "深海迷航",
+    "titleEn": "Subnautica",
+    "year": 2018,
+    "releaseDate": "2018-01-23",
+    "yearNote": "按初代 PC 正式版日期归档，聚焦需要管理氧气的生存模式。",
+    "yearSourceUrl": "https://store.steampowered.com/app/264710/",
+    "genres": [
+      "生存建造",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "海洋与远航",
+      "美丽水世界",
+      "水下探索",
+      "海底基地",
+      "深海",
+      "潜水",
+      "异星",
+      "第一人称",
+      "氧气",
+      "扫描仪",
+      "潜艇",
+      "海洋生存"
+    ],
+    "mechanics": [
+      "氧气管理",
+      "残骸扫描",
+      "补给点前移",
+      "深度解锁"
+    ],
+    "sourceLabel": "Steam ·《深海迷航》",
+    "sourceUrl": "https://store.steampowered.com/app/264710/",
+    "url": "https://store.steampowered.com/app/264710/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Original Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      }
+    ],
+    "core": "从救生舱下潜，在珊瑚和残骸之间找材料、扫描设备碎片，氧气见底前回去补给。造出更好的装备、潜艇和有电的海底基地，就能把上次不得不掉头的地方变成新起点。",
+    "lesson": "水下最诱人的东西，经常刚好在该回去的那一刻出现。远处的亮点把人往下拉，氧气表把人往上推。哪怕这次没游过去，玩家已经替下一次出发选好了目的地。",
+    "criticNote": {
+      "label": "PC Gamer ·《Subnautica》评测",
+      "url": "https://www.pcgamer.com/subnautica-review/",
+      "text": "评测作者发现，最常害自己缺氧的恰好是洞里的奇异生物和景色。装备升级后能在水下待得更久，游戏又拿出一片没见过的海域，让人忍不住游得更远。"
+    },
+    "designNote": {
+      "title": "同一个洞口，为什么第二次经过才敢进去？",
+      "sections": [
+        {
+          "heading": "先记住回头时看见的东西",
+          "text": "开阔水域可以朝海面游，进入洞穴就要记得从哪里绕出去。站到洞口再看氧气表，相同的读数会因为来路不同而改变意义。",
+          "sources": [
+            {
+              "label": "Steam ·《深海迷航》",
+              "url": "https://store.steampowered.com/app/264710/"
+            },
+            {
+              "label": "Steam 社区指南 · 氧气、残片与蓝图",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1933076955"
+            }
+          ]
+        },
+        {
+          "heading": "让一次小发现留到下次",
+          "text": "扫到一块设备残片，可以推进蓝图的解锁进度。有些蓝图还缺另一块，于是这趟没把设备带回去，也留下了下次搜索的理由。",
+          "sources": [
+            {
+              "label": "Steam 社区指南 · 氧气、残片与蓝图",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1933076955"
+            }
+          ]
+        },
+        {
+          "heading": "把终点搬到海床上",
+          "text": "建成能供电的水下据点，玩家可以就近补充氧气。过去往返海面占掉的那段时间，现在能花在穿过另一条海沟上。看旧地标怎样从探险终点变成回家的路标。",
+          "sources": [
+            {
+              "label": "Steam ·《深海迷航》",
+              "url": "https://store.steampowered.com/app/264710/"
+            },
+            {
+              "label": "PC Gamer ·《Subnautica》评测",
+              "url": "https://www.pcgamer.com/subnautica-review/"
+            },
+            {
+              "label": "Steam 社区指南 · 氧气、残片与蓝图",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1933076955"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "什么时候提醒玩家回去，才不会把探索变成一直盯着表？",
+      "impact": "同样一段直线距离，中间隔着岩壁时返程更长。提醒太早会让人忽略提示，太晚又会让人第一次进洞就找不到回路。",
+      "test": "在一张俯视海图里放一个直达的宝箱和一个要绕弯的亮点。给第二版添加刚游过的淡色尾迹，比较两版在岔口折返的时机和安全抵达率。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "借一口光",
+        "days": 1,
+        "keep": "深入时得为回程留下余量。",
+        "change": "一只小萤火虫靠自身亮度探索地洞。每前进一步暗一格，返程沿途碰到自己标过的水晶可以回亮。只有一次标记机会。",
+        "build": "画两条岔路、十二格光条和三枚水晶。点路口自动走，长按当前水晶做标记。",
+        "playtest": "把最亮的宝石放在最后一个弯外，观察第二局会不会有人把标记留在岔路正中。"
+      },
+      {
+        "title": "珊瑚驿站",
+        "days": 2,
+        "keep": "把一趟探险的终点变成下一趟起点。",
+        "change": "小潜艇只有一块可移动的补给浮标，靠近时充满电。每趟能把它往前推一站，但撤离时必须经过它。",
+        "build": "单屏纵向海沟，四个固定停靠点，两条交叉支路。每趟只带一张样品照片回来。",
+        "playtest": "让两处稀有样品分列不同支路，看看玩家会不会把浮标停在中间，给两次出发共用。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#07394C",
+        "#1DA9B6",
+        "#85DFDE",
+        "#F08A5B"
+      ],
+      "styles": [
+        "风格化 3D",
+        "科幻工业",
+        "霓虹光效"
+      ],
+      "composition": "第一人称的仪器或驾驶舱压在画面前沿，远处轮廓渐渐溶进蓝绿色的水。珊瑚、基地的灯和发光的生物各自带出一小圈清晰的边缘。",
+      "motion": "向前游时，先出现一片模糊的亮色，再慢慢辨出触须、构件或墙面。用这段由远及近的时间让玩家衡量是否还要继续靠近。",
+      "solo": "做三层深浅不同的蓝色剪影，远处的发光点在靠近后才展开轮廓。给基地保留一种稳定灯色，生物的亮度缓慢起伏。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/264710/",
+      "sourceLabel": "Steam ·《深海迷航》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/ss_e182b6b20bb797500f9f63c561586d920d44e37c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/ss_cebc378d2f7bc78978c21db4e3c5e12ccd067349.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/ss_f0eeabe108c2bc2b3e370b9828fb280035b50db2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/ss_0ace7f8b4350b8fbdd16345a76bc30545256e918.1920x1080.jpg"
+      ],
+      "captions": [
+        "手持仪器占住前景，近处的珊瑚把视线带进更深的水里",
+        "海底基地的灯勾出建筑轮廓，可以从周围水色里辨出位置",
+        "透过潜艇驾驶舱看前方的残骸，近处边框衬出水下距离",
+        "带触须的生物在暗处发光，细长的亮线从身体边缘伸出去"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/ss_e182b6b20bb797500f9f63c561586d920d44e37c.1920x1080.jpg",
+    "pickStudy": {
+      "group": "海洋与远航",
+      "order": 34,
+      "edition": "氧气与探索半径",
+      "rule": "从第一次看见目标开始，找玩家决定折返的那一刻。把补给点移到这里，下次还想往哪儿游？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.2,
+      "count": 346216,
+      "positive": 336373,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/264710/"
+    },
+    "video": {
+      "id": "BV1u8411y7tH",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1u8411y7tH/",
+      "provider": "bilibili",
+      "creator": "不养龙的小林",
+      "title": "门就在眼前，你会不会先回去换气？",
+      "format": "残骸探索 · 实机",
+      "segment": {
+        "start": 470,
+        "end": 500,
+        "cue": "看左下角的氧气。潜进一百多米深的舱室时还剩四十多，鱼从眼前擦过，转眼就跳出三十秒警告。画面剪回舱门时氧气已经补足，这一次才开始切门。你会在什么时候掉头？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 470,
+            "end": 480,
+            "label": "深处舱室找入口"
+          },
+          {
+            "start": 480,
+            "end": 490,
+            "label": "氧气跌破三十秒"
+          },
+          {
+            "start": 490,
+            "end": 500,
+            "label": "补氧后回来切门"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dredge",
+    "title": "渔帆暗涌",
+    "titleEn": "DREDGE",
+    "year": 2023,
+    "releaseDate": "2023-03-30",
+    "yearNote": "按本体在 Steam 的发售日期归档，观察近海捕鱼和夜间航行。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1562430/",
+    "genres": [
+      "叙事冒险",
+      "模拟经营",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "海洋与远航",
+      "钓鱼",
+      "克苏鲁",
+      "恐怖",
+      "船舱收纳",
+      "捕鱼",
+      "航海",
+      "跑商",
+      "昼夜循环",
+      "船只改装"
+    ],
+    "mechanics": [
+      "看准时机收线",
+      "异形格装箱",
+      "夜间惊慌",
+      "渔船改装"
+    ],
+    "sourceLabel": "PC Gamer ·《DREDGE》评测",
+    "sourceUrl": "https://www.pcgamer.com/dredge-review/",
+    "url": "https://store.steampowered.com/app/1562430/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "Debut Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2024"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "Game Design",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2024"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "Narrative",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2024"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "New Intellectual Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2024"
+      }
+    ],
+    "core": "开船找鱼群，趁指针扫过绿区按键加快收线，把长短各异的鱼塞进船舱。回港卖鱼、换渔具、添引擎，再去更远的海域。偏偏有些鱼天黑才出现，晚归又容易在海上看见怪事。",
+    "lesson": "钓起一条大鱼，先高兴一秒，再为它的形状犯愁。挪走木材也许能把鱼带回去，可升级船身就少一份材料。远处灯塔已经亮了，刚腾出的空位又让人想多下一钩。",
+    "criticNote": {
+      "label": "PC Gamer ·《DREDGE》评测",
+      "url": "https://www.pcgamer.com/dredge-review/",
+      "text": "评测作者对拼船舱比对收线更着迷。一条拐弯的鳕鱼足以改变清空整个渔点的计划。作者也嫌白天太短，有几次还没遇到夜间的怪事，就已经决定早早返港。"
+    },
+    "designNote": {
+      "title": "为什么一条鱼能改变回港时间？",
+      "sections": [
+        {
+          "heading": "把手速换成白昼",
+          "text": "普通钓点等一等也能上鱼，按中绿区则能更早收线。捕鱼和行船都会推动游戏里的钟表，省下的时间可以换成再钓一条，也可以让船在天黑前进港。",
+          "sources": [
+            {
+              "label": "New Game Network · 钓鱼、航行时间与装舱",
+              "url": "https://www.newgamenetwork.com/article/2664/dredge-review/"
+            }
+          ]
+        },
+        {
+          "heading": "给收获留一个形状",
+          "text": "旋转一条弯鱼，另一个角就能空出来。鱼竿、引擎占着各自的安装位，打捞来的建材还要与鱼分剩下的格子。装到最后，玩家会开始挑自己想钓的鱼形。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《DREDGE》评测",
+              "url": "https://www.pcgamer.com/dredge-review/"
+            },
+            {
+              "label": "New Game Network · 钓鱼、航行时间与装舱",
+              "url": "https://www.newgamenetwork.com/article/2664/dredge-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让黑夜也有吸引力",
+          "text": "夜里惊慌加深，海上的影子越来越难认。把一部分鱼留给夜晚，玩家才会主动研究靠港的短航线，改装照明，挑一次值得晚归的出航。",
+          "sources": [
+            {
+              "label": "Steam ·《渔帆暗涌》",
+              "url": "https://store.steampowered.com/app/1562430/"
+            },
+            {
+              "label": "PC Gamer ·《DREDGE》评测",
+              "url": "https://www.pcgamer.com/dredge-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让晚归有诱惑，又让新手愿意试一次？",
+      "impact": "如果夜色一落就损失惨重，玩家会把黄昏当成硬性的收工信号。若夜鱼只贵一点，尝试风险的理由也很弱。",
+      "test": "在同一海湾试两版。第一版只在远礁出夜鱼，第二版在灯塔旁也留一小群。记录第一次主动等到入夜的时间，以及之后有没有人再往远礁走。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "落日前的花箱",
+        "days": 1,
+        "keep": "每次收获的形状都会改变下一次选择。",
+        "change": "花农推着一只四乘四的箱子赶集。摘花要花一刻钟，旋转摆放不耗时，零散的花枝拼成完整花束能多卖一倍。",
+        "build": "做一条五站小路、三种花形和一条日照刻度。点花采摘，点一下旋转，再按格子落下。",
+        "playtest": "让最后一站固定长出稀有长枝，看看第二趟玩家会不会特意留出一整排。"
+      },
+      {
+        "title": "雾角最后一班",
+        "days": 2,
+        "keep": "返程风险和稀有收获同时出现。",
+        "change": "雾中只有听见钟声才能看清航标。船上每一名乘客都能敲一次钟，送走乘客能挣钱，却会少一次照明机会。",
+        "build": "画四座码头和一片浅礁，拖动规划短航线。敲钟时同时闪出一圈亮光，用轮廓标出附近的礁石。",
+        "playtest": "把最贵的客人放到最远的码头，观察有人会不会多带一名近站乘客，留到返程再送。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#162D36",
+        "#426D72",
+        "#D9985F",
+        "#8F3439"
+      ],
+      "styles": [
+        "低多边形",
+        "风格化 3D",
+        "黑暗奇幻"
+      ],
+      "composition": "灯塔和突出的礁石在水平线上留下尖角，小船占据开阔水面的一小块。收线时镜头外多了一块规整的方格板，鱼的细长、扁平和拐弯都变得有用。",
+      "motion": "看船头转向灯塔时，水面上的光和两岸的轮廓怎样移动。把白天的暖光慢慢压成暮色，同一趟归航便多了一层不安。",
+      "solo": "画一片纯色海面和三层纸片状海岬，灯塔始终留一粒暖光。鱼的图标直接沿格子外缘画，先试出一眼能认的几种形状。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1562430/",
+      "sourceLabel": "Steam ·《渔帆暗涌》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/ss_70f88014423ed93eaa111c0d0daca2c500f76908.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/ss_d4d4b14c5cd071307e27b4e9737f23f28b096248.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/ss_b60f2ff50997c5da29fcd783770053263aac26c0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/ss_d98d0c25d9cdb72f4d8e78818a49a34ace974d47.1920x1080.jpg"
+      ],
+      "captions": [
+        "灯塔立在夕阳下的海岸，船外大片水面还留着暖光",
+        "把钓鱼指示和船舱格子放在一起看，哪一块空位还能装鱼？",
+        "船厂打开交易界面，改装件的形状可以和船舱里的格位对照",
+        "暗红的峡湾把船夹在两侧岩壁之间，视野比开阔海面窄了许多"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/ss_70f88014423ed93eaa111c0d0daca2c500f76908.1920x1080.jpg",
+    "pickStudy": {
+      "group": "海洋与远航",
+      "order": 35,
+      "edition": "多钓一条的代价",
+      "rule": "在一次收线前先看看天色和船舱。鱼登船后，再判断自己愿不愿意去下一个渔点。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.8,
+      "count": 49354,
+      "positive": 47299,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1562430/"
+    },
+    "video": {
+      "id": "BV1Gh41137ce",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Gh41137ce/",
+      "provider": "bilibili",
+      "creator": "谜之声",
+      "title": "再钓一条，其实要付出什么？",
+      "format": "夜间捕捞 · 实机",
+      "segment": {
+        "start": 249,
+        "end": 279,
+        "cue": "从岸边驶向冒泡的水面，先看顶部时钟。右边的货舱窄得只剩几块空位，新捞的长条鱼货得找地方放。第二次下钩再看左边的指针，等它扫到绿区时，海上又过了多久？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 249,
+            "end": 261,
+            "label": "黄昏找鱼点"
+          },
+          {
+            "start": 261,
+            "end": 271,
+            "label": "在货舱试摆渔获"
+          },
+          {
+            "start": 271,
+            "end": 279,
+            "label": "再下钩看指针和时间"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-raft",
+    "title": "木筏求生",
+    "titleEn": "Raft",
+    "year": 2022,
+    "releaseDate": "2022-06-20",
+    "yearNote": "2018 年开启抢先体验，按 2022 年 Steam 正式版归档。",
+    "yearSourceUrl": "https://store.steampowered.com/app/648800/",
+    "genres": [
+      "生存建造",
+      "社交协作",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "海洋与远航",
+      "海上生存",
+      "合作",
+      "开放世界",
+      "沙盒",
+      "漂流",
+      "钩子",
+      "鲨鱼",
+      "收集网",
+      "移动基地",
+      "无线电"
+    ],
+    "mechanics": [
+      "预判抛钩",
+      "木筏扩建",
+      "自动收集",
+      "无线电寻路"
+    ],
+    "sourceLabel": "PC Gamer ·《Raft》评测",
+    "sourceUrl": "https://www.pcgamer.com/raft-review/",
+    "url": "https://store.steampowered.com/app/648800/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "站在漂流的木筏上抛钩，捞木板、塑料和棕榈叶。先把水和食物安排好，守住鲨鱼啃咬的筏边，再铺甲板、架收集网、装接收器，顺着信号去岛上探索。",
+    "lesson": "第一块多铺出来的木板，脚下就能踩到。后来抛出去的每一钩又可能变成一面帆、一张网，甚至是一间厨房。每到一座新岛，回头还能看见自己造的家停在海面上。",
+    "criticNote": {
+      "label": "PC Gamer ·《Raft》评测",
+      "url": "https://www.pcgamer.com/raft-review/",
+      "text": "作者开头几小时忙着解渴和替换坏掉的工具，几乎想放弃。接到第一道无线电信号后，漂流终于有了目的地。更让他喜欢的是，再远的旅程也能带上已经建好的家。"
+    },
+    "designNote": {
+      "title": "当木板会自己漂过来，玩家为什么还要忙？",
+      "sections": [
+        {
+          "heading": "先看钩子回来时会经过哪里",
+          "text": "木板在漂，脚下的筏也在漂。抛钩时把落点放到材料的另一侧，回收路线就可能穿过好几件东西。盯着一块材料瞄准，和看着整片海面找路线，玩起来很不一样。",
+          "sources": [
+            {
+              "label": "Steam ·《木筏求生》",
+              "url": "https://store.steampowered.com/app/648800/"
+            },
+            {
+              "label": "Shacknews · 从塑料钩到建造锤",
+              "url": "https://www.shacknews.com/article/131150/raft-review-steam"
+            }
+          ]
+        },
+        {
+          "heading": "把重复操作铺到甲板上",
+          "text": "网能拦下顺着水流漂来的材料，人在筏上做饭时也有收获。网铺在哪一边，鲨鱼咬过来先救哪一格，成了手里空下来后新的选择。",
+          "sources": [
+            {
+              "label": "Steam ·《木筏求生》",
+              "url": "https://store.steampowered.com/app/648800/"
+            },
+            {
+              "label": "Gameranx · 收集网与筏边防护",
+              "url": "https://gameranx.com/features/id/323408/article/raft-10-items-you-need-to-survive-beginners-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "让远方值得开船",
+          "text": "接收器把远处的信号变成可追踪的目的地，锚让人能停下船仔细搜一座岛。一个装置负责告诉玩家去哪里，另一个让他们到站后舍得离开甲板。",
+          "sources": [
+            {
+              "label": "Steam ·《木筏求生》",
+              "url": "https://store.steampowered.com/app/648800/"
+            },
+            {
+              "label": "PC Gamer ·《Raft》评测",
+              "url": "https://www.pcgamer.com/raft-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "第一张网要多早出现，才不会让抛钩变成苦工？",
+      "impact": "木板既能扩大空间，又要消耗在维持生存和修补上。每一波材料都只能填补上一波的损耗时，玩家很难想象木筏以后能有多大。",
+      "test": "让两批试玩者面对相同的漂流物，分别在第三钩和第十钩后给够首张网的材料。比较他们建成后把空出的时间花在扩建、找岛还是继续捞木板上。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "顺流邮局",
+        "days": 1,
+        "keep": "抛出再拉回，沿途可以一口气捞到多件物品。",
+        "change": "河上漂过三色信件，只按回钩时的拾取顺序分拣。连续三封同色能赶上快船，捞到异色就要重新凑。",
+        "build": "做三条横向水流和一根自动回收的绳子。按住决定长度，松开出钩，一局六十秒。",
+        "playtest": "给下一波信件加半秒预告，看看玩家是否愿意错过眼前一封，去换下一钩连收三封。"
+      },
+      {
+        "title": "会搬家的烘焙车",
+        "days": 2,
+        "keep": "收集到的材料直接扩建脚下的家。",
+        "change": "沿铁轨开店，在车厢左右装采摘篮。两边果树交替出现，篮子和烤箱共用六格车身，到站前得决定留多少格生产。",
+        "build": "画两排果树和六格车板，一条路线经过三个站。点空格装篮子或烤箱，到站可以免费挪动一次。",
+        "playtest": "第二段多放右侧果树，看第一次停站时玩家会不会先观察下一段线路，再决定怎么挪车间。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#248DAC",
+        "#72C9D4",
+        "#D4A461",
+        "#476646"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "composition": "海平线把远岛和天空分开，浅色木板在蓝水上拼出清楚的方格。低头能找出下一块扩建的位置，抬头就知道岛还有多远。",
+      "motion": "对照筏边向后掠过的漂流物和远方几乎不动的地标。抛钩的飞行、绳子绷直和物品被拖回，刚好分出三段动作。",
+      "solo": "俯视画六格木板，水面只留两种速度的浪纹。让浮箱沿斜线经过，绳子拉直时给箱子一个短促转向。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/648800/",
+      "sourceLabel": "Steam ·《木筏求生》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/ss_0e062ec493bba26edaf0f7e6a6e815e713e694b5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/ss_ef26440dc87e4d571139f5c64a22035d86723442.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/ss_594b5fab052123e5f96088df3ec3c9b7cec62e88.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/ss_56914c026da8c8411974bd0e2e8cb81a0331ba99.1920x1080.jpg"
+      ],
+      "captions": [
+        "从外侧看整艘木筏，沿水边一圈甲板读出它的大小",
+        "制作菜单和背包同时展开，刚捞到的东西可以和配方逐格对照",
+        "鲨鱼贴着筏边扑来，海面和甲板交接处成了最该留意的位置",
+        "远处的聚落露出成片建筑，给一望无际的水面添了一个目的地"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/ss_0e062ec493bba26edaf0f7e6a6e815e713e694b5.1920x1080.jpg",
+    "pickStudy": {
+      "group": "海洋与远航",
+      "order": 36,
+      "edition": "从抛钩到移动之家",
+      "rule": "挑一块漂来的木板，先猜钩子最合适落在哪儿，再看看这块板能换来多少活动空间。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 93.0,
+      "count": 327324,
+      "positive": 304573,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/648800/"
+    },
+    "video": {
+      "id": "BV1Mu4y197cD",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Mu4y197cD/",
+      "provider": "bilibili",
+      "creator": "林小天丿",
+      "title": "什么值得扔一次钩子？",
+      "format": "木筏开局 · 实机",
+      "segment": {
+        "start": 133,
+        "end": 163,
+        "cue": "远处有桶，眼前有木板和叶子。先看手里举起绳钩时的蓄力圈，再看脚下漂到木筏边的材料，它们伸手就能拿。最后再抛一次，比较钩子飞到水面前，目标已经横移了多远。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 133,
+            "end": 146,
+            "label": "瞄准远处的桶"
+          },
+          {
+            "start": 146,
+            "end": 155,
+            "label": "俯身捡近处的材料"
+          },
+          {
+            "start": 155,
+            "end": 163,
+            "label": "蓄力向前方抛钩"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dont-starve",
+    "title": "饥荒",
+    "titleEn": "Don't Starve",
+    "year": 2013,
+    "releaseDate": "2013-04-23",
+    "yearNote": "按初代单人版的 Steam 正式发行日归档，观察无扩展内容时的开荒。",
+    "yearSourceUrl": "https://store.steampowered.com/app/219740/",
+    "genres": [
+      "生存建造",
+      "动作",
+      "口碑精选"
+    ],
+    "tags": [
+      "荒野与生存",
+      "单人生存",
+      "荒野求生",
+      "沙盒",
+      "永久死亡",
+      "随机地图",
+      "黑色幽默",
+      "营地",
+      "理智",
+      "合成",
+      "饥荒单机版"
+    ],
+    "mechanics": [
+      "昼夜分配",
+      "多用途原料",
+      "火把与营火",
+      "死亡重开"
+    ],
+    "sourceLabel": "Steam 社区指南 · 单人版的第一晚与光源",
+    "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=274621461",
+    "url": "https://store.steampowered.com/app/219740/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "天亮后边探路边捡树枝、燧石和食物，做斧子砍树，赶在天黑前准备光源。守着营火可以做饭，拿上火把又能走一段。第二天还要顾着饥饿、生命和精神状态，慢慢把临时落脚点建成营地。",
+    "lesson": "同一根树枝，早上捡起来时只想凑把斧头，太阳快下山时却舍不得用了，因为火把也要它。玩家吃过一次亏，第二局就会在出门前多看一眼自己手里的材料。",
+    "criticNote": {
+      "label": "Game Informer ·《Don’t Starve》首发版评测",
+      "url": "https://gameinformer.com/games/dont_starve/b/pc/archive/2013/04/26/dont-starve-review-a-life-and-death-struggle-without-a-point.aspx",
+      "text": "作者喜欢开局四处找出路的自由，也指出一个代价。每天忙着准备吃的和燃料，想造的东西一拖再拖。好不容易架起锅、开了几块地，一群猎犬又可能让几小时的进展归零。"
+    },
+    "designNote": {
+      "title": "天色为什么能改变一根树枝的价值？",
+      "sections": [
+        {
+          "heading": "把最后期限画在天上",
+          "text": "白天、黄昏和黑夜都画在钟面上。黄昏还有光，玩家却已经知道必须算上回去的路程。到了完全黑暗的地方，威胁会主动找上门。",
+          "sources": [
+            {
+              "label": "Steam ·《饥荒》",
+              "url": "https://store.steampowered.com/app/219740/"
+            },
+            {
+              "label": "Steam 社区指南 · 单人版的第一晚与光源",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=274621461"
+            }
+          ]
+        },
+        {
+          "heading": "让今晚有两种过法",
+          "text": "做火把可以趁夜继续赶路，却要占用拿工具的手。点营火能腾出手来烤食物，也得守在附近。两种选择解决了相同的危险，却让接下来一分钟玩得完全不同。",
+          "sources": [
+            {
+              "label": "Steam 社区指南 · 单人版的第一晚与光源",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=274621461"
+            }
+          ]
+        },
+        {
+          "heading": "给明天省下一步",
+          "text": "临时营火烧完还得重搭，固定火坑可以补燃料再点亮。多花一趟工夫找石头，就有了一个明天也愿意回去的地方。围墙和炊具再围着它慢慢长出来。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Don’t Starve》首发版评测",
+              "url": "https://gameinformer.com/games/dont_starve/b/pc/archive/2013/04/26/dont-starve-review-a-life-and-death-struggle-without-a-point.aspx"
+            },
+            {
+              "label": "Steam 社区指南 · 单人版的第一晚与光源",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=274621461"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家从死亡里学到具体的一步？",
+      "impact": "缺工具、缺火、没吃的往往连在一起。等角色倒下时，真正的问题可能是半天前就把最后两根树枝用掉了。只写一句死因，很难让玩家知道下次可以怎样安排。",
+      "test": "把开局压到两分钟。第一版结束时只报死因，第二版额外展示黄昏那一刻的背包和最后三次制作。让玩家马上再开一局，看他会不会提前改动采集顺序。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "纸灯守夜人",
+        "days": 1,
+        "keep": "同一份材料，既可以帮忙赶路，也可以用来照明。",
+        "change": "一夜只有六张纸。叠纸鹤能把药送到三步外，糊灯罩能把桥照亮三步。步行送药不耗纸，天亮前尽量多送几户。",
+        "build": "画十字形的四座桥，沿桥摆八户人家。点一户用纸鹤单独投送，点桥用灯罩照亮整段路来连送，路上有缺口时只能飞过去。",
+        "playtest": "让一座桥的第三户隔着缺口，另一座桥的三户连成一排。看看玩家能否自己发现纸鹤和灯罩各自最合算的地方。"
+      },
+      {
+        "title": "末班修理铺",
+        "days": 2,
+        "keep": "做下去会耽误返程，收手又舍不得眼前的收获。",
+        "change": "每晚只有一块电池，修收音机和开卷帘门都要用电。最后一点电可以抢修急单，也可以留给门。没开门就得拿一件成品抵夜班费。",
+        "build": "单屏排三列订单，五格电量，点订单接活，点门交货。第二天增加一张能回充一格的旧电机订单。",
+        "playtest": "让急单恰好值两件普通货，看看玩家是否会有意留宿一次，再把这个决定讲给旁边的人听。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#252323",
+        "#AF9A6B",
+        "#D9D2B5",
+        "#D96B33"
+      ],
+      "styles": [
+        "手绘插画",
+        "黑暗奇幻",
+        "卡通造型"
+      ],
+      "composition": "歪斜的树干、尖细的四肢和成排木墙都留着粗细不均的黑边。手绘纸片一样的人物站在有纵深的地面上，缩小以后仍能从尖角和轮廓认出威胁。",
+      "motion": "留意营火周围那一小圈亮色。火苗缩小时，能看清的地面也跟着收紧。火烧进树林时，暖色反而从安全标记变成了危险。",
+      "solo": "给玩家和怪物各画两帧抖动的墨线剪影。先靠一圈会缩小的灯光表现时间，再给黄昏加一层淡褐色。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/219740/",
+      "sourceLabel": "Steam ·《饥荒》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219740/ss_09bb6bdce4fa085c2c4a9a8f48ea52d3051b44bc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219740/ss_3d32a04e77363f3c8179a319de6f90ac1b8b2e0e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219740/ss_2f9a5a4499c1b564d089725ec7d9471f5cc3f49e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219740/ss_6f186249858470e199827df5fee95d48a020a89e.1920x1080.jpg"
+      ],
+      "captions": [
+        "木墙围出营地边界，营地外的树和营地里的设施一眼就能分开",
+        "手持斧头的角色被蜘蛛追着跑，尖腿和乱线强化了紧迫感",
+        "雪地里的营火只占很小一块，却用暖色把视线拉到角色身旁",
+        "火势蔓延进树林，同样的火光铺开后，安全的空地变窄了"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219740/ss_09bb6bdce4fa085c2c4a9a8f48ea52d3051b44bc.1920x1080.jpg",
+    "pickStudy": {
+      "group": "荒野与生存",
+      "order": 37,
+      "edition": "一根树枝的两种用法",
+      "rule": "把画面停在黄昏，找出背包里能做光源的材料。现在还能耗掉几根树枝去做工具？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.5,
+      "count": 97549,
+      "positive": 94111,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/219740/"
+    },
+    "video": {
+      "id": "BV1KU4y1w79h",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1KU4y1w79h/",
+      "provider": "bilibili",
+      "creator": "表哥赵sir",
+      "title": "开局先走远一点，还是把眼前的草全采完？",
+      "format": "单机版 · 第一天 · 实机",
+      "segment": {
+        "start": 27,
+        "end": 57,
+        "cue": "从背包第一格刚放进东西时看起。玩家沿途经过蜂巢，捡树枝、采草，中途就从树林边缘走到了草原。观察他看到深色小路后怎样改变行进方向，右上角已经探明的地形也拉长了。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 27,
+            "end": 37,
+            "label": "先填满几个材料格"
+          },
+          {
+            "start": 37,
+            "end": 49,
+            "label": "跨过草地的分界"
+          },
+          {
+            "start": 49,
+            "end": 57,
+            "label": "顺着小路继续探图"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-the-long-dark",
+    "title": "漫漫长夜",
+    "titleEn": "The Long Dark",
+    "year": 2017,
+    "releaseDate": "2017-08-01",
+    "yearNote": "按 Steam 正式版日期归档，此处观察开放的生存模式。",
+    "yearSourceUrl": "https://store.steampowered.com/app/305620/",
+    "genres": [
+      "生存建造",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "荒野与生存",
+      "加拿大",
+      "雪地",
+      "暴风雪",
+      "第一人称",
+      "生存模式",
+      "沙盒",
+      "体温",
+      "天气",
+      "极光",
+      "孤独感"
+    ],
+    "mechanics": [
+      "体温与疲劳",
+      "时间消耗",
+      "天气阻隔",
+      "地标导航"
+    ],
+    "sourceLabel": "Steam ·《漫漫长夜》",
+    "sourceUrl": "https://store.steampowered.com/app/305620/",
+    "url": "https://store.steampowered.com/app/305620/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在加拿大北部的雪地里找一间能落脚的小屋。外出搜物资、回屋生火、处理食物，每个动作都要花时间和热量。风雪一变，就得拿体温、疲劳和剩下的日照重新衡量这一趟能走多远。",
+    "lesson": "出门时看得清对面的水塔，翻完一间小屋，回头可能只剩一片白。一个本来不起眼的屋顶，这时只要能在雪里露出一角，就比弹出一串奖励更让人松口气。",
+    "criticNote": {
+      "label": "PC Gamer ·《The Long Dark》评测",
+      "url": "https://www.pcgamer.com/the-long-dark-review/",
+      "text": "作者记得最清楚的一幕，是在暴雪中踉跄前行时终于辨出了避难所。他喜欢生存模式里天气和处境交织出的故事，也遗憾劈柴、做饭等动作常常只留一个填满的进度圈。"
+    },
+    "designNote": {
+      "title": "能见度怎样把熟路变成一次冒险？",
+      "sections": [
+        {
+          "heading": "先让玩家看清回程",
+          "text": "晴天可以隔着雪地认出水塔和林线。刚开始走就给人看一眼这些大轮廓，等风雪遮住远处，能记得上一个路标在哪边便成了本事。",
+          "sources": [
+            {
+              "label": "Steam ·《漫漫长夜》",
+              "url": "https://store.steampowered.com/app/305620/"
+            },
+            {
+              "label": "PC Gamer ·《The Long Dark》评测",
+              "url": "https://www.pcgamer.com/the-long-dark-review/"
+            }
+          ]
+        },
+        {
+          "heading": "翻找也会花掉下午",
+          "text": "把树枝处理成柴、做饭都要等时间过去。玩家动手前能算出这一趟能拿到多少东西，却很难保证等事情做完，回程的风雪会和来时一样。",
+          "sources": [
+            {
+              "label": "Steam ·《漫漫长夜》",
+              "url": "https://store.steampowered.com/app/305620/"
+            },
+            {
+              "label": "PC Gamer ·《The Long Dark》评测",
+              "url": "https://www.pcgamer.com/the-long-dark-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让天气替危险改距离",
+          "text": "远处的熊还有轮廓时就可以绕开。视野一收窄，发现它的距离随之缩短。场景不用多摆一只熊，玩家就有理由放慢脚步，或者改变原定路线。",
+          "sources": [
+            {
+              "label": "Steam ·《漫漫长夜》",
+              "url": "https://store.steampowered.com/app/305620/"
+            },
+            {
+              "label": "PC Gamer ·《The Long Dark》评测",
+              "url": "https://www.pcgamer.com/the-long-dark-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让人有机会预判坏天气带来的损失？",
+      "impact": "完全看不清方向时，迷路很容易变成随便猜。预告又若精确到每分钟，玩家就只需照着表格走。",
+      "test": "让同一条路先经过高塔再经过矮木棚。对比突然起雾和提前十秒出现横风两版，问试玩者在哪一刻想折返，并让他指出上一处还看得清的落脚点。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雾里送报",
+        "days": 1,
+        "keep": "走过一遍的路，返程只剩记忆能依靠。",
+        "change": "清晨送报时依次经过六个岔口，返程起雾，把报纸投对了的房子会亮灯。只有三份报纸，得自己挑哪三户能帮忙认路。",
+        "build": "画两排岔路和三种屋顶。去程拖动投报纸，回来时只露出身边一格和亮灯的房子。走错一步扣五秒。",
+        "playtest": "让两条长直路接同一个岔口，观察第二局玩家是否把灯留在最易走错的那次转向。"
+      },
+      {
+        "title": "末班云梯",
+        "days": 2,
+        "keep": "每项额外收获都要付出返程时间。",
+        "change": "载货电梯穿过云层去收包裹。越到傍晚可见楼层越少，下行时得在看清对应门牌的一瞬按停。去程停得越多，回程越难。",
+        "build": "做一栋八层楼，三种包裹，按住移动，松开停靠。用渐厚的云带遮住楼层，梯厢边保留半层视野。",
+        "playtest": "把最高分包裹放在顶层。记下玩家第几次会主动跳过中间站，给最后一段下行多留一点日照。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#243951",
+        "#89AEC1",
+        "#E5EBE9",
+        "#E49C51"
+      ],
+      "styles": [
+        "风格化 3D",
+        "手绘插画",
+        "剪影光影"
+      ],
+      "composition": "成片的雪地托住水塔、铁轨和木屋的深色剪影。近处提灯的琥珀色只照亮一角，远处低对比的山和天空留出广阔的空白。",
+      "motion": "雪花从向下飘变成横着掠过时，最远的一层山先消失，接着是树林，然后才轮到身边的道路。风雪变密的过程本身就是一次提示。",
+      "solo": "把地标按远近分成三层，每层单独调透明度。试着先去掉所有数值，只靠风向和远景褪色，看看玩家何时决定回头。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/305620/",
+      "sourceLabel": "Steam ·《漫漫长夜》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/305620/ss_6b411930012a9f6794fe32e36504517aa54c3e4c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/305620/ss_aa8de90a92dca3f6365ad5f18216393047f5b2d8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/305620/ss_6e8604e40c58acd67071bb2e1a13f22a1f9fd288.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/305620/ss_64ec8f3f82cfc3c3ce09e85af3cc070aaba14323.1920x1080.jpg"
+      ],
+      "captions": [
+        "木屋里的提灯照亮身边一小块地面，屋角仍留在暗处",
+        "风雪中的水塔只剩大轮廓，试着找一找最先能认出来的部分",
+        "迎面遇到熊，深色身体在浅色雪地上格外醒目",
+        "铁轨向远处延伸，天上的极光与手边的火把呈现一冷一暖两种光"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/305620/ss_6b411930012a9f6794fe32e36504517aa54c3e4c.1920x1080.jpg",
+    "pickStudy": {
+      "group": "荒野与生存",
+      "order": 38,
+      "edition": "回程消失在风雪里",
+      "rule": "出发前选一个远处地标，等天气或视角变了，再试着靠它指出来时的方向。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 89.0,
+      "count": 112838,
+      "positive": 100386,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/305620/"
+    },
+    "video": {
+      "id": "BV1264y157mT",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1264y157mT/",
+      "provider": "bilibili",
+      "creator": "飞麦菌",
+      "title": "手里的火快灭了，还要再翻一个包吗？",
+      "format": "入侵者难度 · 搜索 · 实机",
+      "segment": {
+        "start": 1549,
+        "end": 1579,
+        "cue": "沿雪坡往下看，残骸旁有几块颜色比雪深的东西。玩家先翻背包，随后停下来搜索雪地上的行李。再抬头时对比右手火把和左下角的状态，搜一次东西花掉的时间也在算。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1549,
+            "end": 1561,
+            "label": "持火把扫视雪地"
+          },
+          {
+            "start": 1561,
+            "end": 1570,
+            "label": "停步检查背包"
+          },
+          {
+            "start": 1570,
+            "end": 1579,
+            "label": "花时间翻找行李"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-valheim",
+    "title": "英灵神殿",
+    "titleEn": "Valheim",
+    "year": 2026,
+    "releaseDate": "2026-09-09",
+    "yearNote": "2021 年开启抢先体验，2026 年 9 月 9 日官方发布 1.0 正式版。",
+    "yearSourceUrl": "https://www.valheimgame.com/news/valheim-1-0-has-arrived-/",
+    "genres": [
+      "生存建造",
+      "动作",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "荒野与生存",
+      "维京",
+      "北欧神话",
+      "开放世界",
+      "合作生存",
+      "航海",
+      "建造",
+      "烹饪",
+      "食物增益",
+      "首领战",
+      "矿石运输"
+    ],
+    "mechanics": [
+      "三格食物搭配",
+      "生命与耐力",
+      "据点建造",
+      "跨海运矿"
+    ],
+    "sourceLabel": "Iron Gate · 1.0 上线公告与更新说明",
+    "sourceUrl": "https://www.valheimgame.com/news/valheim-1-0-has-arrived-/",
+    "url": "https://store.steampowered.com/app/892970/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在程序生成的北欧神话世界里搭长屋、配食物、造船，独自或结伴进入更危险的区域。带回来的材料能解锁武器和食谱，下一次远行前还要安排一路的补给和回程运货。",
+    "lesson": "打不过一群怪，回家也许该先升级厨房。三份食物决定能扛几下、能连着跑多远。玩家在灶台边挑的那几口吃的，到了雪山上就成了多翻滚一次、多挡一击的底气。",
+    "criticNote": {
+      "label": "PC Gamer ·《Valheim》1.0 评测",
+      "url": "https://www.pcgamer.com/games/survival-crafting/valheim-review/",
+      "text": "作者把厨房看得和打造装备的工坊一样重要。他还讲了一趟运银的故事，队友们得先把矿车从山上弄下来，再装船穿过风暴。正是这段麻烦的返程，让一趟普通采矿成了值得回忆的远征。"
+    },
+    "designNote": {
+      "title": "为什么一趟远征从灶台开始，到了矿脉才走一半？",
+      "sections": [
+        {
+          "heading": "为下一次战斗配餐",
+          "text": "角色不会因为空腹直接饿死。胃里能同时装三种食物，各有偏重生命或耐力的增益。想举盾顶住正面，还是多跑两段山路，出门前就能做一次选择。",
+          "sources": [
+            {
+              "label": "Steam ·《英灵神殿》",
+              "url": "https://store.steampowered.com/app/892970/"
+            },
+            {
+              "label": "PC Gamer ·《Valheim》1.0 评测",
+              "url": "https://www.pcgamer.com/games/survival-crafting/valheim-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把新材料带进厨房",
+          "text": "击败陌生敌人，带回来的东西有时能做成下一趟的食物。新食谱让玩家能在危险区域待得更久，也让家里种的、养的和出海带回来的材料彼此有了用处。",
+          "sources": [
+            {
+              "label": "Steam ·《英灵神殿》",
+              "url": "https://store.steampowered.com/app/892970/"
+            },
+            {
+              "label": "PC Gamer ·《Valheim》1.0 评测",
+              "url": "https://www.pcgamer.com/games/survival-crafting/valheim-review/"
+            },
+            {
+              "label": "Iron Gate · 1.0 上线公告与更新说明",
+              "url": "https://www.valheimgame.com/news/valheim-1-0-has-arrived-/"
+            }
+          ]
+        },
+        {
+          "heading": "让返程有不同的难题",
+          "text": "默认规则下，前期常用的传送门不能带着铁、银等金属通过。人可以先回家，矿石却要找路运回去。下山的坡度、装货的海岸、停船的位置，这时都比去程更重要。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Valheim》1.0 评测",
+              "url": "https://www.pcgamer.com/games/survival-crafting/valheim-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "哪一段返程值得保留，哪一段会把人赶走？",
+      "impact": "第一次找下山路线很有意思，连续五趟沿同一条小路搬矿就未必如此。若前一趟搭的便桥和码头让下一趟好走，玩家能亲眼看见劳动的回报。",
+      "test": "做一条山路和一处渡口，连跑三趟。第二趟允许把一袋货换成永久捷径。记录几人愿意少运一袋、第三趟能否更快，以及还有多少人愿意再走一次。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "三口早餐",
+        "days": 1,
+        "keep": "出发前的食物组合会改变接下来能做的动作。",
+        "change": "早餐有三格，面包加一次冲刺，果冻挡一次碰撞，辣椒能撞碎一堵墙。吃完看见完整路线，再决定岔路怎么走。",
+        "build": "画一条有两处分岔的短跑道。开局先给三类障碍的数量，点三次选早餐。角色自动跑，按一下换道，遇到障碍自动消耗对应能力。",
+        "playtest": "连续两局用同一张图，看看第二次有没有人为了抄近路把早餐全换成同一种。"
+      },
+      {
+        "title": "空手下山",
+        "days": 2,
+        "keep": "人能快速回家，货物却得走完一条路。",
+        "change": "小信使能在山谷两端瞬移，沉重的货球只能顺坡滚。玩家在上下两端来回切换，抢在球到之前把轨道转向。",
+        "build": "做三处分岔、两只接货筐和两组开关。点画面上下半区切换位置，再点开关改道，九十秒送六个球。",
+        "playtest": "把第三颗球提早两秒放出，看玩家会不会主动让第一颗绕路，腾出时间去另一头改道。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#364F43",
+        "#B7935F",
+        "#ABD0CE",
+        "#587DA0"
+      ],
+      "styles": [
+        "低多边形",
+        "像素艺术",
+        "风格化 3D"
+      ],
+      "composition": "木墙和长船靠清楚的大轮廓定形，贴近才看见木料上颗粒分明的纹理。把视线放远，雾气和天光把树林、海岸与雪山分成不同层次。",
+      "motion": "搭建时，连续接上的木件给人稳定的节奏。离岸后视野放宽，船头起伏、远山偏移，刚搭好的家在水面上逐渐缩小。",
+      "solo": "用几块带低分辨率木纹的长方体拼一个码头，远处叠两层淡色山影。给船头加缓慢起伏，观察靠岸时怎样让参照物更稳定。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/892970/",
+      "sourceLabel": "Steam ·《英灵神殿》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/892970/ss_f6cbfeea728d557fa9f483685fea3205f08f5d9e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/892970/ss_551f06a43b72609d7ca3cd63e93c58e949d58384.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/892970/ss_a600a7d4ca954543e22f571a9629521a13f82143.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/892970/ss_3db385fc1223914dadb199ac8682683a8c59454e.1920x1080.jpg"
+      ],
+      "captions": [
+        "沿木墙看过去，反复排列的木料把据点的边缘勾了出来",
+        "打开建造菜单，对照眼前的场地想想下一段结构该接在哪里",
+        "长船占据水面，狭长的船身和两边海岸给出前进方向",
+        "雪地里交战，深色角色和敌人的轮廓在白色背景上分得很开"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/892970/ss_f6cbfeea728d557fa9f483685fea3205f08f5d9e.1920x1080.jpg",
+    "pickStudy": {
+      "group": "荒野与生存",
+      "order": 39,
+      "edition": "出发前配餐，返程时运矿",
+      "rule": "先想想出门时最需要生命还是耐力，再换成带矿回家的视角，看原路上哪段坡最麻烦。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 93.8,
+      "count": 504715,
+      "positive": 473385,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/892970/"
+    },
+    "video": {
+      "id": "BV1N1Yh6UEwz",
+      "page": 2,
+      "url": "https://www.bilibili.com/video/BV1N1Yh6UEwz/?p=2",
+      "provider": "bilibili",
+      "creator": "狗哥yo",
+      "title": "一座炉子要占掉家里多大一块地？",
+      "format": "1.0 双人 · 自定义世界 · 实机",
+      "segment": {
+        "start": 2768,
+        "end": 2798,
+        "cue": "先看屋里两个人、火堆和成排的箱子挤在一起。玩家翻完物资，拿出锤子切进建造页，炉子的预览一下挡住视线。退到屋外，拿它与旁边冒烟的炉子比一比，才看得出要留多少空地。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 2768,
+            "end": 2776,
+            "label": "从营火走向箱子"
+          },
+          {
+            "start": 2776,
+            "end": 2789,
+            "label": "查材料换建造页"
+          },
+          {
+            "start": 2789,
+            "end": 2798,
+            "label": "抬着红色预览走出门"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-a-short-hike",
+    "title": "短途旅行",
+    "titleEn": "A Short Hike",
+    "year": 2019,
+    "releaseDate": "2019-07-30",
+    "yearNote": "按 Steam 版发行日期归档，评测采用 Switch 版对移动和探索的观察。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1055540/",
+    "genres": [
+      "休闲",
+      "叙事冒险",
+      "平台跳跃",
+      "口碑精选"
+    ],
+    "tags": [
+      "温馨日常",
+      "短途徒步",
+      "短途徒步旅行",
+      "短途远足",
+      "远足",
+      "滑翔",
+      "登山",
+      "钓鱼",
+      "金羽毛",
+      "开放世界",
+      "治愈",
+      "小岛"
+    ],
+    "mechanics": [
+      "金羽毛扩充体力",
+      "空中补跳",
+      "滑翔选点",
+      "顺路探索"
+    ],
+    "sourceLabel": "Nintendo World Report ·《A Short Hike》Switch 版评测",
+    "sourceUrl": "https://www.nintendoworldreport.com/review/54668/a-short-hike-switch-review",
+    "url": "https://store.steampowered.com/app/1055540/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2020,
+        "category": "Seumas McNally Grand Prize",
+        "status": "winner",
+        "url": "https://igf.com/archive-2020/"
+      },
+      {
+        "event": "IGF",
+        "year": 2020,
+        "category": "Audience Award",
+        "status": "winner",
+        "url": "https://igf.com/archive-2020/"
+      },
+      {
+        "event": "IGF",
+        "year": 2020,
+        "category": "Excellence in Design",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2020/"
+      }
+    ],
+    "core": "小鸟想去山顶接一通电话。沿路攀岩、跳跃、收集金羽毛，也可以停下来陪人聊天、到湖边钓鱼。多一根羽毛就能在半空再扑一次翅膀，攀爬也能坚持得更久。",
+    "lesson": "走岔路经常能让回到主路后的那一步更轻松。刚才差一点够着的崖顶，捡到金羽毛就能上去。等终于爬高了，又可以张开翅膀，滑回刚刚花好久才走过的地方。",
+    "criticNote": {
+      "label": "Nintendo World Report ·《A Short Hike》Switch 版评测",
+      "url": "https://www.nintendoworldreport.com/review/54668/a-short-hike-switch-review",
+      "text": "作者尤其喜欢学会在滑翔途中振翅抬高位置，随后从峰顶一直滑到岛屿低处。小路互相连通，又没有催着清空的收集清单，让他愿意回到公园，再和路上的人聊聊天。"
+    },
+    "designNote": {
+      "title": "一个山头，为什么可以逛上好几圈？",
+      "sections": [
+        {
+          "heading": "主路给方向，支路给理由",
+          "text": "上山的路有标记，登山客会托你帮个忙，河边还能停下来钓鱼。支路不需要藏得很深，主路上只要能瞥见一点有趣的事，就足够让人主动拐过去。",
+          "sources": [
+            {
+              "label": "Steam ·《短途旅行》",
+              "url": "https://store.steampowered.com/app/1055540/"
+            },
+            {
+              "label": "Nintendo World Report ·《A Short Hike》Switch 版评测",
+              "url": "https://www.nintendoworldreport.com/review/54668/a-short-hike-switch-review"
+            },
+            {
+              "label": "Neoseeker · 公园路线和沿途委托",
+              "url": "https://www.neoseeker.com/a-short-hike/walkthrough"
+            }
+          ]
+        },
+        {
+          "heading": "把收集品变成下一步动作",
+          "text": "羽毛既能添一次空中跳跃，也能延长攀爬。原本够不着的山壁留在原地，玩家拿到奖励后，马上就有一个想回去试试的地方。",
+          "sources": [
+            {
+              "label": "Nintendo World Report ·《A Short Hike》Switch 版评测",
+              "url": "https://www.nintendoworldreport.com/review/54668/a-short-hike-switch-review"
+            }
+          ]
+        },
+        {
+          "heading": "把回头路变成飞行",
+          "text": "上山时要盯着眼前的岩壁和落脚点，滑翔时却能越过树林，挑远处想去的地方。刚刚用双脚记下的小径，从高处看就成了挑选落点的地图。",
+          "sources": [
+            {
+              "label": "Steam ·《短途旅行》",
+              "url": "https://store.steampowered.com/app/1055540/"
+            },
+            {
+              "label": "Nintendo World Report ·《A Short Hike》Switch 版评测",
+              "url": "https://www.nintendoworldreport.com/review/54668/a-short-hike-switch-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "支路上的奖励放多远，才会让人记得回来试？",
+      "impact": "新能力拿到得太晚，玩家已经忘了先前差一点够着的岩壁。太近又像在门边放好钥匙，没有自己发现捷径的快乐。",
+      "test": "同一面高墙旁放两条支路。一条绕回能看见墙顶的桥，另一条通向看不见墙的湖边。给两边相同的跳跃奖励，比较玩家主动回墙边试跳的人数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一阵好风",
+        "days": 1,
+        "keep": "先花力气爬上去，再自己选一条轻快的下山路。",
+        "change": "纸飞机每经过一个屋顶风筒就能多抬头一次。上坡步行时只能转动两个风筒，回程用攒下的风穿过尽可能多的晾衣圈。",
+        "build": "画六座台阶形屋顶、四个风筒和八个彩圈。上行点选风向，下行按住俯冲、松手抬头。",
+        "playtest": "让一个圈藏在出发点正上方，看看第二趟玩家会不会提前布置回头的风。"
+      },
+      {
+        "title": "借一节车厢",
+        "days": 2,
+        "keep": "绕远路拿到的奖励能改变原来的走法。",
+        "change": "玩具小火车能用尾巴架桥。每送一名乘客到支站就能借来一节车厢，车身够长就能横跨旧路线上的缺口。",
+        "build": "做一张八站环线和三条断轨，点路口切道。用小方块跟随车头，按缺口长度判断能否通过。",
+        "playtest": "让最初的一条断轨正对终点，看得到第一节车厢后，玩家会回头试还是继续绕外圈。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#5E833F",
+        "#EEB859",
+        "#5BA8B8",
+        "#E5E1CE"
+      ],
+      "styles": [
+        "像素艺术",
+        "低多边形",
+        "风格化 3D"
+      ],
+      "composition": "大块的林地、岩石和湖面围着一条窄路。低分辨率的边缘把细节收起来，白色瀑布、亮色木桥和山顶的积雪更容易被看见。",
+      "motion": "贴地走时近处树木一棵棵掠过，滑翔时则能同时看见多条小路。留意转向时视野里先出现的是山壁还是可落脚的平台。",
+      "solo": "搭三层高度的色块小岛，在每层放一块颜色独特的地标。缩小画面后再放大显示，检查滑翔时还能不能看清落点。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1055540/",
+      "sourceLabel": "Steam ·《短途旅行》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/ss_0e864bf975bb71f238de6861fc8fd3d6ed6e4ce8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/ss_a22817e259c4220cad0c25db315f417b6d3641b8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/ss_c9c8a8e6062511c5ae9259c68c66754cd09ae971.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/ss_56e51b6bc4604ca1231d5a8d534ac9b67449d353.1920x1080.jpg"
+      ],
+      "captions": [
+        "越过瀑布边的木桥滑翔，水流和桥面把高低两条路线连在一起",
+        "到了湖边收起翅膀钓鱼，开阔水面只留下小小的角色和鱼线",
+        "雪山上的一段对话，浅色积雪把角色的轮廓衬得很清楚",
+        "坐上小船再看岸边，徒步时经过的地方换了个观察角度"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/ss_0e864bf975bb71f238de6861fc8fd3d6ed6e4ce8.1920x1080.jpg",
+    "pickStudy": {
+      "group": "温馨日常",
+      "order": 40,
+      "edition": "绕路换来一次起飞",
+      "rule": "随便挑一处高地，想想徒步上去要拐几个弯。起飞后再看，一次滑翔能省掉哪几段路？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 99.2,
+      "count": 19748,
+      "positive": 19581,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1055540/"
+    },
+    "video": {
+      "id": "BV1cccfzDECJ",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1cccfzDECJ/",
+      "provider": "bilibili",
+      "creator": "回火挥霍挥霍",
+      "title": "跟着主路走，还是去树后面瞧一眼？",
+      "format": "林间探索 · 实机",
+      "segment": {
+        "start": 1330,
+        "end": 1360,
+        "cue": "小鸟先从兔子身边顺着橙色山路跑开，随后钻进挡住视线的树林。留意左下角两根羽毛由亮变暗，林间箱子一开，羽毛多了一根。再往溪边跑，刚绕的这点路马上有了回报。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1330,
+            "end": 1341,
+            "label": "从林间山路出发"
+          },
+          {
+            "start": 1341,
+            "end": 1352,
+            "label": "观察羽毛消耗"
+          },
+          {
+            "start": 1352,
+            "end": 1360,
+            "label": "打开箱子多一根羽毛"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-tiny-glade",
+    "title": "林间小世界",
+    "titleEn": "Tiny Glade",
+    "year": 2024,
+    "releaseDate": "2024-09-23",
+    "yearNote": "按 Steam 正式版归档，观察自由搭建中的自动细节。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2198150/",
+    "genres": [
+      "休闲",
+      "模拟经营",
+      "口碑精选"
+    ],
+    "tags": [
+      "温馨日常",
+      "微缩景观",
+      "城堡搭建",
+      "自由建造",
+      "沙盒",
+      "无目标",
+      "治愈",
+      "场景设计",
+      "建筑",
+      "程序生成"
+    ],
+    "mechanics": [
+      "无网格绘制",
+      "相交自动开门",
+      "相邻构件合并",
+      "自由改造"
+    ],
+    "sourceLabel": "Steam ·《林间小世界》",
+    "sourceUrl": "https://store.steampowered.com/app/2198150/",
+    "url": "https://store.steampowered.com/app/2198150/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在一片空地上拖出房屋、城墙、小路和水池，拉高屋顶，挪动窗户。小路穿过高墙，墙上就多了一道拱门。继续拓宽路面或压低墙头，柱子、栅栏和门也跟着变。",
+    "lesson": "本来只是想把小路画完，发现墙自己开了门，又忍不住把路挪来挪去。玩家画出的每一笔，既在搭场景，也在试探这些材料碰到一起还会发生什么。",
+    "criticNote": {
+      "label": "PC Gamer ·《Tiny Glade》评测",
+      "url": "https://www.pcgamer.com/games/city-builder/tiny-glade-review/",
+      "text": "作者喜欢窗边偶尔冒出小凳或花盆的意外，也发现三扇相邻的彩窗会合成一扇大窗。但想指定一扇门的位置时，得靠挪小路去试，系统偶尔又猜不中他的意思。"
+    },
+    "designNote": {
+      "title": "怎样让玩家只画一条路，就愿意再试十次？",
+      "sections": [
+        {
+          "heading": "先让相交产生一个结果",
+          "text": "路碰到墙，拱门出现在交点。玩家看得见自己刚刚动了哪里，也看得见结果为什么出现在这里。第二次落笔，就能开始主动安排入口。",
+          "sources": [
+            {
+              "label": "Steam ·《林间小世界》",
+              "url": "https://store.steampowered.com/app/2198150/"
+            },
+            {
+              "label": "PC Gamer ·《Tiny Glade》评测",
+              "url": "https://www.pcgamer.com/games/city-builder/tiny-glade-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让同一个手势多走半步",
+          "text": "把路拉宽，会多出支撑的柱子。再把墙头压低，拱门变成更轻巧的门和篱笆。连续拖动中冒出几次明显变化，比让人翻配件菜单更容易引出下一次尝试。",
+          "sources": [
+            {
+              "label": "Steam ·《林间小世界》",
+              "url": "https://store.steampowered.com/app/2198150/"
+            }
+          ]
+        },
+        {
+          "heading": "分开惊喜和控制感",
+          "text": "花盆出现在哪扇窗下都可以很可爱，入口却会决定整座小院从哪里进去。做类似工具时，可以让装饰略有变化，把路口和门的位置留给玩家预判。",
+          "sources": [
+            {
+              "label": "Steam ·《林间小世界》",
+              "url": "https://store.steampowered.com/app/2198150/"
+            },
+            {
+              "label": "PC Gamer ·《Tiny Glade》评测",
+              "url": "https://www.pcgamer.com/games/city-builder/tiny-glade-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "自动补细节时，怎样让拖动和撤回都可预期？",
+      "impact": "小路来回移动一丁点，门柱就反复闪出来，玩家很难停在想要的位置。撤回后连附近窗台的花都换了，又会让人舍不得试。",
+      "test": "做一段可调宽度的小路。对比刚过阈值就换柱子，与拉宽多一点才加柱、缩窄多一点才撤柱两版。让玩家重做一次刚才的门，比较来回拖动的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雨巷裁缝",
+        "days": 1,
+        "keep": "画两种东西，交点自己长出第三种。",
+        "change": "手指画屋檐和雨水，雨线碰到短檐滴成水珠，穿过长檐积成瀑布。把檐口挪到花盆上方，给几株花各接一份水。",
+        "build": "画三排能拖动的横线、六条固定竖线和四个花盆。只算线段交点，用小圆点预演落水方向，松手后跑五秒。",
+        "playtest": "第一关只给一块檐，下一关加两块。看玩家会不会自己把上层的水引到下层，再送进花盆。"
+      },
+      {
+        "title": "邮票小镇",
+        "days": 2,
+        "keep": "相邻的小构件能合成一个意料之外的大构件。",
+        "change": "在明信片上盖屋顶、树和长椅三种章。两棵树挨着搭出秋千，一排屋顶连成骑楼，长椅靠着骑楼就摆出小摊。",
+        "build": "用九个固定落点和六条邻接规则。长按拿走一枚章，局部重算变化，保留三张已完成的明信片。",
+        "playtest": "不给组合表，观察玩家发现第一架秋千后，会不会主动把另外两种章也挪到一起。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#9CB579",
+        "#DAA176",
+        "#F3DFB8",
+        "#6D7A91"
+      ],
+      "styles": [
+        "微缩景观",
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "composition": "屋顶的暖色面朝向不同方向，墙身用更浅的颜色托住。小径、篱笆和湖岸围出一块一块小空间，远看能读出街区，近看才注意到窗台。",
+      "motion": "留意拖动屋顶时，手指所在的大轮廓和边角的小构件怎样一起变化。最后停手，走动的小羊、藤蔓和夜里的亮点让画面仍有生气。",
+      "solo": "从两条线的交点画一座小拱门，给墙面加一块暖色顶面和柔软投影。等拖动足够顺滑，再拿三种小盆栽填窗台。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/2198150/",
+      "sourceLabel": "Steam ·《林间小世界》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2198150/ss_6a8c7a510715796a659bd9fd828cc02cf73e11de.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2198150/ss_c9086858afd32f9c2bd49c164ddc2494af1e7f31.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2198150/ss_83248b45f1431127f94ab7bcfc246e5efb26848e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2198150/ss_ed8d49e1bdc02b0c8caadb66e06b6d6ad6218c1f.1920x1080.jpg"
+      ],
+      "captions": [
+        "屋顶和房梁旁露出控制点，建筑轮廓可以直接上手调整",
+        "夜色下打开配色选项，对照墙面和屋顶的明暗关系",
+        "冰湖边的城堡旁展开建造选项，轮廓在浅色水面前格外清楚",
+        "日光下俯看成片街区，起伏的屋顶把相邻房子分成几组"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2198150/ss_6a8c7a510715796a659bd9fd828cc02cf73e11de.1920x1080.jpg",
+    "pickStudy": {
+      "group": "温馨日常",
+      "order": 41,
+      "edition": "画条路，墙上就有门",
+      "rule": "只盯一处墙与路的交点，猜一猜把路画宽、把墙压低，会分别多出或少掉什么。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.3,
+      "count": 23429,
+      "positive": 22788,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/2198150/"
+    },
+    "video": {
+      "id": "BV1FR7a6qEKz",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1FR7a6qEKz/",
+      "provider": "bilibili",
+      "creator": "心安清静momo",
+      "title": "几块简单的形状，怎么长成湖边小屋？",
+      "format": "建造延时 · 实机",
+      "segment": {
+        "start": 45,
+        "end": 75,
+        "cue": "这段把施工过程加快了。先盯着水边的空地，小屋出现后，屋顶、围栏和小路已经连成一片。镜头换到背面，观察弯墙伸到水边时，桥墩和拱口怎样从同一条线里长出来。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 45,
+            "end": 57,
+            "label": "空地上立起屋顶"
+          },
+          {
+            "start": 57,
+            "end": 67,
+            "label": "绕到背面看轮廓"
+          },
+          {
+            "start": 67,
+            "end": 75,
+            "label": "从岸上向湖心接拱桥"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-webfishing",
+    "title": "WEBFISHING",
+    "titleEn": "WEBFISHING",
+    "year": 2024,
+    "releaseDate": "2024-10-11",
+    "yearNote": "按 Steam 正式版归档，可独自钓鱼，也可加入多人房间。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3146520/",
+    "genres": [
+      "休闲",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "温馨日常",
+      "钓鱼聊天室",
+      "联机钓鱼",
+      "钓鱼",
+      "摸鱼",
+      "多人",
+      "联机",
+      "装扮",
+      "收集图鉴",
+      "猫狗",
+      "沙盒",
+      "治愈"
+    ],
+    "mechanics": [
+      "抛竿等待",
+      "按住收线与连点",
+      "图鉴收集",
+      "并肩闲聊"
+    ],
+    "sourceLabel": "Steam ·《WEBFISHING》",
+    "sourceUrl": "https://store.steampowered.com/app/3146520/",
+    "url": "https://store.steampowered.com/app/3146520/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "捏一只猫或狗，买好鱼饵，在河边抛竿。鱼咬钩后按住收线，遇到阻碍就连点突破。把收获记进图鉴、卖钱换渔具或衣服，也可以挪到别人身边，边钓边聊。",
+    "lesson": "并排坐着时，两个人都有事情可做，不说话也很自然。忽然钓上一条没见过的大鱼，旁边的人才有了一个想问的问题。就算话题结束，下一竿也已经抛出去了。",
+    "criticNote": {
+      "label": "Cyber Soup ·《WEBFISHING》评测",
+      "url": "https://cybersoupent.com/2025/01/03/bringing-back-chatrooms-webfishing-review/",
+      "text": "作者觉得独自钓鱼也很轻松，但让他一晚又一晚回来的，是能在水边和陌生人分享收获、随口聊几句。操作简单，聊到一半依旧有余力顾着鱼线。"
+    },
+    "designNote": {
+      "title": "为什么聊天的地方，要给每个人一根鱼竿？",
+      "sections": [
+        {
+          "heading": "把注意力分成两小段",
+          "text": "抛完竿，玩家有空看看旁边的人。咬钩后按住收线，遇到阻碍才得连续点击几下。只把注意力借走一小会儿，聊天和钓鱼就有机会轮流进行。",
+          "sources": [
+            {
+              "label": "Cyber Soup ·《WEBFISHING》评测",
+              "url": "https://cybersoupent.com/2025/01/03/bringing-back-chatrooms-webfishing-review/"
+            },
+            {
+              "label": "The Rooster · 钓具、装扮和单人房间",
+              "url": "https://rooster.games/webfishing/review/"
+            }
+          ]
+        },
+        {
+          "heading": "让人有东西可以展示",
+          "text": "一条稀有鱼能添进自己的图鉴，也能拿给别人看。花钱换渔具可以钓到更多东西，换顶特别的帽子则能让刚坐下的邻居一眼记住你。",
+          "sources": [
+            {
+              "label": "Steam ·《WEBFISHING》",
+              "url": "https://store.steampowered.com/app/3146520/"
+            },
+            {
+              "label": "Cyber Soup ·《WEBFISHING》评测",
+              "url": "https://cybersoupent.com/2025/01/03/bringing-back-chatrooms-webfishing-review/"
+            },
+            {
+              "label": "The Rooster · 钓具、装扮和单人房间",
+              "url": "https://rooster.games/webfishing/review/"
+            }
+          ]
+        },
+        {
+          "heading": "允许同场做不同的事",
+          "text": "有人钓鱼，有人在地上画粉笔画，旁边还可以坐着弹吉他的人。大家不用先答应参加同一局游戏，走近一些就能看看对方在做什么。",
+          "sources": [
+            {
+              "label": "Steam ·《WEBFISHING》",
+              "url": "https://store.steampowered.com/app/3146520/"
+            },
+            {
+              "label": "PC Gamer · 鱼竿之外的营地玩具",
+              "url": "https://www.pcgamer.com/games/heres-an-adorable-cozy-little-multiplayer-chatroom-fishing-game/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让短暂的操作既有手感，又不会不断打断对话？",
+      "impact": "鱼咬钩太密，玩家只顾着盯浮漂。等得太久，独自坐着的人又可能没事做。真正要听的是玩家能不能说完一句话，再把鱼拉上来。",
+      "test": "先做同屏双人版，给两位玩家一个互相介绍刚才收获的小任务。分别试四秒和十二秒一次咬钩，记下说话被打断、丢鱼和主动展示收获的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "等云照相馆",
+        "days": 1,
+        "keep": "安静等一会儿，短暂出手，再把收获给别人看。",
+        "change": "两个人在同一片天空下各拿一个取景框，等云朵和屋顶凑成奇怪轮廓。按下快门后两张照片并排贴出来，各自挑最像小动物的一张。",
+        "build": "一台设备分左右两个快门，云朵按不同速度横移，每轮二十秒，拍完定格各自的半幅画面。单人可轮流拍两张。",
+        "playtest": "先不显示分数，只给每张照片一个空白标题。看看同伴会不会自己说出云像什么。"
+      },
+      {
+        "title": "夜班茶摊",
+        "days": 2,
+        "keep": "两个人并肩做各自的事，偶尔能把收获分给对方。",
+        "change": "同一张桌上各泡一杯茶，等茶色到位时点一下出杯。多出的果片可滑到对方杯里，双方都有同色果片时，杯口蒸汽会拼成一幅画。",
+        "build": "做两个杯子和三种果片，左右分区点按，拖动赠送。用固定顺序出六轮茶色，单人也能控制两侧。",
+        "playtest": "一版直接写出赠送规则，另一版只在两杯颜色接近时让蒸汽相互靠拢。看哪一版更容易让两人主动商量下一杯。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#6C9160",
+        "#95C7BE",
+        "#DCC183",
+        "#534F47"
+      ],
+      "styles": [
+        "低多边形",
+        "像素艺术",
+        "卡通造型"
+      ],
+      "composition": "湖岸、草地和水面用大色块分开，猫狗的耳朵、帽子和工具只靠几笔轮廓就能认出。把两三名角色排在同一条岸上，中央的浮漂依旧很显眼。",
+      "motion": "水面保留一点轻微起伏，浮漂突然动的那一下才会醒目。离开鱼竿看旁边，坐着的角色和拿起其他玩具的邻居又给画面添了各自的节奏。",
+      "solo": "在一条水平岸线上摆两个大脑袋剪影和两支细鱼竿。让浮漂下沉时冒一个小水环，展示收获时把鱼举过头顶，先验证同屏能否彼此看懂。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/3146520/",
+      "sourceLabel": "Steam ·《WEBFISHING》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3146520/ss_93c1c90ce81dbf0fd3ca2aada73e1ff4c5e62a9a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3146520/ss_8f5fe32a52b871c584f11416baf40634d17e72ee.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3146520/ss_2b7785879e4c75cd35f240140507b06d71d9b1da.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3146520/ss_cf260d1819f95cd51cd538bb696ba04cfe697d6b.1920x1080.jpg"
+      ],
+      "captions": [
+        "从岸边顺着鱼线找到浮漂，水面特意留出一大片空处",
+        "一旁有人抱着吉他，另一边照常垂钓，两种活动共用一段湖岸",
+        "隔着水族箱看收集来的鱼，体型和轮廓放在一起更容易比较",
+        "打开背包查看物品，图标整齐排在格子中，方便对照已有收获"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3146520/ss_93c1c90ce81dbf0fd3ca2aada73e1ff4c5e62a9a.1920x1080.jpg",
+    "pickStudy": {
+      "group": "温馨日常",
+      "order": 42,
+      "edition": "一根鱼竿留出聊天时间",
+      "rule": "从抛竿数到第一次必须按键，中间够说完一句话吗？再看钓上来的东西能不能让旁边的人也注意到。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.2,
+      "count": 57505,
+      "positive": 55907,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/3146520/"
+    },
+    "video": {
+      "id": "BV1RKcGenENu",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1RKcGenENu/",
+      "provider": "bilibili",
+      "creator": "luuoooluo",
+      "title": "上钩之后，为什么还想多站一会儿？",
+      "format": "码头双人垂钓 · 实机",
+      "segment": {
+        "start": 102,
+        "end": 132,
+        "cue": "码头上同伴正举着一条大鱼。自己的浮漂溅出水花，左侧突然弹出分段的收线条。收完打开背包，刚钓到的剑鱼比角色还长，拿在手上绕着码头走了一圈，别人一眼就知道你钓到了什么。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 102,
+            "end": 110,
+            "label": "看浮漂溅水"
+          },
+          {
+            "start": 110,
+            "end": 122,
+            "label": "等收线条越过分段"
+          },
+          {
+            "start": 122,
+            "end": 132,
+            "label": "把背包里的剑鱼举起来"
+          }
+        ]
+      }
+    }
   }
 ]

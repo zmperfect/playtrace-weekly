@@ -2,7 +2,12 @@
 .pick-options label{display:flex;align-items:center;gap:9px;color:#4a5343;font-size:13px;font-weight:650}
 .pick-options select{font-size:14px;font-weight:600;line-height:1.4;color:var(--ink);min-height:40px;padding:7px 9px;background:#fffefa;border:1px solid #bbc6ab;border-radius:6px}
 .pick-options .race-launch{margin-left:auto}
-.pick-groups{margin-top:6px}
+.pick-families a{gap:4px}
+.pick-families a span{font-size:12px;opacity:.8;font-variant-numeric:tabular-nums}
+.pick-groups{margin-top:4px;border-left:3px solid #a8bb8d;padding-left:10px}
+.pick-groups a{font-size:13px;padding:6px 10px;gap:3px}
+.pick-surprise{background:transparent;color:#425d2f;font-size:13px;font-weight:700;padding:8px 0;text-decoration:underline;text-underline-offset:4px}
+.pick-surprise:hover{color:#203c13}
 .pick-reception{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;margin:10px 0 3px;color:#475343;font:600 13px/1.4 var(--sans);font-variant-numeric:tabular-nums}
 .pick-reception strong{color:#17593e;background:#dbf1df;border-radius:4px;padding:4px 7px}
 .pick-reception .watch-original{font-size:12px;color:#335338}
@@ -12,10 +17,15 @@
 .weekly-picks .race-launch{margin-top:10px;font-size:13px;padding:8px 12px;background:var(--lime);color:#243023}
 .weekly-picks .race-launch:hover{background:#edffac}
 @media(max-width:720px){
-  .pick-options{gap:10px 14px}
+  .pick-options{gap:8px;justify-content:space-between}
   .pick-options label{flex-direction:column;align-items:flex-start;gap:4px;flex:1;min-width:115px}
   .pick-options select{width:100%;font-size:13px;padding:6px}
   .pick-options .race-launch{margin-left:0}
+  .pick-options label{flex-basis:calc(50% - 5px);min-width:0}
+  .pick-surprise{font-size:12px;min-height:38px}
+  .pick-families{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .pick-families a{justify-content:center;min-height:39px;padding:7px 2px;font-size:13px}
+  .pick-families a span{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
   .pick-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
   .pick-groups a{justify-content:center;min-height:36px;padding:7px 4px}
 }

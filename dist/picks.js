@@ -11,8 +11,53 @@ const pickQuestions = new Map(Object.entries({
   "派对与整蛊": "试着在笑出声前停一下。刚才出乎意料的是谁放的陷阱、脚下的变化，还是别人先一步到达终点？",
   "沟通与协作": "只能对队友说一句话，你会告诉他下一步去哪儿，还是告诉他一件只有你能看见的事？",
   "弹幕与街机": "先找出一条安全路线，看看决定它的是同伴的位置、弹幕的空隙，还是房间里的障碍物。",
-  "格斗与对抗": "先猜下一拳打在哪儿。哪一款给你时间看落点，哪一款让你从击退和反弹里接下一招？"
+  "格斗与对抗": "先猜下一拳打在哪儿。哪一款给你时间看落点，哪一款让你从击退和反弹里接下一招？",
+  "物理与破坏": "要是能提前看见一处会断的地方，你会挪动支架、拆掉它，还是等车压上去再试？",
+  "海洋与远航": "还有一件东西就在眼前。你会因为氧气、天色，还是手里这件工具快用坏了而放弃？",
+  "荒野与生存": "决定你下一步往哪走的，是通向未知的小路、快熄灭的火把，还是家里还缺的一样东西？",
+  "温馨日常": "想想主线暂时停下来时，还有什么值得多待一分钟。去山路旁开个箱子，修一段拱桥，或给朋友看看刚钓上来的鱼？"
 }));
+const pickFamilies = new Map(Object.entries({
+  "动作对战": [
+    "格斗与对抗",
+    "弹幕与街机",
+    "运动与技巧"
+  ],
+  "短局休闲": [
+    "节奏与听觉",
+    "温馨日常"
+  ],
+  "多人同乐": [
+    "派对与整蛊",
+    "沟通与协作"
+  ],
+  "解谜创意": [
+    "调查与推理",
+    "物理与破坏"
+  ],
+  "模拟经营": [
+    "工厂与编程",
+    "城市与聚落"
+  ],
+  "探索生存": [
+    "海洋与远航",
+    "荒野与生存",
+    "恐怖与心理"
+  ]
+}));
+
+function pickFamily(group) {
+  for (const [name, groups] of pickFamilies) {
+    if (name === group || groups.includes(group)) return name;
+  }
+  return "";
+}
+
+function matchesPickGroup(group, game) {
+  const specific = game.pickStudy?.group;
+  return specific === group || pickFamilies.get(group)?.includes(specific);
+}
+
 const pickOrders = new Map([
   ["", "按玩法分组"], ["likes", "好评数最多"], ["ratio", "好评率最高"], ["new", "最近发行"]
 ]);
@@ -21,7 +66,7 @@ function pickFilters(params, genre) {
   if (genre !== picksTag) return {};
   const group = params.get("group"), sort = params.get("sort");
   return {
-    group: pickQuestions.has(group) ? group : "",
+    group: pickFamily(group) ? group : "",
     sort: pickOrders.has(sort) ? sort : "",
     likes: ["10000", "50000", "100000"].includes(params.get("likes")) ? params.get("likes") : ""
   };
@@ -61,14 +106,26 @@ function pickNavigation(nav, filters) {
     const group = game.pickStudy?.group;
     counts.set(group, (counts.get(group) || 0) + 1);
   }
+  const selected = pickFamily(filters.group);
+  const families = element("div", "race-groups pick-families");
   const groups = element("div", "race-groups pick-groups");
-  for (const group of ["", ...pickQuestions.keys()]) {
-    const n = group ? counts.get(group) || 0 : pool.length;
-    if (group && !n && group !== filters.group) continue;
-    const chip = element("a", "", (group || "全部") + " · " + n);
-    chip.href = libraryUrl({ ...filters, group });
-    if (group === filters.group) chip.setAttribute("aria-current", "page");
-    groups.append(chip);
+  function chip(parent, group, label, n, active) {
+    const a = element("a", "", label);
+    a.append(element("span", "", " · " + n));
+    a.href = libraryUrl({ ...filters, group });
+    if (active) a.setAttribute("aria-current", group === filters.group ? "page" : "true");
+    parent.append(a);
+  }
+  chip(families, "", "全部", pool.length, !selected);
+  for (const [name, members] of pickFamilies) {
+    const total = members.reduce((n, group) => n + (counts.get(group) || 0), 0);
+    if (!total && name !== selected) continue;
+    chip(families, name, name, total, name === selected);
+    if (name !== selected) continue;
+    for (const group of members) {
+      const n = counts.get(group) || 0;
+      if (n || group === filters.group) chip(groups, group, group, n, group === filters.group);
+    }
   }
   const options = element("div", "pick-options");
   function menu(key, label, pairs) {
@@ -94,6 +151,15 @@ function pickNavigation(nav, filters) {
   home.href = "#library";
   options.append(gallery,home);
   nav.setAttribute("aria-label","口碑精选分组与排序");
-  nav.replaceChildren(options, groups);
-  if (filters.group) nav.append(element("p","stealth-pair",pickQuestions.get(filters.group)));
+  const next = [...counts.keys()].filter(group => group && group !== filters.group);
+  if (next.length) {
+    const explore = button("pick-surprise", "随机看一组", () => {
+      location.hash = libraryUrl({ ...filters, group: next[Math.floor(Math.random() * next.length)] });
+    });
+    explore.title = "从当前筛选结果的其他玩法中随机挑一组";
+    options.insertBefore(explore, gallery);
+  }
+  nav.replaceChildren(options, families);
+  if (groups.childElementCount) nav.append(groups);
+  if (pickQuestions.has(filters.group)) nav.append(element("p","stealth-pair",pickQuestions.get(filters.group)));
 }
