@@ -93,7 +93,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
@@ -108,6 +108,7 @@ const referenceFiles = [
   ...releasePeriods.map(period => ({ name: "reference-" + period, label: period.replace("-", "–") + " 年参考库" })),
   { name: "award-selections", label: "奖项选游" },
   { name: "action-studies", label: "动作手感选游" },
+  { name: "art-studies", label: "美术与画风" },
   { name: "fps-studies", label: "FPS 手感选游" }
 ].map(file => ({ ...file, state: "idle", games: [] }));
 const awardStatuses = { winner: "获奖", nominee: "提名" };
@@ -252,6 +253,11 @@ function rebuildLibrary() {
   }
   weekly.forEach(game => add(game, false));
   referenceFiles.forEach(file => file.games.forEach(game => add(game, file)));
+  const archive = referenceFiles.find(file => file.name === "art-studies")?.archive;
+  for (const [id, row] of byId) {
+    row.artBrief ||= row.reference?.artBrief || archive?.[id];
+    if (row.artBrief?.order) row.referenceLabel = artTag;
+  }
   libraryById = byId;
   libraryRows = rows.sort((a, b) => (releaseYear(b) || 0) - (releaseYear(a) || 0) || a.title.localeCompare(b.title, "zh-CN"));
 }
@@ -280,6 +286,7 @@ function loadReferences(retry = false) {
       const games = Array.isArray(data) ? data : data.games;
       if (!Array.isArray(games) || !games.length || !games.every(game => typeof game?.id === "string" && typeof game.title === "string")) throw new Error("Invalid archive");
       file.games = games;
+      if (file.name === "art-studies") file.archive = data.archive;
       file.state = "ready";
     } catch {
       file.state = "failed";
@@ -305,7 +312,11 @@ function libraryFilters() {
   const status = params.get("awardStatus");
   const genre = params.get("genre") || "";
   return {
-    genre: genreAliases.get(genre.toUpperCase()) || genre,
+    genre: genre === artTag ? "" : genreAliases.get(genre.toUpperCase()) || genre,
+    view: genre === artTag || params.get("view") === "art" ? "art" : "",
+    focus: genre === artTag || params.get("focus") === "1" ? "1" : "",
+    style: params.get("style") || "",
+    level: params.get("level") || "",
     year: params.get("year") || "",
     period: params.get("period") || "",
     q: params.get("q") || "",
@@ -316,7 +327,7 @@ function libraryFilters() {
 
 function libraryUrl(filters = {}) {
   const params = new URLSearchParams();
-  for (const key of ["genre", "year", "period", "q", "award", "awardStatus"]) if (filters[key]) params.set(key, filters[key]);
+  for (const key of ["genre", "view", "focus", "style", "level", "year", "period", "q", "award", "awardStatus"]) if (filters[key]) params.set(key, filters[key]);
   if (studyTopics.get(filters.genre)?.paired && filters.pair) params.set("pair", filters.pair);
   const query = params.toString();
   return query ? "#library?" + query : "#library";
@@ -342,6 +353,10 @@ function genreNavigation(weekly) {
   guide.href = "#genres";
   guide.append(icon("book"));
   guides.append(guide);
+  const gallery = element("a", "award-entry", "全库画廊");
+  gallery.href = libraryUrl({ view: "art" });
+  gallery.append(icon("arrow"));
+  guides.append(gallery);
   const latest = element("a", "award-entry", "12 月上半月 · 12 款");
   latest.href = libraryUrl({ q: decemberPicks });
   latest.append(icon("arrow"));
@@ -416,7 +431,7 @@ function genreLinks(game) {
   for (const genre of genresOf(game)) {
     const label = genreLabels.get(genre) || genre;
     const link = element("a", "genre-link", label);
-    link.href = libraryUrl({ ...(inLibrary() && !studyTopics.has(genre) && !selectionFilters.has(genre) ? libraryFilters() : {}), genre });
+    link.href = libraryUrl({ ...(inLibrary() && genre !== artTag && !studyTopics.has(genre) && !selectionFilters.has(genre) ? libraryFilters() : {}), genre });
     link.setAttribute("aria-label", `在游戏库查看${label}游戏`);
     link.addEventListener("click", () => { if (detail.open) detail.close(); });
     box.append(link);
@@ -793,6 +808,7 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
   }
   head.append(names, bookmark(game));
   article.append(head);
+  if (game.artBrief) article.append(artLabels(game));
   if (compact) {
     const footage = element("section", "study-footage paired-footage");
     const media = element("div", "library-media");
@@ -845,6 +861,10 @@ function filteredLibrary(filters) {
   return libraryRows.filter(game => {
     const year = releaseYear(game);
     const genres = genresOf(game);
+    const art = game.artBrief;
+    if (filters.style && !art?.styles.includes(filters.style)) return false;
+    if (filters.level && filters.level !== art?.difficulty) return false;
+    if (filters.focus && !art?.order) return false;
     if (filters.genre && !genres.includes(filters.genre)) return false;
     if (filters.award && !game.awards.some(record =>
       (filters.award === "all" || record.event === filters.award) &&
@@ -854,9 +874,11 @@ function filteredLibrary(filters) {
       const [start, end] = filters.period.split("-").map(Number);
       if (!year || !Number.isInteger(start) || !Number.isInteger(end) || year < start || year > end) return false;
     }
+    if (!terms.length) return true;
     const reference = game.reference || {};
     const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
+      ...(art?.styles || []), art?.composition, art?.motion, art?.solo,
       game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
       reference.designChallenge?.focus, reference.designChallenge?.impact, reference.designChallenge?.test,
       ...(Array.isArray(game.prototypeIdeas) ? game.prototypeIdeas.map(idea => idea?.title) : []),
@@ -892,14 +914,15 @@ function refreshLibraryResults() {
   stopVideo();
   document.querySelector(".combat-compare")?.remove();
   const filters = libraryFilters();
-  const topic = studyTopics.get(filters.genre);
+  const gallery = filters.view === "art";
+  const topic = !gallery && studyTopics.get(filters.genre);
   const studyView = Boolean(topic);
-  const designPicks = !filters.genre && filters.q === designSelection;
-  const newGames = !filters.genre && filters.q === decemberPicks;
-  const series = selectionFilters.has(filters.genre);
+  const designPicks = !gallery && !filters.genre && filters.q === designSelection;
+  const newGames = !gallery && !filters.genre && filters.q === decemberPicks;
+  const series = !gallery && selectionFilters.has(filters.genre);
   const selection = designPicks || newGames || series;
   const genreTitle = selection ? filters.genre || filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
-  const heading = filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
+  const heading = gallery ? artTag : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   const intro = document.getElementById("library-intro");
   intro.textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
@@ -909,7 +932,7 @@ function refreshLibraryResults() {
   if (filters.genre === mobilePicks) intro.textContent = "12 款手游，先看一局有多长，再看哪一步最让人想重来。首款可在页内播放，8 款点开 TapTap 看原片，另 3 款附玩法截图。状态核对于 2026 年 12 月 29 日。";
   if (filters.genre === yearEndPicks) intro.textContent = "8 款游戏和《元气骑士》的新关卡「数据中心」。点封面看半分钟实机，点时间回看关键动作。发行状态截至 2026 年 12 月 29 日。";
   for (const menu of document.querySelectorAll(".selection-nav")) {
-    menu.hidden = menu.dataset.genre !== filters.genre;
+    menu.hidden = gallery || menu.dataset.genre !== filters.genre;
     if (menu.hidden) continue;
     for (const link of menu.children) {
       if (link.dataset.query === filters.q) link.setAttribute("aria-current", "page");
@@ -917,15 +940,16 @@ function refreshLibraryResults() {
     }
   }
   const nav = document.getElementById("topic-nav");
-  nav.hidden = !designPicks && !designTopics.has(filters.genre);
+  nav.hidden = gallery || (!designPicks && !designTopics.has(filters.genre));
   for (const link of nav.children) {
     if (link.dataset.genre === filters.genre) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   }
-  document.getElementById("library-cs-compare").hidden = filters.genre !== fpsTag;
-  document.getElementById("library-popcorn").hidden = filters.genre !== quickGenre;
+  document.getElementById("library-cs-compare").hidden = gallery || filters.genre !== fpsTag;
+  document.getElementById("library-popcorn").hidden = gallery || filters.genre !== quickGenre;
   const options = document.getElementById("library-options");
-  const view = selection ? "selection" : studyView ? "study" : "library";
+  const view = gallery ? "art" : selection ? "selection" : studyView ? "study" : "library";
+  refreshArtFilters(filters, results, intro, options);
   if (options.dataset.view !== view) {
     options.dataset.view = view;
     options.open = view === "library" || Boolean((!selection && filters.q) || filters.year || filters.period || filters.award);
@@ -944,14 +968,16 @@ function refreshLibraryResults() {
   award.value = filters.award;
   document.getElementById("library-award-status").value = filters.awardStatus;
   const games = filters.genre ? matches.filter(game => genresOf(game).includes(filters.genre)) : matches;
-  if (topic?.paired && (filters.q || filters.period || filters.year || filters.award)) {
+  if (topic?.paired && (filters.q || filters.period || filters.year || filters.award || filters.style || filters.level)) {
     if (games.length < 2) intro.textContent = games.length ? "先看实机，点时间重看关键动作。" : "当前筛选下没有匹配的游戏。";
     const reset = element("a", "guide-back", "回到完整专题对照");
     reset.href = libraryUrl({ genre: filters.genre });
     intro.append(" ", reset);
   }
   document.getElementById("library-count").textContent = `${games.length} 款游戏`;
-  document.getElementById("library-clear").hidden = !Object.values(filters).some(Boolean);
+  const clearLink = document.getElementById("library-clear");
+  clearLink.href = gallery ? libraryUrl({ view: "art", focus: filters.focus }) : "#library";
+  clearLink.hidden = !Object.entries(filters).some(([key,value]) => !["view","focus"].includes(key) && value);
   const notice = document.getElementById("library-status");
   notice.replaceChildren();
   const failed = referenceFiles.filter(file => file.state === "failed");
@@ -965,6 +991,10 @@ function refreshLibraryResults() {
     notice.append(document.createTextNode(" 周刊选游暂时无法载入。 "), button("outline-btn", "重新加载周刊", load));
   }
   notice.hidden = !notice.childNodes.length;
+  if (gallery && games.length) {
+    renderArtGallery(results, games);
+    return;
+  }
   if (games.length) {
     if (newGames || series) {
       const rank = game => game.reference?.pick?.order ?? Infinity;
@@ -989,7 +1019,7 @@ function refreshLibraryResults() {
     const empty = element("div", "empty");
     empty.append(element("h2", "", "没有符合条件的游戏"), element("p", "", "可以换个玩法关键词，或清除筛选查看全部游戏。"));
     const reset = element("a", "", "查看全部游戏");
-    reset.href = "#library";
+    reset.href = gallery ? libraryUrl({ view: "art" }) : "#library";
     empty.append(reset);
     results.replaceChildren(empty);
   }
@@ -1068,7 +1098,7 @@ function libraryView() {
   }
   function apply(push = false) {
     const [kind, value] = year.value.split(":");
-    const hash = libraryUrl({ q: search.value.trim(), genre: libraryFilters().genre, [kind]: value, award: award.value, awardStatus: status.value });
+    const hash = libraryUrl({ ...libraryFilters(), year: "", period: "", q: search.value.trim(), [kind]: value, award: award.value, awardStatus: status.value });
     if (location.hash !== hash) history[push ? "pushState" : "replaceState"](null, "", hash);
     refreshLibraryResults();
   }
@@ -1119,5 +1149,5 @@ function libraryView() {
   const options = element("details", "library-options");
   options.id = "library-options";
   options.append(element("summary", "", "筛选这组游戏"), categories, form);
-  return [head, options, bar, notice, results];
+  return [head, artFilters(), options, bar, notice, results];
 }

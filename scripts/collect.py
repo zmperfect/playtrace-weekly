@@ -228,13 +228,15 @@ def add_chapter(video):
 def steam_references():
     references = {}
     for path in sorted(ARCHIVE.parent.glob("*.json")):
-        if not (path.stem.startswith("reference-") or path.stem in ("award-selections", "action-studies", "fps-studies")):
+        if not (path.stem.startswith("reference-") or path.stem in ("award-selections", "action-studies", "fps-studies", "art-studies")):
             continue
         try:
             games = json.loads(path.read_text(encoding="utf-8-sig"))
         except (OSError, ValueError) as exc:
             print(f"Could not read reference videos in {path.name}: {exc}", file=sys.stderr)
             continue
+        if path.stem == "art-studies" and isinstance(games, dict):
+            games = games.get("games")
         if not isinstance(games, list):
             continue
         for game in games:

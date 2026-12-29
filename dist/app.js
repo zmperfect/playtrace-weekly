@@ -686,6 +686,7 @@ function openDetail(game, opener, target = "") {
   const actions = element("div", "dialog-actions");
   actions.append(gameLink(game, "primary"), bookmark(game, true));
   wrap.append(actions);
+  if (game.artBrief) wrap.append(artNotes(game, true));
   if (game.gallery) wrap.append(gallerySection(game));
   wrap.append(issueUpdate(game), awardEvidence(game));
   const digest = reviewDigest(game);
@@ -784,6 +785,7 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   for (const [note, label, className] of [
+    [issue.artSelection, "画风专题", "weekly-art-selection"],
     [issue.extraSelection, "本期加选", "weekly-extra-selection"],
     [issue.designNote, "本期设计手记", "weekly-design-note"],
     [issue.seriesSelection, "系列选读", "weekly-series-selection"]

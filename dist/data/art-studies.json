@@ -1,0 +1,3092 @@
+{
+  "games": [
+    {
+      "id": "ref-gris",
+      "title": "GRIS",
+      "titleEn": "GRIS",
+      "year": 2018,
+      "releaseDate": "2018-12-13",
+      "yearNote": "2018 年 12 月 13 日发行。",
+      "yearSourceUrl": "https://store.steampowered.com/app/683320/GRIS/",
+      "genres": [
+        "平台跳跃",
+        "解谜",
+        "叙事冒险",
+        "美术与画风"
+      ],
+      "tags": [
+        "水彩",
+        "手绘",
+        "色彩叙事",
+        "风沙",
+        "披风变形",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "收集光点铺路",
+        "变重抗风",
+        "下坠破地"
+      ],
+      "core": "在逐渐恢复色彩的世界里，收集光点接通星桥。到了红色荒漠，风歇时跑跳，风来时让披风变成沉甸甸的方块，还能借下坠的重量砸穿裂地。",
+      "lesson": "同一个按键，横向能顶住风，纵向能砸开路。掌握一次变重，下一处地形就像出了道新题。",
+      "sourceLabel": "Nomada Studio 访谈 · 各章节为何逐一恢复色彩",
+      "sourceUrl": "https://blogs.plitch.com/en/blog/interview-with-nomada-studio",
+      "url": "https://store.steampowered.com/app/683320/GRIS/",
+      "action": "查看 Steam 商店",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/ss_5d1782d0ec36f4ca8b5ffc96a3cc5e255f5ac502.1920x1080.jpg",
+      "criticNote": {
+        "label": "Clock Out Games · 红色荒漠与披风变形",
+        "url": "https://clockoutgames.com/reviews/gris-review/",
+        "text": "评论者觉得初入沙漠时，逆风慢走相当磨人。拿到变重能力后，风才成了一道可以主动解的题。做原型时值得量一量，玩家被吹回去几次才拿到解法。"
+      },
+      "designNote": {
+        "title": "怎样让一件衣服讲清风向和重量？",
+        "sections": [
+          {
+            "heading": "颜色先把天气带进来",
+            "text": "红色回到画面，空旷的浅色背景给细小沙粒留出了空间。先看远处红雾的浓淡，再看近处沙粒横移，判断还有多久能赶到下一处掩体。",
+            "sources": [
+              {
+                "label": "Nomada Studio 访谈 · 各章节为何逐一恢复色彩",
+                "url": "https://blogs.plitch.com/en/blog/interview-with-nomada-studio"
+              },
+              {
+                "label": "Nomada Studio · 画面参考",
+                "url": "https://nomada.studio/gris-game/"
+              }
+            ]
+          },
+          {
+            "heading": "把动词画成一个形状",
+            "text": "裙摆跟风摆动时，人的轮廓很薄。布料收紧成方块，重心也贴近地面。观察这个剪影，再看裂开的地砖，就容易猜到重物能做什么。",
+            "sources": [
+              {
+                "label": "Clock Out Games · 红色荒漠与披风变形",
+                "url": "https://clockoutgames.com/reviews/gris-review/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "沙尘最浓的时候，如何让玩家仍看得见落脚点？",
+        "impact": "近景飞沙把平台边缘和角色一并抹掉，失误后很难判断自己是起跳晚了，还是没及时变重。",
+        "test": "固定风速和起跳距离。分别让沙尘盖过平台与从平台背后穿过，记录首次试玩的人能否指出下一块可站立的地面。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "压住纸船",
+          "days": 1,
+          "keep": "一个轮廓变化同时表现重量和操控状态。",
+          "change": "按住让纸船收帆抗侧风，松手借风过浮标。收帆过早会错过顺风。",
+          "build": "一条河、三段横风和两种船影。让水面细线先改变方向，再施加推力，四十秒内过三道门。",
+          "playtest": "关掉风向箭头，观察玩家能否只靠水纹，在第一阵风到来前收帆。"
+        },
+        {
+          "title": "朱砂落印",
+          "days": 2,
+          "keep": "同一股重量能用来站稳，也能用来破坏。",
+          "change": "小印章在长卷上随风滑行。按下时垂直盖章，撞碎虚线格，落在实线格则黏住。",
+          "build": "用十格长卷、风线和一个印面，安排两次必须等风、一次必须借风的落印。",
+          "playtest": "遮住教学文字，看玩家能否在第一次黏住后，主动寻找下一条虚线。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#F4E7D6",
+          "#DB8C7A",
+          "#B34445",
+          "#34394F"
+        ],
+        "composition": "浅纸色占大半画面，红色沿风向铺开。近处深色裙摆很小，仍能和远处淡得快消失的建筑分开。",
+        "motion": "细桥和拱门都用硬边，红色风暴则是晕开的色块。哪怕整片背景被重新染色，眼睛还能沿着硬边追到落脚点。",
+        "solo": "做一屏抗风原型，只画两种角色剪影。用一层浅色纸纹和两层速度不同的沙线表现风，保住平台的硬边。",
+        "difficulty": "友好",
+        "order": 1,
+        "styles": [
+          "水彩绘本",
+          "手绘插画",
+          "剪影光影"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/ss_5d1782d0ec36f4ca8b5ffc96a3cc5e255f5ac502.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/ss_4fa618f5a2141d48a05716d43598a260235b0aaa.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/ss_a155ad5423e11e3e764a1a270dcf4f30323f0a35.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/ss_62883bfa8a341db3f9c5c03768f5c14f938fe8fc.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/683320/GRIS/"
+      },
+      "awards": [
+        {
+          "event": "GDCA",
+          "year": 2019,
+          "category": "Best Visual Art",
+          "status": "winner",
+          "url": "https://gamechoiceawards.com/archive-gdca-2019/"
+        },
+        {
+          "event": "The Game Awards",
+          "year": 2019,
+          "category": "Games for Impact",
+          "status": "winner",
+          "url": "https://thegameawards.com/rewind/year-2019"
+        }
+      ],
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1Kb411V7Q5",
+        "page": 2,
+        "url": "https://www.bilibili.com/video/BV1Kb411V7Q5/?p=2",
+        "creator": "活在梦里_ll",
+        "title": "红色追上来的时候，哪一条线还能落脚？",
+        "format": "第 2 集 · 实机",
+        "segment": {
+          "start": 808,
+          "end": 838,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "先看女孩脚下的细线。红色从左边追上来，桥面碎开，她落进深色拱门。背景几乎全变红以后，沿着亮边找下一次起跳的位置。",
+          "moments": [
+            {
+              "start": 808,
+              "end": 816,
+              "label": "沿细桥跑"
+            },
+            {
+              "start": 816,
+              "end": 825,
+              "label": "红浪追上"
+            },
+            {
+              "start": 825,
+              "end": 838,
+              "label": "落入拱门"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-neva",
+      "title": "Neva",
+      "titleEn": "Neva",
+      "year": 2024,
+      "releaseDate": "2024-10-15",
+      "yearNote": "2024 年 10 月 15 日发行。",
+      "yearSourceUrl": "https://store.steampowered.com/app/2420660/Neva/",
+      "genres": [
+        "动作",
+        "平台跳跃",
+        "叙事冒险",
+        "美术与画风"
+      ],
+      "tags": [
+        "手绘",
+        "四季",
+        "同伴协作",
+        "剪影",
+        "森林",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "呼唤幼狼",
+        "闪避反击",
+        "指挥白狼牵制"
+      ],
+      "core": "带着幼狼穿过逐渐被侵蚀的森林，跳过断崖，闪身躲开扑击，挥剑反击。等它长大，可以指挥它先扑住一名敌人，自己趁机处理另一侧的威胁。",
+      "lesson": "起初回头看，是怕幼狼没跟上。后来回头看，是想知道它牵制住了谁。照顾和信赖的变化就藏在两者的站位里。",
+      "sourceLabel": "PlayStation Blog · Nomada 谈白狼的成长与协同攻击",
+      "sourceUrl": "https://blog.playstation.com/2024/10/10/neva-nomada-studio-shares-a-deep-dive-into-the-design-and-dualsense-features-of-its-gorgeous-ps5-platformer/",
+      "url": "https://store.steampowered.com/app/2420660/Neva/",
+      "action": "查看 Steam 商店",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420660/ss_835f96b38d13781397beb6ca5a0046ff23b692ee.1920x1080.jpg",
+      "criticNote": {
+        "label": "Game Informer · 从幼狼到战斗伙伴",
+        "url": "https://gameinformer.com/review/neva/a-memorable-tale-of-a-woman-and-her-dog",
+        "text": "评测提到，幼狼会跑去追落叶，长大后却会抢在玩家前面扑向敌人。让同伴偶尔自己做决定，玩家就有机会感受到它的性格在变。"
+      },
+      "designNote": {
+        "title": "只看一人一狼的距离，能猜到谁在保护谁吗？",
+        "sections": [
+          {
+            "heading": "让眼睛先找到同伴",
+            "text": "白狼跑过深色树干时，背部轮廓分外清楚。人身上的红色则跳出林间的冷调。把画面缩到手机大小，试试还能不能一眼指出两者的位置。",
+            "sources": [
+              {
+                "label": "Nomada Studio · 画面参考",
+                "url": "https://nomada.studio/"
+              }
+            ]
+          },
+          {
+            "heading": "把成长画成站位",
+            "text": "幼狼落在身后，玩家得停步回头。成年后它能越过玩家扑向目标，留出挥剑的空当。可以用同一段路对照两次，看看从哪一刻开始，你愿意把身后交给它。",
+            "sources": [
+              {
+                "label": "PlayStation Blog · Nomada 谈白狼的成长与协同攻击",
+                "url": "https://blog.playstation.com/2024/10/10/neva-nomada-studio-shares-a-deep-dive-into-the-design-and-dualsense-features-of-its-gorgeous-ps5-platformer/"
+              },
+              {
+                "label": "Game Informer · 从幼狼到战斗伙伴",
+                "url": "https://gameinformer.com/review/neva/a-memorable-tale-of-a-woman-and-her-dog"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "同伴扑进敌群时，如何看清它到底压住了谁？",
+        "impact": "树影、敌群和挥剑特效重叠，玩家若找不到同伴，就会跟着它打同一个目标，错失利用牵制的机会。",
+        "test": "用两名敌人反复换位。一版只在命中时闪光，一版让同伴的轮廓一直留在目标身上。记录玩家能否在牵制结束前击中另一名敌人。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "双灯过桥",
+          "days": 1,
+          "keep": "前后位置互换，让玩家感到同伴在成长。",
+          "change": "小灯第一次过桥时跟着玩家照亮脚下，第二次会先飞到下一个安全落点。",
+          "build": "只画两点暖光、五块会熄灭的桥板。用相同布局连续走两遍，第二遍移除地面提示。",
+          "playtest": "第二遍看玩家会不会停下来等小灯先走，再按它指出的路线跳。"
+        },
+        {
+          "title": "风筝猎影",
+          "days": 2,
+          "keep": "让同伴牵制一个目标，自己同时处理另一个。",
+          "change": "放出白风筝缠住一团影子，玩家要赶在风筝线断开前点亮另一侧灯塔。",
+          "build": "画一片双色山谷和两座灯塔，按键放风筝，左右移动避开巡逻影子，点亮三次过关。",
+          "playtest": "先去掉计时条，用绷紧的线表现剩余时间，看玩家能否及时改道。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#F6F1DE",
+          "#D25446",
+          "#6B8986",
+          "#232934"
+        ],
+        "composition": "蓝色远山一层比一层淡，近处树影压暗。白狼和红披风在画上只有两个小点，黑色追兵却连成一片，从左边逼近。",
+        "motion": "把目光放在白狼和红衣人之间。黑影压近时，白狼沿着地面跑，红衣人跳上高处，两道轮廓让你看清彼此相隔多远。",
+        "solo": "只做一场双目标战斗。用两片剪影和一条扑击弧线代替整套四足动画，先调好同伴停在哪里、停多久。",
+        "difficulty": "适中",
+        "order": 2,
+        "styles": [
+          "手绘插画",
+          "水彩绘本",
+          "剪影光影"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420660/ss_835f96b38d13781397beb6ca5a0046ff23b692ee.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420660/ss_62a1d600f868ac02023335d29a4c744f71fc4f97.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420660/ss_f8c9358149ccd86f1046d031bc749b6ff13bc64e.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420660/ss_25875a2bbb2656d449ce512ffcfad6fd7c66807a.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/2420660/Neva/"
+      },
+      "awards": [
+        {
+          "event": "GDCA",
+          "year": 2025,
+          "category": "Best Visual Art",
+          "status": "nominee",
+          "url": "https://gamechoiceawards.com/archive-gdca-2025/"
+        },
+        {
+          "event": "The Game Awards",
+          "year": 2024,
+          "category": "Games for Impact",
+          "status": "winner",
+          "url": "https://thegameawards.com/rewind/year-2024"
+        }
+      ],
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1rffpB7EEB",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1rffpB7EEB/",
+        "creator": "Atheryl",
+        "title": "远景一直在变，你能同时追上白狼和红披风吗？",
+        "format": "实机",
+        "segment": {
+          "start": 1380,
+          "end": 1410,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "先认右侧贴地跑的白狼，再找需要跳上短台的红披风。左边黑影撞过来时，留意两条路线一高一低，天空从蓝转紫仍能分清谁在追谁。",
+          "moments": [
+            {
+              "start": 1380,
+              "end": 1389,
+              "label": "白狼领跑"
+            },
+            {
+              "start": 1389,
+              "end": 1399,
+              "label": "跃过短台"
+            },
+            {
+              "start": 1399,
+              "end": 1410,
+              "label": "黑影逼近"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-cuphead",
+      "title": "茶杯头",
+      "titleEn": "Cuphead",
+      "year": 2017,
+      "releaseDate": "2017-09-29",
+      "yearNote": "2017 年 9 月 29 日发行。",
+      "yearSourceUrl": "https://store.steampowered.com/app/268910/Cuphead/",
+      "genres": [
+        "动作",
+        "射击",
+        "平台跳跃",
+        "美术与画风"
+      ],
+      "tags": [
+        "复古动画",
+        "手绘动画",
+        "水彩背景",
+        "首领战",
+        "粉色拍击",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "边跑边射",
+        "读起手躲弹",
+        "空中拍击蓄能"
+      ],
+      "core": "一边持续射击，一边看首领的起手动作，跳跃或冲刺穿过空隙。遇到可拍击的粉色目标，在空中再按一次跳跃，可以借力弹起并积攒能量。",
+      "lesson": "一串攻击里混进一颗值得靠近的子弹，躲闪的路线立刻有了第二种走法。拍得漂亮还要落得安全，下一颗子弹决定了这次冒险值不值。",
+      "sourceLabel": "Studio MDHR · 传统手绘动画和水彩背景",
+      "sourceUrl": "https://cupheadgame.com/",
+      "url": "https://store.steampowered.com/app/268910/Cuphead/",
+      "action": "查看 Steam 商店",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_483fb089be0093beeef03525276803a9ca4f66a1.1920x1080.jpg",
+      "criticNote": {
+        "label": "Ars Technica · 首领预兆与前景遮挡",
+        "url": "https://arstechnica.com/gaming/2017/09/cuphead-review-smooth-as-silk-tough-as-nails/",
+        "text": "评测称赞了粗描边和大色块带来的清晰度，也指出部分关卡的前景挡住了屏幕边缘。画满舞台前，值得先看角色最常朝哪儿躲。"
+      },
+      "designNote": {
+        "title": "动画越热闹，玩家越需要知道该盯哪里",
+        "sections": [
+          {
+            "heading": "看脸还是看弹？",
+            "text": "先看首领蓄力时哪里弯起来、哪里鼓起来。招式发出后把视线移回角色附近，寻找下一处空隙。两次观察恰好对应准备和执行。",
+            "sources": [
+              {
+                "label": "Ars Technica · 首领预兆与前景遮挡",
+                "url": "https://arstechnica.com/gaming/2017/09/cuphead-review-smooth-as-silk-tough-as-nails/"
+              },
+              {
+                "label": "Studio MDHR · 传统手绘动画和水彩背景",
+                "url": "https://cupheadgame.com/"
+              }
+            ]
+          },
+          {
+            "heading": "让粉色成为一个动作",
+            "text": "粉色目标给了玩家主动接近危险的理由。试着在拍中那一刻暂停，预测弹起后的落点，再看落点附近还有没有能借力的目标。",
+            "sources": [
+              {
+                "label": "Prima Games · 粉色目标、拍击和蓄能",
+                "url": "https://primagames.com/tips/cuphead-parry-controls"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "怎样让夸张的预备动作与真正造成伤害的时刻对得上？",
+        "impact": "首领身体先拉长、后扑出。如果拉长阶段已经扣血，玩家会开始躲一切动作，失去读招的乐趣。",
+        "test": "固定弹速和间隔，只让两版的伤害判定分别从蓄力和出手开始。让试玩者慢放指出第一次危险的画面，再与判定起点比较。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "舞台弹簧",
+          "days": 1,
+          "keep": "穿过危险时可以主动找一处借力点。",
+          "change": "普通道具要跳过，带星标的鼓面可以按键反弹。每次反弹都会升高，太高就撞到吊灯。",
+          "build": "画一条舞台、两种来物和一排高低不同的灯。每局三十秒，只统计安全落地的连跳。",
+          "playtest": "关掉颜色，确认玩家仍能靠轮廓和星标区分借力点。"
+        },
+        {
+          "title": "木偶拳台",
+          "days": 2,
+          "keep": "敌人出招前先摆一个夸张姿势。",
+          "change": "木偶左肩抬起要向右躲，两肩同时塌下要跳。成功闪避后才能按一次反击。",
+          "build": "用关节圆点和纸片做三种姿势，固定预备、出手、收势三段时长，随机发十招。",
+          "playtest": "让玩家只看预备动作猜方向。能猜对却经常挨打时，延长预备姿势再试。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#F2DFC0",
+          "#D4513C",
+          "#F49CB1",
+          "#282528"
+        ],
+        "composition": "褪色的水彩背景衬出墨线清楚的角色，粉色在弹群里留给可互动目标。首领往往占满一侧，另一侧留给走位。",
+        "motion": "土豆鼓嘴把视线引向地面，洋葱揉眼又把注意力引向上方。敌人变个表情，玩家就在下一波弹幕前换了观察方向。",
+        "solo": "做一个首领的一招，先画蓄力、出手和收势三张关键姿势，用独立的碰撞框校准伤害时点。逐帧补间很费工，先省去胶片颗粒。",
+        "difficulty": "较难",
+        "order": 3,
+        "styles": [
+          "复古艺术",
+          "手绘插画",
+          "卡通造型"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_483fb089be0093beeef03525276803a9ca4f66a1.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_615455299355eaf552c638c7ea5b24a8b46e02dd.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/ss_48477e4a865827aa0be6a44f00944d8d2a3e5eb9.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/268910/Cuphead/"
+      },
+      "awards": [
+        {
+          "event": "GDCA",
+          "year": 2018,
+          "category": "Best Visual Art",
+          "status": "winner",
+          "url": "https://gamechoiceawards.com/archive-gdca-2018/"
+        }
+      ],
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1XE411f7AQ",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1XE411f7AQ/",
+        "creator": "叫我极致哥",
+        "title": "不看血条，能从表情猜出下一波攻击吗？",
+        "format": "实机",
+        "segment": {
+          "start": 66,
+          "end": 96,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "先看土豆鼓起嘴，顺着泥球和粉色虫子的高度看跳跃。换成洋葱后，盯紧它的眼眶。原本横着躲的弹幕，马上变成了从头顶落下的眼泪。",
+          "moments": [
+            {
+              "start": 66,
+              "end": 78,
+              "label": "跳过泥球"
+            },
+            {
+              "start": 78,
+              "end": 85,
+              "label": "换成洋葱"
+            },
+            {
+              "start": 85,
+              "end": 96,
+              "label": "眼泪往下落"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-monument-valley",
+      "title": "纪念碑谷",
+      "titleEn": "Monument Valley",
+      "year": 2014,
+      "releaseDate": "2014-04-03",
+      "yearNote": "原作于 2014 年 4 月 3 日在移动端首发。Steam 链接指向 2022 年 7 月 12 日发行的全景版。",
+      "yearSourceUrl": "https://ustwo.com/blog/monument-valley-out-now/",
+      "genres": [
+        "解谜",
+        "休闲",
+        "美术与画风"
+      ],
+      "tags": [
+        "几何建筑",
+        "极简艺术",
+        "等距视角",
+        "视错觉",
+        "机关解谜",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "点击行走",
+        "旋转建筑",
+        "对齐断路"
+      ],
+      "core": "点击地面让艾达走到台阶尽头，转动机关或拖动建筑，让画面中两段原本错开的路接在一起。等她通过接缝，再把机关转到下一处。",
+      "lesson": "人眼会把对齐的两条边看成同一条路。让角色真的迈过接缝，玩家刚才关于空间的猜想就有了看得见的答案。",
+      "sourceLabel": "ustwo · 从建筑到视错觉机关",
+      "sourceUrl": "https://ustwo.com/work/monument-valley/",
+      "url": "https://store.steampowered.com/app/1927720/Monument_Valley__Panoramic_Edition/",
+      "action": "Steam 全景版",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1927720/ss_c3c31892e894f72d70f2d3ad02018678ba817093.1920x1080.jpg",
+      "criticNote": {
+        "label": "App Store 专访 · 艾达诞生前的建筑草图",
+        "url": "https://apps.apple.com/my/story/id1453819075",
+        "text": "团队早期把一张等距建筑草图贴在墙上，底部只站着一个小人，路过的人却总要问起它。做第一屏时可以先画入口和想去的地方，看别人是否会停下来找路。"
+      },
+      "designNote": {
+        "title": "一条看起来连上的路，什么时候才真的能走？",
+        "sections": [
+          {
+            "heading": "让几何关系露出来",
+            "text": "大色面区分顶面和侧墙，空白背景把断开的边留出来。先顺着一侧的亮面走到尽头，再找哪一条平行边能转过来。",
+            "sources": [
+              {
+                "label": "ustwo · 从建筑到视错觉机关",
+                "url": "https://ustwo.com/work/monument-valley/"
+              },
+              {
+                "label": "Steam · 全景版机关与关卡",
+                "url": "https://store.steampowered.com/app/1927720/Monument_Valley__Panoramic_Edition/"
+              }
+            ]
+          },
+          {
+            "heading": "给眼睛一次验证的机会",
+            "text": "让机关停稳，再点远处的路。眼看角色跨过接缝，新规则就成立了。原团队也把每关都值得引入一个新想法当作控制篇幅的依据。",
+            "sources": [
+              {
+                "label": "ustwo · 首发时的关卡设计取舍",
+                "url": "https://ustwo.com/blog/monument-valley-out-now/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "如何让玩家看准接缝，并让走路判定跟上画面？",
+        "impact": "转动时两条边只差几个像素，玩家已经以为路通了。如果点击没有反应，可能误以为自己猜错了规则。",
+        "test": "先做一座桥和四个停靠角度。让路面接近对齐时自动吸附，再与自由旋转版比较，统计看出解法后仍要来回调整几次。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "纸带邮路",
+          "days": 1,
+          "keep": "把对齐两条线的瞬间变成通路。",
+          "change": "两条纸带只能左右滑动。对准一枚邮戳，信就会跳到另一条纸带，送达后原路折起。",
+          "build": "用两排各五格的图案、一个信封和三个停靠点。拖动纸带，点终点发信，三封送达过关。",
+          "playtest": "隐藏对齐提示，看玩家会不会自然把两个半圆邮戳拼成一个整圆。"
+        },
+        {
+          "title": "镜面渡口",
+          "days": 2,
+          "keep": "画面里的空间关系决定哪里可以走。",
+          "change": "水上木板只能和水下倒影相接。抬高水位改变倒影的位置，旅客一踏上倒影，水面就暂时锁定。",
+          "build": "画两座码头、一块木板和一条可上下拖动的水平线。只设三档水位，预先写好每档的通路。",
+          "playtest": "让玩家先指出可以过河的水位，再实际走一次。若猜对却过不去，先检查木板端点和通路切换的时刻。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#F5E5BC",
+          "#ECA29C",
+          "#78C6BC",
+          "#465473"
+        ],
+        "composition": "奶油色顶面、珊瑚色侧墙和青绿背景分开了建筑的几个方向，白衣小人给整座塔定下尺度。",
+        "motion": "一排粉色细柱先各自露头，升到同一高度才像一座桥。让角色走过去，才能验证刚刚看到的那条线是否真能通行。",
+        "solo": "用二维菱形拼出一座桥，只保留四个固定角度。每个角度手工列出可行路线，先试玩家能否看出哪一面连通。",
+        "difficulty": "友好",
+        "order": 4,
+        "styles": [
+          "几何抽象",
+          "极简艺术",
+          "微缩景观"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1927720/ss_c3c31892e894f72d70f2d3ad02018678ba817093.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1927720/ss_ec78324ecc18d1cce20735d686aa0f5625211a20.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1927720/ss_319b7a1b2d7f915948b39f5a3a122ac7511215b5.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1927720/ss_0474efd930abd8f71baca1dd9536102c6d81df70.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/1927720/Monument_Valley__Panoramic_Edition/"
+      },
+      "awards": [
+        {
+          "event": "GDCA",
+          "year": 2015,
+          "category": "Best Visual Art",
+          "status": "winner",
+          "url": "https://gamechoiceawards.com/archive-gdca-2015/"
+        }
+      ],
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1vm421V7bC",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1vm421V7bC/",
+        "creator": "Orange_JAMGO",
+        "title": "桥面和楼梯对齐的一瞬，你会觉得路通了吗？",
+        "format": "实机",
+        "segment": {
+          "start": 318,
+          "end": 348,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "从左塔往下看，粉色细柱一根根升高，顶端逐渐连成一条线。跟着白色小人看它何时能走向右塔，再观察右侧楼梯和平台的方向。",
+          "moments": [
+            {
+              "start": 318,
+              "end": 325,
+              "label": "找左塔出口"
+            },
+            {
+              "start": 325,
+              "end": 332,
+              "label": "细柱连桥"
+            },
+            {
+              "start": 332,
+              "end": 348,
+              "label": "跨向右塔"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-ori-and-the-blind-forest",
+      "title": "奥日与黑暗森林",
+      "titleEn": "Ori and the Blind Forest: Definitive Edition",
+      "year": 2015,
+      "releaseDate": "2015-03-11",
+      "yearNote": "原作于 2015 年 3 月 11 日首发。这里选用终极版，Steam 版于 2016 年 4 月 27 日推出。",
+      "yearSourceUrl": "https://www.orithegame.com/blind-forest/",
+      "genres": [
+        "平台跳跃",
+        "动作",
+        "解谜",
+        "美术与画风"
+      ],
+      "tags": [
+        "手绘",
+        "奇幻森林",
+        "光影",
+        "类银河战士恶魔城",
+        "弹射",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "借力猛击",
+        "空中转向",
+        "反射弹丸"
+      ],
+      "core": "在林间借墙跳和二段跳穿过荆棘。学会「猛击」后，贴近一枚飞来的弹丸，按住瞄准，松手时奥日沿箭头冲出去，弹丸反向飞走。算准这一对方向，就能一边登高一边打开障碍。",
+      "lesson": "把危险变成下一次起跳的支点。玩家刚学会躲开亮点，很快又要主动靠过去。瞄准时那一小段静止，让人有空同时想清自己的落点和弹丸的去处。",
+      "sourceLabel": "Xbox Wire · 银之树的攀爬与逃生",
+      "sourceUrl": "https://news.xbox.com/en-us/2014/08/14/gamescom-ori-preview/",
+      "url": "https://store.steampowered.com/app/387290/",
+      "action": "Steam 商店",
+      "image": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000018710/2ec816fe5bc288b7edab0ca28eb1390686a008fdfe07afd3eff7dfa3aed8ddb0",
+      "criticNote": {
+        "label": "Nintendo Life · 终极版评测",
+        "url": "https://www.nintendolife.com/reviews/switch-eshop/ori_and_the_blind_forest_definitive_edition",
+        "text": "Nintendo Life 特别提到虚焦的前景。树影偶尔从眼前掠过，能暗示附近发生的事。回看一次跳跃，试试只看脚下轮廓，还能不能分清前景的枝条和能落脚的平台。"
+      },
+      "designNote": {
+        "title": "光点在追你，还是在给你搭梯子？",
+        "sections": [
+          {
+            "heading": "瞄准前先找下一枚弹丸",
+            "text": "银之树里，奥日可以借弹丸上升，弹丸也能转向击穿障碍。先看箭头会把角色送到哪里，再沿反方向看一次，体会同一笔输入怎样解决两个问题。",
+            "sources": [
+              {
+                "label": "Xbox Wire · 银之树的攀爬与逃生",
+                "url": "https://news.xbox.com/en-us/2014/08/14/gamescom-ori-preview/"
+              },
+              {
+                "label": "Airborn Studios · 森林的手绘分层",
+                "url": "https://airborn-studios.com/projects/ori/"
+              }
+            ]
+          },
+          {
+            "heading": "只让落脚层保留硬边",
+            "text": "试着把画面缩小。暗色树枝压住两侧，雾里的远树只剩轮廓，平台边沿却依然清晰。做类似场景时，把最亮的一小块留给角色，先别给每片叶子加光。",
+            "sources": [
+              {
+                "label": "Airborn Studios · 森林的手绘分层",
+                "url": "https://airborn-studios.com/projects/ori/"
+              },
+              {
+                "label": "Xbox Wire · 银之树的攀爬与逃生",
+                "url": "https://news.xbox.com/en-us/2014/08/14/gamescom-ori-preview/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "怎么在发光的森林里一眼认出可以借力的目标？",
+        "impact": "如果萤火、弹丸和主角都闪着一样的白光，玩家常在空中按错，来不及判断是距离不够，还是选错了对象。",
+        "test": "同一条上升路线，一版让所有光点呼吸闪烁，一版只让可借力的光点长出实心亮核。数五次试跳里错认目标的次数。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "借火上楼",
+          "days": 1,
+          "keep": "一个动作把自己和目标送往相反的方向。",
+          "change": "每次借火起跳都要让反向飞出的火星点亮墙灯，三盏全亮才能打开屋顶。",
+          "build": "用两个圆、三只灯罩和一条瞄准线搭竖屏房间。按住暂停，拖动瞄准，松手双向发射。",
+          "playtest": "让两个人各玩三次，观察他们何时开始在松手前兼顾落点和灯罩。"
+        },
+        {
+          "title": "雾里有桥",
+          "days": 2,
+          "keep": "靠清晰的剪影从复杂背景里辨认落点。",
+          "change": "起跳时发出一圈微光，只有被扫到的桥面会短暂显形。玩家得记住下一步该往哪落。",
+          "build": "画两层远树和五块断桥。用圆形遮罩显影，同一关试半秒和一秒两种亮灯时间。",
+          "playtest": "记下第一次落空的位置。落在桥边多就调碰撞宽容度，方向完全错了就延长显影。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#10213F",
+          "#236678",
+          "#62D6CC",
+          "#F1FFF3"
+        ],
+        "composition": "深蓝枝干围出一条青绿色的通道，远树消进薄雾，暖白色的奥日只占一小块，却比整片树林更醒目。",
+        "motion": "近枝和远树以不同速度滑过。猛击瞄准时动作停住，松手后角色与弹丸朝两端拉开，眼睛先追最亮的那一端。",
+        "solo": "用三层剪影、一个白色小点和一圈柔光做一屏跳跃。把背景压暗后再加两层视差，最后才考虑手绘细节。",
+        "difficulty": "适中",
+        "order": 5,
+        "styles": [
+          "手绘插画",
+          "剪影光影"
+        ],
+        "shots": [
+          "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000018710/2ec816fe5bc288b7edab0ca28eb1390686a008fdfe07afd3eff7dfa3aed8ddb0",
+          "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000018710/9c42f9e2405a873d58e0df40c3fbd9bcbd1b94a169e867b6be4bbed92f4aede0",
+          "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000018710/9af1cbda60150e39b9ccf8420b2fc891a327d97ef3595219db20c35376471175"
+        ],
+        "source": "https://www.nintendo.com/us/store/products/ori-and-the-blind-forest-definitive-edition-switch/"
+      },
+      "awards": [],
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1Do4y1a7RW",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1Do4y1a7RW/",
+        "creator": "是華玥不是华月",
+        "title": "满屏都是蓝光，为什么还能认出下一次借力的位置？",
+        "format": "实机",
+        "segment": {
+          "start": 26,
+          "end": 56,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "盯住比水面更白的小光点。树干把画面一分为二时，看奥日怎样从一侧转向另一侧。穿过瀑布后再看紫色亮弹，留意它和奥日各自飞向哪边。",
+          "moments": [
+            {
+              "start": 26,
+              "end": 35,
+              "label": "甩开水线"
+            },
+            {
+              "start": 35,
+              "end": 46,
+              "label": "绕过树干"
+            },
+            {
+              "start": 46,
+              "end": 56,
+              "label": "借亮弹上升"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-okami",
+      "title": "大神",
+      "titleEn": "Ōkami HD",
+      "year": 2006,
+      "releaseDate": "2006-04-20",
+      "yearNote": "PS2 原作于 2006 年 4 月 20 日在日本首发。高清版 2012 年登陆 PS3，2017 年 12 月 12 日登陆 Steam。",
+      "yearSourceUrl": "https://www.capcom.co.jp/ir/news/html/090903.html",
+      "genres": [
+        "动作",
+        "解谜",
+        "叙事冒险",
+        "美术与画风"
+      ],
+      "tags": [
+        "东方美学",
+        "日式水墨",
+        "笔调",
+        "毛笔绘画",
+        "自然复苏",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "定格落笔",
+        "画符解谜",
+        "一闪斩击"
+      ],
+      "core": "操纵白狼天照探索和战斗。按下画笔键，眼前的景物就铺成一张纸。圈住枯树让它开花，横划一笔斩开障碍，松手后回到刚才的位置继续前进。",
+      "lesson": "同样一个圆，画在空中能唤出太阳，圈住枯树却能催开花朵。形状只说了一半，另一半由画面里被圈住的东西决定。玩家因此会主动留意周围还有什么值得画上一笔。",
+      "sourceLabel": "卡普空 · 天照与十三种笔调",
+      "sourceUrl": "https://www.okami-game.com/gameinfo.php",
+      "url": "https://store.steampowered.com/app/587620/",
+      "action": "Steam 商店",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/587620/ss_71f6af1f989df2aa6bc4e07a9ae407609c264b2e.1920x1080.jpg",
+      "criticNote": {
+        "label": "Nintendo Life ·《大神》高清版评测",
+        "url": "https://www.nintendolife.com/reviews/switch-eshop/okami_hd",
+        "text": "Nintendo Life 认为笔调改变了玩家看待场景和谜题的方式。按下画笔键后画面变平，玩家得重新审视熟悉的景物，寻找能用一笔改变的地方。"
+      },
+      "designNote": {
+        "title": "让风景接住玩家的下一笔",
+        "sections": [
+          {
+            "heading": "先学会读线，再学会画线",
+            "text": "卡普空开发者回忆，团队早期就试过在立体空间里自由运笔。试想画面里的树枝本身已经有浓淡和粗细，玩家添上去的墨线看起来就像原画缺失的一部分。",
+            "sources": [
+              {
+                "label": "开发者访谈 · 从立体场景里的笔触说起",
+                "url": "https://shmuplations.com/okami/"
+              },
+              {
+                "label": "PlayStation · 高清版登陆 PS3",
+                "url": "https://blog.playstation.com/?p=89299"
+              }
+            ]
+          },
+          {
+            "heading": "开花就是答案",
+            "text": "画笔收起，墨线退去，花朵从被圈中的枯枝上冒出来。判断输入是否成功时，人最先看向的是笔下的对象。把变化放在那里，可以省去许多文字提示。",
+            "sources": [
+              {
+                "label": "Nintendo Life ·《大神》高清版评测",
+                "url": "https://www.nintendolife.com/reviews/switch-eshop/okami_hd"
+              },
+              {
+                "label": "卡普空 · 绝景版",
+                "url": "https://store.steampowered.com/app/587620/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "画得很潦草的圈，怎样判得既宽容又准确？",
+        "impact": "只看首尾是否接近，随手一涂也能生效。只看圆度，认真圈住目标的玩家又可能因为手抖被拒绝。",
+        "test": "让五个人各圈三棵相邻的树。第一版只看闭合，第二版再看目标中心是否在圈内，允许首尾留小缝。对照误触旁边树和漏判的次数。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "一圈入春",
+          "days": 1,
+          "keep": "一笔画完，颜色从笔下的物体长出来。",
+          "change": "一次圈里的所有枝头都会翻转花开与枯萎状态，最多三笔让五棵树同时开花。",
+          "build": "在米色底上画五组黑枝。用点在多边形内的检测决定开关，花瓣按离笔尖的距离依次冒出。",
+          "playtest": "开局不写规则。看玩家第二轮能不能主动把两棵树圈在一起，又避开已开的那棵。"
+        },
+        {
+          "title": "纸桥补雨",
+          "days": 2,
+          "keep": "把眼前的景物当成一张还没完成的画。",
+          "change": "只能在下雨时落笔，画出的墨线会被雨水冲淡。要趁线消失前把纸船引到水门。",
+          "build": "侧视一条河，用拖拽线段做碰撞边界，以墨色深浅显示剩余寿命。做三处岔路和一艘匀速前进的船。",
+          "playtest": "分别试线条突然消失和逐渐褪色，观察玩家能否提前补画即将断开的纸桥。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#F3E7C7",
+          "#292526",
+          "#B84030",
+          "#D98C97"
+        ],
+        "composition": "纸色留白托住墨黑轮廓，白狼身上的朱红纹样把视线拉回主角。大块淡色让后来添上的浓墨容易辨认。",
+        "motion": "落笔时彩色战场整个变成浅色纸面。黑色笔锋盖住敌人的瞬间，交互从移动角色切换成画线。颜色恢复，攻击结果才出现。",
+        "solo": "只做一幅纸上的小场景。按住时暂停动作、压低饱和度，用一条粗细变化的墨线记录手势，松手沿线切开纸片。",
+        "difficulty": "友好",
+        "order": 6,
+        "styles": [
+          "东方美学",
+          "手绘插画"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/587620/ss_71f6af1f989df2aa6bc4e07a9ae407609c264b2e.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/587620/ss_710d81600bb11d79bb0f9335a408f5c242183ec2.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/587620/ss_3da8f9bf08227a90ecf03819f391a49ba18d521a.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/587620/ss_21797469f5b8a59e5013944931b111b39af37401.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/587620/"
+      },
+      "awards": [],
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1zg4y1i7Bo",
+        "page": 4,
+        "url": "https://www.bilibili.com/video/BV1zg4y1i7Bo/?p=4",
+        "creator": "镜子幻想师",
+        "title": "战斗变成一张纸，刀刃落在哪里？",
+        "format": "第 4 集 · 实机",
+        "segment": {
+          "start": 762,
+          "end": 792,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "先看白狼贴近敌人。画面褪成纸色，毛笔横过目标，颜色恢复后再看哪一处先爆开。第二次落笔时，试着在恢复彩色之前猜出命中点。",
+          "moments": [
+            {
+              "start": 762,
+              "end": 768,
+              "label": "近身出击"
+            },
+            {
+              "start": 768,
+              "end": 782,
+              "label": "提笔定格"
+            },
+            {
+              "start": 782,
+              "end": 792,
+              "label": "落墨再击"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-eastward",
+      "title": "风来之国",
+      "titleEn": "Eastward",
+      "year": 2021,
+      "releaseDate": "2021-09-16",
+      "yearNote": "2021 年 9 月 16 日发售。这里收录的是约翰与珊同行的本篇。",
+      "yearSourceUrl": "https://store.steampowered.com/app/977880/",
+      "genres": [
+        "叙事冒险",
+        "动作",
+        "解谜",
+        "角色扮演",
+        "美术与画风"
+      ],
+      "tags": [
+        "像素",
+        "像素艺术",
+        "复古",
+        "动态光影",
+        "双主角",
+        "末世小镇",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "双人切换",
+        "念力定身",
+        "分头解谜"
+      ],
+      "core": "约翰用平底锅近战，珊能放出能量让敌人暂时动不了。在地牢里切换两人，必要时分头去开路，再让另一人穿过刚打开的通道。",
+      "lesson": "同一间小屋有两套读法。控制约翰时先找适合挥锅的距离，换到珊就会留意哪些目标可以隔着空地定住。角色切换也给了玩家重新观察房间的理由。",
+      "sourceLabel": "《风来之国》官网 · 约翰与珊的能力",
+      "sourceUrl": "https://eastwardgame.com/zh/",
+      "url": "https://store.steampowered.com/app/977880/",
+      "action": "Steam 商店",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977880/ss_b3512f7576dbdd1e35dd3fb27a04f29174efb00d.1920x1080.jpg",
+      "criticNote": {
+        "label": "Nintendo Life ·《风来之国》评测",
+        "url": "https://www.nintendolife.com/reviews/switch-eshop/eastward",
+        "text": "Nintendo Life 认为分工让地牢解谜很有意思，却觉得挥锅稍显生硬。看这一类像素动作时，可以分开观察两件事，角色交换后有没有新选择，以及挥出去的那一下有没有打到实处。"
+      },
+      "designNote": {
+        "title": "一条像素街，怎样让人既想逛又认得路？",
+        "sections": [
+          {
+            "heading": "灯下是路，墙角是故事",
+            "text": "皮克皮在开发访谈中说，他们把像素素材放进立体环境，还逐件绘制凹凸贴图。看一间店时，可以先眯眼找最亮的门窗，再细看架子上密集的生活用品。",
+            "sources": [
+              {
+                "label": "《风来之国》官网 · 约翰与珊的能力",
+                "url": "https://eastwardgame.com/zh/"
+              },
+              {
+                "label": "Game Developer · 皮克皮工作室谈像素与光照",
+                "url": "https://www.gamedeveloper.com/art/eastward-s-creators-share-insights-on-making-pixel-art-adventures"
+              }
+            ]
+          },
+          {
+            "heading": "分头走时要认得同一扇门",
+            "text": "两个人分开搜索，换人以后常要从另一侧认出刚才的通路。试着挑一个显眼的招牌或一条管道当路标，看镜头换了位置，它能不能帮你重新联系两边的机关。",
+            "sources": [
+              {
+                "label": "Game Developer · 皮克皮工作室谈像素与光照",
+                "url": "https://www.gamedeveloper.com/art/eastward-s-creators-share-insights-on-making-pixel-art-adventures"
+              },
+              {
+                "label": "《风来之国》官网 · 约翰与珊的能力",
+                "url": "https://eastwardgame.com/zh/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "怎样给小镇塞满生活细节，又不让能进的门淹没在招牌里？",
+        "impact": "空白太多，街巷显得冷清。每盏霓虹都同样亮，玩家又会挨个试门，久了连真正的路口也不愿意靠近。",
+        "test": "搭一条有三家店的小街，只有一家能进。一版让招牌都闪，另一版保留招牌颜色，只在入口地面铺一块暖光。记录第一次靠近哪家店和找门时间。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "末班亮灯",
+          "days": 1,
+          "keep": "用暖光把角色从密集的像素背景里引出来。",
+          "change": "街上每次只亮一扇窗口。送件员要靠橱窗投到地面的光辨认地址，走错会让下一次亮灯更短。",
+          "build": "画六个重复店面和一个小人，给每扇窗配一块半透明的梯形光，做四轮随机送件。",
+          "playtest": "关掉任务箭头，看看玩家是沿着地面亮斑走，还是只能贴着门一扇扇试。"
+        },
+        {
+          "title": "隔墙换班",
+          "days": 2,
+          "keep": "切换两个角色，从不同方向理解同一个房间。",
+          "change": "一人只能推镜子，一人只能开手电。把光反射到对面的门锁，两人才能会合。",
+          "build": "用两间连在一起的格子房、一面斜镜和两枚角色图标。按键换人，光线经过镜子转九十度。",
+          "playtest": "让玩家在换人前指出同伴所在的位置。若总要来回切换找方向，试着在墙两侧画一根连续的彩色电缆。"
+        }
+      ],
+      "artBrief": {
+        "palette": [
+          "#283047",
+          "#37746F",
+          "#E19551",
+          "#FFE0A0"
+        ],
+        "composition": "深青阴影连起杂乱的屋檐和管道，橘黄灯光落在门窗与地面。招牌、杂物留在边上，路中间仍有一片能看清小人的空地。",
+        "motion": "木筏经过冷色水面，角色的白发和岸上的暖光分处两端。随着两点靠近，视线从操纵木筏转到寻找上岸的缺口。",
+        "solo": "只做一条短街。复用三种墙砖，把招牌和杂物换位置，再叠一层夜色和几块暖光。控制住场景范围，先不做逐件光照。",
+        "difficulty": "适中",
+        "order": 7,
+        "styles": [
+          "像素艺术",
+          "复古艺术"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977880/ss_b3512f7576dbdd1e35dd3fb27a04f29174efb00d.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977880/ss_5d50545b49db3a8502666b4195d2fabd0e31a29d.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977880/ss_2c7516dbcfba035a359a2eb7257356809a3f5eaa.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977880/ss_863e3ce560a5eae579b01cd01d307a5bcb58beef.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/977880/"
+      },
+      "awards": [],
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1YQ4y1k7VF",
+        "page": 5,
+        "url": "https://www.bilibili.com/video/BV1YQ4y1k7VF/?p=5",
+        "creator": "嗨皮沃特",
+        "title": "怎么让一小块灯光把人从河上带到岸边？",
+        "format": "第 5 集 · 实机",
+        "segment": {
+          "start": 1107,
+          "end": 1137,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "先看木筏沿着冷色岸线移动。右侧的黄光把靠岸处照出来，白发在暗地里也很好找。上岸后留意障碍旁的闪光，跟着它走进下一片暖光。",
+          "moments": [
+            {
+              "start": 1107,
+              "end": 1116,
+              "label": "乘筏移位"
+            },
+            {
+              "start": 1116,
+              "end": 1126,
+              "label": "靠岸换路"
+            },
+            {
+              "start": 1126,
+              "end": 1137,
+              "label": "清开障碍"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-octopath-traveler",
+      "title": "八方旅人",
+      "titleEn": "OCTOPATH TRAVELER · 歧路旅人",
+      "year": 2018,
+      "releaseDate": "2018-07-13",
+      "yearNote": "原版于 2018 年 7 月 13 日在 Switch 首发，Steam 版于 2019 年 6 月 7 日推出。",
+      "yearSourceUrl": "https://www.nintendo.com/us/store/products/octopath-traveler-switch/",
+      "genres": [
+        "角色扮演",
+        "策略",
+        "美术与画风"
+      ],
+      "tags": [
+        "HD-2D",
+        "像素",
+        "回合制",
+        "日式角色扮演",
+        "破防",
+        "战斗光效",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "试探弱点",
+        "削减护盾",
+        "积攒 BP",
+        "增幅连击"
+      ],
+      "core": "选一名旅人上路，结识同伴，在城镇里用各自的本领找线索。遇敌后试出弱点，用对应武器或属性打掉盾点。积攒的 BP 能让普攻连打，也能让破防后的技能更痛。",
+      "lesson": "敌人还剩两点盾，下一手就要出招。你愿意交出一点 BP 打两次，抢在它之前破防吗？同一份资源能买一次安全，也能留到敌人动不了时换伤害。",
+      "sourceLabel": "任天堂 · 弱点、破防与增幅",
+      "sourceUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/OCTOPATH-TRAVELER-1275922.html?c=demo",
+      "url": "https://store.steampowered.com/app/921570/OCTOPATH_TRAVELER/",
+      "action": "查看 Steam 商店",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921570/ss_f2d62d746b4733802516c7f76120246ee3e29327.1920x1080.jpg",
+      "criticNote": {
+        "label": "Unreal Engine · 开发团队谈 HD-2D 战斗光效",
+        "url": "https://www.unrealengine.com/spotlights/octopath-traveler-s-hd-2d-art-style-and-story-make-for-a-jrpg-dream-come-true?lang=en-US",
+        "text": "开发团队最初只给攻击加特效，后来又在招式亮起时点亮场景，让像素人物的影子落到周围。试着在命中前后只盯着脚下，看这一招照亮了多远。"
+      },
+      "designNote": {
+        "title": "像素小人怎样站进一座立体舞台？",
+        "sections": [
+          {
+            "heading": "先找还没花掉的那一点 BP",
+            "text": "拿普通攻击和增幅攻击做对照。先看弱点图标和盾点，再看连续命中时数字减了几次。即使暂时看不懂技能名，也能判断这轮是否值得继续追击。",
+            "sources": [
+              {
+                "label": "任天堂 · 弱点、破防与增幅",
+                "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/OCTOPATH-TRAVELER-1275922.html?c=demo"
+              }
+            ]
+          },
+          {
+            "heading": "看法术以外的地方",
+            "text": "把注意力从最亮的光团移到地面。技能出现时，周围的表面跟着变亮，人物投下的影子也随之改变。二维角色由此和三维环境共享了同一个光源。",
+            "sources": [
+              {
+                "label": "Unreal Engine · 开发团队谈 HD-2D 战斗光效",
+                "url": "https://www.unrealengine.com/spotlights/octopath-traveler-s-hd-2d-art-style-and-story-make-for-a-jrpg-dream-come-true?lang=en-US"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "如何让法术点亮场景，又不淹没像素轮廓和剩余盾点？",
+        "impact": "角色本来就小。高亮覆盖到头部和盾牌图标，连打的几次命中会在视觉上粘成一片，下一步花多少 BP 也难判断。",
+        "test": "固定三连击，比较全画面闪光与仅照亮地面的版本。随机给敌人两到四点盾，打完立即遮住界面，让试玩者报出剩余盾点和最后出手的人。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "灯塔换班",
+          "days": 1,
+          "keep": "让同一笔能量既能抢时间，又能放大下一击。",
+          "change": "雾船靠岸前可以花灯油连闪两次逼它停下，也能等它自己靠近，再用强光一次照亮一排船。",
+          "build": "画三条航道、四艘剪影船和两格灯油。给每艘船一到三层雾，光束扫过时同步照亮水面。",
+          "playtest": "最后两艘船同时抵岸时，看玩家会不会把油留给靠得更近的一艘。"
+        },
+        {
+          "title": "影子敲钟",
+          "days": 2,
+          "keep": "让光源和场景一起回应出手。",
+          "change": "敲响一盏灯，石柱的影子扫过地面。只有落在影子里的钟会响，三次内要敲齐所有钟。",
+          "build": "固定俯视小院，放三盏灯、一根石柱和四口钟。用扇形区域判定，画半透明长影作为反馈。",
+          "playtest": "拿掉命中提示，只看灯和长影，试玩者能否在第二次就猜对哪口钟会响？"
+        }
+      ],
+      "awards": [],
+      "artBrief": {
+        "palette": [
+          "#282335",
+          "#506271",
+          "#B48755",
+          "#FFE7A8"
+        ],
+        "composition": "深色近景像舞台边框，亮度集中在角色所站的中景。人物保留清楚的像素边缘，远景逐渐虚化。",
+        "motion": "轮到右侧队员选招时，金色光点先围住脚下。攻击一出，最亮的区域移到左侧巨兽身上，数字也跟着落到目标附近。",
+        "solo": "只做一个固定机位的战斗台。两张像素角色图配一块有纵深的地面，先试光斑和假投影，暂不做自由镜头。",
+        "difficulty": "适中",
+        "order": 8,
+        "styles": [
+          "像素艺术",
+          "微缩景观"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921570/ss_f2d62d746b4733802516c7f76120246ee3e29327.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921570/ss_d9c13a8f046e48ae57a2f2d6d134850410fe4932.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921570/ss_ce917ab0bc7a665ee24cc05fa42d7c3901196265.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921570/ss_3484779b5058b6bfac043604c2c831c522435c45.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/921570/OCTOPATH_TRAVELER/"
+      },
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1AX4y1K7mz",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1AX4y1K7mz/",
+        "creator": "惜缘欢颜",
+        "title": "菜单那么多，技能一出手为什么又能看清战场？",
+        "format": "实机",
+        "segment": {
+          "start": 56,
+          "end": 86,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "盯右侧队员身下的金光。选指令时场地变亮，出手时镜头和亮点移向左边的白色巨兽。火焰铺开后，找一找伤害数字先在哪儿出现。",
+          "moments": [
+            {
+              "start": 56,
+              "end": 68,
+              "label": "选指令"
+            },
+            {
+              "start": 68,
+              "end": 78,
+              "label": "光点移向敌人"
+            },
+            {
+              "start": 78,
+              "end": 86,
+              "label": "火焰与伤害"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-sable",
+      "title": "Sable",
+      "titleEn": "Sable",
+      "year": 2021,
+      "releaseDate": "2021-09-23",
+      "yearNote": "2021 年 9 月 23 日登陆 Xbox 与 PC。",
+      "yearSourceUrl": "https://news.xbox.com/en-us/2021/09/23/sable-the-inspiration-behind-the-game-and-how-to-get-started/",
+      "genres": [
+        "叙事冒险",
+        "解谜",
+        "美术与画风"
+      ],
+      "tags": [
+        "法式漫画",
+        "平涂",
+        "描边",
+        "沙漠",
+        "开放世界",
+        "非战斗探索",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "悬浮摩托",
+        "攀爬滑翔",
+        "遗迹解谜",
+        "收集面具"
+      ],
+      "core": "骑着悬浮摩托穿过沙漠，挑一座好奇的遗迹靠近，改用攀爬和滑翔找入口。沿途帮人办事、解开机关，收集不同的面具，走完自己的成人礼。",
+      "lesson": "远看是一根突兀的竖线，骑到跟前才看出能爬的墙。等你站上塔顶，地平线上又冒出新的轮廓。让每个终点顺便成为下次选路的地方。",
+      "sourceLabel": "Shedworks · 沙丘、面具与成人礼",
+      "sourceUrl": "https://news.xbox.com/en-us/2021/09/23/sable-the-inspiration-behind-the-game-and-how-to-get-started/",
+      "url": "https://store.steampowered.com/app/757310/Sable/",
+      "action": "查看 Steam 商店",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/757310/ss_dbe1b07f58393b56c20e9ac031442e1e161fa989.1920x1080.jpg",
+      "criticNote": {
+        "label": "Film Stories · 建筑、观察点与地图取舍",
+        "url": "https://filmstories.co.uk/features/the-first-class-inspiration-behind-sable/",
+        "text": "创意总监谈到，团队刻意省去常驻小地图，用建筑的开口和窗户安排观察点。下次穿过拱门时，留意正好落在框中的那座远山。"
+      },
+      "designNote": {
+        "title": "让玩家自己偏离原定路线",
+        "sections": [
+          {
+            "heading": "用沙丘藏住遗迹的下半截",
+            "text": "天际线上先露出人与自然都不太可能留下的直线，等车越过坡顶，才看清飞船残骸的尺度。试着在坡顶停一下，看看下一次转向会朝哪里。",
+            "sources": [
+              {
+                "label": "Shedworks · 沙丘、面具与成人礼",
+                "url": "https://news.xbox.com/en-us/2021/09/23/sable-the-inspiration-behind-the-game-and-how-to-get-started/"
+              },
+              {
+                "label": "Sable · 骑行、攀登与滑翔",
+                "url": "https://store.steampowered.com/app/757310/Sable/"
+              }
+            ]
+          },
+          {
+            "heading": "一座塔要经得起两种速度",
+            "text": "骑车时看整座塔的轮廓，下车时看檐口、梯子和平台之间的间隔。把塔身拆成可复用的构件，远处靠组合区分地点，近处靠摆放决定攀爬路线。",
+            "sources": [
+              {
+                "label": "Unity · Shedworks 的模块化场景与角色制作",
+                "url": "https://unity.com/resources/shedworks-sable-modular-design-approach"
+              },
+              {
+                "label": "Film Stories · 建筑、观察点与地图取舍",
+                "url": "https://filmstories.co.uk/features/the-first-class-inspiration-behind-sable/"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "怎样让玩家隔着两道山脊仍能认出自己要去的地方？",
+        "impact": "沙丘一挡，眼前只剩同色的坡。若塔尖和邻近岩石的轮廓太像，玩家在高速转弯后很容易把前进方向弄反。",
+        "test": "先关掉地图引导。两版共用一条弯道，一版三座塔只改颜色，另一版分别改成开叉、圆环和斜顶。过坡后记录第一次转向是否对准原目标。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "一眼记路",
+          "days": 1,
+          "keep": "靠一眼能认出的地标选路。",
+          "change": "送信前只给两秒看终点剪影，进沙谷后没有箭头，选错岔口就得多翻一座坡。",
+          "build": "用四块斜面和三座形状不同的塔搭出一条分叉路。车自动向前，左右键转向，单局四十秒。",
+          "playtest": "同一关分别换成同形异色和同色异形的塔，看哪一版更少走错。"
+        },
+        {
+          "title": "借风投递",
+          "days": 2,
+          "keep": "把抵达高处变成挑选下个目的地的机会。",
+          "change": "每座塔只能起飞一次，滑翔途中会持续下降。先去最近的屋顶，可能就飞不到远处的高塔。",
+          "build": "做五座高低不同的塔，起跳前允许环顾，起跳后只能转向。用双色平面表现迎风和背风区域。",
+          "playtest": "让试玩者连跑两次，观察第二次起飞前会不会先环顾，主动改掉第一站。"
+        }
+      ],
+      "awards": [],
+      "artBrief": {
+        "palette": [
+          "#362E45",
+          "#C98167",
+          "#F2CE91",
+          "#B7DCD7"
+        ],
+        "composition": "细线勾出车、人和残骸的大轮廓，沙地和天空留出大片平色。斜坡上方的一小截直线就能暴露建筑的位置。",
+        "motion": "车尾拖出一条红线，转弯时能看到刚才的轨迹。近处石柱迅速划出画面，远山移动得慢，大片纯色也能传达速度。",
+        "solo": "用三种剪影搭一小段沙谷，保持纯色材质。先在远近两个距离检查轮廓，过细的线条容易在移动时闪烁。",
+        "difficulty": "适中",
+        "order": 9,
+        "styles": [
+          "漫画风格",
+          "风格化 3D"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/757310/ss_dbe1b07f58393b56c20e9ac031442e1e161fa989.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/757310/ss_f7cf5d40340dfcfc534daff63be314fdbb9e6817.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/757310/ss_cad83dc56ce2d4e690df7d31eac8346db25baa9d.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/757310/ss_2a01e59f6610eb3fab65d17bc16f09430009db42.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/757310/Sable/"
+      },
+      "video": {
+        "provider": "bilibili",
+        "id": "BV17P4y1k7FJ",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV17P4y1k7FJ/",
+        "creator": "雪染奈天",
+        "title": "沙地没有路标时，怎么判断车速和方向？",
+        "format": "实机",
+        "segment": {
+          "start": 94,
+          "end": 124,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "从深褐色的背阴坡冲向亮橙沙地。看车后红线如何弯，再看远处石柱怎样分开。靠近岩壁时，近景滑过的速度比远处快得多。",
+          "moments": [
+            {
+              "start": 94,
+              "end": 104,
+              "label": "背阴坡起步"
+            },
+            {
+              "start": 104,
+              "end": 113,
+              "label": "红线转向"
+            },
+            {
+              "start": 113,
+              "end": 124,
+              "label": "贴近石柱"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ref-inside",
+      "title": "INSIDE",
+      "titleEn": "INSIDE",
+      "year": 2016,
+      "releaseDate": "2016-06-29",
+      "yearNote": "2016 年 6 月 29 日在 Xbox One 首发。",
+      "yearSourceUrl": "https://news.xbox.com/en-us/2016/06/29/inside-is-now-available-for-xbox-one/",
+      "genres": [
+        "解谜",
+        "平台跳跃",
+        "叙事冒险",
+        "美术与画风"
+      ],
+      "tags": [
+        "极简",
+        "剪影",
+        "低饱和",
+        "电影感",
+        "环境叙事",
+        "光影",
+        "美术与画风",
+        "B站实机"
+      ],
+      "mechanics": [
+        "观察巡逻",
+        "推拉物件",
+        "控制机关",
+        "躲避追逐"
+      ],
+      "core": "操纵红衣男孩向右逃，跑、跳、游泳、推拉物件。碰到封死的去路，先看机械在什么时候启动、哪里能藏身，再借箱子或机关通过。",
+      "lesson": "一束光扫过地板，就能看出什么时候该停。最紧张的几秒往往是人在暗处等，眼睛已经沿着下一段路跑了一遍。",
+      "sourceLabel": "Xbox Wire · 追逐与环境谜题",
+      "sourceUrl": "https://news.xbox.com/en-us/2016/06/28/experience-inside-tomorrow-exclusively-xbox-one/",
+      "url": "https://store.steampowered.com/app/304430/INSIDE/",
+      "action": "查看 Steam 商店",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.1920x1080.jpg",
+      "criticNote": {
+        "label": "PC Gamer · 横向引导与重复谜题",
+        "url": "https://www.pcgamer.com/inside-review/",
+        "text": "《PC Gamer》的评测提到，横向视角让人很自然地一直往右走，但多次重复的谜题也会削弱满足感。做第二个房间时，值得先问它多要求玩家读懂哪一条线索。"
+      },
+      "designNote": {
+        "title": "同一间暗房，开灯前后有什么不同？",
+        "sections": [
+          {
+            "heading": "拿货舱做一次对照",
+            "text": "Playdead 公布了同一货舱开灯前后的画面。先找最亮的地面，再找黑暗里仍有一条亮边的物体。光把可以落脚的平面和更远的墙分开了。",
+            "sources": [
+              {
+                "label": "Playdead · 美术师拆解 INSIDE 的场景照明",
+                "url": "https://blog.playdead.com/articles/the_lighting_of_inside/lighting_of_inside.html"
+              }
+            ]
+          },
+          {
+            "heading": "把影子钉在脚下",
+            "text": "开发者展示了火把旁的脚底投影。影子会随火把的位置改变方向和长度，脚和地面始终连在一起。试着只做这一个变化，比较角色走过暗处时还有没有踩实地面的感觉。",
+            "sources": [
+              {
+                "label": "Playdead · 美术师拆解 INSIDE 的场景照明",
+                "url": "https://blog.playdead.com/articles/the_lighting_of_inside/lighting_of_inside.html"
+              }
+            ]
+          }
+        ]
+      },
+      "designChallenge": {
+        "focus": "压暗画面以后，怎样保住玩家判断起跳距离的那条边？",
+        "impact": "平台边缘一旦和背景融在一起，画面还保留了气氛，玩家却只能靠反复失足记住起跳点。",
+        "test": "同一条窄沟，做出整体提亮、只在落脚面留亮边两个版本。让三个人分别在手机低亮度下试，观察起跳过早的次数和停下来辨路的时间。"
+      },
+      "prototypeIdeas": [
+        {
+          "title": "末班巡灯",
+          "days": 1,
+          "keep": "让移动光线直接给出行动时机。",
+          "change": "小车只有在暗处才会前进，玩家能拖动一面挡板，改变影子落在轨道上的位置。",
+          "build": "一条轨道、两盏左右摆动的灯和一面挡板。车离开阴影就停住，三十秒内过闸。",
+          "playtest": "先不放文字提示。玩家能否在第一次停车后主动把影子移到车头？"
+        },
+        {
+          "title": "长影搭桥",
+          "days": 2,
+          "keep": "让脚下投影同时传达位置和距离。",
+          "change": "落日把塔影拉长，影子碰到对岸时才会变成能走的桥。转动塔顶的镜片可以改变影子方向。",
+          "build": "俯视两座小岛，画一块会变长的深色四边形。按住旋转，松手行走，落日前只够过两道沟。",
+          "playtest": "比较只画影子和接岸时亮起一道细边两种版本，记录第一次接岸后玩家多久才敢迈步。"
+        }
+      ],
+      "awards": [],
+      "artBrief": {
+        "palette": [
+          "#14181B",
+          "#37434A",
+          "#9EA8A4",
+          "#873934"
+        ],
+        "composition": "冷灰背景把远处的工厂压进雾里，前景接近黑色。红衣服只占一小块，仍能帮眼睛迅速找到主角。",
+        "motion": "从高墙退回机器旁，再跑回来，场景只多出一个方块。上沿那道亮边让人重新估算自己够不够得着墙头。",
+        "solo": "固定横向镜头，用三层灰色剪影、一束棚灯和一条落脚亮边做一间仓库。先保证低亮度下看得清台阶，再加雾。",
+        "difficulty": "友好",
+        "order": 10,
+        "styles": [
+          "剪影光影",
+          "极简艺术",
+          "风格化 3D"
+        ],
+        "shots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/ss_d23769199f1e3d498f8293892f0456696458c717.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/ss_ebeba62a8d2141b4fd36760500529fb2d9a29190.1920x1080.jpg",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/ss_8b67b9a40e620c7316df60cb5a783820f77b935c.1920x1080.jpg"
+        ],
+        "source": "https://store.steampowered.com/app/304430/INSIDE/"
+      },
+      "video": {
+        "provider": "bilibili",
+        "id": "BV1NW411h7X7",
+        "page": 1,
+        "url": "https://www.bilibili.com/video/BV1NW411h7X7/",
+        "creator": "牧羊人-NPC",
+        "title": "光照不到的地方，怎么让你发现垫脚的东西？",
+        "format": "实机",
+        "segment": {
+          "start": 471,
+          "end": 501,
+          "method": "editor",
+          "basis": "visual",
+          "cue": "男孩先从高墙边折返，带着小鸡跑向左侧。看棚灯下的机器把动静引到高处，右边落下的方块随即变成台阶。最后看他怎么借它翻过刚才的墙。",
+          "moments": [
+            {
+              "start": 471,
+              "end": 481,
+              "label": "高墙前折返"
+            },
+            {
+              "start": 481,
+              "end": 491,
+              "label": "回到机器旁"
+            },
+            {
+              "start": 491,
+              "end": 501,
+              "label": "垫脚翻墙"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "archive": {
+    "steam-5099290": {
+      "styles": [
+        "潮流平面",
+        "卡通造型"
+      ],
+      "difficulty": "友好",
+      "solo": "留意台词随原声节奏逐字填色。做两行双色字幕，用一层滑动遮罩提示谁该接话。"
+    },
+    "steam-3932890": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "看背包里枪械轮廓占了几格。用同一角度画六件物品，让长宽和缺口直接决定能塞在哪里。"
+    },
+    "steam-3527290": {
+      "styles": [
+        "低多边形",
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "difficulty": "友好",
+      "solo": "岩壁颜色接近，队友伸出的手却很亮。用几块折面岩石和双色手套，试一段互相拉人的攀爬。"
+    },
+    "steam-2807960": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "较难",
+      "solo": "留意爆炸前后窗洞还能看见什么。搭一面能切换完整和破损状态的墙，用两层烟尘遮住切换。"
+    },
+    "steam-578080": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "枪身颠动时，底部余弹数字仍稳稳停着。用一张写实枪侧图做后坐动画，最后一发只把余弹染红。"
+    },
+    "steam-1245620": {
+      "styles": [
+        "黑暗奇幻",
+        "写实风格"
+      ],
+      "difficulty": "较难",
+      "solo": "骑兵转身时，长兵器会先划出一大片危险区域。只搭坡地和骑手剪影，把抬手、掉头、横扫分成三段练习。"
+    },
+    "steam-413150": {
+      "styles": [
+        "像素艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "看成排幼苗怎样从褐色田垄上冒出来。画干土、湿土和三档芽叶，缩小后试着找出漏浇的一格。"
+    },
+    "steam-440": {
+      "styles": [
+        "卡通造型",
+        "风格化 3D",
+        "复古艺术"
+      ],
+      "difficulty": "适中",
+      "solo": "遮掉队色，看肩宽和武器轮廓还能认出谁。用三种身形和两套配色做一次远距离辨认。"
+    },
+    "steam-361420": {
+      "styles": [
+        "低多边形",
+        "科幻工业",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "看供氧线如何跨过起伏的彩色地表。搭一座折面小山，隔几步插根灯柱，让亮线指回营地。"
+    },
+    "steam-4530370": {
+      "styles": [
+        "写实风格",
+        "微缩景观"
+      ],
+      "difficulty": "友好",
+      "solo": "俯视球场时，阵型的空隙比球衣细节更醒目。用两色圆片和一条传球线演出边路空当。"
+    },
+    "steam-1361210": {
+      "styles": [
+        "科幻工业",
+        "黑暗奇幻"
+      ],
+      "difficulty": "较难",
+      "solo": "厚重管道和拱门压暗了走廊。重复一组梁柱，在出口放暖灯，试试能否看清逆光冲来的敌群。"
+    },
+    "steam-367520": {
+      "styles": [
+        "手绘插画",
+        "剪影光影",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "白色刀弧与敌人闪白先后出现。用暗蓝洞壁衬出两个剪影，挥空只画弧线，打中才让盔甲亮一下。"
+    },
+    "steam-1304930": {
+      "styles": [
+        "写实风格",
+        "剪影光影"
+      ],
+      "difficulty": "适中",
+      "solo": "夜视镜把杂乱房间压成几档明暗。只做一张灰阶室内图，切换绿色滤镜，测试哪些符号会露出来。"
+    },
+    "steam-1818450": {
+      "styles": [
+        "风格化 3D",
+        "科幻工业"
+      ],
+      "difficulty": "适中",
+      "solo": "旧版实机里，方块造型和背包格子很合拍。画一张旧终端界面，靠图标轮廓让人认回遗失的包。"
+    },
+    "steam-553850": {
+      "styles": [
+        "科幻工业",
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "远处的光柱在烟尘里仍然显眼。给俯视撤离点加一道竖光，试着让玩家从爆炸里找回集合方向。"
+    },
+    "steam-552990": {
+      "styles": [
+        "写实风格",
+        "微缩景观"
+      ],
+      "difficulty": "适中",
+      "solo": "海面浮标在远处排成一条边界。用单色海面、红色小点和船尾白浪，试着判断船身何时越线。"
+    },
+    "steam-4019220": {
+      "styles": [
+        "手绘插画",
+        "风格化 3D",
+        "复古艺术"
+      ],
+      "difficulty": "适中",
+      "solo": "看平铺的裁片怎样合成裙身。只画一个人台和三片带花纹的布，拖动后用弧形遮罩贴合腰线。"
+    },
+    "steam-252490": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "友好",
+      "solo": "蓝色地基预览浮在草地上，边界一目了然。让半透明方块吸附到网格，遇到障碍就换色并加斜纹。"
+    },
+    "steam-2767030": {
+      "styles": [
+        "漫画风格",
+        "风格化 3D"
+      ],
+      "difficulty": "较难",
+      "solo": "留意夸张的英雄轮廓和技能范围圈。用硬边阴影画一只游动剪影，让圆圈收拢时定格一拍。"
+    },
+    "steam-570": {
+      "styles": [
+        "风格化 3D",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "野怪从林中出来，队伍走向在路口交叉。画俯视树冠和两组色条，试着一眼分清谁在追谁。"
+    },
+    "steam-1030300": {
+      "styles": [
+        "手绘插画",
+        "剪影光影",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "红披风在深色齿轮前拉出运动方向。用三帧斜刺和一个白色接触点，试出碰撞后反弹的角度。"
+    },
+    "steam-960090": {
+      "styles": [
+        "卡通造型",
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "difficulty": "友好",
+      "solo": "气球颜色沿弯路排成队，远看就能认出剩余层数。用三色圆点做一段弯道，每次命中换掉一层颜色。"
+    },
+    "steam-1086940": {
+      "styles": [
+        "写实风格",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "获得优势时，金骰从一颗变成两颗。用两张多面体图和短促的数字滚动表现双骰，停下后只照亮生效那颗。"
+    },
+    "steam-438100": {
+      "styles": [
+        "风格化 3D",
+        "二次元渲染"
+      ],
+      "difficulty": "友好",
+      "solo": "不同房间画风各异，先看缩略图能否认出入口。用同一间小屋换三套灯色，做一个选房间的界面。"
+    },
+    "steam-1426210": {
+      "styles": [
+        "风格化 3D",
+        "微缩景观",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "普通钉子在玩偶身边成了大机关。把桌面放大成一段跳台，用两块亮黄靶面标出搭档能改变的落脚处。"
+    },
+    "steam-2868840": {
+      "styles": [
+        "手绘插画",
+        "卡通造型",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "敌人头顶的意图图标比卡面小得多。先画三种攻击剪影，试试拖牌遮住半屏时还能否看懂敌人下一招。"
+    },
+    "itch-jbodah-admin-play": {
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "旧窗口的浅蓝底上，一张黄便笺就很醒目。画一张像素办公桌，只给能翻面的纸条加一个卷角。"
+    },
+    "steam-3419430": {
+      "styles": [
+        "极简艺术",
+        "卡通造型"
+      ],
+      "difficulty": "友好",
+      "solo": "白猫的黑线爪子一落，桌面就像被敲了一下。画抬爪和落爪两帧，让左右手分别响应两组按键。"
+    },
+    "itch-nbmachine-riba": {
+      "styles": [
+        "手绘插画"
+      ],
+      "difficulty": "适中",
+      "solo": "看紫蓝岸边的细线怎样勾出鱼竿和杂物。用四色画一屏河岸，收线后让玩家把旧物摆进空处。"
+    },
+    "ref-portal": {
+      "styles": [
+        "科幻工业",
+        "极简艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "白墙上两种颜色把入口和出口配成一对。做一间方屋，用双色椭圆和方向箭头预告穿门后的朝向。"
+    },
+    "ref-bioshock": {
+      "styles": [
+        "复古艺术",
+        "科幻工业",
+        "剪影光影"
+      ],
+      "difficulty": "适中",
+      "solo": "格盘里的绿箭头和警卫机绿灯前后呼应。用黄铜色弯管拼一条线，接通后让同色灯从格盘亮到场景里。"
+    },
+    "ref-metal-gear-solid-4": {
+      "styles": [
+        "写实风格",
+        "科幻工业"
+      ],
+      "difficulty": "适中",
+      "solo": "盯着深色衣袖怎样沾上墙面的砂灰色。用两张纹理渐变替换角色外套，观察轮廓何时融进背景。"
+    },
+    "ref-world-of-goo": {
+      "styles": [
+        "卡通造型",
+        "剪影光影",
+        "手绘插画"
+      ],
+      "difficulty": "友好",
+      "solo": "黑色小球撑起的三角桥每加一节都会晃。画几个带眼睛的圆点，拖动时用粗线拉出受力方向。"
+    },
+    "ref-left-4-dead": {
+      "styles": [
+        "写实风格",
+        "剪影光影"
+      ],
+      "difficulty": "适中",
+      "solo": "车身挡住视线后，队友轮廓依然醒目。用两盏车灯和一道穿墙描边，测试绕过障碍能否找到伤员。"
+    },
+    "ref-plants-vs-zombies": {
+      "styles": [
+        "卡通造型",
+        "手绘插画"
+      ],
+      "difficulty": "友好",
+      "solo": "草坪深浅相间，豌豆沿着同一行飞。铺五条交替明暗的草带，只用摇头和后坐两帧表现射击节奏。"
+    },
+    "ref-machinarium": {
+      "styles": [
+        "手绘插画",
+        "复古艺术",
+        "科幻工业"
+      ],
+      "difficulty": "较难",
+      "solo": "看小机器人的伸缩关节怎样嵌进锈色街景。先画一扇旧铁门，让几根错开的套管拉长到开关旁。"
+    },
+    "ref-league-of-legends": {
+      "styles": [
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "龙坑石墙把拥挤战场切成两侧。搭一圈俯视石块，在缺口摆两队色条，试着看清哪一方能先入场。"
+    },
+    "ref-bioshock-2": {
+      "styles": [
+        "复古艺术",
+        "科幻工业",
+        "剪影光影"
+      ],
+      "difficulty": "适中",
+      "solo": "看暖色采集进度和冷暗走廊如何争夺注意力。用一扇暗门和一盏护送灯，试试余光能否看见来敌。"
+    },
+    "ref-gujian": {
+      "styles": [
+        "东方美学",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "圆形法术盘里，彩点把选择串成顺序。借用窗棂的放射结构排六个图标，让刚选过的一项逐圈亮起。"
+    },
+    "ref-super-meat-boy": {
+      "styles": [
+        "卡通造型",
+        "剪影光影"
+      ],
+      "difficulty": "友好",
+      "solo": "红色痕迹把刚才失手的路线留在墙上。做一间跳跃房，用半透明脚印标出上一次蹬墙的位置。"
+    },
+    "ref-civilization-v": {
+      "styles": [
+        "微缩景观",
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "六角地块上，城墙和成排士兵像桌面棋子。让三枚同色小旗代表一队兵，用旗子多少表现剩余兵力。"
+    },
+    "ref-minecraft": {
+      "styles": [
+        "像素艺术",
+        "低多边形",
+        "风格化 3D"
+      ],
+      "difficulty": "友好",
+      "solo": "方块边长一致，换个表面就能分出地板和墙。用四张小纹理拼一间屋，检查站在门边能否估准进深。"
+    },
+    "ref-dark-souls": {
+      "styles": [
+        "黑暗奇幻",
+        "剪影光影"
+      ],
+      "difficulty": "适中",
+      "solo": "篝火的橙光在灰暗庭院里定下方向。重复同一段石墙，只把一处火盆照亮，试试绕一圈还能否认路。"
+    },
+    "ref-journey": {
+      "styles": [
+        "极简艺术",
+        "风格化 3D",
+        "剪影光影"
+      ],
+      "difficulty": "友好",
+      "solo": "大片沙丘托住一点红衣，白色呼唤能传得很远。画三层起伏坡线，让一个光圈从坡后露出并散开。"
+    },
+    "ref-ftl": {
+      "styles": [
+        "像素艺术",
+        "科幻工业",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "飞船剖面把每个舱室的状态摊开。用六个矩形房间和三种小图标，试着让火势沿开着的门蔓延。"
+    },
+    "ref-warframe": {
+      "styles": [
+        "科幻工业",
+        "风格化 3D"
+      ],
+      "difficulty": "较难",
+      "solo": "战甲高速翻越时，发光门框先给出落点。只搭一条短廊，用三组灯带的间距变化表现冲刺加速。"
+    },
+    "ref-bioshock-infinite": {
+      "styles": [
+        "复古艺术",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "天轨的深色曲线从亮云里绕向楼顶。用三层纸片楼群和一段弧线，在可跳下的位置亮起落点圈。"
+    },
+    "ref-dota-2": {
+      "styles": [
+        "风格化 3D",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "野怪从林中出来，队伍走向在路口交叉。画俯视树冠和两组色条，试着一眼分清谁在追谁。"
+    },
+    "ref-papers-please": {
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "灰褐色纸面上，印章是最醒目的色块。画两份低分辨率证件，只改一处五官，试试并排摆放能否看出差异。"
+    },
+    "ref-rogue-legacy": {
+      "styles": [
+        "像素艺术",
+        "卡通造型",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "巨人后代一出门，路旁物件就成了身高尺。复用同一张像素人像和门框，让大小两种体型分别穿门。"
+    },
+    "ref-this-war-of-mine": {
+      "styles": [
+        "手绘插画",
+        "剪影光影",
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "房屋剖面像被炭笔擦过，微光勾出人影。用一层斜线纹理压暗整栋楼，只给有人活动的房间开灯。"
+    },
+    "ref-the-talos-principle": {
+      "styles": [
+        "写实风格",
+        "科幻工业"
+      ],
+      "difficulty": "适中",
+      "solo": "红色光束横穿浅色石墙，交点比机关更抢眼。用三个石柱遮挡细线，让玩家挪动镜架找出通路。"
+    },
+    "ref-undertale": {
+      "styles": [
+        "像素艺术",
+        "极简艺术",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "黑白对话框里，一颗红心就是玩家的位置。用两帧表情配三种泪滴轨迹，让对话情绪改变躲避路线。"
+    },
+    "ref-rocket-league": {
+      "styles": [
+        "风格化 3D",
+        "霓虹光效"
+      ],
+      "difficulty": "适中",
+      "solo": "两端球门颜色对立，车尾亮带留下冲刺方向。俯视小场里给球加圆形投影，试着预判高球落点。"
+    },
+    "ref-metal-gear-solid-v-the-phantom-pain": {
+      "styles": [
+        "写实风格",
+        "科幻工业"
+      ],
+      "difficulty": "适中",
+      "solo": "看气球图标变成实物时，目标怎样从草地升到天际。用拴绳拉直和地面影子缩小表现物体突然离地。"
+    },
+    "ref-honor-of-kings": {
+      "styles": [
+        "风格化 3D",
+        "东方美学"
+      ],
+      "difficulty": "适中",
+      "solo": "留意草丛边沿怎样遮住埋伏的角色。用两层叶片夹住小人，越过草边时显出亮色钩索的出手方向。"
+    },
+    "ref-stardew-valley": {
+      "styles": [
+        "像素艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "看成排幼苗怎样从褐色田垄上冒出来。画干土、湿土和三档芽叶，缩小后试着找出漏浇的一格。"
+    },
+    "ref-superhot": {
+      "styles": [
+        "极简艺术",
+        "低多边形",
+        "几何抽象"
+      ],
+      "difficulty": "友好",
+      "solo": "白房间里，红人和黑枪各有固定颜色。用三色几何体做一条走廊，命中时让红块沿弹道碎开。"
+    },
+    "ref-honkai-impact-3rd": {
+      "styles": [
+        "二次元渲染",
+        "风格化 3D",
+        "霓虹光效"
+      ],
+      "difficulty": "适中",
+      "solo": "角色头像外的亮圈比战斗特效更稳定。让两枚头像错时亮起并逐段收暗，试试余光能否选对换人时机。"
+    },
+    "ref-titanfall-2": {
+      "styles": [
+        "科幻工业",
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "贴墙跑时镜头倾斜，远处通道仍指向出口。用一排等距墙灯和轻微侧倾，做一段可以判断速度的走廊。"
+    },
+    "ref-downwell": {
+      "styles": [
+        "像素艺术",
+        "极简艺术",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "黑白井壁之间，红色把危险单独挑出来。画两格脚底火花，子弹耗尽时熄灭，试着只靠脚下判断下坠。"
+    },
+    "ref-breath-of-the-wild": {
+      "styles": [
+        "风格化 3D",
+        "二次元渲染"
+      ],
+      "difficulty": "适中",
+      "solo": "山脊一层比一层淡，塔尖却始终露出。拿三张深浅不同的山形剪影叠出远景，滑行时让近山移得更快。"
+    },
+    "ref-gorogoa": {
+      "styles": [
+        "手绘插画",
+        "水彩绘本"
+      ],
+      "difficulty": "适中",
+      "solo": "枝条伸出画框的高度决定两幅画能否接上。画两张小卡，先对齐枝梢，再让红果跨过边框落进碗里。"
+    },
+    "ref-into-the-breach": {
+      "styles": [
+        "像素艺术",
+        "微缩景观"
+      ],
+      "difficulty": "友好",
+      "solo": "俯看小棋盘，箭头比机甲装饰抢眼。画四格街区和两枚棋子，推开敌人时让整条攻击预告一起平移。"
+    },
+    "ref-celeste": {
+      "styles": [
+        "像素艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "冲刺用完，头发换色比角落图标更容易看到。给八格高的小人留一撮亮发，落地时再把原色还给它。"
+    },
+    "ref-monster-hunter-world": {
+      "styles": [
+        "写实风格",
+        "风格化 3D"
+      ],
+      "difficulty": "较难",
+      "solo": "蓄力时留意肩膀下沉和剑尖的高度。只搭木桩与重剑，先用三张关键姿势拉开压低、抡起和砸地的差别。"
+    },
+    "ref-mahjong-soul": {
+      "styles": [
+        "二次元渲染",
+        "东方美学"
+      ],
+      "difficulty": "友好",
+      "solo": "立直时横放的一张牌能打破整排竖线。画一小段牌河，用旋转和细长筹码标出宣告者，先省下角色立绘。"
+    },
+    "ref-gujian-3": {
+      "styles": [
+        "东方美学",
+        "风格化 3D",
+        "剪影光影"
+      ],
+      "difficulty": "适中",
+      "solo": "龙宫皮影靠关节和负形交代身段。用纸纹背景配四片铰接剪影，让持剑的手臂在出招前离开躯干。"
+    },
+    "ref-slay-the-spire": {
+      "styles": [
+        "手绘插画",
+        "卡通造型"
+      ],
+      "difficulty": "友好",
+      "solo": "敌人头顶的小图标先透露下一招。画一张怪物半身像，替换剑、盾两种轮廓，让玩家隔着手牌也认得意图。"
+    },
+    "ref-outer-wilds": {
+      "styles": [
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "difficulty": "适中",
+      "solo": "石壁上的旋涡文字沿分支展开。做一间暗红岩洞，用一条发光曲线逐段显字，让视线顺着笔迹找到岔路。"
+    },
+    "ref-disco-elysium": {
+      "styles": [
+        "手绘插画"
+      ],
+      "difficulty": "适中",
+      "solo": "人物肖像的边缘像被粗笔刷擦散。人物只画一张半身底稿，每种内心声音各加一块抢眼的色斑和独特剪影。"
+    },
+    "ref-persona-5-royal": {
+      "styles": [
+        "潮流平面",
+        "二次元渲染",
+        "漫画风格"
+      ],
+      "difficulty": "友好",
+      "solo": "红黑白斜切画面把额外行动推到眼前。用两块错位色纸和一行粗字做回合切换，方向跟着接棒者走。"
+    },
+    "ref-one-finger-death-punch-2": {
+      "styles": [
+        "极简艺术",
+        "剪影光影"
+      ],
+      "difficulty": "友好",
+      "solo": "火柴人挤在一起时，脚下双色范围仍然清楚。只画线段关节和两条短色带，敌人入圈才闪一下对应的一侧。"
+    },
+    "ref-hades": {
+      "styles": [
+        "漫画风格",
+        "手绘插画",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "深色地面托住金色挥砍弧线。做一间俯视小屋，攻击轨迹只留三帧，收尾迅速退暗，让下一击看得清。"
+    },
+    "ref-spiritfarer": {
+      "styles": [
+        "手绘插画",
+        "水彩绘本",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "暖灯从船舱里透出来，房子的外形各不相同。画三种屋顶和同一扇窗，挪动小屋时只变更轮廓颜色。"
+    },
+    "ref-it-takes-two": {
+      "styles": [
+        "风格化 3D",
+        "微缩景观",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "普通钉子在玩偶身边成了大机关。把桌面放大成一段跳台，用两块亮黄靶面标出搭档能改变的落脚处。"
+    },
+    "ref-inscryption": {
+      "styles": [
+        "复古艺术",
+        "黑暗奇幻",
+        "剪影光影"
+      ],
+      "difficulty": "适中",
+      "solo": "烛光将牌桌和四周黑暗分开。用一张木纹底图、一道柔光和四个牌槽，出牌后才让旁边的天平亮起来。"
+    },
+    "ref-warioware-get-it-together": {
+      "styles": [
+        "卡通造型",
+        "潮流平面"
+      ],
+      "difficulty": "友好",
+      "solo": "一屏里最醒目的东西就是这几秒要碰的目标。用纯黄底托住一只深色钱袋，成功时把轮廓拆成四颗金币。"
+    },
+    "ref-elden-ring": {
+      "styles": [
+        "黑暗奇幻",
+        "写实风格"
+      ],
+      "difficulty": "较难",
+      "solo": "骑兵转身时，长兵器会先划出一大片危险区域。只搭坡地和骑手剪影，把抬手、掉头、横扫分成三段练习。"
+    },
+    "ref-vampire-survivors": {
+      "styles": [
+        "像素艺术",
+        "复古艺术",
+        "黑暗奇幻"
+      ],
+      "difficulty": "友好",
+      "solo": "暗色怪群退去后，蓝宝石留下一条折返路线。用同一张小怪图密集排队，只给掉落物加一闪一闪的亮点。"
+    },
+    "ref-baldurs-gate-3": {
+      "styles": [
+        "写实风格",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "获得优势时，金骰从一颗变成两颗。用两张多面体图和短促的数字滚动表现双骰，停下后只照亮生效那颗。"
+    },
+    "ref-cocoon": {
+      "styles": [
+        "风格化 3D",
+        "几何抽象",
+        "微缩景观"
+      ],
+      "difficulty": "适中",
+      "solo": "球面映出下一层世界的颜色。画一颗能搬动的橙球，把沙地缩图裁进圆形，跳入时放大同一张图接回地面。"
+    },
+    "ref-balatro": {
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "结算时牌面依次弹起，红蓝数字分开跳。画五张牌和两块计分栏，让加分、乘倍分别牵动对应的色块。"
+    },
+    "ref-animal-well": {
+      "styles": [
+        "像素艺术",
+        "剪影光影",
+        "霓虹光效"
+      ],
+      "difficulty": "适中",
+      "solo": "暗洞里一圈亮边就能勾出飞盘的位置。用黑底和三档冷色画一间洞穴，飞盘贴近墙时只点亮附近几格。"
+    },
+    "ref-persona-3-reload": {
+      "styles": [
+        "潮流平面",
+        "二次元渲染"
+      ],
+      "difficulty": "友好",
+      "solo": "蓝色菜单用大面积留白托住人像。画一个宿舍邀约框，选项切换时只移动一条亮色波纹，让姓名固定不动。"
+    },
+    "ref-blue-prince": {
+      "styles": [
+        "风格化 3D",
+        "漫画风格"
+      ],
+      "difficulty": "适中",
+      "solo": "选房时先见平面图，推门后又能认出相同的出口。用一套描边墙板拼三间屋，让顶视图和门洞严格对应。"
+    },
+    "ref-rematch": {
+      "styles": [
+        "风格化 3D",
+        "潮流平面"
+      ],
+      "difficulty": "适中",
+      "solo": "鲜明的球衣色块让无球队友在远处仍好辨认。用同一套跑步动作配两色球衣，先测试传球后能否找回队友。"
+    },
+    "ref-metal-gear-solid-delta": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "较难",
+      "solo": "林地迷彩让人物轮廓融进枝叶。只做一块草丛和两种斑纹，固定镜头观察静止和移动时哪一刻最容易被发现。"
+    },
+    "ref-forza-horizon-6": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "较难",
+      "solo": "驶离公路时，田埂、草地和柏油的纹理先变。用三条不同粗细的地面纹样搭一处岔路，试试高速下还能否辨路。"
+    },
+    "ref-mewgenics": {
+      "styles": [
+        "卡通造型",
+        "手绘插画",
+        "漫画风格"
+      ],
+      "difficulty": "友好",
+      "solo": "粗线画出的猫挤作一团，耳朵和表情最容易辨认。用同一张圆脸替换三组耳眼，测试只看头像能否分清特征。"
+    },
+    "ref-dead-hand-2026": {
+      "styles": [
+        "漫画风格",
+        "黑暗奇幻",
+        "复古艺术"
+      ],
+      "difficulty": "适中",
+      "solo": "浓墨和高饱和配色让卡面很抢眼。只画三张粗线插画，统一留出浅色费用角，出牌后让资源数字单独跳动。"
+    },
+    "ref-dirt-town": {
+      "styles": [
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "推土铲前的土脊和后方平路同时可见。用一小片网格升降顶点，坡面朝光的一边调亮，让人能判断还差几铲。"
+    },
+    "ref-seam-wick": {
+      "styles": [
+        "极简艺术",
+        "几何抽象"
+      ],
+      "difficulty": "友好",
+      "solo": "石板中央的裂缝本身就是压力提示。用两片带锯齿的灰色多边形，按住时靠拢，松手时让亮色缝隙重新张开。"
+    },
+    "ref-zenless-zone-zero": {
+      "styles": [
+        "二次元渲染",
+        "潮流平面",
+        "漫画风格"
+      ],
+      "difficulty": "适中",
+      "solo": "金色十字闪过，下一名角色正好接进画面。用两个剪影做换人练习，把亮光钉在双方武器将要相交的位置。",
+      "cover": "https://gmedia.playstation.com/is/image/SIEPDC/Zenless-zone-zero-hero-desktop-02-en-23nov26?$1600px$"
+    },
+    "ref-silver-palace": {
+      "styles": [
+        "二次元渲染",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "黄、红、蓝三种来招抢在接触前亮起。只做一处灰调庭院，用圆环、斜线和缺口区别信号，颜色之外也能认招。"
+    },
+    "ref-path-of-exile-2": {
+      "styles": [
+        "黑暗奇幻",
+        "写实风格"
+      ],
+      "difficulty": "较难",
+      "solo": "冷蓝冰晶在红土地上格外醒目。做一块暗红地面，让一排半透明三角冰棱依次升起，最后一根单独放大。"
+    },
+    "ref-guns-of-eschaton": {
+      "styles": [
+        "黑暗奇幻",
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "火圈和尘土把战场染暖，准星变黄时容易混入背景。做一面火墙和一个移动靶，给弱点准星再加一圈深边。"
+    },
+    "ref-beatblock": {
+      "styles": [
+        "几何抽象",
+        "像素艺术",
+        "极简艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "白色长弧要接，黑刺要躲，形状已经给出指令。围着圆心画一条短挡板，先用直边和尖角测试快速辨认。"
+    },
+    "ref-wuthering-waves": {
+      "styles": [
+        "二次元渲染",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "两道金圈交叠就是出刀的时机。画一个灰蓝敌影，让外环按攻击速度缩向内环，接触时只亮一帧看是否够清楚。"
+    },
+    "ref-punishing-gray-raven": {
+      "styles": [
+        "二次元渲染",
+        "科幻工业"
+      ],
+      "difficulty": "适中",
+      "solo": "超算触发后场地压暗，底部球列跳出来。只画一列三色信号球，闪避成功时降低背景亮度，保留球和刀光。"
+    },
+    "ref-sifu": {
+      "styles": [
+        "风格化 3D",
+        "东方美学"
+      ],
+      "difficulty": "较难",
+      "solo": "黑白衣服把两人的重心变化分开。做两副无纹理人偶，只练一记直拳和一次后仰，先看脚跟落点是否可信。"
+    },
+    "ref-devil-may-cry-5": {
+      "styles": [
+        "写实风格",
+        "黑暗奇幻"
+      ],
+      "difficulty": "较难",
+      "solo": "空中追击时，刀光把两人之间的高度差画了出来。先让两个简模完成挑起、追上、下劈，只给最后一刀留长尾。"
+    },
+    "ref-black-myth-wukong": {
+      "styles": [
+        "东方美学",
+        "写实风格",
+        "黑暗奇幻"
+      ],
+      "difficulty": "较难",
+      "solo": "长棍和大刀交错时，兵器轮廓比衣纹更要紧。搭一处背光院落，用两根粗细不同的长杆测试横扫前的辨认距离。"
+    },
+    "ref-dead-cells": {
+      "styles": [
+        "像素艺术",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "翻滚穿过敌人时，主角头部的亮色仍看得见。画一高一矮两个像素剪影，只给翻滚留两帧残影，观察换边落点。"
+    },
+    "ref-neon-white": {
+      "styles": [
+        "风格化 3D",
+        "二次元渲染",
+        "潮流平面"
+      ],
+      "difficulty": "友好",
+      "solo": "浅色高台上的红地板抢眼，手牌则用紫色区分能力。搭三块白台和一块红板，用一张色卡提示可砸穿的位置。"
+    },
+    "ref-splatoon-3": {
+      "styles": [
+        "潮流平面",
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "青墨覆盖粉墨的形状就是可游动的路线。俯视画一小块双色地面，角色潜入后只留波纹，测试还能否跟住它。"
+    },
+    "ref-ball-x-pit": {
+      "styles": [
+        "像素艺术",
+        "复古艺术",
+        "霓虹光效"
+      ],
+      "difficulty": "适中",
+      "solo": "光束交叉时很容易跟丢回弹球。画一排方形敌人，让横竖光线快速淡出，把最亮的实心圆留给回到手边的球。"
+    },
+    "ref-rhythm-doctor": {
+      "styles": [
+        "像素艺术",
+        "潮流平面"
+      ],
+      "difficulty": "友好",
+      "solo": "诊室换成星空，心电图仍在原位。画两张反差大的背景和一条固定脉冲线，试试突然换景后还能不能按准第七拍。"
+    },
+    "ref-sandtrix": {
+      "styles": [
+        "像素艺术",
+        "几何抽象",
+        "极简艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "硬边方块触地后立刻散成同色颗粒。用四种颜色画小网格，连通两壁时沿着真正接上的弯曲沙带逐格点亮。"
+    },
+    "ref-factorio": {
+      "styles": [
+        "科幻工业",
+        "微缩景观"
+      ],
+      "difficulty": "适中",
+      "solo": "传送带上露出的空隙比产量表更早暴露缺料。用一段循环纹理和两种零件图，改变间距来表现堵塞和断供。"
+    },
+    "ref-dave-the-diver": {
+      "styles": [
+        "像素艺术",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "水下远景偏蓝，近处鱼叉线清楚地连着目标。叠两层移动速度不同的礁石剪影，低氧时只让画面边缘泛红。"
+    },
+    "ref-genshin-impact": {
+      "styles": [
+        "二次元渲染",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "切换角色后，橙色火轮仍在同一条轨迹上。用两个替换的剪影和一枚独立转动的火环，交代哪种效果还在持续。"
+    },
+    "ref-expedition-33": {
+      "styles": [
+        "写实风格",
+        "黑暗奇幻",
+        "复古艺术"
+      ],
+      "difficulty": "较难",
+      "solo": "敌人举剑到落剑之间，姿势本身就提示闪避时机。用一尊逆光人偶练两种挥剑速度，让剑尖始终离开身体轮廓。"
+    },
+    "ref-starfall-samurai": {
+      "styles": [
+        "卡通造型",
+        "霓虹光效"
+      ],
+      "difficulty": "友好",
+      "solo": "刀路横穿几颗陨石，白光退去才露出胡萝卜。画三颗圆石和一条亮线，延后几帧弹出橙色奖励，避免被光盖住。"
+    },
+    "ref-snowballz": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "友好",
+      "solo": "蓝色货箱会挡住追逐者，绿帽子先从箱沿露出来。用白地、蓝箱和一顶高饱和帽子，演练绕角再现身的瞬间。"
+    },
+    "ref-rayman-legends-retold": {
+      "styles": [
+        "手绘插画",
+        "卡通造型",
+        "水彩绘本"
+      ],
+      "difficulty": "适中",
+      "solo": "木桥逐段下沉，红色追兵仍从背景里跳出来。画一块可重复的桥板，依次倾斜，再用一团红影紧贴身后追赶。"
+    },
+    "ref-standard-procedures": {
+      "styles": [
+        "风格化 3D",
+        "复古艺术"
+      ],
+      "difficulty": "适中",
+      "solo": "银车、巷口和蒙头人构成清楚的交接路线。用三个街角色块搭出视线死角，人物刚出巷时才让远处身影显现。"
+    },
+    "ref-mouse-work": {
+      "styles": [
+        "像素艺术",
+        "卡通造型",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "黑白转杆的蓝色端头告诉玩家该抓哪里。画两只像素手和一根旋转横杆，抓住时把指尖颜色换成端头的颜色。"
+    },
+    "ref-dumpster-gang": {
+      "styles": [
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "浣熊抬起的大板会遮掉前方家具。拿矮柜和沙发搭一段窄道，在板的两端贴亮色胶带，让人看出转身会碰到哪。"
+    },
+    "ref-sandcastle": {
+      "styles": [
+        "微缩景观",
+        "风格化 3D"
+      ],
+      "difficulty": "友好",
+      "solo": "俯看沙堡，海水沿低处绕进城墙。用三层沙色画高度，潮起时让蓝色从海岸一格格漫入，立刻看出沟渠接没接通。"
+    },
+    "ref-muri-wildwoods": {
+      "styles": [
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "深色污渍退去后，浅色地面和嫩芽露出来。用两张叠图擦除上层，擦净一小片就弹出一簇草，让进度长在地上。"
+    },
+    "ref-scrapscrap": {
+      "styles": [
+        "风格化 3D",
+        "科幻工业"
+      ],
+      "difficulty": "适中",
+      "solo": "混乱废铁堆和整齐压块反差鲜明。用方块拼三种旧电器，拆散后让碎片排成一座方塔。"
+    },
+    "ref-abyssal-lapidary": {
+      "styles": [
+        "复古艺术",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "黄色线框预告浅蓝宝石的切面。做一颗多面体，磨到刻线时只替换这一面的高光。"
+    },
+    "ref-drunken-goddess-reflux": {
+      "styles": [
+        "二次元渲染",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "问号杯把信息藏在桌面上。只画一张人物立绘和三只同形杯子，靠眼神偏移暗示选择。"
+    },
+    "ref-no-such-person": {
+      "styles": [
+        "复古艺术",
+        "写实风格"
+      ],
+      "difficulty": "友好",
+      "solo": "黑白旧照和彩色合影里藏着同一张脸。用三张自摄照片改变裁切和褪色程度，做认人谜题。"
+    },
+    "ref-witch-the-showdown": {
+      "styles": [
+        "二次元渲染",
+        "手绘插画"
+      ],
+      "difficulty": "适中",
+      "solo": "快刀间隙要能瞥见魔力上涨。用一张侧身剪影配三帧刀光，完美接招时把亮点送进牌角。"
+    },
+    "ref-the-hidden-ones": {
+      "styles": [
+        "风格化 3D",
+        "东方美学",
+        "漫画风格"
+      ],
+      "difficulty": "较难",
+      "solo": "橙衣在街景里很扎眼。拿灰盒搭一条巷子，专画一招从蓄势到被截断时的衣摆甩动。"
+    },
+    "ref-crymelight": {
+      "styles": [
+        "二次元渲染",
+        "黑暗奇幻",
+        "霓虹光效"
+      ],
+      "difficulty": "适中",
+      "solo": "青紫色地面印记会在挥击后留下。用一块扇形贴图逐渐淡出，给下一次走位留条边界。"
+    },
+    "ref-step-theater": {
+      "styles": [
+        "手绘插画",
+        "卡通造型",
+        "漫画风格"
+      ],
+      "difficulty": "友好",
+      "solo": "红蓝碗让出餐顺序一眼可认。画一只猫和两口锅，备好抬爪、下锅、捞起三张姿势卡。"
+    },
+    "ref-psycho-sleuth": {
+      "styles": [
+        "二次元渲染",
+        "漫画风格",
+        "手绘插画"
+      ],
+      "difficulty": "适中",
+      "solo": "案发过程要靠补全画格来读懂。固定一张房间底稿，只换手势和桌上小物，画出三个嫌疑版本。"
+    },
+    "ref-petit-planet": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型",
+        "微缩景观"
+      ],
+      "difficulty": "适中",
+      "solo": "蓝色边界在粉色铺面之前出现。做一块小草坪，拖动时只铺轮廓，松手才让石板逐块落下。"
+    },
+    "ref-azur-promilia": {
+      "styles": [
+        "二次元渲染",
+        "风格化 3D"
+      ],
+      "difficulty": "较难",
+      "solo": "崖顶紫色植物能帮人估计高度。先搭两段素色山壁，用一簇亮花标落点，集中画好悬挂转滑翔。"
+    },
+    "ref-burn-nor-blaze": {
+      "styles": [
+        "二次元渲染",
+        "科幻工业"
+      ],
+      "difficulty": "较难",
+      "solo": "暗色战场里治疗水柱最容易追。只做三个人形靶，用一道弧线和地面波纹区分单体与范围救援。"
+    },
+    "ref-rewinding-cadence": {
+      "styles": [
+        "二次元渲染",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "紫色界面把视线收向中央骰子。用一枚多面体和三张数字牌，停转时点亮朝上的那一面。"
+    },
+    "ref-virtual-circle": {
+      "styles": [
+        "二次元渲染",
+        "潮流平面"
+      ],
+      "difficulty": "适中",
+      "solo": "芯盒的大头像与小方块形成层次。画两枚高反差头像，拼块移走后露出浅色虚线槽，提示还能放哪。"
+    },
+    "ref-paw-pop-breakout": {
+      "styles": [
+        "卡通造型",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "粉色圆垫在背包和砖墙里都认得出。复用一张圆垫图标，弹球命中时先压扁再弹回原形。"
+    },
+    "ref-cinder-vigil": {
+      "styles": [
+        "像素艺术",
+        "黑暗奇幻"
+      ],
+      "difficulty": "较难",
+      "solo": "虫怪贴身时，白色格挡字很醒目。画一对深色像素轮廓，只在接触点闪白，分开受击与格挡动作。"
+    },
+    "ref-drain-the-pool": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "水面下露出一小点宝物反光。做一只方池，叠一层蓝雾，让发光亮片随水位降低慢慢显形。"
+    },
+    "ref-dungeon-artifact": {
+      "styles": [
+        "像素艺术",
+        "二次元渲染"
+      ],
+      "difficulty": "友好",
+      "solo": "红格和橙格把威胁与出手范围分开。画一副小棋盘，给两种格子再加斜纹和实边，重叠时也好读。"
+    },
+    "ref-card-warrior": {
+      "styles": [
+        "东方美学",
+        "手绘插画",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "竹林压暗后，跃起的身形格外清楚。画两层淡墨竹影和一张人物剪影，让出牌瞬间带出横向笔锋。"
+    },
+    "ref-what-the-boom-am-i": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "全桌熄灯时，聚光灯把注意力拉到一人身上。用纸片人绕桌坐，只切换三色按钮和头顶的光圈。"
+    },
+    "ref-pawn-shift": {
+      "styles": [
+        "写实风格",
+        "复古艺术"
+      ],
+      "difficulty": "适中",
+      "solo": "红裙玩偶在黑底上格外显眼。自摄几件旧物，给柜台叠一层旧灯色，鉴定时只留物品和侧光。"
+    },
+    "ref-oneshot-the-pancake-episode": {
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "松饼翻面的颜色能读出生熟。画三档焦黄和两帧锅铲动作，配一对表情头像，试做早餐小场景。"
+    },
+    "ref-soul-knight": {
+      "styles": [
+        "像素艺术",
+        "科幻工业"
+      ],
+      "difficulty": "适中",
+      "solo": "灰色机柜衬出绿色数字雨。复用一块机柜像素砖，击碎时让对应的一列数字断流，标出刚打开的路。"
+    },
+    "ref-zhao-yun-yu-a-dou": {
+      "styles": [
+        "极简艺术",
+        "东方美学"
+      ],
+      "difficulty": "友好",
+      "solo": "黑色兵字和金色武将字共用一张方格纸。只用两套字色，凑齐姓名时把两格金边连成一圈。"
+    },
+    "ref-tun-cheng": {
+      "styles": [
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "风眼沿街穿过，桥面断成几截。用盒子拼一座立交桥，拆掉桥墩时按距离依次倾斜桥面。"
+    },
+    "ref-dan-zhu-ling-di": {
+      "styles": [
+        "几何抽象",
+        "极简艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "蓝橙边界比占地数字更好追。画两色棋盘，球撞过的格子先亮出细白边，再翻成己方颜色。"
+    },
+    "ref-lie-bian-jie-dian": {
+      "styles": [
+        "霓虹光效",
+        "几何抽象",
+        "极简艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "暗底上光圈碰到矿点的一刻最清楚。用两圈细线和几条抖动折线，按邻近顺序逐点放电。"
+    },
+    "ref-ma-yi-qiang-fan-tian": {
+      "styles": [
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "成群的红蚂蚁把食物包住了。画一枚小蚁图反复摆放，搬运时给食物外缘留条亮缝，方便追踪。"
+    },
+    "ref-lao-wan-jiu-pao": {
+      "styles": [
+        "极简艺术",
+        "卡通造型"
+      ],
+      "difficulty": "友好",
+      "solo": "灰白地砖上只有绿色虚框指向出口。做一屏走廊，入圈后让虚线逐段变实，兼作撤离倒计时。"
+    },
+    "ref-yi-qiu-qing-ping": {
+      "styles": [
+        "霓虹光效",
+        "几何抽象"
+      ],
+      "difficulty": "友好",
+      "solo": "霓虹方块的数字和瞄准虚线同时可见。深底描边画出耐久砖，命中只闪外框，保留中央数字。"
+    },
+    "ref-zhi-mo-3-fen-zhong-yu": {
+      "styles": [
+        "手绘插画"
+      ],
+      "difficulty": "适中",
+      "solo": "荷叶遮着浅水边缘，红白锦鲤上浮时才特别显眼。画两层半透明水色，拖动手掌时擦开一小片。"
+    },
+    "ref-xing-gang-luan-dou": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "橙褐色树冠之间，亮色晶体比地面碎屑更醒目。复用几簇圆形树冠，给可捡物加上下浮动的小光点。"
+    },
+    "ref-hotshot-rider-delivery-battle": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "深色路面上能沿车头读出射线。用几块长方形搭街道，在车身前加一道短光，转弯时跟着偏转。"
+    },
+    "ref-dastardly-night-rally": {
+      "styles": [
+        "极简艺术",
+        "剪影光影"
+      ],
+      "difficulty": "友好",
+      "solo": "夜路几乎全黑，两排反光桩就能说清弯向。沿曲线成对排白点，越靠近镜头越大，做一段盲弯。"
+    },
+    "ref-lastick": {
+      "styles": [
+        "霓虹光效",
+        "几何抽象",
+        "极简艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "绿弧中间的金色细段把完美区标出来。画同心圆和两段弧，准确命中时让金色波纹向外扩散。"
+    },
+    "ref-baba-is-you": {
+      "styles": [
+        "像素艺术",
+        "极简艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "规则词块和角色待在同一张方格图上。用粗像素字排一句短规则，推散句子时让整行颜色暗下去。"
+    },
+    "ref-return-of-the-obra-dinn": {
+      "styles": [
+        "复古艺术",
+        "剪影光影"
+      ],
+      "difficulty": "适中",
+      "solo": "明暗只剩两色，脸仍能和名册对上。拍一张多人合照，转黑白后加疏密网点，试着只靠帽檐认人。"
+    },
+    "ref-her-story": {
+      "styles": [
+        "写实风格",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "老电脑窗口把注意力锁在一张真人脸上。用固定机位自拍三段口供，套窄屏边框，靠字幕关键词串联。"
+    },
+    "ref-nidhogg": {
+      "styles": [
+        "像素艺术",
+        "极简艺术",
+        "剪影光影"
+      ],
+      "difficulty": "友好",
+      "solo": "两色剑手错身后，箭头才交代谁该往前跑。用细长像素人和一柄水平短剑，只给进攻方亮出箭头。"
+    },
+    "ref-crypt-of-the-necrodancer": {
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "difficulty": "适中",
+      "solo": "下方拍线向红心合拢，地砖也跟着变色。画两种明度的格子交替亮起，让脚下节奏和界面同拍。"
+    },
+    "ref-crayon-physics-deluxe": {
+      "styles": [
+        "手绘插画",
+        "水彩绘本"
+      ],
+      "difficulty": "友好",
+      "solo": "蜡笔线和关卡里的桥看起来出自同一只手。给笔迹边缘加少量抖动，再把这根线直接当作斜坡。"
+    },
+    "ref-unpacking": {
+      "styles": [
+        "像素艺术",
+        "微缩景观"
+      ],
+      "difficulty": "适中",
+      "solo": "物品摆上窗边书桌后，房间才显出主人的习惯。只画一角斜视书桌，用五件小物和贴地阴影讲故事。"
+    },
+    "ref-before-your-eyes": {
+      "styles": [
+        "风格化 3D",
+        "手绘插画"
+      ],
+      "difficulty": "适中",
+      "solo": "海岸在眨眼间换了光线。固定一组简化的人物和海平面，用上下两片黑色遮罩藏住昼夜切换。"
+    },
+    "ref-viewfinder": {
+      "styles": [
+        "风格化 3D",
+        "几何抽象"
+      ],
+      "difficulty": "较难",
+      "solo": "一张黑白照片接进彩色房间后还能走进去。固定机位摆两套灰盒，只在相框覆盖处换成黑白台阶。"
+    },
+    "ref-hi-fi-rush": {
+      "styles": [
+        "漫画风格",
+        "潮流平面",
+        "风格化 3D"
+      ],
+      "difficulty": "较难",
+      "solo": "挥击与漫画大字在同一拍炸开。画一组起手和收招姿势，用放射线、粗描边字和短暂停格突出命中。"
+    },
+    "ref-tchia": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "营火的暖光把手和琴弦框在一起。只做一把小琴的特写，拨弦时让选中的弦跳动，指尖染上火色。"
+    },
+    "ref-despelote": {
+      "styles": [
+        "复古艺术",
+        "手绘插画",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "solo": "旧照片般的街景衬出线描小孩。把自摄街道压成棕色网点，叠两张传球姿势，用球影交代距离。"
+    },
+    "ref-titanium-court": {
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "solo": "粉色调里，水格靠波纹就能分辨。只用四色画几块纹样地砖，让被消掉的一列从底部依次闪亮。"
+    },
+    "ref-mina-the-hollower": {
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "difficulty": "适中",
+      "solo": "钻入地下后，土屑代替角色指示位置。画三帧碎土循环，接近坑边时把最后一撮留作起跳参照。"
+    },
+    "ref-phantom-blade-zero": {
+      "styles": [
+        "东方美学",
+        "黑暗奇幻",
+        "写实风格"
+      ],
+      "difficulty": "较难",
+      "solo": "暗色车厢里，暖火星和冷蓝刀光交替出现。只画一次双人交锋，让两种颜色分别标出碰撞和反击。"
+    },
+    "ref-denshattack": {
+      "styles": [
+        "潮流平面",
+        "漫画风格",
+        "风格化 3D"
+      ],
+      "difficulty": "较难",
+      "solo": "鲜黄轨道从廊桥里跳出来，能预告落点。用几节方车厢沿曲线腾空，接轨瞬间甩出斜排的大字。"
+    },
+    "ref-big-walk": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "solo": "鲜色小人和姿势牌共用夸张的肢体轮廓。用胶囊体拼人，先做蹲、伸、举三种动作，关掉声音猜姿势。"
+    },
+    "ref-sekiro": {
+      "styles": [
+        "东方美学",
+        "写实风格",
+        "黑暗奇幻"
+      ],
+      "difficulty": "较难",
+      "solo": "普通格挡的小火星和弹反的橙色亮环差别很大。只画两把刀，按触碰时机改变火花半径和散开速度。"
+    },
+    "ref-hollow-knight": {
+      "styles": [
+        "手绘插画",
+        "剪影光影",
+        "黑暗奇幻"
+      ],
+      "difficulty": "适中",
+      "solo": "白色刀弧与敌人闪白先后出现。用暗蓝洞壁衬出两个剪影，挥空只画弧线，打中才让盔甲亮一下。"
+    },
+    "ref-shovel-knight-shovel-of-hope": {
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "difficulty": "适中",
+      "solo": "铲尖触到橙龙时，龙身变色和骑士上弹几乎同时发生。用两帧下刺和一张换色图试做连续弹跳。"
+    },
+    "ref-dark-souls-3": {
+      "styles": [
+        "黑暗奇幻",
+        "写实风格"
+      ],
+      "difficulty": "较难",
+      "solo": "举过头顶的长枪会停住，落地才炸出雷光。简化成斗篷和长杆剪影，着重画清慢抬、悬停、急落三段。"
+    },
+    "ref-street-fighter-6": {
+      "styles": [
+        "潮流平面",
+        "漫画风格",
+        "风格化 3D"
+      ],
+      "difficulty": "较难",
+      "solo": "橙色笔刷先铺开，反击字样随后才压上来。画两张错开的喷漆纹理，沿拳路拉长，接触时短暂定格。"
+    },
+    "ref-valorant": {
+      "styles": [
+        "风格化 3D",
+        "潮流平面"
+      ],
+      "difficulty": "适中",
+      "solo": "黄色靶子在素色房间尽头很好认。用大色块分出墙面和门洞，拿一次短促枪火测试远处目标是否被挡。"
+    },
+    "ref-counter-strike-16": {
+      "styles": [
+        "写实风格",
+        "复古艺术",
+        "低多边形"
+      ],
+      "difficulty": "适中",
+      "solo": "枪口亮光已经灭了，枪身还在往回落。用低面数拱门作远景，把单帧火光和枪身回弹分开播放。"
+    },
+    "ref-counter-strike-global-offensive": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "连射时小船和栏杆会一起下移。用静态港口照片做背景，在前面叠一层枪模，分别调镜头与枪口回弹。"
+    },
+    "ref-counter-strike-2": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "看蓝天与亮墙的交界，就知道连射时镜头抬了多高。搭一面有砖缝的浅墙，用固定准星看停火后回稳多快。"
+    },
+    "ref-apex-legends": {
+      "styles": [
+        "风格化 3D",
+        "科幻工业"
+      ],
+      "difficulty": "适中",
+      "solo": "红靶上方的紫色数字在换弹时仍可读。只做一座靶台，让伤害数字从靶顶向上飘，避开抬起的枪身。"
+    },
+    "ref-pubg": {
+      "styles": [
+        "写实风格"
+      ],
+      "difficulty": "适中",
+      "solo": "枪身颠动时，底部余弹数字仍稳稳停着。用一张写实枪侧图做后坐动画，最后一发只把余弹染红。"
+    }
+  }
+}

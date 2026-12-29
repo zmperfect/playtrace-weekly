@@ -47,6 +47,10 @@
 
 ## 十二月选读
 
+[美术与画风 · 本期精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=美术与画风) 收录 10 款作品。点主图放大，点色块查看近似色值，播放 30 秒实机，对照配色、构图与操作提示。每段有三个可跳转的观察点。
+
+[全库画廊](https://zmperfect.github.io/playtrace-weekly/#library?view=art) 可组合筛选画风、玩法、个人美术小样难度、年份和奖项，例如[像素艺术 × 动作](https://zmperfect.github.io/playtrace-weekly/#library?genre=动作&view=art&style=像素艺术)。难度只估算一个人试做卡片所述视觉效果的工作量。画风和小样建议维护在 `dist/data/art-studies.json`，其中 `games` 保存精选，`archive` 按已有游戏 ID 补充标签和练习。
+
 [短平快手游 · 12 款](https://zmperfect.github.io/playtrace-weekly/#library?genre=短平快手游) 可筛选[有实机的 9 款](https://zmperfect.github.io/playtrace-weekly/#library?genre=短平快手游&q=有实机)和 [TapTap 测试中的 8 款](https://zmperfect.github.io/playtrace-weekly/#library?genre=短平快手游&q=测试中)。《赵云与阿斗》可在周刊内看 30 秒拼字对战，TapTap 片段链接到原帖或游戏页的「实机画面」。另 3 款美区手游附可放大的截图。每款都有局长说明、制作难点和两个原型点子。
 
 [12 月 29 日加选 · 年末新游](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游) 可以分开看 [6 款正式上线的游戏](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=正式上线)、[2 款抢先体验作品](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=抢先体验)和[《元气骑士》新关卡「数据中心」](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=新关卡)。每段实机 29–30 秒，附三个回看时间点、制作难点和两个原型点子。
