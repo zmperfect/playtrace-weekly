@@ -1145,5 +1145,2339 @@
         ]
       }
     }
+  },
+  {
+    "id": "ref-the-case-of-the-golden-idol",
+    "title": "金偶像谜案",
+    "titleEn": "The Case of the Golden Idol",
+    "year": 2022,
+    "releaseDate": "2022-10-13",
+    "yearNote": "按初版的 Steam 发售日收录。画廊展示初版的像素画面和推理面板。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1677770/",
+    "genres": [
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "黄金偶像案",
+      "金偶像迷案",
+      "黄金像之谜",
+      "调查与推理",
+      "侦探",
+      "点击冒险",
+      "文字解谜",
+      "填词推理"
+    ],
+    "mechanics": [
+      "现场定格",
+      "物证取词",
+      "人物对号入座",
+      "拼写事件经过"
+    ],
+    "sourceLabel": "Thinky Games · Color Gray Games 访谈",
+    "sourceUrl": "https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/",
+    "url": "https://store.steampowered.com/app/1677770/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2023,
+        "category": "Excellence in Design",
+        "status": "winner",
+        "url": "https://igf.com/archive-2023/"
+      },
+      {
+        "event": "IGF",
+        "year": 2023,
+        "category": "Seumas McNally Grand Prize",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2023/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2023,
+        "category": "Debut Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/debut-game/"
+      }
+    ],
+    "core": "在案发的一瞬间检查每个人的口袋、便条和随身物，点取人名和动词。切到推理面板，把词放进案情的空格里，还原谁对谁做了什么。",
+    "lesson": "把两个名字在句中互换，案情依旧读得通。玩家得回到现场，找出哪处细节能排除其中一种说法。给玩家一条可以被推翻的猜想，就给了他再看一眼的理由。",
+    "criticNote": {
+      "label": "PC Gamer ·《金偶像谜案》评测",
+      "url": "https://www.pcgamer.com/the-case-of-the-golden-idol-review/",
+      "text": "PC Gamer 的作者注意到，手腕上的纹身、账本上的缩写，甚至人物眼睛转动的方向都能帮忙破案。可点击的词收齐后，画面里仍藏着证据。"
+    },
+    "designNote": {
+      "title": "已经找齐了词，为什么还要再搜一次？",
+      "sections": [
+        {
+          "heading": "让两份证物各说一半",
+          "text": "信上的署名可以给出全名，口袋里的手帕却可能只绣着首字母。名字和人脸分开出现，玩家须把能互相印证的细节配成一对。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《金偶像谜案》评测",
+              "url": "https://www.pcgamer.com/the-case-of-the-golden-idol-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让一句话暴露猜想的缺口",
+          "text": "读一遍填到一半的案情。缺的是行动者，还是用过的物件？空格让人知道下一步要解决什么，却把查谁的口袋、重读哪封信留给玩家。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《金偶像谜案》评测",
+              "url": "https://www.pcgamer.com/the-case-of-the-golden-idol-review/"
+            },
+            {
+              "label": "Steam ·《金偶像谜案》",
+              "url": "https://store.steampowered.com/app/1677770/"
+            }
+          ]
+        },
+        {
+          "heading": "把一个房间做深，再决定要不要加面板",
+          "text": "开发者回顾初代时提到，固定的推理面板有时会逼着团队给简单案件添题。做小样时，先试一条空缺的因果句。只有当两种解释都能成立时，才添座次表或人物关系图。",
+          "sources": [
+            {
+              "label": "Thinky Games · Color Gray Games 访谈",
+              "url": "https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样防止玩家靠词性和句式直接猜中答案？",
+      "impact": "如果只有一个名词能接在动词后面，玩家看完题目就能填对，最费心画的线索可能没人注意。",
+      "test": "给两组试玩者同一句填空，一组只看词表，另一组能看现场。若两组都一次填对，添一个同样通顺的备选词，再画出能排除它的证物。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "谁拿错了伞",
+        "days": 1,
+        "keep": "靠物件上的细节把人物和姓名对应起来。",
+        "change": "三把一样的黑伞，两位顾客拿错了。找出该交换的两张寄存牌。",
+        "build": "画三张小票和三把带不同磨痕的伞。点票再点伞配对，全部交回后统一结算。",
+        "playtest": "遮住伞柄的一处刻痕，检查是否恰好剩下两种可能。恢复刻痕后请试玩者指出决定性证据。"
+      },
+      {
+        "title": "谢幕前五秒",
+        "days": 2,
+        "keep": "一幅静止画面可以支持两种相反的解释。",
+        "change": "布景突然倒下，玩家只能调看台前和后台的两张定格照，判断谁在拉绳、谁在救场。",
+        "build": "做两张共用一根红绳的舞台图，三名演员、四个动词，点选填两句演出记录。",
+        "playtest": "换掉其中一张图里绳子的松紧，看看玩家会不会保留角色姓名，却改掉动作判断。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#211E33",
+        "#9A5741",
+        "#E5AF75",
+        "#78A48D"
+      ],
+      "styles": [
+        "像素艺术",
+        "复古艺术"
+      ],
+      "composition": "彩窗把视线先引向祭坛边的人群。打开物件栏后背景退暗，夸张的面具、壶嘴和戒指轮廓立刻变得好认。",
+      "motion": "从全景切到口袋时留意人物头像。再看推理页的圆形人像，试试能否靠服饰把同一个人认出来。",
+      "solo": "画一间厅堂和三张辨识度高的侧脸，每人只动一处眼神或手指。把那一处变化用作复查线索。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1677770/",
+      "sourceLabel": "Steam ·《金偶像谜案》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677770/ss_e9593cf60f8e7fd96d205f5be6b45a487365fa29.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677770/ss_c576a9ea758a8ec341e71226a04c1d9a816f6da8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677770/ss_0333ce1fe9501a56b71bd2d626efd9a03f781f2d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677770/ss_649570093b41419b15482dd6667b0a74c4a8cfb2.1920x1080.jpg"
+      ],
+      "captions": [
+        "彩窗前站着戴面具的人，画面下沿排开已取得的词",
+        "鸟嘴面具旁摊开随身物，一把金属壶和小戒指并排陈列",
+        "布告上的人像占住前景，后方仍能看到酒馆里的客人",
+        "案情末尾正放入一枚词块，右侧的圆形人像还有几张没填姓名"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677770/ss_e9593cf60f8e7fd96d205f5be6b45a487365fa29.1920x1080.jpg",
+    "pickStudy": {
+      "group": "调查与推理",
+      "order": 7,
+      "edition": "定格取证 · 拼出案情",
+      "rule": "先编两句都说得通的案情，只交换两个人名。再回现场找一处能推翻其中一句的细节。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.6,
+      "count": 10098,
+      "positive": 9853,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1677770/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1wnpgeSES1",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1wnpgeSES1/",
+      "provider": "bilibili",
+      "creator": "葱花饭团",
+      "title": "为什么填了一个名字，又要回头翻一遍合同？",
+      "format": "序章 · 含身份题答案 · 实机",
+      "segment": {
+        "start": 74,
+        "end": 104,
+        "cue": "两张脸下各有两个空格。先看持有的物品，再注意右边能填入的人名。玩家第一次落笔后又打开文书核对。想自己破案，可以在 01:21 暂停，后半段会显示序章身份答案。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 74,
+            "end": 84,
+            "label": "查看随身物件，第一次试填姓名"
+          },
+          {
+            "start": 84,
+            "end": 94,
+            "label": "回到纸面，核对合同里的人名"
+          },
+          {
+            "start": 94,
+            "end": 104,
+            "label": "把词条放回头像下，看绿色的验证结果"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-chants-of-sennaar",
+    "title": "巴别塔圣歌",
+    "titleEn": "Chants of Sennaar",
+    "year": 2023,
+    "releaseDate": "2023-09-05",
+    "yearNote": "按 PC 版的 Steam 发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1931770/",
+    "genres": [
+      "解谜",
+      "叙事冒险",
+      "潜行",
+      "口碑精选"
+    ],
+    "tags": [
+      "巴别塔",
+      "巴别塔之歌",
+      "调查与推理",
+      "语言解谜",
+      "图画文字",
+      "建筑",
+      "文字推理",
+      "翻译"
+    ],
+    "mechanics": [
+      "观察动作猜词",
+      "改写笔记",
+      "整页验证",
+      "跨语种翻译"
+    ],
+    "sourceLabel": "Game Developer · 开发团队谈造字与视觉设计",
+    "sourceUrl": "https://www.gamedeveloper.com/design/deep-dive-the-visual-tapestry-of-i-chants-of-sennaar-i-",
+    "url": "https://store.steampowered.com/app/1931770/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2024,
+        "category": "Excellence in Design",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2024/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2024,
+        "category": "Game Beyond Entertainment",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/game-beyond-entertainment/"
+      }
+    ],
+    "core": "听不懂塔里的人说话，就看他们在做什么。给反复出现的符号写上暂译，把符号与笔记里的图画配对。整页猜对以后，原来读不懂的路牌和对话也有了意思。",
+    "lesson": "先让一个人招手，再让另一个人在远处用同一个字。第一次猜出它大概和移动有关，第二次才有机会分清「来」和「去」。重复一次场景，只改一个关系，玩家就能检验自己的猜法。",
+    "criticNote": {
+      "label": "Push Square ·《巴别塔圣歌》评测",
+      "url": "https://www.pushsquare.com/reviews/ps4/chants-of-sennaar",
+      "text": "Push Square 的评测特别提到，不同族群表达复数、疑问和否定的方式各有规律。玩家即使记住每个字，换到另一层塔时还得留意词序。"
+    },
+    "designNote": {
+      "title": "一个陌生符号，要让它出现几次才有意思？",
+      "sections": [
+        {
+          "heading": "先让身体把意思演一遍",
+          "text": "看见有人一边说话一边招手，可以先记下「跟我走」。保留不确定的部分，观察下一个说这句话的人是谁、站在哪里。",
+          "sources": [
+            {
+              "label": "Pocket Gamer · 从动作猜字义",
+              "url": "https://www.pocketgamer.com/chants-of-sennaar/review/"
+            }
+          ]
+        },
+        {
+          "heading": "让一页笔记替玩家保管猜想",
+          "text": "玩家可以随时给符号写下自己的解释。图画和符号要整页都配对正确才会得到确认。卡住时，最值得复查的往往是最早随手填下的那个词。",
+          "sources": [
+            {
+              "label": "Push Square ·《巴别塔圣歌》评测",
+              "url": "https://www.pushsquare.com/reviews/ps4/chants-of-sennaar"
+            },
+            {
+              "label": "Pocket Gamer · 从动作猜字义",
+              "url": "https://www.pocketgamer.com/chants-of-sennaar/review/"
+            }
+          ]
+        },
+        {
+          "heading": "用建筑和物件安排词汇出现的顺序",
+          "text": "开发团队先安排容易指认的具体事物，再引入抽象概念。假如想让玩家理解「禁止」，先把一扇人人可过的门和一扇有人把守的门放在一起。",
+          "sources": [
+            {
+              "label": "Game Developer · 开发团队谈造字与视觉设计",
+              "url": "https://www.gamedeveloper.com/design/deep-dive-the-visual-tapestry-of-i-chants-of-sennaar-i-"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家有办法主动排除一个看似合理的误译？",
+      "impact": "若每句带「门」的话都伴随开门动作，「门」和「打开」永远可以互换。系统公布答案时，玩家只会觉得自己运气不好。",
+      "test": "准备三幅小图，前两幅都能解释成「开门」，第三幅换成「开箱」。展示第三幅前后分别请玩家圈出表示动作的符号，检查他改口的理由。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "外星早餐铺",
+        "days": 1,
+        "keep": "从别人做过的动作推断一个字是什么意思。",
+        "change": "前两位客人自己示范点餐，第三位只递来一张符号订单，玩家要亲手配出早餐。",
+        "build": "画两种杯子、两种饮料和四个符号。允许重看示范、给字起名，点杯子再点饮料出餐。",
+        "playtest": "第三单用前两单没出现过的组合，看看玩家能否在出餐前准确读出订单。"
+      },
+      {
+        "title": "末班渡船",
+        "days": 2,
+        "keep": "同一组符号在不同地方按不同顺序排列。",
+        "change": "两岸都用船票传话，一岸先写出发地，另一岸先写目的地。帮迟到的旅客把票改成对岸能读的样子。",
+        "build": "三处码头、三枚地名章、一枚箭头章。用两段已完成的航线演示，再让玩家拖章排出第三段。",
+        "playtest": "第一次把旅客送反时，给玩家重放航路。下一次他会先查站名，还是重新检查词序？"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#FFE052",
+        "#CA392C",
+        "#97EDCF",
+        "#61335F"
+      ],
+      "styles": [
+        "漫画风格",
+        "风格化 3D",
+        "极简艺术"
+      ],
+      "composition": "金色墙面和暗红色阴影把连廊分成几个大面。抬头看浅绿色天空，再找藏在巨墙下的小人和对话气泡。",
+      "motion": "场景拉远时先读人物的朝向，翻开笔记再看手势的近景。两种大小的轮廓讲的是同一条线索。",
+      "solo": "先画一座拱门、一段台阶和两个披风剪影。只给地面、墙体和投影三种明度，再试试能不能靠摆手表达「请跟我来」。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1931770/",
+      "sourceLabel": "Steam ·《巴别塔圣歌》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931770/ss_0c7b55a542bab74ccb3bbab18346c0f68296ebf4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931770/ss_d194cfba045634d86c99aec5ed7ecbf7270cb8a2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931770/ss_d3bbb61945d1fdbb2cc54bd09e80d691bd0c8afc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931770/ss_fedaaa90f91644a69a9ff8dfbc7739c18d7cca8a.1920x1080.jpg"
+      ],
+      "captions": [
+        "巨大金色拱墙压住左半幅，小人站在回廊上，头顶冒出一行符号",
+        "摊开的笔记本画着几个人物动作，右边摆着待配对的圆形字符",
+        "一排黄色图板上，手正按下其中一块，旁边是几何符号",
+        "白色露台沿水池铺开，粉墙、树影和几段楼梯把视线带向远端"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931770/ss_0c7b55a542bab74ccb3bbab18346c0f68296ebf4.1920x1080.jpg",
+    "pickStudy": {
+      "group": "调查与推理",
+      "order": 8,
+      "edition": "看动作 · 译陌生文字",
+      "rule": "看到一个新字，先给它写两个可能的译法。它再次出现时，哪个动作让你舍得划掉其中一个？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 98.3,
+      "count": 32811,
+      "positive": 32244,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1931770/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1k34y1N7ju",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1k34y1N7ju/",
+      "provider": "bilibili",
+      "creator": "谜之声",
+      "title": "第一次给符号写下释义，靠的是哪幅画？",
+      "format": "塔底 · 笔记与壁画 · 实机",
+      "segment": {
+        "start": 292,
+        "end": 322,
+        "cue": "注意画里的冠饰和抬起的手。玩家先在手记里输入猜测，合上本子走到另一幅壁画前。看看哪几个符号再次出现，换了一幅画，原来的译法还说得通吗？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 292,
+            "end": 299,
+            "label": "从画中人物切进手记，给符号试填译文"
+          },
+          {
+            "start": 299,
+            "end": 312,
+            "label": "合上本子，沿黄色长廊走到下一幅壁画"
+          },
+          {
+            "start": 312,
+            "end": 322,
+            "label": "重翻手记，找出另一列浮雕下的重复符号"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-ace-attorney-trilogy",
+    "title": "逆转裁判123 成步堂精选集",
+    "titleEn": "Phoenix Wright: Ace Attorney Trilogy",
+    "year": 2019,
+    "releaseDate": "2019-04-09",
+    "yearNote": "按三部曲合集的 Steam 发行日收录。合集含前三作共 14 个案件。",
+    "yearSourceUrl": "https://store.steampowered.com/app/787480/",
+    "genres": [
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "逆转裁判",
+      "逆转裁判1",
+      "逆转裁判2",
+      "逆转裁判3",
+      "逆转裁判三部曲",
+      "成步堂龙一",
+      "异议",
+      "法庭",
+      "文字冒险",
+      "调查与推理",
+      "Gyakuten Saiban"
+    ],
+    "mechanics": [
+      "搜集证物",
+      "逐句追问",
+      "比对证言",
+      "当庭指证"
+    ],
+    "sourceLabel": "CAPCOM · 侦探与法庭两个阶段",
+    "sourceUrl": "https://play.google.com/store/apps/details?hl=zh&id=jp.co.capcom.gyakusai123",
+    "url": "https://store.steampowered.com/app/787480/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "先在现场找物证、问当事人，再到法庭逐句检查证词。缺少细节就追问，发现矛盾就选中那句话，出示能推翻它的证物。",
+    "lesson": "让玩家决定什么时候打断别人。盯着一句证词，在「再听听」和「现在就反驳」之间犹豫几秒，随后突然冒出的「异议！」才像是自己喊出来的。",
+    "criticNote": {
+      "label": "PC Gamer ·《逆转裁判123》评测",
+      "url": "https://www.pcgamer.com/phoenix-wright-ace-attorney-trilogy-review/",
+      "text": "PC Gamer 提醒，玩家有时拿对了证物，却在相邻的另一句证词出示，因此受罚。做类似的推理题，先让旁人把所有能反驳的句子都标出来。"
+    },
+    "designNote": {
+      "title": "同一份证物，为什么偏要等这一句再拿出来？",
+      "sections": [
+        {
+          "heading": "把侦探阶段的发现带上法庭",
+          "text": "调查时先记下物证能证明哪件事，再想它证明不了什么。一张车票能说明班次和时间，却未必说明谁坐上了车。这样的区别可以留到证人开口时再让玩家发现。",
+          "sources": [
+            {
+              "label": "CAPCOM · 侦探与法庭两个阶段",
+              "url": "https://play.google.com/store/apps/details?hl=zh&id=jp.co.capcom.gyakusai123"
+            },
+            {
+              "label": "PC Gamer ·《逆转裁判123》评测",
+              "url": "https://www.pcgamer.com/phoenix-wright-ace-attorney-trilogy-review/"
+            }
+          ]
+        },
+        {
+          "heading": "先补一句细节，才有反驳的支点",
+          "text": "「我当时在附近」很难被一张照片否定。追问出站在哪边、看向何处，玩家才有理由回查照片上的遮挡物。可以试着把一段长证词拆成一句原话和一句追问后的补充。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《逆转裁判123》评测",
+              "url": "https://www.pcgamer.com/phoenix-wright-ace-attorney-trilogy-review/"
+            }
+          ]
+        },
+        {
+          "heading": "用反应给推理分段",
+          "text": "庭上的人物会夸张地变脸，屏幕也会随争辩震动。看看证人从笃定到慌张隔了几次问答。小样里只给关键反驳一次大动作，能让人一眼看出哪句话改变了局面。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《逆转裁判123》评测",
+              "url": "https://www.pcgamer.com/phoenix-wright-ace-attorney-trilogy-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "如何区分「推理错了」和「玩家想对了，却点在隔壁那句」？",
+      "impact": "若连续两句都声称同一件事，却只给其中一句配置正确答案，玩家容易开始挨个点遍所有组合。",
+      "test": "让三个人读完四句证言后，各自圈出车票可以反驳的地方。若指向不同句子但说出同一个矛盾，就让两句都接受车票，或改掉其中一句的歧义。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "失物招领台",
+        "days": 1,
+        "keep": "让证物只针对一句具体陈述生效。",
+        "change": "三位旅客来认领一只木箱。先听描述，再挑一句话，用箱身的车站贴纸戳破冒领。",
+        "build": "一张可翻面的箱子卡、三段各两句的话、三张贴纸。选中一句，再点贴纸对证。",
+        "playtest": "把贴纸日期从昨天改成今天，测试玩家第二局是否改查出发站，而非照抄上次答案。"
+      },
+      {
+        "title": "重播最后一球",
+        "days": 2,
+        "keep": "追问让模糊的叙述变得可以验证。",
+        "change": "两名解说员对制胜球各执一词，你只有一次慢放机会。先追问球落在哪里，再挑一个机位重放。",
+        "build": "做一段球落地的三帧示意图，两个视角和两份解说词。缩放落点后允许改判。",
+        "playtest": "看玩家会不会先弄清争执是踩线还是触手，再决定按侧拍还是俯拍。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#203248",
+        "#A16D35",
+        "#E4C878",
+        "#CA1423"
+      ],
+      "styles": [
+        "漫画风格",
+        "二次元渲染"
+      ],
+      "composition": "法庭的金色立柱和木栏框出证人，深蓝对话框把话语压在下方。大红字一出现，就把原有构图整个打断。",
+      "motion": "同一位置轮换证人姿势，手指、帽檐和眉眼都能传达态度。对照指纹特写，留意证物铺满屏幕时说话人的脸缩到了哪里。",
+      "solo": "用同一张半身像画平静、停顿、慌乱三种姿态。只在关键答复时切姿势，配一张短暂弹出的漫画字卡。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/787480/",
+      "sourceLabel": "Steam ·《逆转裁判123 成步堂精选集》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/21b82b1f0baf7defaa59b678959aa640d5ba386b/ss_21b82b1f0baf7defaa59b678959aa640d5ba386b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/e7b7578504810041ee6e0808fd25befe0b68a39f/ss_e7b7578504810041ee6e0808fd25befe0b68a39f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/ss_2b35589cd2505d0e59b08fd2151e93047e84ca7d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/ss_79397650fa140753f91b81de7a0330939b561300.1920x1080.jpg"
+      ],
+      "captions": [
+        "证人扶着帽檐，左上角显示「证言中」，下方逐句给出陈述",
+        "调查标记落在靠墙的梯子上，左侧铁栏后还有别的设施",
+        "指纹铺满蓝色方格背景，发言人的小头像移到左边",
+        "红色「异议！」和白色爆炸框挡住了原本的证人席"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/21b82b1f0baf7defaa59b678959aa640d5ba386b/ss_21b82b1f0baf7defaa59b678959aa640d5ba386b.1920x1080.jpg",
+    "pickStudy": {
+      "group": "调查与推理",
+      "order": 9,
+      "edition": "逐句追问 · 出示证物",
+      "rule": "暂停在一段证词上，找出你准备反驳的那个词。手里的证物能否推翻它，还是只能引出下一句追问？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.6,
+      "count": 36800,
+      "positive": 35899,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/787480/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1Hk4sevEfc",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Hk4sevEfc/",
+      "provider": "bilibili",
+      "creator": "纸沁结雨",
+      "title": "为什么非得等证人说出时间，才出示那份记录？",
+      "format": "第一案 · 含首个矛盾的解答 · 实机",
+      "segment": {
+        "start": 941,
+        "end": 971,
+        "cue": "先读绿色证词，记下证人坚称的时间。打开法庭记录时，留意玩家选中的第二件证物。指证成功后，游戏用一声异议和一次视角切换，让观众看到两处时间怎样冲突。原片使用自动推进对话的模组。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 941,
+            "end": 947,
+            "label": "听完提示，锁定一句带时间的证词"
+          },
+          {
+            "start": 947,
+            "end": 952,
+            "label": "打开证物栏，查阅第二项的时间记录"
+          },
+          {
+            "start": 952,
+            "end": 971,
+            "label": "异议出现，律师拿起记录再核对证词"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-the-exit-8",
+    "title": "8号出口",
+    "titleEn": "The Exit 8",
+    "year": 2023,
+    "releaseDate": "2023-11-29",
+    "yearNote": "按 Steam 版发行日收录。评测援引 Switch 2 版，下面只讨论各版本共有的观察和折返规则。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2653790/",
+    "genres": [
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "8番出口",
+      "八号出口",
+      "8 号出口",
+      "走廊循环",
+      "恐怖与心理",
+      "步行模拟",
+      "找不同",
+      "异常观察",
+      "第一人称",
+      "短篇"
+    ],
+    "mechanics": [
+      "记住正常场景",
+      "识别异常",
+      "转身作答",
+      "连续判断"
+    ],
+    "sourceLabel": "AUTOMATON · 开发者如何取舍操作",
+    "sourceUrl": "https://automaton-media.com/en/news/20240214-27192/",
+    "url": "https://store.steampowered.com/app/2653790/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "反复走过一段地下通道。发现异常就立即掉头，一切如常就直走。转过弯后看编号，连续判断正确八次才能抵达出口，一次看漏就回到零。",
+    "lesson": "最紧张的是快走到转角，却什么都没发现的那几步。回头看一眼能让人安心，也可能变成一次错误的选择。只要让行动本身代表答案，犹豫就能直接出现在画面里。",
+    "criticNote": {
+      "label": "Nintendo Life ·《8号出口》Switch 2 版评测",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/the-exit-8-nintendo-switch-2-edition",
+      "text": "Nintendo Life 的评测者有好几次确信走廊毫无变化，过弯却发现编号归零。细小的异常让人越走越仔细，也可能让失败者不知道下次该看哪里。"
+    },
+    "designNote": {
+      "title": "一条普通通道，怎样让人越走越慢？",
+      "sections": [
+        {
+          "heading": "先把正常的通道记牢",
+          "text": "沿着左墙的广告、头顶的指示牌、右侧的门看一圈，再留意迎面路人的步态。固定的检查顺序会把每次经过都变成一次比对。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《8号出口》Switch 2 版评测",
+              "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/the-exit-8-nintendo-switch-2-edition"
+            },
+            {
+              "label": "Steam ·《8号出口》",
+              "url": "https://store.steampowered.com/app/2653790/"
+            }
+          ]
+        },
+        {
+          "heading": "把回答藏进走路里",
+          "text": "开发者曾试过给异常拍照等方案，最终选择前进或折返。这样一来，遇见可疑之处时，停步、靠近、回身这几个动作就能表现玩家对答案有多确定。",
+          "sources": [
+            {
+              "label": "AUTOMATON · 开发者如何取舍操作",
+              "url": "https://automaton-media.com/en/news/20240214-27192/"
+            }
+          ]
+        },
+        {
+          "heading": "让转角遮住结算",
+          "text": "作决定时还看不到下一次的编号。记住这一次你在哪儿转身，再等标牌重新出现。走得越远，那块小牌子承担的压力就越大。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《8号出口》Switch 2 版评测",
+              "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/the-exit-8-nintendo-switch-2-edition"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "异常要藏得多细，才能让漏看的人下次知道往哪找？",
+      "impact": "如果唯一的区别被反光、压缩或小屏幕吞掉，玩家面对归零的编号，只能怀疑系统判错。",
+      "test": "把同一处异常分别做成轮廓变化和细小的颜色变化，在手机上各播两遍。先让玩家说出看错的位置，再给正常图对照。对照后仍看不清的改成轮廓变化。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "下一锅别放行",
+        "days": 1,
+        "keep": "看出异常就用平时的动作改变方向。",
+        "change": "传送带每次送来一笼点心。滑向右边上桌，滑向左边退回。客人只在开店时展示一次正确摆盘。",
+        "build": "一张六格托盘、三种点心。只改朝向、数量或上色其中一项，十笼结束后回放漏掉的差别。",
+        "playtest": "后半程故意连出三笼正常品，看看玩家会不会越滑越慢，甚至怀疑本来正确的那一笼。"
+      },
+      {
+        "title": "合唱团点名",
+        "days": 2,
+        "keep": "熟悉的重复让极小的偏差变得显眼。",
+        "change": "六只纸鸟轮流点头。下一轮若有一只抢拍就点它，若都守时则让整轮播完。",
+        "build": "用六个色块和一个上下移动的指挥棒。只做提前、漏拍、重复三种错法，点错时并排回放两轮。",
+        "playtest": "把抢拍从半拍缩到四分之一拍，找出试玩者能指出哪只鸟错了、又不至于一眼就看出的速度。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#C7C9C7",
+        "#565C60",
+        "#F0D965",
+        "#202334"
+      ],
+      "styles": [
+        "写实风格",
+        "东方写实"
+      ],
+      "composition": "一排顶灯和两面方砖墙都向走廊尽头收拢。黄色标牌很醒目，真正需要仔细检查的东西却常在视野边缘。",
+      "motion": "路人迎面走来时，目光很自然地跟着他移动。下一遍试着保持相同走速，把视线留给他身后的门。",
+      "solo": "搭一段直通道和一个直角转弯，同一块墙砖重复铺满。只做一张广告、一个门把手和一盏会变的灯，先测距离和辨识度。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2653790/",
+      "sourceLabel": "Steam ·《8号出口》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2653790/ss_67acc3861bcbbebba7e823ce3842ef09a2c7b90d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2653790/ss_8b60b1ac4ebba7a7365c837666debb2e53071278.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2653790/ss_d9230054f31e82f937746e80c2ded84b5aae4c85.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2653790/ss_aab252acfcd45c572e37b7d97c988e5fe9488e0a.1920x1080.jpg"
+      ],
+      "captions": [
+        "白色瓷砖通道里，提包的路人正沿黄色盲道旁走来",
+        "抬头时黄色出口牌横跨通道，顶灯一直排向远处",
+        "墙上的眼妆展览广告与旁边较暗的海报隔着几列白砖",
+        "监控提示贴纸上画着一双眼睛，下方印有红黑文字"
+      ],
+      "realismNote": "地砖缝、通风口和黄色盲道构成认路的参照。先看正前方，再贴近墙上的广告，检查透视和反光是否妨碍辨认细节。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2653790/ss_67acc3861bcbbebba7e823ce3842ef09a2c7b90d.1920x1080.jpg",
+    "pickStudy": {
+      "group": "恐怖与心理",
+      "order": 10,
+      "edition": "循环走廊 · 转身作答",
+      "rule": "挑三个固定的检查点。每次经过都按同一顺序看，记录自己第一次想掉头时，究竟发现了什么。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 92.9,
+      "count": 11320,
+      "positive": 10520,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2653790/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1kw41187dq",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1kw41187dq/",
+      "provider": "bilibili",
+      "creator": "11的游戏世界",
+      "title": "仔细看完墙上的海报，为什么下一块牌子又变成了零？",
+      "format": "地下通道 · 一次误判 · 实机",
+      "segment": {
+        "start": 143,
+        "end": 173,
+        "cue": "前一块黄色路牌已经到 1。镜头在海报和监控告示前来回看，走到尽头仍沿箭头前进。先别急着找标准答案，看看过弯后的数字。整次失误只用一块路牌就能讲明白。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 143,
+            "end": 151,
+            "label": "进走廊，先认清路人和两面墙"
+          },
+          {
+            "start": 151,
+            "end": 161,
+            "label": "镜头停在海报和画着眼睛的告示前"
+          },
+          {
+            "start": 161,
+            "end": 173,
+            "label": "继续向前，转过弯看见 0 号牌"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-darkwood",
+    "title": "阴暗森林",
+    "titleEn": "Darkwood",
+    "year": 2017,
+    "releaseDate": "2017-08-17",
+    "yearNote": "按 Steam 正式版发行日收录，不计抢先体验阶段。",
+    "yearSourceUrl": "https://store.steampowered.com/app/274520/",
+    "genres": [
+      "生存建造",
+      "叙事冒险",
+      "动作",
+      "口碑精选"
+    ],
+    "tags": [
+      "黑暗森林",
+      "俯视角",
+      "听声辨位",
+      "生存恐怖",
+      "恐怖与心理",
+      "日夜循环",
+      "生存制作",
+      "据点防守"
+    ],
+    "mechanics": [
+      "扇形视野",
+      "白天拾荒",
+      "夜间设防",
+      "听声转向"
+    ],
+    "sourceLabel": "Push Square · 视野和照明如何制造压力",
+    "sourceUrl": "https://www.pushsquare.com/reviews/ps4/darkwood",
+    "url": "https://store.steampowered.com/app/274520/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "白天搜集木板、钉子和补给，赶在天黑前回屋。封窗、挪家具、留一条退路。入夜后听见异响，要决定守住眼前的门，还是转向背后的窗。",
+    "lesson": "俯视图让人记得屋里有几道门，角色只看得清面前那一片。转身能确认刚才的响声，也会让原本守住的方向落到视野外。只改朝向就能产生一次取舍。",
+    "criticNote": {
+      "label": "Destructoid ·《阴暗森林》评测",
+      "url": "https://www.destructoid.com/reviews/review-darkwood/",
+      "text": "Destructoid 的评测者觉得，听见障碍被撕开、举着武器等在门前的时刻尤其紧张。真正接战后，笨重的操作反而会打断那股紧张感。"
+    },
+    "designNote": {
+      "title": "已经能俯瞰整间屋子，怎么还会怕背后有东西？",
+      "sections": [
+        {
+          "heading": "把可见的房间和看得见的威胁分开",
+          "text": "先在俯视图上找出门窗，再观察角色转身时扇形视野的边缘。玩家知道背后有一条通道，却不能凭记忆判断此刻有没有东西穿过它。",
+          "sources": [
+            {
+              "label": "Push Square · 视野和照明如何制造压力",
+              "url": "https://www.pushsquare.com/reviews/ps4/darkwood"
+            },
+            {
+              "label": "New Game Network · 视线、声音与探索",
+              "url": "https://www.newgamenetwork.com/article/1771/darkwood-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让白天的一块木板改变夜里的站位",
+          "text": "搜集来的材料可以用来封窗，家具也能推到门边。堵掉一个入口，夜里就能把更多注意力分给另一边。白天回程时多绕的那段路，到晚上才知道值不值。",
+          "sources": [
+            {
+              "label": "Destructoid ·《阴暗森林》评测",
+              "url": "https://www.destructoid.com/reviews/review-darkwood/"
+            },
+            {
+              "label": "Steam ·《阴暗森林》",
+              "url": "https://store.steampowered.com/app/274520/"
+            }
+          ]
+        },
+        {
+          "heading": "把第一个警报交给听觉",
+          "text": "灯旁的玩家能先听见木板破裂，却未必能马上看清是谁进来。试着记下从第一声异响到看见目标的间隔。留出转身和判断的时间，才有机会做选择。",
+          "sources": [
+            {
+              "label": "Destructoid ·《阴暗森林》评测",
+              "url": "https://www.destructoid.com/reviews/review-darkwood/"
+            },
+            {
+              "label": "New Game Network · 视线、声音与探索",
+              "url": "https://www.newgamenetwork.com/article/1771/darkwood-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让看不见的威胁给人留下反应机会？",
+      "impact": "如果声音分不清方向，或者警报一响就受伤，转身搜寻会变成碰运气。手机外放时尤其难靠左右声道判断位置。",
+      "test": "同一间屋子试两轮，一轮只给方位声，另一轮让木门吱响、玻璃窗轻颤，静音时也保留颤动。统计玩家第一次转身朝对入口的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "灯塔三面窗",
+        "days": 1,
+        "keep": "转向能看清一个方向，也会丢掉另一个方向的信息。",
+        "change": "三条航道轮流起雾。船只用不同次数的闪光求助，手指点一扇窗，探照灯就转去引航。",
+        "build": "用一个圆盘、三个窗口和六艘小船。窗口边缘先闪信号，灯要照住船一秒才能送走它。",
+        "playtest": "安排两艘船前后半秒出现，观察玩家会不会先把第一艘送完，再回头寻找刚才的信号。"
+      },
+      {
+        "title": "漏雨的帐篷",
+        "days": 2,
+        "keep": "准备阶段的布置直接决定下一阶段要照管的地方。",
+        "change": "看天气图预判风向，用两张补丁堵住四处破口中的两处。雨下起来后只能拖一只桶接水。",
+        "build": "先做三张固定天气图，每轮准备十秒、接水二十秒。水滴落到地面前用布面鼓起预告。",
+        "playtest": "第二次给出相同风向，看看玩家是补最大破口，还是补相距最远、最难来回接的两个破口。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#101717",
+        "#2C3C3C",
+        "#7E805D",
+        "#DFCC92"
+      ],
+      "styles": [
+        "剪影光影",
+        "手绘插画"
+      ],
+      "composition": "一小圈暖光把人从冷色树林中分离，树枝从画面边缘伸进光区。屋里用门框和家具截断光，黑暗也有了清楚的形状。",
+      "motion": "站在原处转向，观察哪些树影始终不动，哪些细节刚进入亮区才出现。即使角色一步不走，画面里也会不断出现新信息。",
+      "solo": "画一间带两扇窗的小屋，在深色遮罩上挖出一块随手指转动的扇形。先用门框和两件方形家具试遮挡。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/274520/",
+      "sourceLabel": "Steam ·《阴暗森林》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274520/974ef982183c593dd9073a59bd5dcf9d41443065/ss_974ef982183c593dd9073a59bd5dcf9d41443065.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274520/5b6bdd5ebe2f4f0d816aa2e46c26325e88066fab/ss_5b6bdd5ebe2f4f0d816aa2e46c26325e88066fab.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274520/6c5c8b4f17815ace60251f53ac2d9c1789a9d7a1/ss_6c5c8b4f17815ace60251f53ac2d9c1789a9d7a1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274520/88dab96e18f03da43e75150ec043c8882010bf84/ss_88dab96e18f03da43e75150ec043c8882010bf84.1920x1080.jpg"
+      ],
+      "captions": [
+        "俯瞰夜色中的树林，孤身一人向右照出一片扇形区域",
+        "室内仅亮着一角，歪斜的家具把通往门口的亮区切开",
+        "背包、储物格和工作台并排展开，配方浮窗列出所需材料",
+        "打开的日记旁有分类标签，左页的黑白树影被密密的手写字围住"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274520/974ef982183c593dd9073a59bd5dcf9d41443065/ss_974ef982183c593dd9073a59bd5dcf9d41443065.1920x1080.jpg",
+    "pickStudy": {
+      "group": "恐怖与心理",
+      "order": 11,
+      "edition": "背后盲区 · 昼夜守屋",
+      "rule": "记住两个入口，再看角色转身。每确认一边的情况，另一边有多少时间不在视野里？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.9,
+      "count": 22917,
+      "positive": 21750,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/274520/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV19x41177uu",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV19x41177uu/",
+      "provider": "bilibili",
+      "creator": "没药作死江烽",
+      "title": "从上方看得见整片树林，为什么还要回头确认？",
+      "format": "第二天 · 林地探索 · 实机",
+      "segment": {
+        "start": 450,
+        "end": 480,
+        "cue": "盯住主角脚下的小亮圈，再看从那里伸出去的扇形。墙壁让扇面突然收窄，出去后草地又整片亮起来。短暂打开地图后，视线转回哪边，哪块地又暗了？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 450,
+            "end": 459,
+            "label": "从暗室往外走，窄光束被墙角切断"
+          },
+          {
+            "start": 459,
+            "end": 472,
+            "label": "扇形视野掠过草地，同一处从暗变亮"
+          },
+          {
+            "start": 472,
+            "end": 480,
+            "label": "打开地图再回到林地，视野跟着转向"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-slay-the-princess",
+    "title": "再见公主",
+    "titleEn": "Slay the Princess — The Pristine Cut",
+    "year": 2023,
+    "releaseDate": "2023-10-23",
+    "yearNote": "按 2023 年 PC 初版收录。条目参考 2024 年更新的 The Pristine Cut，原作含心理恐怖与暴力描写。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1989270/",
+    "genres": [
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "杀死公主",
+      "杀戮公主",
+      "弑杀公主",
+      "Slay the Princess",
+      "再见公主原始剪辑版",
+      "视觉小说",
+      "心理恐怖",
+      "恐怖与心理",
+      "多结局",
+      "不可靠叙述",
+      "文字冒险"
+    ],
+    "mechanics": [
+      "质疑旁白",
+      "选择行动",
+      "场景重访",
+      "多重内心独白"
+    ],
+    "sourceLabel": "Black Tabby Games · 开发者介绍与内容提示",
+    "sourceUrl": "https://blacktabbygames.itch.io/slay-the-princess",
+    "url": "https://store.steampowered.com/app/1989270/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "旁白催你走进林间小屋，声称只有杀死公主才能拯救世界。你能继续追问、选择要不要拿刀，也能听公主怎么说。再次走上同一条小路时，先前的决定会改变这次相遇。",
+    "lesson": "在见面之前先做一个小动作，之后再让对方回应你带来的态度。玩家发现一句招呼听起来不对劲，就有了重来一次、换种方式进门的理由。",
+    "criticNote": {
+      "label": "RPGFan ·《再见公主》原始剪辑版评测",
+      "url": "https://www.rpgfan.com/review/slay-the-princess-the-pristine-cut/",
+      "text": "RPGFan 指出，旁白会反复使用某些措辞。等玩家已经会接下一句时，作者才突然改写它。熟悉的台词只变几个字，就足以让人重新怀疑讲故事的人。"
+    },
+    "designNote": {
+      "title": "还没说第一句话，两人的关系怎么就变了？",
+      "sections": [
+        {
+          "heading": "先听命令，再找出谁在说话",
+          "text": "旁白把任务和后果一起交给你，可公主还没有开口。看第一组选项里，哪些会推进事情，哪些只是让旁白多解释一句。玩家可以从选择提问的方式开始表达怀疑。",
+          "sources": [
+            {
+              "label": "Black Tabby Games · 开发者介绍与内容提示",
+              "url": "https://blacktabbygames.itch.io/slay-the-princess"
+            },
+            {
+              "label": "RPGFan ·《再见公主》原始剪辑版评测",
+              "url": "https://www.rpgfan.com/review/slay-the-princess-the-pristine-cut/"
+            }
+          ]
+        },
+        {
+          "heading": "把一个态度藏在道具里",
+          "text": "屋内桌上的刀给出一个很具体的选择。拿走或者留下，都会影响接下来与公主的相遇。重看时只改这个动作，比较下楼时听到的第一句话和语气。",
+          "sources": [
+            {
+              "label": "RPGFan ·《再见公主》原始剪辑版评测",
+              "url": "https://www.rpgfan.com/review/slay-the-princess-the-pristine-cut/"
+            }
+          ]
+        },
+        {
+          "heading": "让不同声音争论同一件事",
+          "text": "经历改变后，主角脑海里会多出持不同立场的声音。它们各自解读眼前的事，最后的选择仍由玩家来做。试着把这些声音的建议逐一写下，看看哪些来自同一条证据。",
+          "sources": [
+            {
+              "label": "RPGFan ·《再见公主》原始剪辑版评测",
+              "url": "https://www.rpgfan.com/review/slay-the-princess-the-pristine-cut/"
+            },
+            {
+              "label": "Nintendo Life · 原始剪辑版评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/slay-the-princess-the-pristine-cut"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同一个场景反复出现时，怎样让玩家认出是哪次决定改变了它？",
+      "impact": "改动太少，玩家会把熟悉的开场一路跳过。一次换掉所有台词和布景，又容易让人误以为自己到了随机出现的新场景。",
+      "test": "固定三句开场和同一张背景，第二次只换一个称呼和一件桌上的物品。请玩家指出两处差别，并说明它们分别对应上轮的哪次选择。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "带伞赴约",
+        "days": 1,
+        "keep": "见面前做的一件小事，会改变对方的第一反应。",
+        "change": "天气预报说今晚有雨。你决定带一把伞、两把伞或空手出门，同行的人会据此猜测你准备一起走多远。",
+        "build": "一张车站插画，三种手持道具，三句开场和一个共同的告别选项。允许立刻重试。",
+        "playtest": "让玩家只换一件道具再选同一句告别，问他是从哪个称呼或动作发现关系变了。"
+      },
+      {
+        "title": "站长的第二版广播",
+        "days": 2,
+        "keep": "熟悉的句子被改掉一小段，会重新分配玩家的信任。",
+        "change": "两次列车进站之间，你可以帮一名乘客更正失物单。下一遍广播只替换一个词，决定该把包交给谁。",
+        "build": "做一张站台图、两位乘客、三条文字广播。让失物单的一个字段决定第二遍广播和乘客的回答。",
+        "playtest": "播放第二遍时不标红改动。观察玩家会否主动翻看第一次广播，再做交还决定。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#241E23",
+        "#594B50",
+        "#B9B3AE",
+        "#E7E4DC"
+      ],
+      "styles": [
+        "手绘插画",
+        "漫画风格",
+        "剪影光影"
+      ],
+      "composition": "林间小屋只亮着几扇窗，白色小路引向门口。切到地下室后，大片空墙与人物身上的亮部形成对照。",
+      "motion": "从侧面远景切到人物正面，观察两侧的文字。留给角色的台词和留给玩家的选项分列两边，人物的眼神正好落在中间。",
+      "solo": "用铅笔画一张门和一张人物半身像，另做两对眼睛、两种手势。第二次对话只换一个局部，让试玩者自己找出变化。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1989270/",
+      "sourceLabel": "Steam ·《再见公主》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1989270/ss_a21403e66530a55daf306332893ce6cfa3c76948.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1989270/ss_e703b1c4504bc117b73cf664146968237886a3fa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1989270/ss_d48a0403c8ce84a614120fa419109151f166fb40.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1989270/ss_2167394b90a99c33387b6c6cf45c2e6804f5f35f.1920x1080.jpg"
+      ],
+      "captions": [
+        "星空下的小屋窗口亮起，小路从前景拐向坡顶，旁白出现在下方",
+        "木屋两边都是窗，半开的门旁倒放着一件家具",
+        "地下室的石砖墙沿透视线伸远，公主坐在画面右侧",
+        "公主面对玩家，左边是她说的话，右边是可以选择的回答"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1989270/ss_a21403e66530a55daf306332893ce6cfa3c76948.1920x1080.jpg",
+    "pickStudy": {
+      "group": "恐怖与心理",
+      "order": 12,
+      "edition": "质疑旁白 · 重访小屋",
+      "rule": "把旁白说的和画面能证实的分成两列。第一次选行动时，你更信哪一列？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.4,
+      "count": 34285,
+      "positive": 33064,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1989270/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1sjyUYaELQ",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1sjyUYaELQ/",
+      "provider": "bilibili",
+      "creator": "猹的御用plane",
+      "title": "面对同一个人，为什么连沉默也像在表态？",
+      "format": "官方中文 · 地下室初遇 · 实机",
+      "segment": {
+        "start": 159,
+        "end": 189,
+        "cue": "先留意字幕上方是谁在说话。内心的声音、旁白和公主对眼前的事各有看法。右边出现回答列表时暂停，看哪几句是在说话，哪一项是直接做个动作。选完注意对方抬头的时机。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 159,
+            "end": 170,
+            "label": "同一张地下室画面，换了说话的人"
+          },
+          {
+            "start": 170,
+            "end": 176,
+            "label": "公主抬头，把问题留给玩家"
+          },
+          {
+            "start": 176,
+            "end": 189,
+            "label": "右侧出现多种回应，选择以后旁白接过叙述"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-satisfactory",
+    "title": "幸福工厂",
+    "titleEn": "Satisfactory",
+    "year": 2024,
+    "releaseDate": "2024-09-10",
+    "yearNote": "按 1.0 正式发售日收录。Steam 抢先体验始于 2020 年。",
+    "yearSourceUrl": "https://store.steampowered.com/app/526870/",
+    "genres": [
+      "模拟经营",
+      "生存建造",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "工厂与编程",
+      "自动化",
+      "传送带",
+      "输送带",
+      "流水线",
+      "第一人称建造",
+      "立体工厂",
+      "产能",
+      "开放世界",
+      "多人合作",
+      "FICSIT"
+    ],
+    "mechanics": [
+      "物料分流",
+      "多层布线",
+      "产能配平",
+      "工厂扩建"
+    ],
+    "sourceLabel": "PC Gamer ·《Satisfactory》评测",
+    "sourceUrl": "https://www.pcgamer.com/games/sim/satisfactory-review/",
+    "url": "https://store.steampowered.com/app/526870/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "把采矿机接到冶炼炉，再把铁锭分给不同的机器。刚刚够用的铁板和铁棒，一碰到要同时吃几种零件的装配机，就可能缺一样。你沿着传送带走回去，找出是哪一段供不上。",
+    "lesson": "跟着一块零件走，比打开报表更有意思。前方机器停了，身边的货却越排越密。转过弯看见另一条线空空荡荡，才明白这台机器一直在等另一种原料。",
+    "criticNote": {
+      "label": "PC Gamer ·《Satisfactory》评测",
+      "url": "https://www.pcgamer.com/games/sim/satisfactory-review/",
+      "text": "评测作者给铝厂加了一只储液罐，爬上去才发现远方能看见自己几十小时前建的厂。第一人称让玩家既能俯身检查一根管子，也能站在这根管子所属的建筑上回看自己的进度。"
+    },
+    "designNote": {
+      "title": "为什么在厂房里走一趟，就能找到扩建的理由？",
+      "sections": [
+        {
+          "heading": "找一台停着的机器",
+          "text": "装配机要凑齐一份配方才能开工。一边的材料已经堆到门口，另一边半天来一件。此时给满载的带子提速，出货量会变吗？先在脑中作个预测。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Satisfactory》评测",
+              "url": "https://www.pcgamer.com/games/sim/satisfactory-review/"
+            },
+            {
+              "label": "Steam ·《幸福工厂》",
+              "url": "https://store.steampowered.com/app/526870/"
+            }
+          ]
+        },
+        {
+          "heading": "给一条支路堵上出口",
+          "text": "普通分流器会把货送往还能接收的出口。等某条支路积满，其他支路分到的货会变多。试着分辨一条新线是真的供料不足，还是沿途几个料仓尚未装满。",
+          "sources": [
+            {
+              "label": "官方维基 · 传送带分流器",
+              "url": "https://satisfactory.wiki.gg/wiki/Conveyor_Splitter"
+            }
+          ]
+        },
+        {
+          "heading": "从地面走到二层",
+          "text": "在地面贴着机器排查接口，再走上平台俯视整排设备。布局既要让货物通过，也要给未来回厂维修的自己留一条能走、能看清的路。",
+          "sources": [
+            {
+              "label": "Steam ·《幸福工厂》",
+              "url": "https://store.steampowered.com/app/526870/"
+            },
+            {
+              "label": "PC Gamer ·《Satisfactory》评测",
+              "url": "https://www.pcgamer.com/games/sim/satisfactory-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "很多零件同时移动，怎样让人一眼看出堵在哪？",
+      "impact": "全场都在转时，玩家容易把最近的一截拥堵当成故障起点。只在角落给一个产量数字，也很难引导人回到缺料的接口。",
+      "test": "搭两条进料线，其中一条间歇断货。先让人看五秒，再给缺料口加一个空心零件轮廓。比较两版首次点对故障支路的人数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "早餐只差一片",
+        "days": 1,
+        "keep": "两条流水线必须同时到货。",
+        "change": "面包和奶酪在出口合成三明治。每次只能把唯一的加速夹挪到一条线上，持续三秒，十份订单后结算。",
+        "build": "画两条各六格的带子，每格最多一件。做两种固定出料间隔、一个拖动夹子和一只出餐盘。",
+        "playtest": "把两条线的速度在第五单悄悄对调，观察玩家能否从空位和挤压判断何时换线。"
+      },
+      {
+        "title": "楼上取件",
+        "days": 2,
+        "keep": "走近查接口，退后看整条路线。",
+        "change": "两层快递站共用一台升降机。点一下切换运货楼层，楼上装箱和楼下发车各有自己的节拍。",
+        "build": "用两条剖面走廊和一个升降格，画出下一辆车的进度。只做一分钟，最后数按时发走的包裹。",
+        "playtest": "让第二班车提前到，看看玩家会不会主动让升降机少装一件就下楼。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#EBA33F",
+        "#343E48",
+        "#59DAE5",
+        "#91AC7B"
+      ],
+      "styles": [
+        "科幻工业",
+        "风格化 3D"
+      ],
+      "composition": "橙黄外壳沿着厂房一字排开，深色传送带从机器下方穿出。机器重复得越整齐，拐弯处断掉的一截就越显眼。",
+      "motion": "建造时看半透明的蓝色连接预览，接好后再跟着铜色零件移动。亮色虚影和实体货物分别回答了能不能接、有没有货两个问题。",
+      "solo": "只画一个有黑色开口的橙色方盒。换三种带子走向，放几块等距小砖，让暂停时的密度差也能读出供货情况。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/526870/",
+      "sourceLabel": "Steam ·《幸福工厂》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/526870/ss_077e7ea98621faeb5b4a73ea0aaa91f41c6f66c9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/526870/ss_b1104309f1c22c85de6ad6c401e6d889411c14d2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/526870/ss_d3ae27c85447a7eadd25b567d321e480252b2ef9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/526870/ss_96ec2963bd53dce761c2c0126dee97209274e72c.1920x1080.jpg"
+      ],
+      "captions": [
+        "青蓝色带子预览接在橙色机器之间，相邻接口已经在送铜色零件",
+        "草地上的高塔伸出一条运矿线，浅色矿石从分岔口转向两边",
+        "从厂房上层望下去，两层橙色机器和几排传送带一目了然",
+        "暖色斜光落在成排的高大机器上，深红色物料沿传送带拐出一个直角"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/526870/ss_077e7ea98621faeb5b4a73ea0aaa91f41c6f66c9.1920x1080.jpg",
+    "pickStudy": {
+      "group": "工厂与编程",
+      "order": 13,
+      "edition": "第一人称布线",
+      "rule": "盯住一条满载的带子，顺着货走到下一台机器。先猜它缺什么，再检查另一处进料口。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.4,
+      "count": 241149,
+      "positive": 234778,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/526870/"
+    },
+    "video": {
+      "id": "BV1qc4EeuEzi",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1qc4EeuEzi/",
+      "provider": "bilibili",
+      "creator": "Mark416_",
+      "title": "怎么让一排机器接上同一条生产线？",
+      "format": "1.0 版 · 首批传送带 · 实机",
+      "segment": {
+        "start": 1760,
+        "end": 1790,
+        "cue": "先记住带箭头的端口在哪里。站在箱体上往下看，蓝色预览先拐弯再拉出直线。等到物料铺满带面，跟着一块板找到它要进的黑色开口。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1760,
+            "end": 1769,
+            "label": "走到设备侧面，再跳高查看相邻端口"
+          },
+          {
+            "start": 1769,
+            "end": 1780,
+            "label": "拖出转弯的带子，接着铺一段直线"
+          },
+          {
+            "start": 1780,
+            "end": 1790,
+            "label": "贴近带面，看金属板沿传送带排队"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dyson-sphere-program",
+    "title": "戴森球计划",
+    "titleEn": "Dyson Sphere Program",
+    "year": 2021,
+    "releaseDate": "2021-01-20",
+    "yearNote": "按 Steam 商店标出的抢先体验首日收录，资料核对时仍在抢先体验。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1366540/",
+    "releaseStatus": "抢先体验",
+    "genres": [
+      "模拟经营",
+      "策略",
+      "生存建造",
+      "口碑精选"
+    ],
+    "tags": [
+      "工厂与编程",
+      "国产",
+      "科幻",
+      "太空",
+      "自动化",
+      "星际物流",
+      "传送带",
+      "物流塔",
+      "太阳帆",
+      "星系",
+      "DSP",
+      "抢先体验"
+    ],
+    "mechanics": [
+      "星际运输",
+      "供需配对",
+      "行星产线",
+      "恒星工程"
+    ],
+    "sourceLabel": "PC Gamer · 行星与星际物流站指南",
+    "sourceUrl": "https://www.pcgamer.com/dyson-sphere-program-logistics-station-interstellar-logistics/",
+    "url": "https://store.steampowered.com/app/1366540/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "从一条把矿石送进熔炉的传送带做起，造出物流塔和运输船。发现另一颗星球有急缺的矿时，飞过去建分厂，约定两头谁供货、谁收货。等产线跨过行星，工厂才有能力围着恒星施工。",
+    "lesson": "最值得等的是第一艘船回来。刚刚还要亲自飞一趟的路，突然有一束光替你走完。它卸货后，几条停摆的生产线一齐开动，这次升级省下了多少事，玩家亲身体验过。",
+    "criticNote": {
+      "label": "bit-tech ·《戴森球计划》抢先体验评测",
+      "url": "https://www.bit-tech.net/reviews/gaming/pc/dyson-sphere-program-review/1/",
+      "text": "评测把跨星球运钛列为最有满足感的环节之一。挖矿、运送、分配都是玩家先前学过的动作，等一架架运输机自己动起来，才看得出这些动作能串成多大的网络。"
+    },
+    "designNote": {
+      "title": "怎样让人记住第一艘按时回来的运输船？",
+      "sections": [
+        {
+          "heading": "先走一次长路",
+          "text": "在出发星球把冶炼和装配接好，遇到原料短缺再去另一颗星球。玩家知道这条路要飞多远，也记得出发时哪一排机器正在等货。",
+          "sources": [
+            {
+              "label": "bit-tech ·《戴森球计划》抢先体验评测",
+              "url": "https://www.bit-tech.net/reviews/gaming/pc/dyson-sphere-program-review/1/"
+            },
+            {
+              "label": "Steam ·《戴森球计划》",
+              "url": "https://store.steampowered.com/app/1366540/"
+            }
+          ]
+        },
+        {
+          "heading": "站在两端各问一句",
+          "text": "矿区的星际物流站设为远程供应，消费端设为远程需求。运输船负责跨星球的路程，本地运输机负责星球上的接力。少改一个远近选项，同样的货就到不了预想中的地方。",
+          "sources": [
+            {
+              "label": "PC Gamer · 行星与星际物流站指南",
+              "url": "https://www.pcgamer.com/dyson-sphere-program-logistics-station-interstellar-logistics/"
+            }
+          ]
+        },
+        {
+          "heading": "让收货端先说话",
+          "text": "看过运载器离港，再看目的地传送带何时出现第一件货。若一船货在下一船到来前就被用光，给成品厂添机器只会拉长空等的时间。此时值得比较存量和到货间隔。",
+          "sources": [
+            {
+              "label": "PC Gamer · 行星与星际物流站指南",
+              "url": "https://www.pcgamer.com/dyson-sphere-program-logistics-station-interstellar-logistics/"
+            },
+            {
+              "label": "bit-tech ·《戴森球计划》抢先体验评测",
+              "url": "https://www.bit-tech.net/reviews/gaming/pc/dyson-sphere-program-review/1/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家离开工厂几分钟后，还能把停产和上游问题联系起来吗？",
+      "impact": "缺矿、漏设供应、船在路上都会让终点暂时没有货。若三种情况都只显示零，玩家只好飞回去挨个翻物流站。",
+      "test": "搭两座仓和一艘船。分别制造空仓、未配对、在途三种状况，下一版加来源和预计到达标记。比较玩家第一次排查时要切换几次地点。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "月背邮局",
+        "days": 1,
+        "keep": "先体验路远，再亲眼看到自动往返。",
+        "change": "两颗小月亮各有一袋邮件。第一趟要点两站亲自派送，之后能把刚才的路线交给一艘自动船。第三个站点马上开张。",
+        "build": "三只圆、两条弧线、一个发车按钮。每袋信倒数二十秒，一分钟内送到六袋就过关。",
+        "playtest": "记下玩家第一次看见船自己回来时，能否放下旧路线，转去照顾第三个站。"
+      },
+      {
+        "title": "下一班潮水",
+        "days": 2,
+        "keep": "用库存衔接两趟运输之间的空档。",
+        "change": "小岛每天两次涨潮才能通船。码头只能多盖一间仓库，或者把船舱加大一格。夜市每隔几秒用掉一筐鱼。",
+        "build": "画一条潮位曲线、一条航线和六个货格。做三组固定潮汐，夜市断供时留下时间刻度。",
+        "playtest": "把第二次潮水推迟几秒，观察玩家会优先扩哪一边，结算时能否指出第一筐鱼断在哪儿。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#102237",
+        "#63CDFA",
+        "#DFE8E8",
+        "#FBB94C"
+      ],
+      "styles": [
+        "科幻工业",
+        "风格化 3D",
+        "霓虹光效"
+      ],
+      "composition": "球面边缘留出一圈极亮的大气层，地面设备的竖线随曲面向两侧散开。镜头一拉远，整座工厂就成了星球上一小片发亮的纹理。",
+      "motion": "从地面仰望，推进器的冷光和远处恒星的暖光分开了近处和远处。把视野拉到太空，细长的航迹又能帮人找回刚才出发的位置。",
+      "solo": "用两枚圆盘加一条弧线试做航班。选中货船时同时点亮目的地和预计到达位置，缩小时只保留三处亮点。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1366540/",
+      "sourceLabel": "Steam ·《戴森球计划》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1366540/ss_475933730894ab89e3a8b961f8fc18399ee2a1df.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1366540/ss_602b6ca003277c4a70f63bd723a494a5558e1aee.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1366540/ss_1f699b2ba7ce5025064050cf5498f6a576b89d31.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1366540/ss_7b635ae1ca6d88b52fca183407f06cfd94850b26.1920x1080.jpg"
+      ],
+      "captions": [
+        "淡黄地表上几座圆形设施围成一簇，操作面板悬在右侧",
+        "从地面仰视，高塔之间的飞行器拖着蓝色尾焰升空",
+        "退到太空，行星右上方的密集建筑贴着蓝色大气边缘排开",
+        "金色恒星外已经搭出球形骨架，几块明亮的外壳正好显出它的曲率"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1366540/ss_475933730894ab89e3a8b961f8fc18399ee2a1df.1920x1080.jpg",
+    "pickStudy": {
+      "group": "工厂与编程",
+      "order": 14,
+      "edition": "跨星球供货",
+      "rule": "挑一个缺货的站点。假如所有运输船立即停飞，它靠现有库存还能坚持多久？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.4,
+      "count": 84465,
+      "positive": 82274,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1366540/"
+    },
+    "video": {
+      "id": "BV1LFy8YhES9",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1LFy8YhES9/",
+      "provider": "bilibili",
+      "creator": "笑笑meow",
+      "title": "工厂铺满整颗星球后，怎么找到缺料的那一站？",
+      "format": "黑雾版本 · 巡查星球物流 · 实机",
+      "segment": {
+        "start": 336,
+        "end": 366,
+        "cue": "先看冰面旁几座塔脚下的细线。视野一拉远，塔和机器变成环绕星球的条带。玩家点开一座塔，看看哪些物料的储量条已经满格，哪几格还空着。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 336,
+            "end": 346,
+            "label": "贴近地面看成排的物流塔和管线"
+          },
+          {
+            "start": 346,
+            "end": 354,
+            "label": "拉远到球面，对照沿纬线展开的厂区"
+          },
+          {
+            "start": 354,
+            "end": 366,
+            "label": "打开星际物流站，看五行物料的供需和库存"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-opus-magnum",
+    "title": "Opus Magnum",
+    "titleEn": "Opus Magnum",
+    "year": 2017,
+    "releaseDate": "2017-12-07",
+    "yearNote": "按 Steam 正式版日期收录。2019 年获得独立游戏节卓越设计奖。",
+    "yearSourceUrl": "https://store.steampowered.com/app/558990/",
+    "genres": [
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "工厂与编程",
+      "炼金术",
+      "炼金术士模拟器",
+      "编程解谜",
+      "机械臂",
+      "开放解法",
+      "时间轴",
+      "自动化",
+      "Zachtronics",
+      "IGF"
+    ],
+    "mechanics": [
+      "并行指令",
+      "避让碰撞",
+      "循环生产",
+      "多目标优化"
+    ],
+    "sourceLabel": "PC Gamer ·《Opus Magnum》评测",
+    "sourceUrl": "https://www.pcgamer.com/opus-magnum-review/",
+    "url": "https://store.steampowered.com/app/558990/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2019,
+        "category": "Excellence in Design",
+        "status": "winner",
+        "url": "https://igf.com/archive-2019/"
+      },
+      {
+        "event": "IGF",
+        "year": 2019,
+        "category": "Seumas McNally Grand Prize",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2019/"
+      }
+    ],
+    "core": "桌面给出原料和目标图案。你摆好机械臂、轨道和连接符文，把抓取、旋转、放下等指令排在同一条时间轴上。按下运行，看各行能不能合拍，把材料拼好送到出口，再重复做出下一件。",
+    "lesson": "第一台能用的机器往往有点笨。等它第三次抓起原料，你会突然看见一只手臂在空等，想回去把两条指令挤到同一拍。游戏把「做出来了」变成「能不能更漂亮」。",
+    "criticNote": {
+      "label": "PC Gamer ·《Opus Magnum》评测",
+      "url": "https://www.pcgamer.com/opus-magnum-review/",
+      "text": "评测提到，通关后的成绩分布会让人好奇其他玩家怎么能做得那么快。速度、造价和占地分别比较，肯多花钱的人可以追快，喜欢小巧机器的人也有自己的纪录。"
+    },
+    "designNote": {
+      "title": "一台已经能出货的机器，为什么还值得再改十遍？",
+      "sections": [
+        {
+          "heading": "横着读一条指令，竖着读一拍",
+          "text": "选一只机械臂，从左向右追到它放下材料的那格。再沿着这一列往下看，找到负责接手的另一只臂。两者错一拍，上一段正确的动作也可能白做。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Opus Magnum》评测",
+              "url": "https://www.pcgamer.com/opus-magnum-review/"
+            },
+            {
+              "label": "Steam ·《Opus Magnum》",
+              "url": "https://store.steampowered.com/app/558990/"
+            }
+          ]
+        },
+        {
+          "heading": "第一件过关，还要看第二件",
+          "text": "上一件刚离开出口时，下一件原料可能已经抵达。观察两条旋转路径共用的那格，先做一次短暂停顿，再试着换一个抓取方向。两种解法都能腾出地方，花的时间不同。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Opus Magnum》评测",
+              "url": "https://www.pcgamer.com/opus-magnum-review/"
+            }
+          ]
+        },
+        {
+          "heading": "先挑想打破的那一项纪录",
+          "text": "比较造价、占地和周期。让两只臂同时接力，通常得腾出第二个位置。拆掉其中一只，又可能要多跑几步。三个独立读数让每次修改的代价都看得见。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Opus Magnum》评测",
+              "url": "https://www.pcgamer.com/opus-magnum-review/"
+            },
+            {
+              "label": "GDC · 2019 年 IGF 卓越设计奖",
+              "url": "https://gdconf.com/article/igf-2020-inspiration-zachtronics-award-winning-opus-magnum/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "碰撞发生在转动的半途中，怎样让玩家马上知道该改哪一拍？",
+      "impact": "如果整台机器一撞就停，两个起点和终点都看似合理。玩家得猜哪只手先经过了同一处，试错很快会变成乱挪指令。",
+      "test": "安排两条交叉路径。第一版只停机，第二版保留发生冲突的两段弧线，并在时间轴上点亮对应指令。记录修好第一处冲突要改几格。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "双章快递",
+        "days": 1,
+        "keep": "两套动作按同一个节拍执行。",
+        "change": "快递箱每拍前进一格，左右两枚印章共用中间位置。脆品要先红后蓝，普通件只要蓝章。排好六拍后连续跑三箱。",
+        "build": "两行六格，每格点按切换盖章或休息。盖重了留下交叉墨迹，回放时逐列点亮。",
+        "playtest": "让两枚章在第二拍相撞，看看玩家能否只改一格就解决，第三箱还能否准时出货。"
+      },
+      {
+        "title": "省一盏灯",
+        "days": 2,
+        "keep": "同一结果允许几种互相冲突的高分。",
+        "change": "在小剧场给三位演员打追光。每盏灯每拍只能转向相邻位置。全员亮相后分开评最少灯数和最短演出。",
+        "build": "五个舞台点、三段固定走位、两个方向按钮，结算时把上一次的灯位叠在舞台上。",
+        "playtest": "第一关让两盏灯轻松通过，结算后观察玩家会不会为了省掉一盏主动改灯位。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#305655",
+        "#A48B61",
+        "#D2CDBC",
+        "#B66F93"
+      ],
+      "styles": [
+        "复古艺术",
+        "几何抽象"
+      ],
+      "composition": "墨绿色六角格像铺在桌上的旧毡布，金属圆盘和有色元素比底纹亮。工作区留出大片空地，底下一排浅色指令格把复杂运动拆成可以一列列阅读的节拍。",
+      "motion": "先看材料的颜色和相对位置，再看机械臂绕哪个支点旋转。把时间轴上的一处空白和上方短暂不动的夹爪对应起来，就能读懂「等一拍」。",
+      "solo": "用圆盘和短棍画一只手臂，给夹头留个缺口表示朝向。让时间轴和转动共用一个计时器，单步播放时保留上一拍的淡色轮廓。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/558990/",
+      "sourceLabel": "Steam ·《Opus Magnum》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/558990/ss_e395f88a023ad623f64a622d343eee17e1e6ea9d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/558990/ss_92c30b0f0d8737cfe8c0b70364bbb3712e2bdd43.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/558990/ss_b699747de6a3335040160f7fc4af3b5158981b43.1920x1080.jpg"
+      ],
+      "captions": [
+        "机械臂围住浅色元素，正下方几行短指令互相错开",
+        "白色和绿色元素排成长链向右延伸，装配动作集中在最左侧",
+        "两条黑色横轨上下错开，橙色元素排成紧凑的斜线",
+        "内置小游戏「西格玛花园」把六角格铺进浅色棋盘，左侧保留人物对话"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/558990/ss_e395f88a023ad623f64a622d343eee17e1e6ea9d.1920x1080.jpg",
+    "pickStudy": {
+      "group": "工厂与编程",
+      "order": 15,
+      "edition": "机械臂编程",
+      "rule": "只盯一只夹爪放下材料的瞬间。若把接手的那只臂提前一拍，两条路径会在哪里撞上？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.2,
+      "count": 6229,
+      "positive": 6054,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/558990/"
+    },
+    "video": {
+      "id": "BV11a4y1Y7Sy",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV11a4y1Y7Sy/",
+      "provider": "bilibili",
+      "creator": "七海镜",
+      "title": "怎么让一只机械臂按谱干活？",
+      "format": "炼金编程 · 实机",
+      "segment": {
+        "start": 955,
+        "end": 985,
+        "cue": "从底下排满的一行指令看起。运行后盯住中央圆轴和上方那一格，短臂转过去，原料的颜色一拍一拍在变。再回看下方经过的指令，试着找出下一次抓取前，机械臂在哪一步回到原位。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 955,
+            "end": 961,
+            "label": "读一行指令"
+          },
+          {
+            "start": 961,
+            "end": 972,
+            "label": "追着圆轴看转向"
+          },
+          {
+            "start": 972,
+            "end": 985,
+            "label": "等同一格再次变色"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-rimworld",
+    "title": "边缘世界（环世界）",
+    "titleEn": "RimWorld",
+    "year": 2018,
+    "releaseDate": "2018-10-17",
+    "yearNote": "按 PC 1.0 正式版归档。Steam 简中名为《边缘世界》，玩家也常称《环世界》。",
+    "yearSourceUrl": "https://store.steampowered.com/app/294100/",
+    "genres": [
+      "模拟经营",
+      "生存建造",
+      "策略",
+      "口碑精选"
+    ],
+    "tags": [
+      "城市与聚落",
+      "环世界",
+      "边缘世界",
+      "Rim World",
+      "殖民地模拟",
+      "居民分工",
+      "故事生成",
+      "AI 叙事",
+      "工作优先级",
+      "生存",
+      "沙盒"
+    ],
+    "mechanics": [
+      "任务优先级",
+      "居民需求",
+      "随机事件",
+      "角色关系"
+    ],
+    "sourceLabel": "RimWorld Wiki · 工作分配",
+    "sourceUrl": "https://rimworldwiki.com/wiki/Work",
+    "url": "https://store.steampowered.com/app/294100/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "落难者要在陌生星球上盖房、种地、过冬。你可以划出储物区、指定要建的墙、安排工作优先级。谁先去干哪一件，还要看这些人会做什么、身体怎么样，以及眼下能不能走到那里。",
+    "lesson": "一张空床可以讲出整场事故。看护的人倒下了，原定修房的人赶来照料，饭桌又少了一个做饭的人。玩家记住的是某个人在某一天为什么缺席，下次分工时便会多留一名替补。",
+    "criticNote": {
+      "label": "PC Gamer ·《RimWorld》评测",
+      "url": "https://www.pcgamer.com/rimworld-review/",
+      "text": "评测欣赏开局人物背景能引出古怪又有趣的亲属关系，也批评日常社交有时只留下一行平淡的记录。要让玩家记住一个人，可以看看他的缺席会让聚落里的哪件事停下来。"
+    },
+    "designNote": {
+      "title": "如果把最忙的那个人抽走，哪件事会最先停下来？",
+      "sections": [
+        {
+          "heading": "先列工作，再数有几个人能做",
+          "text": "角色的经历会限制他愿意做的事。开局先数有几个人能种地、做饭、照料伤员。一位样样精通的居民既解决了问题，也可能成了几个岗位同时依赖的人。",
+          "sources": [
+            {
+              "label": "Steam ·《边缘世界（环世界）》",
+              "url": "https://store.steampowered.com/app/294100/"
+            },
+            {
+              "label": "PC Gamer ·《RimWorld》评测",
+              "url": "https://www.pcgamer.com/rimworld-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把搬运调到最高会怎样",
+          "text": "手动分工中，1 级最优先，4 级最低，同级任务从左往右排。让厨师先搬运再做饭，可能出现田里收获很多，餐桌上却一直没有成品的情况。",
+          "sources": [
+            {
+              "label": "RimWorld Wiki · 工作分配",
+              "url": "https://rimworldwiki.com/wiki/Work"
+            }
+          ]
+        },
+        {
+          "heading": "用一场意外检查安排",
+          "text": "聚落运转稳定时，暴风雨或袭击会制造一批更迫切的工作。看谁离开原来的岗位，谁能补上。等眼前的危险退去，再回去看那间没人顾得上建的房子。",
+          "sources": [
+            {
+              "label": "Steam ·《边缘世界（环世界）》",
+              "url": "https://store.steampowered.com/app/294100/"
+            },
+            {
+              "label": "PC Gamer ·《RimWorld》评测",
+              "url": "https://www.pcgamer.com/rimworld-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "角色自己做决定时，玩家怎么知道他为什么没去干活？",
+      "impact": "不能做、排在别的事后面、走不过去，画面上都像同一块空工位。若原因藏在三个面板里，玩家很难从失误学会安排。",
+      "test": "让同一间厨房先后遇到厨师外出搬货和门口被堵。给候选人显示「上一项工作」与「到达路线」两种提示，记录玩家第一次能否选对解决办法。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "三人灯塔",
+        "days": 1,
+        "keep": "一个人离岗会把麻烦留给另一个人。",
+        "change": "守塔、煮饭、修船各需一人。三人里只有一人会修灯，一场风雨每晚随机吹坏一件东西。先画出替班顺序，再一口气跑完整夜。",
+        "build": "三张带技能图标的人物牌、三个工位、十二拍时间条。每次换岗用一条线连起离开的岗位和新岗位。",
+        "playtest": "让唯一会修灯的人兼任厨师，看看玩家在第二晚会不会先备饭再把他派上塔。"
+      },
+      {
+        "title": "临时乐团",
+        "days": 2,
+        "keep": "事后可以追溯到每个角色当时的选择。",
+        "change": "演出前有六件杂活，四位乐手各有一件不愿干的事。你只能调整任务顺序，谁离舞台最近，谁先上台。",
+        "build": "准备四枚头像和三间房。九十秒后开演，结算按时间回放每位迟到者走过的路。",
+        "playtest": "安排两个同技能但偏好不同的人，问玩家能否指出第一次迟到是从哪次换活开始的。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#764A37",
+        "#C89143",
+        "#90A06C",
+        "#70829B"
+      ],
+      "styles": [
+        "卡通造型",
+        "微缩景观"
+      ],
+      "composition": "俯视地图用深色墙线把住处、农田和仓库分开。人物只有简短的身体轮廓，衣服、发色和名字承担了辨认个体的工作。夜里的暖光又把屋内和野外分成两层。",
+      "motion": "找一个从仓库出发的小人。门一开、人物转向、地上的物品少了一组，这些细节能让你从很远的镜头判断谁在搬东西、谁被叫走了。",
+      "solo": "把角色画成有发型的圆头棋子。搬运时在头顶显示一件货，停下时标出目的地，让玩家能用一眼扫过三个人的状态。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/294100/",
+      "sourceLabel": "Steam ·《边缘世界（环世界）》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/1e3a2734b23daaa4eb60ea33dd87806aa65e0c8f/ss_1e3a2734b23daaa4eb60ea33dd87806aa65e0c8f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/a6158c5cef23ac8157b37dd3eb17f3c2d2649e93/ss_a6158c5cef23ac8157b37dd3eb17f3c2d2649e93.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/71f1f380e10d46e7355469b93ec60dcd81af03c6/ss_71f1f380e10d46e7355469b93ec60dcd81af03c6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/b509c42ec00bde9422e7a87cab7c8bb1b884915f/ss_b509c42ec00bde9422e7a87cab7c8bb1b884915f.1920x1080.jpg"
+      ],
+      "captions": [
+        "左侧岩石和动物散在野地，右侧亮灯的房间外排着几片耕地",
+        "雪地和聚落里暖色的房间分成明暗两片，一道狭长通道从下方延伸出来",
+        "基地里走廊连通几间堆放物资的房间，右端的是三块蓝色太阳能板",
+        "火线在树林里围成一圈，中央的几间小屋还看得见轮廓"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/1e3a2734b23daaa4eb60ea33dd87806aa65e0c8f/ss_1e3a2734b23daaa4eb60ea33dd87806aa65e0c8f.1920x1080.jpg",
+    "pickStudy": {
+      "group": "城市与聚落",
+      "order": 16,
+      "edition": "分工与意外",
+      "rule": "选一名忙着奔走的居民，先猜他下一站要去哪里。假如他被叫走，哪份工作会先积压？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.9,
+      "count": 214086,
+      "positive": 209488,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/294100/"
+    },
+    "video": {
+      "id": "BV15G4y1P7ig",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV15G4y1P7ig/",
+      "provider": "bilibili",
+      "creator": "爱盘点的阿松",
+      "title": "什么人适合做饭，什么地能用来种菜？",
+      "format": "基地运营 · 实机",
+      "segment": {
+        "start": 716,
+        "end": 746,
+        "cue": "先看左侧被选中居民的技能表。讲到烹饪和食物中毒，镜头越过营地移向田地，玩家又选中一株作物查生长条件。把这两张表连起来看，一顿饭得经过哪些人和哪些地块？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 716,
+            "end": 727,
+            "label": "查看居民技能"
+          },
+          {
+            "start": 727,
+            "end": 738,
+            "label": "从基地找向农田"
+          },
+          {
+            "start": 738,
+            "end": 746,
+            "label": "点开作物查条件"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-frostpunk",
+    "title": "冰汽时代",
+    "titleEn": "Frostpunk",
+    "year": 2018,
+    "releaseDate": "2018-04-24",
+    "yearNote": "按初代 PC 版首发日期收录，观察的是围绕能量塔建设城市的玩法。",
+    "yearSourceUrl": "https://store.steampowered.com/app/323190/",
+    "genres": [
+      "生存建造",
+      "模拟经营",
+      "策略",
+      "口碑精选"
+    ],
+    "tags": [
+      "城市与聚落",
+      "冰汽时代1",
+      "蒸汽朋克",
+      "末世",
+      "城市建造",
+      "资源调度",
+      "供暖",
+      "社会生存",
+      "希望",
+      "不满",
+      "能量塔"
+    ],
+    "mechanics": [
+      "热区规划",
+      "劳动力分配",
+      "限时承诺",
+      "法典选择"
+    ],
+    "sourceLabel": "Gamepressure · 供热图与城市建设",
+    "sourceUrl": "https://www.gamepressure.com/frostpunk/general-tips/z5a12a",
+    "url": "https://store.steampowered.com/app/323190/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2019,
+        "category": "Narrative",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2019"
+      }
+    ],
+    "core": "在极寒里围着燃煤的能量塔盖房，派人采煤、打猎、建造。人手有限，调工人去补一种库存，另一处就可能停工。你还要决定签什么法令、答应居民什么，以及能否在期限前兑现。",
+    "lesson": "把一笔木材留给明天的工厂，今天就有人没地方睡。只要你曾答应安置他们，屏幕上的倒计时就会一直提醒你，眼前这座更高效的工厂是拿什么换来的。",
+    "criticNote": {
+      "label": "PC Gamer ·《Frostpunk》评测",
+      "url": "https://www.pcgamer.com/frostpunk-review/",
+      "text": "评测作者发现，自己盯着希望和不满的时间比看库存还长。多派人采煤可以撑过寒夜，可一旦让人加班，这次增产就会在居民的反应里留下代价。"
+    },
+    "designNote": {
+      "title": "同一块木材，为什么许过诺之后就不敢花了？",
+      "sections": [
+        {
+          "heading": "先在热力图上找最冷的屋子",
+          "text": "把日常街景切换成温度视图，先找远离中心的建筑。扩大能量塔的供热范围和在偏远街道加一处蒸汽枢纽，会把温暖分给不同的人。",
+          "sources": [
+            {
+              "label": "Gamepressure · 供热图与城市建设",
+              "url": "https://www.gamepressure.com/frostpunk/general-tips/z5a12a"
+            }
+          ]
+        },
+        {
+          "heading": "看看补煤的人从哪儿来",
+          "text": "把一个人派去采煤，可能就少了一个打猎的人。结算时记下煤多了多少，再看有多少人没吃上饭。资源之间的竞争通过一个人今天去哪儿工作显现出来。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Frostpunk》评测",
+              "url": "https://www.pcgamer.com/frostpunk-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把许下的承诺算进预算",
+          "text": "居民要求住处时，答应下来就多了一道期限。原本随时可以推迟的住宅突然排到钢厂前面。只看仓库里的木材，会漏掉已经承诺给居民的那部分。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《Frostpunk》评测",
+              "url": "https://www.pcgamer.com/frostpunk-review/"
+            },
+            {
+              "label": "BAFTA · 2019 年叙事奖提名",
+              "url": "https://www.bafta.org/awards/games/?award-year=2019"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "当代价要到几个小时后才出现，玩家还能说出原因吗？",
+      "impact": "居民在今晚抱怨，根源却是早上调走了工人。若只在结果发生时弹一句警告，人们很容易以为游戏在随机惩罚自己。",
+      "test": "给两组人同样的八小时寒潮。第二组调班时能预览晚间煤量和失约的住户。结算时让他们指出愿意撤回哪一条命令，并说明理由。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雪夜末班车",
+        "days": 1,
+        "keep": "明确答应过的事会改变资源价值。",
+        "change": "末班车只剩四格电。每到一站都能答应下一站有人上车，却要在取暖和多开一站之间分电。",
+        "build": "一条五站线路、两只电表、三张乘客票。每站只做一个决定，结算展示兑现了哪张票。",
+        "playtest": "让第三站突然降温。比较先接受乘客承诺和只看座位数时，玩家把电花在哪儿。"
+      },
+      {
+        "title": "移动炉火",
+        "days": 2,
+        "keep": "一圈有限的热量要照顾不同地点。",
+        "change": "夜市有三排摊位和一辆炭火车。按住一处就往那里推，移动也花时间。熄灯前尽可能让每排都卖出第一碗汤。",
+        "build": "九个摊位各有温度条，火车只能沿中间通道走。做两轮九十秒的寒风，停靠过的摊位保温数秒。",
+        "playtest": "第二轮把中排改成保温更好的陶锅，观察玩家会不会主动减少停靠次数。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#23415E",
+        "#ACC9DC",
+        "#F39949",
+        "#352D2E"
+      ],
+      "styles": [
+        "写实风格",
+        "末世写实",
+        "微缩景观"
+      ],
+      "composition": "橙红炉火在大面积蓝灰雪地中成为圆心，街道沿半径伸出去。站在高处很容易看出城市摊开有多远，也就容易猜到哪一圈房子正在挨冻。",
+      "motion": "切进热力图，烟雾和夜色让位给成片的冷暖色。回到街景后再追踪雪地里的脚印，刚才一块冷色区域又变成居民每天要走的路。",
+      "solo": "画三圈小屋和一盏会呼吸的橙灯。给离灯最远的窗户加冰边，用一个按钮切换街景与供暖范围，测试不用数字能否找到冷点。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/323190/",
+      "sourceLabel": "Steam ·《冰汽时代》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/ss_710aea3085400765ce450261ecb405ab1207552c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/ss_9f89445fe1e07acc39d3537037f33eb90ad5834e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/ss_03fc3089daf0785e3bf34b32c385e80defefaeb4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/ss_7828d395f976c49ecc7ffd6b54e691dd215359db.1920x1080.jpg"
+      ],
+      "captions": [
+        "工业温室亮出白色轮廓，右侧展开用工面板，能量塔在左侧雪地里发光",
+        "热力图中，中央炉塔和几处分散的橙红色热区隔着成片的蓝色建筑",
+        "饥饿引发居民抗议，几个回应选项排列在手提灯火的一家人旁边",
+        "高处俯看覆雪的聚落，弧形街巷之间密布橙色灯火"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/ss_710aea3085400765ce450261ecb405ab1207552c.1920x1080.jpg",
+    "pickStudy": {
+      "group": "城市与聚落",
+      "order": 17,
+      "edition": "供暖与承诺",
+      "rule": "先看一眼煤和食物，再看希望与不满。找一个能让其中一项变好、却会拖累另一项的决定。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 92.7,
+      "count": 116378,
+      "positive": 107931,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/323190/"
+    },
+    "video": {
+      "id": "BV1Ep411f7Ay",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Ep411f7Ay/",
+      "provider": "bilibili",
+      "creator": "飞麦菌",
+      "title": "第一批人该去哪里挖煤？",
+      "format": "新家 · 高难度 · 实机",
+      "segment": {
+        "start": 282,
+        "end": 312,
+        "cue": "看右边煤堆面板的用工数字，再扫一眼右下角还剩多少人。把人分出去，雪地上就从能量塔向几处资源点踩出了线。最后切到科技树，想想下一项研究能帮哪条路少跑几个人。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 282,
+            "end": 290,
+            "label": "找能量塔旁的资源点"
+          },
+          {
+            "start": 290,
+            "end": 307,
+            "label": "对照在岗和空闲人数"
+          },
+          {
+            "start": 307,
+            "end": 312,
+            "label": "转到科技树看下一步"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dorfromantik",
+    "title": "筑梦颂",
+    "titleEn": "Dorfromantik",
+    "year": 2022,
+    "releaseDate": "2022-04-28",
+    "yearNote": "按 PC 正式版日期归档。2021 年 3 月 25 日开放抢先体验，同年入围 IGF 最佳学生游戏。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1455840/",
+    "genres": [
+      "休闲",
+      "解谜",
+      "策略",
+      "口碑精选"
+    ],
+    "tags": [
+      "城市与聚落",
+      "六边形",
+      "田园",
+      "地形拼图",
+      "板块放置",
+      "放松",
+      "风景拼贴",
+      "村庄",
+      "火车",
+      "河道",
+      "IGF"
+    ],
+    "mechanics": [
+      "旋转拼接",
+      "地形连片",
+      "目标补牌",
+      "完美匹配"
+    ],
+    "sourceLabel": "Game Informer ·《Dorfromantik》评测",
+    "sourceUrl": "https://gameinformer.com/review/dorfromantik/falling-into-place",
+    "url": "https://store.steampowered.com/app/1455840/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2021,
+        "category": "Best Student Game",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2021/"
+      }
+    ],
+    "core": "在经典模式中，从牌堆顶拿一块六边形地景，转个方向，接到已有地图旁。把麦田连到风车、把村庄接到指定大小，完成任务就能补充地块。牌堆一空，这幅田园图也就画完了。",
+    "lesson": "好位置有两种。一个正好补齐任务需要的最后一片田，另一个能让小河穿过村子，在湖边拐出一个漂亮的弯。落子后船真的会从那里经过，玩家看到了自己为风景放弃的那几分换来了什么。",
+    "criticNote": {
+      "label": "Game Informer ·《Dorfromantik》评测",
+      "url": "https://gameinformer.com/review/dorfromantik/falling-into-place",
+      "text": "评测作者很喜欢看小船沿自己拼出的曲折河道航行。限定城镇大小的任务给了落子方向，等一片地形长成，静静看模型里的交通运转也成了一种奖励。"
+    },
+    "designNote": {
+      "title": "同一块地转一格，明天还能往哪里接？",
+      "sections": [
+        {
+          "heading": "先数要照顾的边",
+          "text": "把手里的地块分别移到地图边缘和三面被围的凹口。前者只要看一两条接缝，后者可能同时照顾麦田、村庄和树林。先想想下回合还有没有这样合适的一块。",
+          "sources": [
+            {
+              "label": "Steam ·《筑梦颂》",
+              "url": "https://store.steampowered.com/app/1455840/"
+            },
+            {
+              "label": "Steam 社区攻略 · 任务与完美拼接",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3584885514"
+            }
+          ]
+        },
+        {
+          "heading": "看一次牌堆重新变高",
+          "text": "经典模式中，任务完成能补地块。六条边都与邻居完美匹配，也会带来额外地块。牌堆见底时，赶紧完成一处任务和留下一个容易补齐的空位，价值就有了差别。",
+          "sources": [
+            {
+              "label": "Steam ·《筑梦颂》",
+              "url": "https://store.steampowered.com/app/1455840/"
+            },
+            {
+              "label": "Steam 社区攻略 · 任务与完美拼接",
+              "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3584885514"
+            }
+          ]
+        },
+        {
+          "heading": "把路线当作另一种结算",
+          "text": "一条水道可以为了接高分位置而走，也可以为了绕过一座小村庄而转弯。落子后看船经过哪里，原本几个孤立的漂亮地块就成了一段能跟着看的旅程。",
+          "sources": [
+            {
+              "label": "Game Informer ·《Dorfromantik》评测",
+              "url": "https://gameinformer.com/review/dorfromantik/falling-into-place"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让没拼好的边被看见，又不把风景变成满屏警告？",
+      "impact": "每条接缝都高亮会冲淡地貌的色块。若预览太轻，玩家落下后才发现田地断开，往往已看不出哪一下旋转出了错。",
+      "test": "准备一个只有两种朝向能接成整片田的凹口。比较所有边都描线和只在旋转时闪一下吻合边，记录落子前能否预判连片范围。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "九块小河",
+        "days": 1,
+        "keep": "放好的一条路会有小东西经过。",
+        "change": "只给九片田和一只纸船。每放三片，纸船沿河漂一次。让它在第三次漂流时经过两座风车和一盏灯。",
+        "build": "做直道、弯道、河口三种六角片，点一下旋转，点空地落下。航行只沿连通的边走。",
+        "playtest": "比较每次落子就显示连通分和每三步真的放船，看看哪版更容易让人自愿多绕一个弯。"
+      },
+      {
+        "title": "窗前四季",
+        "days": 2,
+        "keep": "给下一块地留一条边。",
+        "change": "从一扇窗看出去，每次只能种一块花田。两种颜色相邻会在次日开出第三色，凑齐订单便多得两袋种子。",
+        "build": "十二格固定花圃，三色卡和五袋种子。预览相邻结果，白天结束时统一开花。",
+        "playtest": "让玩家先看下一袋种子的颜色，再遮住重玩。观察是否会特地留下中间那格做两次配色。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#E9BBBF",
+        "#E0A448",
+        "#4D774F",
+        "#99C9C8"
+      ],
+      "styles": [
+        "微缩景观",
+        "低多边形",
+        "风格化 3D"
+      ],
+      "composition": "树木和屋顶被归成一簇一簇的色块，金黄农田夹在深绿林地之间。没有铺到的区域只留柔和底色，整张地图的边界像一幅还没拼完的桌面模型。",
+      "motion": "转动手里那片地，看田埂与林缘能否接成连续轮廓。落下后河道里的小船会替玩家描出路线，缩远时也看得出哪条水系已经相通。",
+      "solo": "先做六角底板、两团树冠和一间红顶小屋。用色块检查远看时的边界，把动画预算留给唯一一艘在地图上穿行的小船。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1455840/",
+      "sourceLabel": "Steam ·《筑梦颂》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455840/ss_a49e5fcc5301e8a05a1da7ce233a5377cf680e98.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455840/ss_5388583373f0895184a83c4db492e6f6dff5af2d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455840/ss_7ea026a23427e733f6aa3b88bd1f06c1ad465852.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455840/ss_9784fc1bd96a71b0a4b840740fe0b0387d69cfab.1920x1080.jpg"
+      ],
+      "captions": [
+        "粉色底面上，一小片湖水把村子和树林隔开，右下角还剩一叠板块",
+        "橙黄的田块沿着弯曲水道展开，林间和村边能看见白色任务标记",
+        "俯看一圈层层围合的田野与树林，中间的水面又围出一座小岛",
+        "偏冷的深色树林铺满山谷，浅色河流蛇行到远处的湖面"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455840/ss_a49e5fcc5301e8a05a1da7ce233a5377cf680e98.1920x1080.jpg",
+    "pickStudy": {
+      "group": "城市与聚落",
+      "order": 18,
+      "edition": "六边形地景拼接",
+      "rule": "看玩家旋转一块地。猜猜哪个方向能多接一片田，哪个方向会给下一条河留出入口。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.5,
+      "count": 27657,
+      "positive": 26690,
+      "scope": "全部语言",
+      "date": "2026-12-30",
+      "source": "https://store.steampowered.com/app/1455840/"
+    },
+    "video": {
+      "id": "BV15B4y1A7Bv",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV15B4y1A7Bv/",
+      "provider": "bilibili",
+      "creator": "一只大梦里",
+      "title": "为什么越铺，手里的地块反而越多？",
+      "format": "早期版本 · 拼图 · 实机",
+      "segment": {
+        "start": 197,
+        "end": 227,
+        "cue": "先盯右下角的余量，田地旁连续出现对勾，牌堆从五十多块涨到七十左右。接着看村庄边缘留的空位，最后镜头推向水面，试放河块时又有一个目标亮起了对勾。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 197,
+            "end": 210,
+            "label": "看田块任务结算"
+          },
+          {
+            "start": 210,
+            "end": 222,
+            "label": "给村庄接上新房"
+          },
+          {
+            "start": 222,
+            "end": 227,
+            "label": "用水路试出对勾"
+          }
+        ]
+      }
+    }
   }
 ]
