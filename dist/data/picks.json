@@ -20737,5 +20737,2484 @@
         ]
       }
     }
+  },
+  {
+    "id": "ref-toem",
+    "title": "TOEM：摄影冒险",
+    "titleEn": "TOEM: A Photo Adventure",
+    "year": 2021,
+    "releaseDate": "2021-09-17",
+    "yearNote": "按 Steam 原作正式发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1307580/",
+    "genres": [
+      "休闲",
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "取景与观察",
+      "TOEM",
+      "摄影冒险",
+      "手绘",
+      "黑白",
+      "拍照解谜",
+      "小镇旅行",
+      "Something We Made"
+    ],
+    "mechanics": [
+      "切入取景器",
+      "拍照交差",
+      "收集印章",
+      "相册回看"
+    ],
+    "sourceLabel": "Push Square · 两种视角里的小镇",
+    "sourceUrl": "https://www.pushsquare.com/reviews/ps5/toem",
+    "url": "https://store.steampowered.com/app/1307580/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Debut Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/debut-game/"
+      },
+      {
+        "event": "IGF",
+        "year": 2022,
+        "category": "Excellence in Audio",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2022/"
+      }
+    ],
+    "core": "在一座座黑白小镇里接委托，举起相机，从自己站的位置去找人、动物或藏起来的小东西。把合适的照片交给委托人，收够印章就能搭下一班车。",
+    "lesson": "俯视时用房屋和路口找站位，举起相机后用眼前的遮挡找答案。两种视角各留一点看不全的地方，玩家自然会放下相机挪两步，再举起来试试。",
+    "criticNote": {
+      "label": "Nintendo Life ·《TOEM》评测",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/toem",
+      "text": "Nintendo Life 的评测者发现，任务对照片拍得漂不漂亮很宽容，自己却依然会为了构图多花一点时间。相册里以后还看得见这张照片，交差就有机会变成留念。"
+    },
+    "designNote": {
+      "title": "已经拍到目标了，为什么还想再退半步？",
+      "sections": [
+        {
+          "heading": "先找到一个可能看得见的位置",
+          "text": "走路时能俯看小镇，拍照时视线回到人物眼前。先从街区全貌猜想哪条缝隙后可能有人，再从取景器里核对。猜错了，挪一步就有新信息。",
+          "sources": [
+            {
+              "label": "Push Square · 两种视角里的小镇",
+              "url": "https://www.pushsquare.com/reviews/ps5/toem"
+            }
+          ]
+        },
+        {
+          "heading": "让相机也能引起反应",
+          "text": "除了拉近、自拍，相机还有能发出声响的附件。先观察一个角落原有的样子，试一次喇叭，再看谁做出了反应。快门之前那一下也能参与解题。",
+          "sources": [
+            {
+              "label": "坦佩雷大学 PlayLab · 相机工具与解谜",
+              "url": "https://blogs.tuni.fi/playlab/game-reviews/toem-a-wholesome-photo-adventure/"
+            }
+          ]
+        },
+        {
+          "heading": "把任务验收和照片去留分开",
+          "text": "拿到印章说明照片交代清楚了事情。再翻一次相册，看你舍不得删的是完成委托的照片，还是碰巧抓到的小表情。两种动机可以共用一颗快门。",
+          "sources": [
+            {
+              "label": "Push Square · 两种视角里的小镇",
+              "url": "https://www.pushsquare.com/reviews/ps5/toem"
+            },
+            {
+              "label": "Nintendo Life ·《TOEM》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/toem"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "取景判定怎样既允许自由构图，又能让玩家读懂为什么这张不算？",
+      "impact": "只认画面正中会把所有人训练成同一种拍法。只要碰到目标就通过，又会让无意间拍到的一角提前解掉谜题。",
+      "test": "在一条小巷里安排三种站位，分别能看见整只猫、被花盆挡住的半只猫和一截尾巴。试拍前请人预测哪些算数，再比较按中心距离和按可见区域判定时的误解次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "合影差一位",
+        "days": 1,
+        "keep": "移动站位能让原来藏在背景里的角色进入画面。",
+        "change": "广场上的三位乐手不肯挪窝。玩家沿半圆轨道滑动相机，借商店橱窗里的倒影把三人拍进同一张照片。",
+        "build": "画三层横向错动的剪影、两根灯柱和一块镜面。拖动调整视角，松手拍照，三张脸都露出来就能寄出明信片。",
+        "playtest": "先不提示有镜子。看玩家第一次在玻璃上看到半张脸时，会不会停下来反向微调。"
+      },
+      {
+        "title": "屋顶鸟报",
+        "days": 2,
+        "keep": "拍照前主动制造一件小事，让环境给出反应。",
+        "change": "三座屋顶都有鸟。点不同的晾衣绳会扬起床单，露出或惊动一只鸟。报纸只要一张两只鸟同时探头的照片。",
+        "build": "用三张屋顶图、两个探头时长和一颗快门。先做三回合委托，把拍过的照片排成一张可以翻回去看的小报。",
+        "playtest": "观察第二局是连续乱按还是会先后拉动两根绳。若时机太难读，让鸟从探头到缩回多停一拍。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#252529",
+        "#757678",
+        "#BEC2C1",
+        "#F4F3EE"
+      ],
+      "styles": [
+        "手绘插画",
+        "微缩景观",
+        "极简艺术"
+      ],
+      "composition": "黑白场景靠轮廓、留白和灰阶分层。斜俯视里很小的人物，到了取景器中会和路边的招牌、树干争同一个位置。",
+      "motion": "举起相机前先记住人物朝向。切入近景的一刻，找一件前后都看得见的东西，用它校准目标应该出现在左边还是右边。",
+      "solo": "同一组黑白纸片画两个排列版本，远景把道路展开，近景把人物和树干叠在一起。先测能否认出这是同一个街角，再做转场。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1307580/",
+      "sourceLabel": "Steam ·《TOEM：摄影冒险》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307580/ss_3c5c560a2627d6d35f69a138ec3159517c662e44.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307580/ss_88ec5d56ccceb942d8baa5f56481d254db78c398.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307580/ss_dfeeaf5b6eb5d45930fc931edf83d450841e0c82.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307580/ss_cd84bdb07d977d53a96a2df759eea04fcd3f37f6.1920x1080.jpg"
+      ],
+      "captions": [
+        "俯看黑白村落，顺着房屋之间的空隙找路",
+        "举起相机，街角换成了眼前的取景框",
+        "印章落在收集页上，刚才帮过的忙有了记录",
+        "楼房挤在一起的城镇，试着从轮廓中分辨前后"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307580/ss_3c5c560a2627d6d35f69a138ec3159517c662e44.1920x1080.jpg",
+    "pickStudy": {
+      "group": "取景与观察",
+      "order": 103,
+      "edition": "举起相机 · 重新站位",
+      "rule": "先在俯视图里选一个站位，再看进入取景器后什么被挡住了。若只允许向左或向右挪一步，你会选哪边？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 99.1,
+      "count": 10738,
+      "positive": 10642,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1307580/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1TN411Y78o",
+      "page": 2,
+      "url": "https://www.bilibili.com/video/BV1TN411Y78o/?p=2",
+      "provider": "bilibili",
+      "creator": "迷路的黑叶子",
+      "title": "俯视图看得一清二楚，为什么还要举相机？",
+      "format": "摄影挑战 · 森林 · 实机",
+      "segment": {
+        "start": 461,
+        "end": 491,
+        "cue": "答应摄影挑战后，走过小屋和围栏。先在俯视图里猜站在哪里合适，举起相机时，树、石头和草地忽然有了前后关系。收起相机再看自己实际站了多远。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 461,
+            "end": 474,
+            "label": "接下摄影挑战"
+          },
+          {
+            "start": 474,
+            "end": 484,
+            "label": "绕小屋寻找位置"
+          },
+          {
+            "start": 484,
+            "end": 491,
+            "label": "切进取景器看遮挡"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-alba-a-wildlife-adventure",
+    "title": "阿尔芭：野生动物探险",
+    "titleEn": "Alba: A Wildlife Adventure",
+    "year": 2020,
+    "releaseDate": "2020-12-11",
+    "yearNote": "按 Steam 正式发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1337010/",
+    "genres": [
+      "休闲",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "取景与观察",
+      "阿尔芭",
+      "阿尔巴",
+      "野生动物冒险",
+      "自然观察",
+      "生态保护",
+      "海岛",
+      "摄影",
+      "ustwo games",
+      "阿尔芭与野生动物",
+      "阿尔芭：野生动物冒险"
+    ],
+    "mechanics": [
+      "用手机辨认动物",
+      "修复栖息地",
+      "补全图鉴",
+      "收集居民签名"
+    ],
+    "sourceLabel": "Destructoid · 岛民的请求与动物摄影",
+    "sourceUrl": "https://www.destructoid.com/reviews/review-alba-a-wildlife-adventure/",
+    "url": "https://store.steampowered.com/app/1337010/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "British Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Family",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Game Beyond Entertainment",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      }
+    ],
+    "core": "来小岛过暑假的阿尔芭想保住一片自然保护区。举起手机拍下野生动物，把图鉴里的空格补起来。发现有些鸟迟迟不来，就试试捡走垃圾、修好鸟屋，再把新拍到的照片拿给居民看。",
+    "lesson": "让玩家先看见一处空荡荡的水边，再亲手把它变成值得拍照的地方。清理动作做完了，动物什么时候来、从哪里出现，又是另一段值得停下来观察的时间。",
+    "criticNote": {
+      "label": "Game Informer ·《阿尔芭》评测",
+      "url": "https://gameinformer.com/review/alba-a-wildlife-adventure/alba-a-wildlife-adventure-review-a-good-deed",
+      "text": "Game Informer 的评测者对清掉垃圾后鸭群落回水面的场面印象很深。不过图鉴里鸟类占得太多，后半程的新鲜感也有所下降。做一个小版本时，可以先让三种动物有三种明显不同的出场方式。"
+    },
+    "designNote": {
+      "title": "举起手机之前，玩家为什么愿意先把水边收拾干净？",
+      "sections": [
+        {
+          "heading": "给图鉴里的缺口一个去处",
+          "text": "岛民会想看特定动物的照片。先挑一条请求，再把地点缩到岸边、镇上或山坡。给目标一点生活习性的暗示，就有理由沿不同路线走一趟。",
+          "sources": [
+            {
+              "label": "Destructoid · 岛民的请求与动物摄影",
+              "url": "https://www.destructoid.com/reviews/review-alba-a-wildlife-adventure/"
+            }
+          ]
+        },
+        {
+          "heading": "把环境的回应留在原地",
+          "text": "清走垃圾或者修好破损设施，能让一些动物重新出现。比较动作前后的同一处背景，最先发生变化的是水边的空地，还是从远处飞来的东西？",
+          "sources": [
+            {
+              "label": "Game Informer ·《阿尔芭》评测",
+              "url": "https://gameinformer.com/review/alba-a-wildlife-adventure/alba-a-wildlife-adventure-review-a-good-deed"
+            }
+          ]
+        },
+        {
+          "heading": "拍清楚之后还有人想看",
+          "text": "有些动物会停一会儿，有些在移动中才拍得到。照片除了补全记录，也能满足居民的请求、争取签名。回城时，玩家会记得这张照片本来打算给谁。",
+          "sources": [
+            {
+              "label": "Destructoid · 岛民的请求与动物摄影",
+              "url": "https://www.destructoid.com/reviews/review-alba-a-wildlife-adventure/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "动物出现得太快像领奖，太慢又会让人以为清理没有作用。",
+      "impact": "玩家清完垃圾往往立即转身去下一处。若动物等他离开后才出现，保护环境和拍到新物种之间的关系就很难被发现。",
+      "test": "同一池塘做两版，清理后都等三秒再让鸭子出现。第二版先给一圈水纹和一声远处的叫声。比较玩家主动停留、回头找和成功举起相机的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "楼顶饮水站",
+        "days": 1,
+        "keep": "先改变环境，再等动物用自己的动作回应。",
+        "change": "屋顶只有一碗水和一把遮阳伞。小鸟怕晒，松鼠怕开阔地，蝴蝶喜欢靠近花。挪动两件物品，拍齐三位访客。",
+        "build": "一张屋顶图、三个落脚点、三种出现条件。拖完先给影子或摇晃的叶片，访客停留三秒，点一下拍照。",
+        "playtest": "让玩家给最后一种访客提前摆好场地。若只在来回乱拖，先给它一个试探靠近又退开的动作。"
+      },
+      {
+        "title": "给爷爷的三张照片",
+        "days": 2,
+        "keep": "拍到什么由委托人想看什么决定。",
+        "change": "三封旧信各记着岛上一件事。有人记得桥下的鱼，有人记得站在屋顶的鸟。同一只动物换个地点，照片的意思也变了。",
+        "build": "一座桥、两间屋、两只循环移动的动物。以主体加背景地标判定内容，只保留三张照片，拖到对应信封上寄出。",
+        "playtest": "让玩家先说这张照片准备寄给谁，再按快门。若总在拍完后试信封，把旧信中的地标提前放到取景框边。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#65ACCF",
+        "#8CB762",
+        "#F0CE8B",
+        "#CB6747"
+      ],
+      "styles": [
+        "低多边形",
+        "风格化 3D"
+      ],
+      "composition": "山坡和村镇用大块明亮色彩划分方向，水边的草丛则在局部留下遮挡。取景时，一个小小的移动轮廓就能从中跳出来。",
+      "motion": "先观察动物停下、再度移动之前的动作。角色举起手机花的时间和动物停留的时间相差多少，决定了是从容观察还是匆忙追逐。",
+      "solo": "同一只鸟先做停、啄食和飞走三种姿势。背景树叶只在附近有动物时轻轻动一下，把有限的动画用在提示观察方向上。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1337010/",
+      "sourceLabel": "Steam ·《阿尔芭：野生动物探险》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1337010/ss_042f8b0fd51f97b7e09d0e9e658c22b3304b0a2a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1337010/ss_64c4f9dddee83635ad4b8ce2c5a961dcd7269784.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1337010/ss_36f4c381c6c034debd6509832fe8951ae8b003f6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1337010/ss_7825153f6e71a6fcc3df12160e5871a3c8db51b6.1920x1080.jpg"
+      ],
+      "captions": [
+        "站在山坡上看地形，先选下一处要去的地方",
+        "手机取景框里，目标从周围景物中被单独框出来",
+        "镇上的建筑和街道把活动范围分成不同区域",
+        "湿地的水边与草丛适合停下来寻找小动物"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1337010/ss_042f8b0fd51f97b7e09d0e9e658c22b3304b0a2a.1920x1080.jpg",
+    "pickStudy": {
+      "group": "取景与观察",
+      "order": 104,
+      "edition": "修复栖息地 · 等待来客",
+      "rule": "选一处看似空荡的地方。记录收拾完以后第一个让你想回头的细节，再看动物真正出现时你是否已经举起了手机。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.9,
+      "count": 7013,
+      "positive": 6863,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1337010/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1f24y1v7ZV",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1f24y1v7ZV/",
+      "provider": "bilibili",
+      "creator": "金色的葡萄仔",
+      "title": "照片里有鸟，为什么还不能入册？",
+      "format": "海滩 · 野鸟图鉴 · 实机",
+      "segment": {
+        "start": 185,
+        "end": 215,
+        "cue": "举起手机，先把遮阳伞旁边那只鸟放进画面。注意上方提示它太小，跟上目标、调好构图后，照片才变成写着鸟名的图鉴。下一只又藏在什么地方？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 185,
+            "end": 198,
+            "label": "在海滩找鸟"
+          },
+          {
+            "start": 198,
+            "end": 207,
+            "label": "根据太小的提示调构图"
+          },
+          {
+            "start": 207,
+            "end": 215,
+            "label": "比对图鉴再换目标"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-moncage",
+    "title": "笼中窥梦",
+    "titleEn": "Moncage",
+    "year": 2021,
+    "releaseDate": "2021-11-15",
+    "yearNote": "按 Steam 商店所列正式发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1195290/",
+    "genres": [
+      "解谜",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "取景与观察",
+      "国产独立游戏",
+      "视错觉",
+      "错位拼接",
+      "立方体",
+      "空间解谜",
+      "Optillusion",
+      "无字叙事"
+    ],
+    "mechanics": [
+      "旋转立方体",
+      "跨面拼接",
+      "对齐后联动",
+      "收集照片"
+    ],
+    "sourceLabel": "机核 · Optillusion 谈立方体和色块的设计",
+    "sourceUrl": "https://www.gcores.com/articles/159378",
+    "url": "https://store.steampowered.com/app/1195290/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "拖动一个透明立方体，每个面都通向不同的房间。先找两处轮廓相似的东西，再旋转到它们正好接起来的角度。原来分属两个世界的物件，突然可以合力做完一件事。",
+    "lesson": "第一次拼好时，让玩家在画面上看懂两件东西长得像。第二次再让他预测它们连上以后会怎样动。图形关系熟悉了，谜题就可以继续问用途、方向和先后顺序。",
+    "criticNote": {
+      "label": "机核 ·《笼中窥梦》体验与主创访谈",
+      "url": "https://www.gcores.com/articles/143976",
+      "text": "机核的体验作者提到，最早靠相似轮廓就能上手，后来需要想象两件物品的动作怎样接在一起。即使借助提示走完流程，照片拼起来的往事仍留下了可以自己解释的地方。"
+    },
+    "designNote": {
+      "title": "两条线对齐的一刻，怎样让人看懂下一步会发生什么？",
+      "sections": [
+        {
+          "heading": "先让两个世界有一处共同轮廓",
+          "text": "开发团队谈到，他们用可精确控制的纯色块来处理光影和形状。把一处机械轮廓和相邻面的物件放到同一条边上看，哪些细节必须一致，哪些纹理反而会妨碍判断？",
+          "sources": [
+            {
+              "label": "机核 · Optillusion 谈立方体和色块的设计",
+              "url": "https://www.gcores.com/articles/159378"
+            }
+          ]
+        },
+        {
+          "heading": "把对齐变成一次交接",
+          "text": "先找两段能拼起来的形状，再想刚才卡住的动作缺了哪一环。一个物件给出方向，另一个接下运动，玩家能在放手之前先在脑中演一遍。",
+          "sources": [
+            {
+              "label": "机核 ·《笼中窥梦》体验与主创访谈",
+              "url": "https://www.gcores.com/articles/143976"
+            }
+          ]
+        },
+        {
+          "heading": "让照片给物件补上来历",
+          "text": "不同场景里的照片把零散的生活片段串了起来。解开机关之后，再回头认一件已经见过的普通物品。它第一次出现时负责指路，后来还可能指向一段记忆。",
+          "sources": [
+            {
+              "label": "机核 ·《笼中窥梦》体验与主创访谈",
+              "url": "https://www.gcores.com/articles/143976"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "旋转差一点就能对上时，怎样帮手指收尾，又不把解谜变成等系统自动吸附？",
+      "impact": "太苛刻会让猜对答案的人怀疑自己。容差太宽，随手把立方体转过一圈也可能误打误撞过关。",
+      "test": "先让试玩者说出准备接哪两段，再给同一对轮廓三档角度容差。分别记录已经说对却没接上的次数和完全没预料到的成功次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "过街水管",
+        "days": 2,
+        "keep": "画面上连起来的两件东西能真的传递运动。",
+        "change": "街道两侧的雨棚分别画在两张可滑动的明信片上。拖到合适高度，屋檐滴水就能落到另一张图的花盆里。",
+        "build": "只做左右两层剪纸和三个出水口。拖动时画一小滴预览水，松手放出整串水珠，依次浇醒三盆花。",
+        "playtest": "把两条看起来都能接的边放在一起。看玩家会不会先看坡度和流向，再判断该选哪条。"
+      },
+      {
+        "title": "影子接班",
+        "days": 1,
+        "keep": "先找相似的轮廓，再猜它能接住什么动作。",
+        "change": "左半边是一间木工房，右半边是一座钟楼。转动灯光，把工房里工具的影子借给缺了指针的钟，赶在报时前指对时间。",
+        "build": "画三件工具的剪影，滑动控制影子的角度和长度。先让玩家自由对齐，再出两道只有特定长短能满足的报时题。",
+        "playtest": "第一次只给钟面，不画虚线。若玩家猜到了影子的用途却对不准，扩大最后几度的吸附范围。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#3A545F",
+        "#859EA0",
+        "#CC8763",
+        "#E6D5AF"
+      ],
+      "styles": [
+        "微缩景观",
+        "低多边形",
+        "几何抽象"
+      ],
+      "composition": "立方体棱线同时切开几个空间。每一面都有自己的色调，靠近接缝的物件却需要共享轮廓和明暗，才能在某一刻读成整体。",
+      "motion": "旋转时盯住接缝的一端，等另一端靠近。注意物件开始运动的时刻，最好能分清是对齐触发了动作，还是刚好转到了另一幕。",
+      "solo": "先用两个正交视图画相邻房间，只保留一条共同边。把关键轮廓的宽度和颜色统一，用鼠标拖动模拟对齐，全程不用搭完整立方体。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1195290/",
+      "sourceLabel": "Steam ·《笼中窥梦》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1195290/ss_36dd95fe3a8111795634fbeb58bc6a124a792f93.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1195290/ss_30523917105969a59d5f62b14e6a727b93f318e2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1195290/ss_28fdc6d5586009e9171c115655580ddd80e0a000.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1195290/ss_24300418ec8a59a2e8d0878178f467f88b2d04be.1920x1080.jpg"
+      ],
+      "captions": [
+        "立方体露出相邻几面，各自通向不同的景象",
+        "机械部件的直线和圆弧提示了可能对上的形状",
+        "从一间小屋开始，寻找延伸到画面边缘的物件",
+        "照片把一个瞬间单独留下，给眼前的布景添了来历"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1195290/ss_36dd95fe3a8111795634fbeb58bc6a124a792f93.1920x1080.jpg",
+    "pickStudy": {
+      "group": "取景与观察",
+      "order": 105,
+      "edition": "跨面取景 · 接通机关",
+      "rule": "先遮住立方体的一面，猜另一半需要补什么。两面刚对齐时暂停，预测下一件会动的东西，再放开看结果。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 92.2,
+      "count": 5172,
+      "positive": 4771,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1195290/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1QL4y1v7cF",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1QL4y1v7cF/",
+      "provider": "bilibili",
+      "creator": "ZN的独立游戏世界",
+      "title": "自行车轮翻过一个面，会变成哪件机器的一部分？",
+      "format": "立方体 · 车轮 · 实机",
+      "segment": {
+        "start": 224,
+        "end": 254,
+        "cue": "先认清顶面自行车轮的圆弧。看完中间的照片，留意转动立方体时弧线怎样贴到另一面。视角摆平，刚才看起来毫不相干的两件东西就有了同一个底座。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 224,
+            "end": 233,
+            "label": "认清顶面的轮子"
+          },
+          {
+            "start": 233,
+            "end": 246,
+            "label": "插入照片再回到立方体"
+          },
+          {
+            "start": 246,
+            "end": 254,
+            "label": "沿圆边看两面接合"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-townscaper",
+    "title": "城镇叠叠乐",
+    "titleEn": "Townscaper",
+    "year": 2021,
+    "releaseDate": "2021-08-26",
+    "yearNote": "按 2021 年 8 月 26 日结束抢先体验、推出正式版的日期收录。",
+    "yearSourceUrl": "https://www.gamespress.com/uk-UA/Oskar-Stalberg-Raw-Furys-Townscaper-Is-Now-Officially-Available-on-Nin",
+    "genres": [
+      "休闲",
+      "模拟经营",
+      "极简操作",
+      "口碑精选"
+    ],
+    "tags": [
+      "小镇与布置",
+      "城镇建造",
+      "城镇叠叠乐",
+      "建筑玩具",
+      "海边小镇",
+      "程序化生成",
+      "自由建造",
+      "Oskar Stålberg"
+    ],
+    "mechanics": [
+      "点按增删",
+      "不规则网格",
+      "邻接变形",
+      "围合成花园"
+    ],
+    "sourceLabel": "Game Developer · Oskar Stålberg 解释花园如何生成",
+    "sourceUrl": "https://www.gamedeveloper.com/game-platforms/how-townscaper-works-a-story-four-games-in-the-making",
+    "url": "https://store.steampowered.com/app/1291340/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "选一种颜色，点水面铺一格地基，再点上去就是房子。相邻的积木会彼此适应，生出楼梯、连廊和屋顶。平地最后一处缺口合上，空地还可能变成花园。没有预算和关卡，要盖多大由你决定。",
+    "lesson": "让大结果可以预料，让小装饰留点意外。玩家学会怎么围出院子后，下一次就能主动造一座花园，至于石墙怎样拐、树丛长在哪里，仍然值得凑近看。",
+    "criticNote": {
+      "label": "PC Gamer ·《城镇叠叠乐》评测",
+      "url": "https://www.pcgamer.com/townscaper-review/",
+      "text": "PC Gamer 发现，虽然没有逐级解锁的建筑清单，自己摸清楼梯、拱门和花园是怎样长出来的，已经很有满足感。晾衣绳、窗灯和落在屋顶的海鸥，又让空城看起来有人住。"
+    },
+    "designNote": {
+      "title": "只会放下一格、拿走一格，怎么能盖出这么多不同的地方？",
+      "sections": [
+        {
+          "heading": "让底板先画出弯巷",
+          "text": "不规则网格把直着点下去的一排房子带向不同角度。观察一段沿岸长街，先看它在哪儿偏了一点，再看屋顶和巷口怎样跟着转弯。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《城镇叠叠乐》评测",
+              "url": "https://www.pcgamer.com/townscaper-review/"
+            }
+          ]
+        },
+        {
+          "heading": "最后一块墙改变整块空地",
+          "text": "开发者以花园举例，边缘需要贴着墙，合适的平面被彻底围住后，才有机会拼出完整花园。把最后一格拆掉再补回去，最容易读懂这个条件。",
+          "sources": [
+            {
+              "label": "Game Developer · Oskar Stålberg 解释花园如何生成",
+              "url": "https://www.gamedeveloper.com/game-platforms/how-townscaper-works-a-story-four-games-in-the-making"
+            }
+          ]
+        },
+        {
+          "heading": "保留能复现的规律",
+          "text": "大范围的结果可以稳定出现，细小装饰允许变化。试着在隔壁盖两座大小相同的院落，再只改一处转角或一种墙面颜色，比较哪部分跟着重排。",
+          "sources": [
+            {
+              "label": "Game Developer · Oskar Stålberg 解释花园如何生成",
+              "url": "https://www.gamedeveloper.com/game-platforms/how-townscaper-works-a-story-four-games-in-the-making"
+            },
+            {
+              "label": "PC Gamer ·《城镇叠叠乐》评测",
+              "url": "https://www.pcgamer.com/townscaper-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "落下一块砖，旁边有多少东西同时变化才算刚好？",
+      "impact": "一片街区同时重排，玩家很难看出自己改了什么。只改刚放下的一格，又没有建筑彼此接合的惊喜。",
+      "test": "先做一块三乘三的院落。一版补墙后整片立即刷新，另一版先接上墙角，再从缺口处向内铺草。问第一次看到花园的人能不能在隔壁主动造出第二座。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "灯会最后一段线",
+        "days": 1,
+        "keep": "合上最后一个缺口时，整个区域一起回应。",
+        "change": "四乘四的街巷里挂灯笼。点屋檐接线，任意一圈闭合，圈里的摊位就依次开灯。有限的灯线要照到尽量多的摊位。",
+        "build": "先做十六个路口，点两端连边。用从外围寻找空地的办法判断哪里被围住，亮灯从新边开始顺次传开。",
+        "playtest": "能圈住第一家后，玩家会不会主动让两个圈共用一条边？若没人尝试，提前摆两间相邻摊位。"
+      },
+      {
+        "title": "拆一块看海",
+        "days": 2,
+        "keep": "拿走一格和放下一格同样有趣。",
+        "change": "沿海公寓挡住了住户的视野。每拆一格，空隙两边会长出阳台。让五户都能看到海，又要保留足够多的房间。",
+        "build": "做一张六列四层的侧视格图。只允许拆每列最上面一格，拆后重算邻居阳台和通向海面的视线。",
+        "playtest": "先让人预测拆完哪一家能看见海。若答案总和游戏不同，就让窗边出现一条被挡住的视线。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#789EA7",
+        "#F4DCB7",
+        "#C65E46",
+        "#3A5268"
+      ],
+      "styles": [
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "composition": "海面留白把陆地轮廓完整托出来，屋顶色块负责区分街坊。近看是门窗和墙角，拉远后还读得出哪里是主街、哪里是小院。",
+      "motion": "盯着落点旁边的旧房子。新砖放下时，最有趣的变化常出现在隔壁，原来的屋顶变成道路，墙角又长出一级楼梯。",
+      "solo": "把四条边是否接邻居画成十六种平面轮廓。先用拼接产生街道和内院，最后才给角落随机加花盆与路灯。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1291340/",
+      "sourceLabel": "Steam ·《城镇叠叠乐》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1291340/ss_989ff1808d9416c7b22da3e16ee54874697b1cea.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1291340/ss_fcd697b91c82dfd151954070ce20bda18fcb6475.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1291340/ss_62b79af5ca542ddc946df86d1ee8c1abbe9bfc97.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1291340/ss_ef8284a0132ff40e34d4a87c4c122070458091c8.1920x1080.jpg"
+      ],
+      "captions": [
+        "建筑沿着小岛向上叠出高低错落的轮廓",
+        "连续的沿水房屋像一段长墙，屋顶仍有变化",
+        "弯曲巷道穿过建筑之间，转角处能看见不同的接法",
+        "入夜后从窗户的亮光重新看一遍建筑密度"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1291340/ss_989ff1808d9416c7b22da3e16ee54874697b1cea.1920x1080.jpg",
+    "pickStudy": {
+      "group": "小镇与布置",
+      "order": 106,
+      "edition": "增删一格 · 围出花园",
+      "rule": "找一个还差一格就封闭的院落。补上再拆掉那一格，看哪些变化能稳定重现，哪些只给这座院子留了一点个性。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.6,
+      "count": 20170,
+      "positive": 19286,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1291340/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1Xy4y127CB",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Xy4y127CB/",
+      "provider": "bilibili",
+      "creator": "像素熊猫",
+      "title": "小房子连成片，哪些地方会自己变化？",
+      "format": "建造实机剪辑 · 海岛 · 实机",
+      "segment": {
+        "start": 11,
+        "end": 41,
+        "cue": "这段把几种造型剪在一起。先看底层留空的拱门，再看高塔边的低屋怎么收顶。最后从上往下看，弯弯曲曲的屋顶圈起绿地，同一套积木也能有不同的街道。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 11,
+            "end": 21,
+            "label": "观察拱门的空位"
+          },
+          {
+            "start": 21,
+            "end": 34,
+            "label": "比较高塔和低屋"
+          },
+          {
+            "start": 34,
+            "end": 41,
+            "label": "俯视围合后的绿地"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-tiny-bookshop",
+    "title": "小小书店",
+    "titleEn": "Tiny Bookshop",
+    "year": 2025,
+    "releaseDate": "2025-08-07",
+    "yearNote": "按 Steam 正式发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2133760/",
+    "genres": [
+      "模拟经营",
+      "休闲",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "小镇与布置",
+      "书店经营",
+      "房车",
+      "真实书目",
+      "海滨小镇",
+      "选书",
+      "Neoludic Games"
+    ],
+    "mechanics": [
+      "选择营业地点",
+      "书架配货",
+      "主题装饰",
+      "按需荐书"
+    ],
+    "sourceLabel": "Nintendo Life · 书摊地点、选书与装饰效果",
+    "sourceUrl": "https://www.nintendolife.com/reviews/switch-eshop/tiny-bookshop",
+    "url": "https://store.steampowered.com/app/2133760/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "把流动书店开到海边、咖啡馆旁或赶集的街口。先往有限的书架里填不同类别的书，再用摆件吸引对某类题材感兴趣的人。遇到想请你推荐一本书的顾客，就得从现货中挑一本说得过去的。",
+    "lesson": "摆件可以替店主说话。一个打字机或骷髅摆在柜台上，就会让人预期这里有什么书。先让玩家自己挑喜欢的店面风格，再让前来询问的顾客检验书架接不接得住。",
+    "criticNote": {
+      "label": "卫报 ·《小小书店》评测",
+      "url": "https://www.theguardian.com/games/2025/aug/11/tiny-bookshop-review",
+      "text": "《卫报》的评测者会拿现实中的阅读经验给人荐书，也碰到过自认合适的小说未被游戏认可。推荐错的代价很轻，让人还有兴致接着猜下一位客人的口味。"
+    },
+    "designNote": {
+      "title": "把一台打字机放到书摊上，为什么下一次进货会不同？",
+      "sections": [
+        {
+          "heading": "营业前先选今天会遇见谁",
+          "text": "不同地点和日期会带来不同摆摊机会。先想象海边游客与赶集顾客各会停下来翻什么，再用书架上实际剩下的空位调整进货。",
+          "sources": [
+            {
+              "label": "Nintendo Life · 书摊地点、选书与装饰效果",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/tiny-bookshop"
+            }
+          ]
+        },
+        {
+          "heading": "让装饰改变需求",
+          "text": "打字机能吸引对经典文学有兴趣的人，骷髅会带动犯罪题材的销售机会。只换掉一个摆件，先别改书架，看看哪一排开始卖得更快。",
+          "sources": [
+            {
+              "label": "Nintendo Life · 书摊地点、选书与装饰效果",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/tiny-bookshop"
+            }
+          ]
+        },
+        {
+          "heading": "给单个客人挑一本具体的书",
+          "text": "整天的销售可以按类别观察，主动来问的人却有更具体的要求。此时看的是书名和内容简介。一本你恰好读过的书，会把日常经验直接带进游戏。",
+          "sources": [
+            {
+              "label": "Nintendo Life · 书摊地点、选书与装饰效果",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/tiny-bookshop"
+            },
+            {
+              "label": "卫报 ·《小小书店》评测",
+              "url": "https://www.theguardian.com/games/2025/aug/11/tiny-bookshop-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家按自己的阅读经验挑了一本书，系统不同意时怎么解释？",
+      "impact": "兴趣往往横跨题材。只显示推荐失败，玩家很难分清是没读懂请求、暂时缺货，还是这本书在游戏里的分类和预期不同。",
+      "test": "写六本虚构书和三句顾客需求，每本容许两种题材。失败后让顾客只说一句缺的条件。看玩家第二次会不会换一本满足该条件的书，并能解释第一次为何也觉得合理。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "旧书摊只摆六本",
+        "days": 1,
+        "keep": "店面装饰会改变进店的人，货架却只有这么大。",
+        "change": "旧车站每天停两班车。六本书和一件招牌都要在开门前摆好，第一班旅客买走的书，第二班就买不到了。",
+        "build": "画六张书卡和两种招牌，提前露出两批旅客的部分喜好。招牌吸引额外一位顾客，点书推荐，售完即空架。",
+        "playtest": "第二天把两批旅客的顺序对调。看玩家会给第二班留书，还是只看眼前一单。"
+      },
+      {
+        "title": "给陌生人留个纸袋",
+        "days": 2,
+        "keep": "根据一句不完整的话，从有限库存里推荐一件具体的东西。",
+        "change": "街坊只留下描述心情的便签，店主给每人挑一枚旧明信片，装袋送回。隔天回复里会提起自己最喜欢的画面细节。",
+        "build": "九张风景卡，各有季节、地点和一件小物。三张便签只明说一个条件，第二天的回信补充另一个，允许再寄一次。",
+        "playtest": "问玩家第二次寄出时最在意哪个细节。如果人人只对照季节，把同季节的三张图做出更明显的情绪差别。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#477988",
+        "#DA9E5A",
+        "#A64D44",
+        "#EFE1C1"
+      ],
+      "styles": [
+        "手绘插画",
+        "微缩景观"
+      ],
+      "composition": "灯塔和海边地形告诉玩家书车停在哪里，车厢打开后，彩色书脊和摆件才是要仔细看的地方。天气变化让同一处摊位一次次显得不同。",
+      "motion": "看顾客从驻足到提出请求时，镜头与书架的距离怎么变。进入选书界面后，刚才那句需求还能不能和书目信息放在一起读？",
+      "solo": "书车画一张底图，地点只换远景标志。给三种书脊各配一种顶端图案，空格保留浅色轮廓，让玩家一眼就知道哪排该补货。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/2133760/",
+      "sourceLabel": "Steam ·《小小书店》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2133760/533eb04e9b8ba0dc9fb365fe9d0609f94b8eeb52/ss_533eb04e9b8ba0dc9fb365fe9d0609f94b8eeb52.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2133760/ba0164fc4db7226b87cc039ec15c649eb637a416/ss_ba0164fc4db7226b87cc039ec15c649eb637a416.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2133760/41c79ae2a496b6b7be0927a127614ad51314d129/ss_41c79ae2a496b6b7be0927a127614ad51314d129.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2133760/e701293f2a08fc27c2ea830cdd200dbea1d13925/ss_e701293f2a08fc27c2ea830cdd200dbea1d13925.1920x1080.jpg"
+      ],
+      "captions": [
+        "灯塔附近停着书店，海边风景标出了今天的地点",
+        "挑选一本合适的书，把顾客的要求和书目信息对照起来",
+        "布置书店时，店里的小物件也会占据显眼位置",
+        "雪天的小店，周围环境随着季节换了颜色"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2133760/533eb04e9b8ba0dc9fb365fe9d0609f94b8eeb52/ss_533eb04e9b8ba0dc9fb365fe9d0609f94b8eeb52.1920x1080.jpg",
+    "pickStudy": {
+      "group": "小镇与布置",
+      "order": 107,
+      "edition": "摆件招客 · 现货荐书",
+      "rule": "先看柜台上放了什么，猜一类会被吸引来的读者。等有人请你荐书时，再检查店面承诺和现货是否一致。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.9,
+      "count": 7579,
+      "positive": 7272,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2133760/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1Y4t1zzEpF",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Y4t1zzEpF/",
+      "provider": "bilibili",
+      "creator": "11的游戏世界",
+      "title": "还有十几个空位，哪一种书该多带几本？",
+      "format": "出摊前 · 书架 · 实机",
+      "segment": {
+        "start": 546,
+        "end": 576,
+        "cue": "看左边的库存、中间的书脊和右边已经带上的数量。每选一类书，三处跟着变。最后一层只剩下几个位置时，你会拿多几本畅销类型，还是多顾一种口味？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 546,
+            "end": 556,
+            "label": "读出三列数量"
+          },
+          {
+            "start": 556,
+            "end": 569,
+            "label": "换类别看书脊颜色"
+          },
+          {
+            "start": 569,
+            "end": 576,
+            "label": "比较最后一层的空位"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-whisper-of-the-house",
+    "title": "呓语小镇",
+    "titleEn": "Whisper of the House",
+    "year": 2025,
+    "releaseDate": "2025-08-27",
+    "yearNote": "按 Steam 正式发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2589500/",
+    "genres": [
+      "休闲",
+      "模拟经营",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "小镇与布置",
+      "收纳",
+      "像素装修",
+      "搬家",
+      "国产独立游戏",
+      "室内设计",
+      "场景叙事",
+      "元气弹工作室",
+      "GD Studio"
+    ],
+    "mechanics": [
+      "开箱摆放",
+      "局部位置要求",
+      "物件线索",
+      "布置自己的家"
+    ],
+    "sourceLabel": "GameLuster · 搬家委托和自家陈设",
+    "sourceUrl": "https://gameluster.com/whisper-of-the-house-review-i-dont-think-were-getting-paid-enough-for-this/",
+    "url": "https://store.steampowered.com/app/2589500/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "跟着搬家机器人接下住户和店主的委托，从箱里一件件拿出家具和杂物，按少量指定要求布置房间。做完能拿报酬、给自己添置家具。仔细看箱子里有什么，也能发现住户之间的秘密。",
+    "lesson": "让玩家先替一张桌子安排用途，再从陆续出现的小东西里读出住户的习惯。一架书、一叠纸和一个多出来的杯子，足以让人改变已经布置好的角落。",
+    "criticNote": {
+      "label": "Play Critically ·《呓语小镇》评测",
+      "url": "https://playcritically.com/2025/09/07/whisper-of-the-house-review/",
+      "text": "Play Critically 的评测者喜欢书可以平放或立放这类细节，却在进度已经过半、箱子还在不断吐出零碎物件时感到疲倦。房间接近完成时，最后几件东西最好还能带来一个新决定。"
+    },
+    "designNote": {
+      "title": "从纸箱里拿出什么东西，会让你把刚摆好的房间再改一次？",
+      "sections": [
+        {
+          "heading": "用几条硬要求撑起自由布置",
+          "text": "有些委托会指定一部分物品的位置，其余大多由玩家安排。先看哪些位置已经定下，再找还有几处足够宽的地方，可以让同一间屋子看起来完全不同。",
+          "sources": [
+            {
+              "label": "GameLuster · 搬家委托和自家陈设",
+              "url": "https://gameluster.com/whisper-of-the-house-review-i-dont-think-were-getting-paid-enough-for-this/"
+            }
+          ]
+        },
+        {
+          "heading": "物品出现的顺序会改变猜测",
+          "text": "物件逐个从箱中拿出，住户的故事也可以从留下的东西里读出来。先给这间屋子的主人猜一份职业，再留意哪一件小物件第一次推翻了你的猜测。",
+          "sources": [
+            {
+              "label": "Play Critically ·《呓语小镇》评测",
+              "url": "https://playcritically.com/2025/09/07/whisper-of-the-house-review/"
+            },
+            {
+              "label": "The Magic Rain · 藏在住户物品里的线索",
+              "url": "https://themagicrain.com/2025/09/whisper-of-the-house-is-an-expansive-take-on-unpacking-game-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把别人家的灵感带回家",
+          "text": "完成工作拿到的券可以用来买家具。刚才在店铺里试过的搭配，回到自己家还有机会换一种摆法。打动玩家的一盏灯，由此多了一次被使用的机会。",
+          "sources": [
+            {
+              "label": "GameLuster · 搬家委托和自家陈设",
+              "url": "https://gameluster.com/whisper-of-the-house-review-i-dont-think-were-getting-paid-enough-for-this/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样在自由摆放的前提下，让后来的物件真有一点故事可讲？",
+      "impact": "每件都规定唯一位置，玩家只能挨格试。所有小东西又都随便往桌面一丢，房间主人是谁也就不再重要。",
+      "test": "一间屋只放十二件东西。两版物件完全相同，一版随机开箱，一版先出单人家具、临近收尾再露出第二套餐具。记录玩家是否挪动过旧家具，以及最后觉得谁住在这里。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "今晚多一把椅子",
+        "days": 1,
+        "keep": "后来出现的物件会改变对这间屋子的理解。",
+        "change": "玩家替住户准备晚餐，桌边起初只有一把椅子。箱底可能是儿童餐具、另一杯茶或一只猫碗，最后三步可以重新摆放。",
+        "build": "一张侧视餐厅图，九个落点，三种箱底物品。只检查通道是否畅通和对应物件是否靠近，结束让来客走进房间。",
+        "playtest": "最后一件出现时先别显示任务。观察玩家会主动把什么东西挪开，能否从自己的布置猜到来客。"
+      },
+      {
+        "title": "二手铺的旧标签",
+        "days": 2,
+        "keep": "整理物件时，从归属和摆放关系中发现线索。",
+        "change": "两家店混装了寄卖品。玩家可以自由陈列，每天打烊后只能翻看三件物品的旧标签。把本来成套的物件摆回一起就能听到原主人的故事。",
+        "build": "两排货架、八件旧货和四组互有关联的图案。相邻且匹配的两件物品点亮同一张旧照片。",
+        "playtest": "先看玩家依据颜色还是使用痕迹搭配。若只需按颜色归堆，就把两组相近颜色放到不同主人名下。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#544354",
+        "#D28272",
+        "#F1CA85",
+        "#6D9D84"
+      ],
+      "styles": [
+        "像素艺术",
+        "微缩景观"
+      ],
+      "composition": "街景先给门面留出清楚的轮廓，进屋后家具、书和小摆设挤进一格格生活空间。复式房间靠楼板和墙角分出不同用途。",
+      "motion": "从箱子里抽出一件很小的物品时，观察它从跟随指针到落在桌面的那一瞬。能否分清放到了桌面、地板还是后面的格子？",
+      "solo": "只做一张小屋剖面，给每个可放面画两像素亮边。物件拿起时加阴影，落下时取消，让深色小物也不会埋进地毯。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2589500/",
+      "sourceLabel": "Steam ·《呓语小镇》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2589500/4f5e726029871e5333b0683c985452967ccaa9c4/ss_4f5e726029871e5333b0683c985452967ccaa9c4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2589500/e28ac2fd768a9f6b9bf65753db0d5b7ea2039dc0/ss_e28ac2fd768a9f6b9bf65753db0d5b7ea2039dc0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2589500/deab90fd334623bd38f5cdb71e9b6e5015a8999f/ss_deab90fd334623bd38f5cdb71e9b6e5015a8999f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2589500/897365b601b8bd764b28997d18dd42442032f732/ss_897365b601b8bd764b28997d18dd42442032f732.1920x1080.jpg"
+      ],
+      "captions": [
+        "从小镇街道看住户和店铺各自的门面",
+        "书店里的陈列和小物件要共用有限的空间",
+        "复式空间把上下两层的用途分开了",
+        "屋内生活区和外面的小庭院同时入画"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2589500/4f5e726029871e5333b0683c985452967ccaa9c4/ss_4f5e726029871e5333b0683c985452967ccaa9c4.1920x1080.jpg",
+    "pickStudy": {
+      "group": "小镇与布置",
+      "order": 108,
+      "edition": "开箱布置 · 猜测住户",
+      "rule": "箱子开到一半时先猜一位住户的生活习惯。等最后三件出现，看看哪一件最值得让你把家具重新挪一遍。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.9,
+      "count": 5697,
+      "positive": 5520,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2589500/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1onCdBtEMv",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1onCdBtEMv/",
+      "provider": "bilibili",
+      "creator": "MJS375",
+      "title": "进别人家之前，要先读懂哪条布置规则？",
+      "format": "搬家 · 房间切换 · 实机",
+      "segment": {
+        "start": 382,
+        "end": 412,
+        "cue": "从空房间墙上的搁板看起。委托提示刚结束，画面切回摆满东西的家，接着又出现一只等着拆的箱子。对比两个空间，想想哪样东西放错了会最显眼。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 382,
+            "end": 396,
+            "label": "扫一眼房间和搁板"
+          },
+          {
+            "start": 396,
+            "end": 404,
+            "label": "留意委托清单"
+          },
+          {
+            "start": 404,
+            "end": 412,
+            "label": "从住处切到待整理的房间"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-psychonauts-2",
+    "title": "意航员2",
+    "titleEn": "Psychonauts 2",
+    "year": 2021,
+    "releaseDate": "2021-08-24",
+    "yearNote": "按 Steam 商店所列正式发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/607080/",
+    "genres": [
+      "平台跳跃",
+      "动作",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "夸张与喜剧",
+      "意航员 2",
+      "脑航员2",
+      "脑航员",
+      "精神世界",
+      "超能力",
+      "拉兹",
+      "Double Fine"
+    ],
+    "mechanics": [
+      "进入意识世界",
+      "连接念头",
+      "空中抓取",
+      "关卡变形"
+    ],
+    "sourceLabel": "Game Informer · 把念头连成一条空中路径",
+    "sourceUrl": "https://gameinformer.com/feature/2021/08/21/on-second-thought",
+    "url": "https://store.steampowered.com/app/607080/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "GDCA",
+        "year": 2022,
+        "category": "Best Narrative",
+        "status": "winner",
+        "url": "https://gamechoiceawards.com/archive-gdca-2022/"
+      },
+      {
+        "event": "GDCA",
+        "year": 2022,
+        "category": "Best Design",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2022/"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2021/11/the-game-awards-2021-nominees-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Best Game Direction",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2021/11/the-game-awards-2021-nominees-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Best Narrative",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2021/11/the-game-awards-2021-nominees-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Best Art Direction",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2021/11/the-game-awards-2021-nominees-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2021,
+        "category": "Best Action / Adventure",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2021/11/the-game-awards-2021-nominees-announced"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Animation",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Game Beyond Entertainment",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Music",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Narrative",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "Technical Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      },
+      {
+        "event": "GDCA",
+        "year": 2022,
+        "category": "Best Visual Art",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/archive-gdca-2022/"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2022,
+        "category": "Outstanding Achievement in Original Music Composition",
+        "status": "nominee",
+        "url": "https://www.interactive.org/awards/2022_25th_awards.asp"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2022,
+        "category": "Outstanding Achievement in Story",
+        "status": "nominee",
+        "url": "https://www.interactive.org/awards/2022_25th_awards.asp"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2022,
+        "category": "Adventure Game of the Year",
+        "status": "nominee",
+        "url": "https://www.interactive.org/awards/2022_25th_awards.asp"
+      }
+    ],
+    "core": "拉兹进入别人的脑内世界，在放大的日常物件之间跳跃、战斗。他可以把半空中一个个想法当作抓点飞过去，有时把两个念头连起来，还会引出新的念头，真的多出一条路。",
+    "lesson": "先让人把一个奇怪的比喻当作可玩的规则。伸手够到某个想法会改变站位，把它和另一个想法连起来又会改变环境。玩家腾空的路线，也是这个角色正在形成的联想。",
+    "criticNote": {
+      "label": "PC Gamer ·《意航员2》的关卡设计",
+      "url": "https://www.pcgamer.com/psychonauts-2-is-a-masterclass-in-level-design/",
+      "text": "PC Gamer 用一处从医院变得像赌场的关卡举例。场所的秩序、用途和风险感一起变化，玩家重新认识这里的同时，也能觉察主人公刚对另一个人的想法做了什么。"
+    },
+    "designNote": {
+      "title": "怎样让一句“把两个想法连起来”真的变成一段跳跃？",
+      "sections": [
+        {
+          "heading": "先给一个词安上落点",
+          "text": "漂在空中的想法气泡既可以读，也可以抓过去。第一次教学先让人看清哪个气泡够得着、飞过去会站在哪儿，理解这套移动后再处理词义。",
+          "sources": [
+            {
+              "label": "Game Informer · 把念头连成一条空中路径",
+              "url": "https://gameinformer.com/feature/2021/08/21/on-second-thought"
+            }
+          ]
+        },
+        {
+          "heading": "把新想法放到脚下",
+          "text": "开发演示拿喜欢的感觉和香菜做例子。拉兹从一个念头飞向另一个，身后留下连线，新的念头又成了继续向上的抓点。先后关系直接画在了空间里。",
+          "sources": [
+            {
+              "label": "Game Informer · 把念头连成一条空中路径",
+              "url": "https://gameinformer.com/feature/2021/08/21/on-second-thought"
+            }
+          ]
+        },
+        {
+          "heading": "改变一处熟悉地点的用途",
+          "text": "同一个人在心态发生变化后，原先熟悉的场所也可以变得陌生。回想一个地标，它的轮廓还保留了什么？新的布置又让原来的安全路线多了哪一种风险？",
+          "sources": [
+            {
+              "label": "PC Gamer ·《意航员2》的关卡设计",
+              "url": "https://www.pcgamer.com/psychonauts-2-is-a-masterclass-in-level-design/"
+            },
+            {
+              "label": "Double Fine · 拉兹与意航员的任务",
+              "url": "https://www.doublefine.com/games/psychonauts-2"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "词的含义、可达距离和跳跃方向，玩家来不来得及一起判断？",
+      "impact": "只读词就容易错过正在靠近的落点。只看跳跃距离，又可能一路飞完都没注意到自己把哪两个想法连了起来。",
+      "test": "先让两条路线都能到达终点，只有一条会改变上方路牌。比较飞过即连和停稳后确认两版。过关后请玩家复述连了哪两个词、为什么路牌变了。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "云上造句",
+        "days": 2,
+        "keep": "选下一处落点时，也在选一个能改变场景的词。",
+        "change": "纸飞机从一朵词云飞向下一朵。把“雨”和“屋檐”相连会出现挡风棚，把“雨”和“种子”相连则长出上升的枝条。",
+        "build": "六个固定云点，点击飞行，用一条曲线连起起点和终点。只做三对可组合的词，每对生成一种新的通路。",
+        "playtest": "第二关只给一半旧词，观察玩家先看哪朵云最近，还是先说出自己希望生成什么。"
+      },
+      {
+        "title": "舞台跑错戏",
+        "days": 1,
+        "keep": "保留熟悉的空间，让道具突然改换用途。",
+        "change": "剧场工人要横穿舞台。每次换幕，同一组椅子会变成合唱队、弹簧床或一列火车，落脚时机也跟着变。",
+        "build": "固定三把椅子和一个出口。每幕只改碰撞反应和一件醒目装饰，人物自动跑动，点按起跳。",
+        "playtest": "先让人看一眼下一幕的布景再开跑。如果没人猜到椅子会怎样动，给它一次短促的预演。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#422761",
+        "#DA8B31",
+        "#E5D7A0",
+        "#397B87"
+      ],
+      "styles": [
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "composition": "夸张的高差、反常的物件大小和强烈的色块先告诉玩家这里属于谁。近处能走的平面还得保留清楚的边缘，才能让眼睛从奇观回到操作。",
+      "motion": "抓向半空中的念头时，看连线怎样交代起点和终点。等下一处抓点出现，视线是先落在新词上，还是先找到可以飞过去的空隙？",
+      "solo": "先用三个形状搭一间熟悉的小屋，第二版只夸大一类物件，把它改成平台。用同样的入口和出口测试玩家认不认得这还是那间屋。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/607080/",
+      "sourceLabel": "Steam ·《意航员2》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607080/ss_842ea7e52cdff28d9c7ee04ed65897a4b23fb33d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607080/ss_6e7d5bb387e607873da9e763b3b4df240a0a14a9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607080/ss_7ea4bd85ee72c8aba769e26cccb7fc1d32a51530.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607080/ss_9227d4d485e7f25b5a046a70b99d3fddd157b5fd.1920x1080.jpg"
+      ],
+      "captions": [
+        "游乐场的夸张轮廓把视线引向高处",
+        "黄色和紫色大块相撞，前后景被迅速分开",
+        "放大的牙齿变成环境的一部分，角色显得格外小",
+        "战斗时看人物剪影如何从四周抢眼的造型里跳出来"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607080/ss_842ea7e52cdff28d9c7ee04ed65897a4b23fb33d.1920x1080.jpg",
+    "pickStudy": {
+      "group": "夸张与喜剧",
+      "order": 109,
+      "edition": "连接想法 · 飞向下一站",
+      "rule": "看见浮空念头时，先猜能飞到哪里，再猜把两个词连起来会多出什么。留意画面怎样先后回答这两个问题。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.2,
+      "count": 12537,
+      "positive": 11936,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/607080/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1a14y1s7bV",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1a14y1s7bV/",
+      "provider": "bilibili",
+      "creator": "西瓜皮365",
+      "title": "一颗牙怎样变成落脚点的提示？",
+      "format": "心灵关卡 · 牙齿 · 实机",
+      "segment": {
+        "start": 415,
+        "end": 445,
+        "cue": "先找水面上突出的平台，再看线条画成的牙齿散在哪里。绿色的悬浮提示出现，地面的危险区域就有了另一种过法。试着在角色落地前猜出下一步要往哪儿去。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 415,
+            "end": 425,
+            "label": "从上方找平台"
+          },
+          {
+            "start": 425,
+            "end": 436,
+            "label": "观察线描收集物"
+          },
+          {
+            "start": 436,
+            "end": 445,
+            "label": "用悬浮穿过危险地面"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-katamari-damacy-reroll",
+    "title": "块魂 安可",
+    "titleEn": "Katamari Damacy REROLL",
+    "year": 2018,
+    "releaseDate": "2018-12-06",
+    "yearNote": "按 2018 年 REROLL 重制版的 Steam 发行日收录，玩法源于更早的 PS2 初代。",
+    "yearSourceUrl": "https://store.steampowered.com/app/848350/",
+    "genres": [
+      "动作",
+      "休闲",
+      "连锁与滚雪球",
+      "口碑精选"
+    ],
+    "tags": [
+      "夸张与喜剧",
+      "块魂",
+      "塊魂 安可",
+      "块魂重制版",
+      "滚雪球",
+      "万代南梦宫",
+      "Katamari",
+      "块魂安可",
+      "塊魂安可"
+    ],
+    "mechanics": [
+      "双摇杆滚动",
+      "粘附物件",
+      "体积门槛",
+      "碰撞掉落"
+    ],
+    "sourceLabel": "Nintendo Life · 从图钉开始滚大的球",
+    "sourceUrl": "https://www.nintendolife.com/reviews/switch-eshop/katamari_damacy_reroll",
+    "url": "https://store.steampowered.com/app/848350/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "小王子推着一颗能粘东西的球，从图钉、铅笔这些杂物开始，一路把球滚大。刚才还会撞开你的东西，回头就能直接卷走。关卡有时比大小，有时专看你收走了多少指定物件。",
+    "lesson": "让第一个拦路的东西活到玩家变大以后。人会记得刚才在哪条桌腿上撞掉过一支笔，等到能把那张桌子一起卷起来，成长就有了可以报复的小目标。",
+    "criticNote": {
+      "label": "Nintendo World Report ·《块魂 安可》评测",
+      "url": "https://www.nintendoworldreport.com/review/49227/katamari-damacy-reroll-switch-review",
+      "text": "Nintendo World Report 肯定重制版更明亮、更宽的画面，也指出镜头在狭窄环境里容易受阻。主角一直滚，尺寸又不停改变，玩家比普通第三人称游戏更需要一个稳定的前进参照。"
+    },
+    "designNote": {
+      "title": "刚才绕过去的障碍，什么时候会变成最想吃掉的奖励？",
+      "sections": [
+        {
+          "heading": "从一眼能比较大小的东西开始",
+          "text": "图钉、铅笔和积木都有生活里熟悉的尺寸。玩家可以先凭直觉选路线，再用一次成功粘附或碰壁来校准。留意第一件让你觉得有希望又不太确定的东西。",
+          "sources": [
+            {
+              "label": "Nintendo Life · 从图钉开始滚大的球",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/katamari_damacy_reroll"
+            }
+          ]
+        },
+        {
+          "heading": "让尺寸变化改变路线",
+          "text": "体积增大以后，同一片地面的可收集对象变多了。先记下开局绕行的路线，绕一圈回来时再看，哪些弯已经可以拉直？",
+          "sources": [
+            {
+              "label": "Nintendo Life · 从图钉开始滚大的球",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/katamari_damacy_reroll"
+            },
+            {
+              "label": "Nintendo World Report ·《块魂 安可》评测",
+              "url": "https://www.nintendoworldreport.com/review/49227/katamari-damacy-reroll-switch-review"
+            }
+          ]
+        },
+        {
+          "heading": "让滚得太猛也有代价",
+          "text": "移动速度、坡度和碰到的物体都会影响滚动。撞上暂时带不走的东西，还可能把球上粘好的小物件撞掉。大目标因此值得提前计划接近方向。",
+          "sources": [
+            {
+              "label": "Nintendo Life · 从图钉开始滚大的球",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/katamari_damacy_reroll"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家能不能在撞上去之前，大概判断自己够不够大？",
+      "impact": "球上伸出许多不规则的小物，碰撞轮廓和眼睛看到的外缘未必一致。连续在相近的物件上得到不同结果，会让人改用盲撞。",
+      "test": "做三类体积固定的目标。对比全程显示精确尺寸和只在接近门槛时让目标轻轻晃动两版。记录玩家主动回头挑战的次数和误判后的连续撞击次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "桌布大逃亡",
+        "days": 1,
+        "keep": "刚刚过不去的东西，变大后能一次带走。",
+        "change": "拉动餐桌上的面团清空桌布。先卷芝麻和果干，再带走饼干和勺子。每卷入一把勺子，面团就更难拐弯。",
+        "build": "一块矩形桌面，圆形碰撞，三档可吸附大小。手指拖动定方向，目标粘上后沿着球的边缘转动，六十秒结束。",
+        "playtest": "把最大的勺子放在出生点附近。看看玩家变大以后会不会专程回来，还是从头到尾只扫眼前的小东西。"
+      },
+      {
+        "title": "纸团穿过校门",
+        "days": 2,
+        "keep": "同一段路会随体积变化出现新的走法。",
+        "change": "操场上的纸团能粘走纸旗，变大后可以推开栏杆，却再也挤不进矮门。长按甩掉外层纸旗，就能改走捷径。",
+        "build": "两条环路、三个窄门和一根可推倒的栏杆。滑动控制方向，长按释放一层。用时越短、带到终点的旗子越多，得分越高。",
+        "playtest": "让玩家第二次跑同一张图。若每次都只想保持最大体积，就缩短窄门后的绕行路程。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#93BA44",
+        "#F5D96B",
+        "#E6758A",
+        "#6D7DCA"
+      ],
+      "styles": [
+        "低多边形",
+        "卡通造型",
+        "潮流平面"
+      ],
+      "composition": "室内家具和手掌一类熟悉轮廓让尺度变得直观。球上粘的每件小物都保留自己的颜色和外形，远看是大球，近看还能翻到刚才滚过的地方。",
+      "motion": "让视线停在球的外缘。短小的东西粘上时轮廓只多一点，长物件卷进去会让滚动显得一颠一颠。留意镜头有没有把这种起伏也照单全收。",
+      "solo": "先只画五种轮廓差异明显的日用品。碰撞始终按一个圆计算，吸上的东西沿圆周排开，镜头只跟随球心。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/848350/",
+      "sourceLabel": "Steam ·《块魂 安可》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/848350/ss_6f8332bf0c21f7d5072e56655c3f77147c4832e7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/848350/ss_687cdd4fa9937e118746c27a919842a508a24d49.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/848350/ss_0d13b02abae0005aaaab60e61413eb39ca7c04af.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/848350/ss_4859e3e437da49cf9d8026a192890f17e775138a.1920x1080.jpg"
+      ],
+      "captions": [
+        "室内滚动时，最先能粘住的只是身边的小物件",
+        "室内对话把角色和周围家具放在同一尺度上",
+        "摊开的手掌成了新的大小参照",
+        "彩虹横过画面，饱和的色块强化了庆祝感"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/848350/ss_6f8332bf0c21f7d5072e56655c3f77147c4832e7.1920x1080.jpg",
+    "pickStudy": {
+      "group": "夸张与喜剧",
+      "order": 110,
+      "edition": "卷走杂物 · 吞下障碍",
+      "rule": "开局先挑一件最碍事的家具当标尺。等球滚大以后再回来看它，哪一次接触让绕行变成了直走？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 93.2,
+      "count": 5001,
+      "positive": 4662,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/848350/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1jb411G7DU",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1jb411G7DU/",
+      "provider": "bilibili",
+      "creator": "怀旧经典游戏回顾",
+      "title": "只长大一厘米，回头能粘走什么？",
+      "format": "室内 · 滚动收集 · 实机",
+      "segment": {
+        "start": 681,
+        "end": 711,
+        "cue": "先看左上角的直径和目标，再盯着球上凸出的罐子和包装盒。数字从十二厘米多变成十三厘米多，球滚过同一条小路时，视野里原本很大的东西也显得小了。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 681,
+            "end": 693,
+            "label": "记住直径和目标"
+          },
+          {
+            "start": 693,
+            "end": 703,
+            "label": "从物品堆里挑路"
+          },
+          {
+            "start": 703,
+            "end": 711,
+            "label": "回看粘上去的包装盒"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-thank-goodness-youre-here",
+    "title": "谢天谢地你来了！",
+    "titleEn": "Thank Goodness You're Here!",
+    "year": 2024,
+    "releaseDate": "2024-08-01",
+    "yearNote": "按 Steam 正式发行日收录。中文名为通行译名，商店使用英文名。含成人幽默和粗俗笑话。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2366980/",
+    "genres": [
+      "休闲",
+      "平台跳跃",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "夸张与喜剧",
+      "谢天谢地你来啦",
+      "谢天谢地你来了",
+      "巴恩斯沃斯",
+      "英式幽默",
+      "荒诞喜剧",
+      "Coal Supper"
+    ],
+    "mechanics": [
+      "跳跃与拍打",
+      "触发闹剧",
+      "重访街角",
+      "路线变形"
+    ],
+    "sourceLabel": "卫报 · 巴恩斯沃斯的小镇喜剧",
+    "sourceUrl": "https://www.theguardian.com/games/article/2024/jul/31/thank-goodness-youre-here-review",
+    "url": "https://store.steampowered.com/app/2366980/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2025,
+        "category": "British Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/british-game/"
+      },
+      {
+        "event": "IGF",
+        "year": 2025,
+        "category": "Seumas McNally Grand Prize",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2025/"
+      },
+      {
+        "event": "IGF",
+        "year": 2025,
+        "category": "Excellence in Audio",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2025/"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2025,
+        "category": "Animation",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2025"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2025,
+        "category": "Best Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2025"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2025,
+        "category": "Debut Game",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2025"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2025,
+        "category": "New Intellectual Property",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2025"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2025,
+        "category": "Outstanding Achievement in Game Direction",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2025&idGameDeveloper=880"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2025,
+        "category": "Outstanding Achievement in Story",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2025&idGameDeveloper=880"
+      }
+    ],
+    "core": "一名小个子推销员到镇上等市长。闲着也是闲着，就去街头帮忙。能做的事简单到跑、跳、拍一下，可每个人和每件道具都有自己的荒唐反应。绕回原街口，上一场闹剧往往还在继续。",
+    "lesson": "同一个按键可以重复许多次，笑点要跟着变。第一次让玩家学会这东西会动，第二次让它波及一个路人，第三次路人已经提前防备。最普通的操作也能带出期待。",
+    "criticNote": {
+      "label": "VGC ·《谢天谢地你来了！》评测",
+      "url": "https://www.videogameschronicle.com/review/thank-goodness-youre-here/",
+      "text": "VGC 的评测者很喜欢小镇不断回到旧地点的安排。每次绕回来，熟悉的地方就多出一句笑话、一桩差事或一条新路。短短的流程让人还记得上次经过时这里出了什么事。"
+    },
+    "designNote": {
+      "title": "只会跳和拍两下，怎样把同一个街口演出三段笑话？",
+      "sections": [
+        {
+          "heading": "用夸张比例替玩家找目标",
+          "text": "主角个子很小，周围的人和物件却占了大块画面。有人的胳膊卡住了，也有人忙着对付坏掉的设备。先别读字，看看姿势能不能告诉你该碰哪里。",
+          "sources": [
+            {
+              "label": "卫报 · 巴恩斯沃斯的小镇喜剧",
+              "url": "https://www.theguardian.com/games/article/2024/jul/31/thank-goodness-youre-here-review"
+            }
+          ]
+        },
+        {
+          "heading": "让笑点跟着一次输入发生",
+          "text": "玩家拍一下，场面开始失控。反应如果来得够快，人就会把眼前的荒唐结果算到自己头上。等角色反应结束，再给他一处新目标继续试。",
+          "sources": [
+            {
+              "label": "VGC ·《谢天谢地你来了！》评测",
+              "url": "https://www.videogameschronicle.com/review/thank-goodness-youre-here/"
+            },
+            {
+              "label": "Video Games Are Good · 走回原地的新笑点",
+              "url": "https://www.videogamesgood.com/post/review-thank-goodness-youre-here"
+            }
+          ]
+        },
+        {
+          "heading": "回到原地时只改一小块",
+          "text": "一条新路可以把人带回走过的街口。先认出相同的门面和人物，才会发现其中一件事已经走得更远。比较第二次经过时，自己是不是直接奔着上次的笑点去了。",
+          "sources": [
+            {
+              "label": "VGC ·《谢天谢地你来了！》评测",
+              "url": "https://www.videogameschronicle.com/review/thank-goodness-youre-here/"
+            },
+            {
+              "label": "Video Games Are Good · 走回原地的新笑点",
+              "url": "https://www.videogamesgood.com/post/review-thank-goodness-youre-here"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "重复到第几次，玩家会从期待新的反应变成只想跳过？",
+      "impact": "每一下都播放同一段长动画，最早学会的操作最先让人厌烦。反应全靠随机变化，又难让人记住这件事是怎样一步步闹大的。",
+      "test": "同一扇弹簧门做三次触发。甲版重复同一反应，乙版依次弹出帽子、伸手接帽的人、提前撑开的伞。第三次恢复自由行动后，记录玩家是否主动回头再试。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "这门怎么又响了",
+        "days": 1,
+        "keep": "重复拍一下会得到有前因后果的新反应。",
+        "change": "夜班门房要在不吵醒住客的情况下关好三扇门。门轴每响一次，隔壁就会伸出一件越来越夸张的隔音道具。",
+        "build": "三扇可点的门、三段手绘反应、两种关门速度。轻点快关，按住慢关，九十秒内把走廊安静下来。",
+        "playtest": "先不给第三次出声加惩罚。观察玩家会不会故意再吵一次，只为看看隔壁接下来拿什么。"
+      },
+      {
+        "title": "游行还得过这条街",
+        "days": 2,
+        "keep": "第二次走过熟悉街角，第一次留下的东西还在。",
+        "change": "游行队伍每圈长一截。第一次碰倒的晾衣杆会在下一圈挂满彩旗，第三圈变成拦住头车的横幅。",
+        "build": "一条固定横卷街道、四处道具、三圈变化。点按让队首跳跃，后面的人依次学，队尾撞到什么就改写下一圈。",
+        "playtest": "第二圈开头让玩家先猜哪里会出事。若只记住了撞击，没记住地点，给每处道具配一扇不同形状的门。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#F5D439",
+        "#EB7853",
+        "#6BB0C4",
+        "#2F3145"
+      ],
+      "styles": [
+        "手绘插画",
+        "漫画风格",
+        "卡通造型"
+      ],
+      "composition": "大小悬殊的人物和饱和色块把小镇画成一页闹哄哄的漫画。伸出的手臂、晾衣绳和众人的眼神，都能把注意力引向同一个落点。",
+      "motion": "按下拍打后观察三件事。谁先动，谁慢了一拍才发现，画面停多久才把控制还给你？把三步挤到同一帧，笑点就容易互相盖住。",
+      "solo": "用一个小人和一张夸张的大脸做街角。先画待机、挤压、弹开三张关键姿势，再单独移动眼睛，让最后看向玩家的那一眼晚一点出现。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2366980/",
+      "sourceLabel": "Steam ·《谢天谢地你来了！》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2366980/ss_928c3226d2a3723e29e63cc19c13f47bd88faa86.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2366980/ss_179e32f0cddfa678a826750968325810bf83e6b3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2366980/ss_5b30e20935577fce25ecbbc5de88de4e90360ba1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2366980/ss_7ab5b787a84dda59e58652ececd904a6ea391fe3.1920x1080.jpg"
+      ],
+      "captions": [
+        "街头一群夸张的人物，先找最小的主角",
+        "人群把小个子举起来，手臂和脸朝向同一个笑点",
+        "牛奶成为这一幕最醒目的道具",
+        "晾衣绳横穿场景，日常物件也能改变行进方式"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2366980/ss_928c3226d2a3723e29e63cc19c13f47bd88faa86.1920x1080.jpg",
+    "pickStudy": {
+      "group": "夸张与喜剧",
+      "order": 111,
+      "edition": "拍一下 · 等笑话回来",
+      "rule": "记住第一次路过某个街口时谁在看谁。第二次来到这里，先找出唯一变了的东西，再按一下看它如何接上前一次反应。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.2,
+      "count": 8088,
+      "positive": 7784,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2366980/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1dE421w7By",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1dE421w7By/",
+      "provider": "bilibili",
+      "creator": "ZerobackJF_",
+      "title": "为什么每样东西都像是可以碰一下？",
+      "format": "街头 · 手绘喜剧 · 实机",
+      "segment": {
+        "start": 248,
+        "end": 278,
+        "cue": "从邮筒旁的小路走到喷泉，看沿途的路牌、躺在地上的人和路边鼓出来的袋子。小人只比路桩大一点，撞到这些日常物件时，画面留足了地方给它们做反应。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 248,
+            "end": 256,
+            "label": "看看邮筒附近有什么"
+          },
+          {
+            "start": 256,
+            "end": 264,
+            "label": "沿着街边绕到喷泉"
+          },
+          {
+            "start": 264,
+            "end": 278,
+            "label": "身边的人开口搭话"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-abzu",
+    "title": "ABZÛ",
+    "titleEn": "ABZÛ",
+    "year": 2016,
+    "releaseDate": "2016-08-02",
+    "yearNote": "按 Steam 正式发行日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/384190/",
+    "genres": [
+      "叙事冒险",
+      "休闲",
+      "口碑精选"
+    ],
+    "tags": [
+      "无言的旅途",
+      "ABZU",
+      "深海之旅",
+      "海洋",
+      "潜水",
+      "冥想",
+      "无对白",
+      "Giant Squid",
+      "Matt Nava",
+      "Austin Wintory"
+    ],
+    "mechanics": [
+      "自由潜游",
+      "跟随大型生物",
+      "石像冥想",
+      "激活水下机关"
+    ],
+    "sourceLabel": "PlayStation.Blog · Matt Nava 谈水下视野与生物观察",
+    "sourceUrl": "https://blog.playstation.com/archive/2016/07/29/underwater-adventure-abz-surfaces-on-ps4-today/",
+    "url": "https://store.steampowered.com/app/384190/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2016,
+        "category": "Best Art Direction",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2016/12/game-awards-2016-winners-announced"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2017,
+        "category": "Artistic Achievement",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2017"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2017,
+        "category": "Music",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2017"
+      }
+    ],
+    "core": "潜入一片没有氧气倒计时的海域，穿过鱼群、唤醒装置、寻找遗迹间的通路。可以借大型生物带自己游一段，也能在石像上坐下，把镜头交给游过身边的鱼。",
+    "lesson": "把停下来观察本身做成一个动作。自由游动时能选方向，跟随大鱼可以体会速度，静坐时又能认出一条鱼的名字。同一片海，切换一下谁在带路，节奏就变了。",
+    "criticNote": {
+      "label": "Digital Spy ·《ABZÛ》评测",
+      "url": "https://www.digitalspy.com/videogames/ps4/a803241/abzu-review/",
+      "text": "Digital Spy 认为最动人的部分来自鱼群、摆动的水草、明暗区域与音乐恰好在同一个时刻碰到一起，也提醒读者谜题和操作本身并不复杂。做小样时值得先拿最简单的游动测试这些变化。"
+    },
+    "designNote": {
+      "title": "当玩家不再推着角色往前走，画面还能带他去哪里？",
+      "sections": [
+        {
+          "heading": "先让人愿意停下来",
+          "text": "开发者刻意拿掉了氧气表。看到一群鱼转向时，你可以跟半圈再回来，决定多待多久的变成了眼前还有没有新鲜事情。",
+          "sources": [
+            {
+              "label": "PlayStation.Blog · Matt Nava 谈水下视野与生物观察",
+              "url": "https://blog.playstation.com/archive/2016/07/29/underwater-adventure-abz-surfaces-on-ps4-today/"
+            }
+          ]
+        },
+        {
+          "heading": "给镜头换一个主角",
+          "text": "靠近大型生物可以搭一程，在石像上冥想又可以切换观察对象。比较这两次视角变化，哪一次让人注意去向，哪一次开始注意尾巴和鳍怎样动？",
+          "sources": [
+            {
+              "label": "PlayStation.Blog · Matt Nava 谈水下视野与生物观察",
+              "url": "https://blog.playstation.com/archive/2016/07/29/underwater-adventure-abz-surfaces-on-ps4-today/"
+            },
+            {
+              "label": "Digital Spy ·《ABZÛ》评测",
+              "url": "https://www.digitalspy.com/videogames/ps4/a803241/abzu-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把可见距离当作节奏控制",
+          "text": "Matt Nava 提到，水里能看多远就足以改变感受。先让遗迹只剩近处的轮廓，再让鱼群游向开阔的亮面。留意音乐和画面各自在什么时候给出即将开阔的预告。",
+          "sources": [
+            {
+              "label": "PlayStation.Blog · Matt Nava 谈水下视野与生物观察",
+              "url": "https://blog.playstation.com/archive/2016/07/29/underwater-adventure-abz-surfaces-on-ps4-today/"
+            },
+            {
+              "label": "Digital Spy ·《ABZÛ》评测",
+              "url": "https://www.digitalspy.com/videogames/ps4/a803241/abzu-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让鱼群带路到什么程度，玩家还会觉得是自己选的方向？",
+      "impact": "所有鱼都朝出口游，就像一排移动箭头。各自乱游又会把注意力拆散，甚至让人错过刚刚打开的通路。",
+      "test": "做两个明暗相近的洞口。甲版让整群鱼按直线游向出口，乙版只让三条大鱼间歇穿过，其余留在原地。观察玩家第一次转头的时刻、最终路线和主动停下观察的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "跟着光斑潜水",
+        "days": 1,
+        "keep": "不必赶路，环境的运动会给出值得跟随的方向。",
+        "change": "夜色中只能看见一圈光斑。按住靠近一条鱼，松手让镜头跟着它走一段，途中换乘不同鱼群才能看到三片珊瑚。",
+        "build": "两条交叉曲线、三群鱼、三块会亮起的珊瑚。靠近交点放慢半拍，点按切换跟随对象。",
+        "playtest": "拿掉所有箭头，看玩家能否预判下一次换乘时机。如果常常错过，先增加两群鱼同时入镜的时间。"
+      },
+      {
+        "title": "玻璃缸里的下午",
+        "days": 2,
+        "keep": "暂时停下主动操作，才能看清个体的习惯。",
+        "change": "小鱼平常躲着手指。静止两秒后它们会慢慢恢复觅食、结伴和筑巢。玩家要挑合适的时候给三种行为各留一张观察卡。",
+        "build": "三种鱼、三段循环动作和一个取景圈。拖动时鱼游开，停手后按次序回来，点一下记录当前行为。",
+        "playtest": "等第一张卡出现后再看第二张。玩家是否愿意自己多等两秒，还是一直追着鱼点？"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#123E56",
+        "#31A58A",
+        "#E5AD54",
+        "#ED6C4E"
+      ],
+      "styles": [
+        "风格化 3D",
+        "低多边形",
+        "剪影光影"
+      ],
+      "composition": "海藻和珊瑚在近处留下颜色与纹理，较远的鲸和遗迹只要一个轮廓就能交代体积。水的颜色让不同距离自然分层。",
+      "motion": "先盯一条鱼看转向，再看整群鱼怎样传递这次转向。最后观察潜水员离开之后，水域什么时候重新恢复原来的流动。",
+      "solo": "画三层透明度不同的海草，鱼群共用一条路径，每条鱼错开一点时间。只让离玩家最近的几条改变方向，先看整群的反应能不能被读懂。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/384190/",
+      "sourceLabel": "Steam ·《ABZÛ》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/384190/ss_9ad3c0fba255bf54bbe4c6db2aa96a0d8acca892.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/384190/ss_71b3809eb957c8af9d43ef9d282f7ef3267d73db.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/384190/ss_47a6412b84130bb2c5508b0e34365ff12263bed3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/384190/ss_b5138022d32b69aa5157630dee665433934017d7.1920x1080.jpg"
+      ],
+      "captions": [
+        "暖色珊瑚铺在水下，先从色块里找出潜水员",
+        "海藻形成高低不一的屏障，水流方向更好辨认",
+        "鲸与潜水员同框，体型差距交代了海域尺度",
+        "遗迹的硬边和水下生物的曲线形成两层轮廓"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/384190/ss_9ad3c0fba255bf54bbe4c6db2aa96a0d8acca892.1920x1080.jpg",
+    "pickStudy": {
+      "group": "无言的旅途",
+      "order": 112,
+      "edition": "潜游、搭乘与静观",
+      "rule": "先找出是谁在决定镜头的方向，潜水员、大鱼还是你选中的观察对象。换了一次带路者，刚才没注意到的哪处细节变清楚了？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 93.1,
+      "count": 22163,
+      "positive": 20631,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/384190/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1GK4y1b7RE",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1GK4y1b7RE/",
+      "provider": "bilibili",
+      "creator": "劍訣浮雲",
+      "title": "玩家坐下以后，镜头交给了谁？",
+      "format": "海藻林 · 冥想 · 实机",
+      "segment": {
+        "start": 183,
+        "end": 213,
+        "cue": "盯住那尊伸出海藻的雕像。潜水员坐定后，镜头放开主人公，转去跟拍一条游动的鱼。看看哪几束光扫过鱼背，周围的海藻如何替这个缓慢转弯标出速度。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 183,
+            "end": 191,
+            "label": "靠近海中的雕像"
+          },
+          {
+            "start": 191,
+            "end": 199,
+            "label": "坐下进入观察"
+          },
+          {
+            "start": 199,
+            "end": 213,
+            "label": "跟随鱼穿过光束"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-far-lone-sails",
+    "title": "远方：孤帆",
+    "titleEn": "FAR: Lone Sails",
+    "year": 2018,
+    "releaseDate": "2018-05-17",
+    "yearNote": "按 Steam 正式发行日收录。2017 年作品尚在开发时，已入围独立游戏节学生作品奖。",
+    "yearSourceUrl": "https://store.steampowered.com/app/609320/",
+    "genres": [
+      "叙事冒险",
+      "解谜",
+      "平台跳跃",
+      "口碑精选"
+    ],
+    "tags": [
+      "无言的旅途",
+      "远方孤帆",
+      "孤帆远航",
+      "末日旅途",
+      "陆行船",
+      "机械维护",
+      "环境叙事",
+      "Okomotive"
+    ],
+    "mechanics": [
+      "舱内奔走",
+      "投料与排汽",
+      "顺风升帆",
+      "停车解谜"
+    ],
+    "sourceLabel": "Prima Games · 初次启动陆行船",
+    "sourceUrl": "https://primagames.com/news/far-lone-sails-setting-out",
+    "url": "https://store.steampowered.com/app/609320/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "IGF",
+        "year": 2017,
+        "category": "Best Student Game",
+        "status": "nominee",
+        "url": "https://igf.com/archive-2017/"
+      }
+    ],
+    "core": "干涸的海床上，一艘带轮子的船往远处走。人得在船舱里跑，搬燃料、启动车子、排出蒸汽，顺风时爬上去升帆。前面过不去了，就停下来走进废弃设施，想办法让船接着走。",
+    "lesson": "把仪表盘上的按钮拆开，装到角色得走过去才能够到的位置。加料和刹车都很简单，真正让人紧张的是刚刚走到船尾，余光却发现前面得停车了。",
+    "criticNote": {
+      "label": "Jump Dash Roll ·《远方：孤帆》评测",
+      "url": "https://www.jumpdashroll.com/article/far-lone-sails-review",
+      "text": "Jump Dash Roll 的评测者发现，熟悉了维持前进的几项动作，反而有余裕欣赏昼夜怎样在灰色风景中渗入颜色。偶尔停车检修、寻找通路，也让下一段平稳行驶更令人期待。"
+    },
+    "designNote": {
+      "title": "人一直在小小的车厢里跑，为什么还能有时间看风景？",
+      "sections": [
+        {
+          "heading": "把控制台铺成一条路",
+          "text": "燃料从一处送进去，启动、排汽和刹车又在别的位置。先看角色站在哪里，再看他要做的下一件事。两点之间的路，就是这次操作额外占用的时间。",
+          "sources": [
+            {
+              "label": "Prima Games · 初次启动陆行船",
+              "url": "https://primagames.com/news/far-lone-sails-setting-out"
+            },
+            {
+              "label": "Jump Dash Roll ·《远方：孤帆》评测",
+              "url": "https://www.jumpdashroll.com/article/far-lone-sails-review"
+            }
+          ]
+        },
+        {
+          "heading": "让顺风腾出一双手",
+          "text": "蒸汽攒到一定程度再释放，能给车一段加速。等风向合适还能升帆少烧燃料。第一次不用频繁往返炉子时，注意视线会不会自然移到窗外。",
+          "sources": [
+            {
+              "label": "Prima Games · 初次启动陆行船",
+              "url": "https://primagames.com/news/far-lone-sails-setting-out"
+            },
+            {
+              "label": "Jump Dash Roll ·《远方：孤帆》评测",
+              "url": "https://www.jumpdashroll.com/article/far-lone-sails-review"
+            }
+          ]
+        },
+        {
+          "heading": "用一次停车改变日常",
+          "text": "途中设施能让船多一件设备，也会要求日后照看它。比如帆带来省燃料的机会，遇到低矮障碍又得记得收起。前方一座建筑因此有了新的意义。",
+          "sources": [
+            {
+              "label": "Jump Dash Roll ·《远方：孤帆》评测",
+              "url": "https://www.jumpdashroll.com/article/far-lone-sails-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "要在多远的地方让人看清障碍，才来得及从船尾赶回刹车旁？",
+      "impact": "太早就能看见，行驶途中会一直站在刹车边。太晚才出现，再熟悉舱内路线也赶不及，事故就显得无法避免。",
+      "test": "量一次从最远的燃料架跑到刹车的时间。把障碍预告分别设成这个时间的一倍和一倍半，比较玩家是提前离开工作区、继续做完手头的事，还是完全来不及反应。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "灯塔送煤车",
+        "days": 2,
+        "keep": "人要在车里移动，按按钮的代价是赶到按钮旁。",
+        "change": "小车沿堤岸自动前进。车尾投煤，车头刹车，车顶还得给沿途灯塔点亮信号。煤只能带三块，顺风时可升小帆滑一段。",
+        "build": "剖面只做三个可点位置，点一下让角色跑过去自动工作。九十秒内经过两座桥和三座灯塔，沿路插旗预告风向。",
+        "playtest": "把桥头和投煤时机排在一起，看玩家会不会主动少走一趟。若总撞桥，先把预告旗往前挪。"
+      },
+      {
+        "title": "雨夜洗窗列车",
+        "days": 1,
+        "keep": "几项家务告一段落时，玩家终于看见窗外发生了什么。",
+        "change": "车窗会起雾，车厢里还有一台总缺水的热茶机。给乘客送茶和擦窗共用一块布，擦干净才看得见下一站的图案。",
+        "build": "一段横向滚动的风景，三扇半透明窗和一个水壶。点按选工作，最后从三张图里认出刚才经过的车站。",
+        "playtest": "如果玩家一次都没抬头看窗外，把送完茶后的空闲段延长到足够看完整块站牌。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#424A4E",
+        "#91999A",
+        "#E7DFD3",
+        "#BC5546"
+      ],
+      "styles": [
+        "剪影光影",
+        "末世写实",
+        "写实风格"
+      ],
+      "composition": "角色在剖开的车厢里只占一点，舱内按钮和轮廓因此格外重要。视线越过车顶，雷电、风车和雪地又把旅途的距离拉开。",
+      "motion": "对照人物跑动、车轮转动和远景掠过的速度。排汽刚结束、车身往前冲的那一刻，最先感觉到加速的是哪一层？",
+      "solo": "固定车辆的屏幕位置，近处路标移动快，远处山线移动慢。用一个醒目的暖色标出角色，操作位置只在需要处理时亮起。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/609320/",
+      "sourceLabel": "Steam ·《远方：孤帆》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/609320/ss_1985fdcbf2bdf0d9f739176fc2c7951cf6d4aacb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/609320/ss_e38ac00696bb7a1f292b051dc46dc5ba6d367049.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/609320/ss_70406e6c8d9a42162a2c6c5086e8720432309753.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/609320/ss_307a2a7525551fe71721cee5f0d12b3cf45a37f7.1920x1080.jpg"
+      ],
+      "captions": [
+        "雪地里，行驶中的车成了辨认距离的参照",
+        "剖开车厢，锅炉与操作位置之间的路程一目了然",
+        "雷电照亮远方，天候变化占据了画面上方",
+        "风车出现在地平线上，给空旷旅途留下一处路标"
+      ],
+      "realismNote": "风车、旧船和低矮工业设施都保留了熟悉的机械结构。淡去颜色以后，仅凭一个轮廓，也能猜到这块干地曾经靠什么运转。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/609320/ss_1985fdcbf2bdf0d9f739176fc2c7951cf6d4aacb.1920x1080.jpg",
+    "pickStudy": {
+      "group": "无言的旅途",
+      "order": 113,
+      "edition": "舱内忙碌 · 顺风看景",
+      "rule": "留意角色从投料口回到刹车旁用了多久。等顺风升帆，数一数几秒不用再碰任何按钮，这一段窗外出现了什么？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.3,
+      "count": 24847,
+      "positive": 23672,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/609320/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV11y4y1B7oV",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV11y4y1B7oV/",
+      "provider": "bilibili",
+      "creator": "Eternalvolition",
+      "title": "同一辆车，什么时候要看风景，什么时候要看里面？",
+      "format": "陆行船 · 雾中上坡 · 实机",
+      "segment": {
+        "start": 918,
+        "end": 948,
+        "cue": "镜头远时，先看雾里快要断开的路面。拉近后外壳隐去，小人和车里的亮色仪表显出来。等到车头爬上木坡，再看滚轮、黑烟和车身倾角各自告诉你什么。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 918,
+            "end": 930,
+            "label": "远景辨认前路"
+          },
+          {
+            "start": 930,
+            "end": 942,
+            "label": "拉近查看车内"
+          },
+          {
+            "start": 942,
+            "end": 948,
+            "label": "观察车体爬上斜坡"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-sword-of-the-sea",
+    "title": "海之剑",
+    "titleEn": "Sword of the Sea",
+    "year": 2025,
+    "releaseDate": "2025-08-19",
+    "yearNote": "按 Steam 正式发行日收录。中文名为通行译名，商店使用英文名。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2453160/",
+    "genres": [
+      "动作",
+      "高速移动",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "无言的旅途",
+      "海洋之剑",
+      "海之剑",
+      "冲浪",
+      "沙海",
+      "滑板",
+      "无对白",
+      "Giant Squid",
+      "Austin Wintory",
+      "格莱美"
+    ],
+    "mechanics": [
+      "沿沙浪滑行",
+      "借坡腾空",
+      "沿锁链滑行",
+      "复苏海洋"
+    ],
+    "sourceLabel": "PlayStation.Blog · 巨型滑板场般的遗迹",
+    "sourceUrl": "https://blog.playstation.com/?p=405589",
+    "url": "https://store.steampowered.com/app/2453160/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "踩着悬浮剑滑过起伏的沙浪，借断裂的石像起跳，落到锁链上继续滑。唤醒海洋之后，原先的沙地变成速度更快的水面，归来的水母和海草也带来新的上升路线。",
+    "lesson": "把场景变漂亮和改变手感安排在同一刻。水回来时，玩家下一次起跳就能飞得更远。看到一处刚刚够不到的遗迹，会自然想带着新速度再去试一次。",
+    "criticNote": {
+      "label": "GamesRadar+ ·《海之剑》评测",
+      "url": "https://www.gamesradar.com/games/action/sword-of-the-sea-review/",
+      "text": "GamesRadar+ 的评测者注意到，擦过小障碍通常不会摔停，落地还会有轻微的方向修正。即使输入有点笨拙，也能把一串动作连起来。穿进狭窄遗迹时减速，反而更衬出重回水面的畅快。"
+    },
+    "designNote": {
+      "title": "海水漫回来的瞬间，除了颜色，手指还能察觉什么变化？",
+      "sections": [
+        {
+          "heading": "把古迹当作起跳台",
+          "text": "斜坡、石像和垂下的锁链都能接上滑行。找一条最吸引你的弧线，沿着它想象角色离地后的下落位置。能提前读出下一段路，人就敢保留速度。",
+          "sources": [
+            {
+              "label": "PlayStation.Blog · 巨型滑板场般的遗迹",
+              "url": "https://blog.playstation.com/?p=405589"
+            },
+            {
+              "label": "GamesRadar+ ·《海之剑》评测",
+              "url": "https://www.gamesradar.com/games/action/sword-of-the-sea-review/"
+            }
+          ]
+        },
+        {
+          "heading": "用水面改变同一条路线",
+          "text": "恢复水域后，在水面滑行可以获得更高速度，水母还能成为弹跳点。重新看一片已经走过的地形，原先只能从旁边绕的高台，现在也许能从正面飞上去。",
+          "sources": [
+            {
+              "label": "PlayStation.Blog · 复苏海洋后的路线变化",
+              "url": "https://blog.playstation.com/?p=405770"
+            }
+          ]
+        },
+        {
+          "heading": "把耳朵也留给场面变化",
+          "text": "Austin Wintory 的配乐获得了 2026 年格莱美游戏及其他互动媒体原声配乐奖。挑一次从狭窄通道冲入开阔水面的时刻，先听声音何时开始铺开，再看视野何时放宽。",
+          "sources": [
+            {
+              "label": "GamesRadar+ ·《海之剑》评测",
+              "url": "https://www.gamesradar.com/games/action/sword-of-the-sea-review/"
+            },
+            {
+              "label": "格莱美官网 · Austin Wintory 的《海之剑》配乐",
+              "url": "https://www.grammy.com/albums/sword-of-the-sea/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "辅助落地要给到什么程度，玩家既能连贯地滑，又觉得方向是自己选的？",
+      "impact": "修正太弱，擦边就会断掉整串动作。修正过强，两根相邻滑轨之间会出现明明瞄向左边、角色却转向右边的情况。",
+      "test": "放两条逐渐分开的短轨。一版按离轨道的距离修正，另一版先按玩家最后一次输入排除反方向的轨道。比较成功衔接次数、落错轨次数和落地后的紧急反向调整。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "潮水再来一次",
+        "days": 2,
+        "keep": "同一条坡道，场地改变后能跳到更远的地方。",
+        "change": "小船第一圈沿干河床滑行，点亮三口泉眼。第二圈水涨，速度提高，可以越过旧码头去取上层的旗。",
+        "build": "一条固定侧视坡道，按住贴坡加速，松手按坡面方向离地。两圈共用碰撞线，只换水位和速度上限，留下上圈落点。",
+        "playtest": "第一圈结束前先让玩家看到高处的旗。涨水后他会不会主动从同一处坡顶再飞一次？"
+      },
+      {
+        "title": "穿云接轨",
+        "days": 1,
+        "keep": "给落点少量辅助，让一串动作连在一起。",
+        "change": "纸鸢在屋脊之间顺风滑行。手指左右拖动选下一条屋脊，连续三次落对，就能乘一股上升气流翻过钟楼。",
+        "build": "做两列短屋脊、一次自动起飞、两档落地修正。起飞后留下短尾迹，落到目标中心时纸尾展开。",
+        "playtest": "每局四十秒，两档交替试玩。记录落错屋脊的次数，再问玩家哪一局更敢临时改变路线。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#D7A458",
+        "#F7DEAD",
+        "#1E97B4",
+        "#173A60"
+      ],
+      "styles": [
+        "风格化 3D",
+        "剪影光影",
+        "几何抽象"
+      ],
+      "composition": "沙浪和雪山用大面积亮色勾出坡度，深色锁链把下一段路线画进远景。虎鲸出现时，身体的轮廓也像一条能顺势滑过去的弧线。",
+      "motion": "看一次完整的起跳。贴着地面时参照物掠过得快，离地后近景减少，视线自然去找落点。再接触地面时，尾迹和声音怎样把速度感带回来？",
+      "solo": "先画两条起伏曲线，近岸暖色、水面冷色。让滑行速度真正改变跳跃距离，再加一条随速度拉长的尾迹，最后才考虑镜头摇动。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2453160/",
+      "sourceLabel": "Steam ·《海之剑》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2453160/adfbbd61a2b5c291813af20b7b5bb527762c586f/ss_adfbbd61a2b5c291813af20b7b5bb527762c586f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2453160/b85ab2c6b43b46e3fbd3cf6c2e8c3cfc14663c54/ss_b85ab2c6b43b46e3fbd3cf6c2e8c3cfc14663c54.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2453160/026b2b777dd03d60f93f841f756be911ca204066/ss_026b2b777dd03d60f93f841f756be911ca204066.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2453160/2d3c80f8e1341ab0993c28e803c88fe7876f22cd/ss_2d3c80f8e1341ab0993c28e803c88fe7876f22cd.1920x1080.jpg"
+      ],
+      "captions": [
+        "粗大的锁链划过场景，视线顺着它伸向远处",
+        "沙海起伏，观察坡顶和下一个落点之间的距离",
+        "虎鲸跃起，用身体的弧线呼应冲浪轨迹",
+        "雪山围出新的路线，明亮坡面衬出滑行者的轮廓"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2453160/adfbbd61a2b5c291813af20b7b5bb527762c586f/ss_adfbbd61a2b5c291813af20b7b5bb527762c586f.1920x1080.jpg",
+    "pickStudy": {
+      "group": "无言的旅途",
+      "order": 114,
+      "edition": "借坡腾空 · 乘浪再跳",
+      "rule": "选一处能起跳的斜坡，先猜沙地上会落在哪里。海水回来后，注意开始加速的瞬间，和下一处新够得着的落点。"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 89.8,
+      "count": 1772,
+      "positive": 1592,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2453160/",
+      "date": "2026-12-30"
+    },
+    "video": {
+      "id": "BV1LXeGzNEDi",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1LXeGzNEDi/",
+      "provider": "bilibili",
+      "creator": "80怪蜀黍打游戏",
+      "title": "黄沙上没有速度表，怎么一眼看出正在加速？",
+      "format": "沙海 · 峡谷加速 · 实机",
+      "segment": {
+        "start": 278,
+        "end": 308,
+        "cue": "看角色先沿坡面滑向那道亮光，再转进峡谷。脚下的蓝色尾迹由短变长，身旁的岩壁掠过得越来越快。注意出口那几面旗子什么时候才看得清。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 278,
+            "end": 289,
+            "label": "沿沙坡滑向亮处"
+          },
+          {
+            "start": 289,
+            "end": 300,
+            "label": "用尾迹看滑行方向"
+          },
+          {
+            "start": 300,
+            "end": 308,
+            "label": "加速冲出狭口"
+          }
+        ]
+      }
+    }
   }
 ]
