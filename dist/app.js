@@ -785,9 +785,11 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
+  const stealth = issue.stealth || (issue === issues[0] && issues.find(entry => entry.stealth)?.stealth);
   const simulation = issue.simulation || (issue === issues[0] && issues.find(entry => entry.simulation)?.simulation);
   const racingSelection = issue.racingSelection || (issue === issues[0] && issues.find(entry => entry.racingSelection)?.racingSelection);
   for (const [note, label, className] of [
+    [stealth, "潜行专题", "weekly-stealth"],
     [simulation, "载具手感", "weekly-simulation"],
     [racingSelection, "驾驶专题", "weekly-racing"],
     [artSelection, "画风专题", "weekly-art-selection"],
@@ -804,6 +806,11 @@ function weekly() {
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));
+    if (note === stealth) {
+      const album = element("a","race-launch","查看专题画廊");
+      album.href = libraryUrl({genre:stealthTag, view:"art"});
+      section.append(album);
+    }
     if (note === simulation) section.append(vehicleHubLink());
     if (note === racingSelection) section.append(racingLabLink());
     readings.append(section);

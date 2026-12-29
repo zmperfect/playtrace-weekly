@@ -305,6 +305,7 @@ function artCard(game) {
   const article = element("article", "library-card art-card");
   const brief = game.artBrief;
   const race = game.raceStudy;
+  const stealth = game.stealthStudy;
   const video = race?.video || game.video;
   const header = element("div", "library-card-head");
   const names = element("div");
@@ -313,7 +314,7 @@ function artCard(game) {
   names.append(title);
   const year = releaseYear(game);
   const genres = genresOf(game).filter(g => g !== artTag).slice(0,3);
-  names.append(element("p", "art-year", [year, race?.group, race?.edition, ...genres].filter(Boolean).join(" · ")));
+  names.append(element("p", "art-year", [year, race?.group || stealth?.group, race?.edition, ...genres].filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
   article.append(artPictures(game, media));
@@ -338,6 +339,9 @@ function artCard(game) {
       colors.append(watchLink(brief.sourceExtra.url, brief.sourceExtra.label, game.title + " · " + brief.sourceExtra.label));
     }
     colors.append(watchLink(brief.source, brief.sourceLabel || "截图出处", "查看《" + game.title + "》截图出处"));
+    for (const item of brief.shotSources || []) {
+      colors.append(watchLink(item.url, item.label, game.title + " · " + item.label));
+    }
     article.append(colors);
   } else if (brief?.source || game.storeShots) {
     const url = safeUrl(brief?.source || game.url);
@@ -347,7 +351,27 @@ function artCard(game) {
     if (url) source.append(watchLink(url, "截图出处", "查看《" + game.title + "》截图出处"));
     article.append(source);
   }
-  if (brief?.order || race) {
+  if (stealth) {
+    article.append(element("h4", "study-title", video.title), watch,
+      element("p","stealth-rule",stealth.rule));
+    if (game.feelStudy) {
+      const trial = element("a","guide-back","进入动作手感 · 试玩弹反 A/B");
+      trial.href = libraryUrl({genre:feelTag,q:game.title});
+      article.append(trial);
+    }
+    const previous = stealth.previous;
+    if (previous) {
+      const url = new URL(previous.url);
+      url.searchParams.set("t",previous.segment.start);
+      const label = "延伸实机 · " + stealth.previousLabel;
+      article.append(watchLink(url.href, label, game.title + " · " + label));
+    }
+    const more = element("details", "combat-more");
+    more.append(element("summary","","玩法拆解、测评、制作难点与原型点子"),
+      referenceDigest(game,true),designChallenge(game,"h4"),prototypeIdeas(game,"h4"));
+    article.append(more);
+    if (brief) article.append(artNotes(game));
+  } else if (brief?.order || race) {
     if (race?.lab) article.append(simLink(race.lab));
     if (race && !video) article.append(element("p", "race-stills", "截图观察 · 暂无已核实的实机片段"));
     article.append(element("h4", "study-title", video?.title || game.gallery?.title), watch, artNotes(game));

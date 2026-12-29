@@ -1,5 +1,6 @@
 "use strict";
 
+const stealthTag = "潜行与敌人 AI";
 const feelTag = "动作手感";
 const animeActionTag = "二次元动作";
 const animePicks = "二次元新游";
@@ -97,7 +98,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
@@ -113,6 +114,7 @@ const referenceFiles = [
   { name: "award-selections", label: "奖项选游" },
   { name: "action-studies", label: "动作手感选游" },
   { name: "art-studies", label: "美术与画风" },
+  { name: "stealth-studies", label: stealthTag },
   { name: "simulation-studies", label: simulationTag },
   { name: "racing-studies", label: racingTag },
   { name: "fps-studies", label: "FPS 手感选游" }
@@ -254,6 +256,7 @@ function rebuildLibrary() {
       row.reference = game;
       row.referenceLabel = source.name === "award-selections" ? "奖项选游" : "历年参考";
     }
+    if (game.stealthStudy) row.stealthStudy = game.stealthStudy;
     if (game.raceStudy) row.raceStudy = game.raceStudy;
     byId.set(game.id, row);
     for (const key of keys) {
@@ -894,6 +897,7 @@ function filteredLibrary(filters) {
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
       ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
       game.video?.title, game.video?.segment?.cue,
+      game.stealthStudy?.group, game.stealthStudy?.rule, game.stealthStudy?.previous?.segment?.cue,
       game.raceStudy?.group, game.raceStudy?.video?.segment?.cue, game.raceStudy?.video?.title,
       game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
       reference.designChallenge?.focus, reference.designChallenge?.impact, reference.designChallenge?.test,
@@ -905,6 +909,34 @@ function filteredLibrary(filters) {
       return genre ? genres.includes(genre) : text.includes(term);
     });
   });
+}
+
+const stealthQuestions = new Map([
+  ["视野与伪装", "初代把敌人的视野画在雷达上，四代把隐蔽程度写在玩家身上。遮住数字，还能判断何时该走吗？"],
+  ["声响与调查", "二代悄悄跟在巡逻兵身后，《幻痛》主动把守卫引到自己身边。什么时候值得打破安静，让对方改变路线？"],
+  ["路径与撤离", "《和平行者》要靠近倒地的敌人才能回收，《原爆点》需要把人带出去。返程路线会怎样影响进场选择？"],
+  ["接敌与反击", "《食蛇者》里等前路露出空当，《崛起》里等对手准备出招。两种等待各看哪个动作？"]
+]);
+
+function stealthNavigation(nav, filters) {
+  const groups = element("div", "race-groups stealth-groups");
+  const pool = filteredLibrary({ ...filters, q:"" });
+  for (const group of ["", ...stealthQuestions.keys()]) {
+    const count = pool.filter(g => !group || g.stealthStudy?.group === group).length;
+    const a = element("a", "", (group || "全部") + " · " + count);
+    a.href = libraryUrl({ ...filters, q:group });
+    if (filters.q === group) a.setAttribute("aria-current","page");
+    groups.append(a);
+  }
+  const gallery = element("a", "race-launch", filters.view ? "返回潜行专题" : "查看专题画廊");
+  gallery.href = libraryUrl({...filters, view:filters.view ? "" : "art", style:"", level:"", focus:""});
+  const rising = element("a", "race-album", "崛起 · 试玩弹反 A/B");
+  rising.href = libraryUrl({genre:feelTag, q:"合金装备崛起"});
+  const home = element("a", "race-album", "回到游戏库");
+  home.href = "#library";
+  nav.replaceChildren(gallery,rising,home,groups);
+  nav.setAttribute("aria-label",stealthTag + "分组与对照");
+  if (stealthQuestions.has(filters.q)) nav.append(element("p","stealth-pair",stealthQuestions.get(filters.q)));
 }
 
 function libraryYearOptions(select, filters) {
@@ -940,7 +972,8 @@ function refreshLibraryResults() {
   const genreTitle = selection ? filters.genre || filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const galleryHeading = filters.focus === "real" ? "写实的八种风景" : artTag;
   const vehicles = vehicleTopics.includes(filters.genre);
-  const heading = vehicles ? filters.genre : gallery ? galleryHeading : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
+  const stealth = filters.genre === stealthTag;
+  const heading = vehicles || stealth ? filters.genre : gallery ? galleryHeading : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   const intro = document.getElementById("library-intro");
   intro.textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
@@ -966,11 +999,18 @@ function refreshLibraryResults() {
   document.getElementById("library-cs-compare").hidden = gallery || filters.genre !== fpsTag;
   document.getElementById("library-popcorn").hidden = gallery || filters.genre !== quickGenre;
   const options = document.getElementById("library-options");
-  const view = gallery ? "art" : vehicles ? "vehicles" : selection ? "selection" : studyView ? "study" : "library";
+  const view = gallery ? "art" : stealth ? "stealth" : vehicles ? "vehicles" : selection ? "selection" : studyView ? "study" : "library";
   refreshArtFilters(filters, results, intro, options);
-  document.getElementById("art-tools").hidden = vehicles && !gallery;
+  document.getElementById("art-tools").hidden = (vehicles || stealth) && !gallery;
   const raceNav = document.getElementById("racing-nav");
-  raceNav.hidden = !vehicles;
+  raceNav.hidden = !vehicles && !stealth;
+  if (stealth) {
+    document.getElementById("library-genres").hidden = true;
+    results.classList.add("art-grid");
+    intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
+      "从《合金装备》初代到《食蛇者》重制版，每两款看一个问题。先看玩家露出了什么线索，再看守卫往哪走。最后用《崛起》对照正面交锋。";
+    stealthNavigation(raceNav, filters);
+  }
   if (vehicles) {
     document.getElementById("library-genres").hidden = true;
     if (!gallery) intro.textContent = filters.genre === simulationTag
@@ -979,11 +1019,12 @@ function refreshLibraryResults() {
         ? "对照入弯、回正和再加速。点大图翻看截图，点时间重看动作。两款暂无可核实录像的手游用截图讲解。"
         : "赛车看过弯和加速，模拟驾驶看惯性、侧风与抓地力。挑一个专题看实机，或直接进入四个 A/B 试玩。";
     results.classList.add("art-grid");
+    raceNav.setAttribute("aria-label","载具手感分组与试玩");
     renderVehicleNav(raceNav, filters);
   }
   if (options.dataset.view !== view) {
     options.dataset.view = view;
-    options.open = view === "library" || Boolean((!vehicles && !selection && filters.q) || filters.year || filters.period || filters.award);
+    options.open = view === "library" || Boolean((!vehicles && !stealth && !selection && filters.q) || filters.year || filters.period || filters.award);
   }
   results.classList.toggle("study-results", studyView && !topic.paired);
   results.classList.toggle("paired-results", selection || Boolean(topic?.paired));
@@ -1007,8 +1048,8 @@ function refreshLibraryResults() {
   }
   document.getElementById("library-count").textContent = `${games.length} 款游戏`;
   const clearLink = document.getElementById("library-clear");
-  clearLink.href = vehicles ? libraryUrl({ genre: filters.genre, view: filters.view }) : gallery ? libraryUrl({ view: "art", focus: filters.focus }) : "#library";
-  clearLink.hidden = !Object.entries(filters).some(([key,value]) => !["view","focus"].includes(key) && !(vehicles && key === "genre") && value);
+  clearLink.href = vehicles || stealth ? libraryUrl({ genre: filters.genre, view: filters.view }) : gallery ? libraryUrl({ view: "art", focus: filters.focus }) : "#library";
+  clearLink.hidden = !Object.entries(filters).some(([key,value]) => !["view","focus"].includes(key) && !((vehicles || stealth) && key === "genre") && value);
   const notice = document.getElementById("library-status");
   notice.replaceChildren();
   const failed = referenceFiles.filter(file => file.state === "failed");
@@ -1022,6 +1063,11 @@ function refreshLibraryResults() {
     notice.append(document.createTextNode(" 周刊选游暂时无法载入。 "), button("outline-btn", "重新加载周刊", load));
   }
   notice.hidden = !notice.childNodes.length;
+  if (stealth && games.length) {
+    games.sort((a,b) => (a.stealthStudy?.order ?? Infinity) - (b.stealthStudy?.order ?? Infinity));
+    results.replaceChildren(...games.map(game => artCard(game)));
+    return;
+  }
   if (vehicles && games.length) {
     const rank = game => (genresOf(game).includes(simulationTag) ? 0 : 100) + (game.raceStudy?.order ?? Infinity);
     games.sort((a, b) => rank(a) - rank(b));

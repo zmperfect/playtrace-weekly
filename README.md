@@ -47,6 +47,8 @@
 
 ## 十二月选读
 
+[潜行与敌人 AI](https://zmperfect.github.io/playtrace-weekly/#library?genre=潜行与敌人%20AI) 收录 8 款《合金装备》。按视野与伪装、声响与调查、路径与撤离、接敌与反击两两对照，每款都有 30 秒实机、三个回看点和两个原型点子。B 站播放器从选段起点播放，到点后仍可继续看。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=潜行与敌人%20AI&view=art) 可按画风交叉筛选。[《崛起》的动作手感](https://zmperfect.github.io/playtrace-weekly/#library?genre=动作手感&q=合金装备崛起) 使用周刊的弹反 A/B 试玩，对比两种接触反馈。新增条目放在 `dist/data/stealth-studies.json`，原有三款沿用历年参考条目，原选段保存在 `stealthStudy.previous`。
+
 从[模拟驾驶](https://zmperfect.github.io/playtrace-weekly/#library?genre=模拟驾驶)点进[《泥潭弹射赛车》](https://zmperfect.github.io/playtrace-weekly/#mud-jump)，在 90 秒内挑战距离、撞箱和完美连击。单指按住赛道或油门，指针进绿区时松开。电脑可以长按空格键。途中按住加速，进入下个泥潭会自动蓄力。每连续 3 次完美弹射，第三次就会有氮气加速。倒计时从第一次按下开始，切走页面会暂停，最高分和音效偏好仅存于本机浏览器。
 
 在 `dist/mud-race.js` 调整蓄力区间、起跳速度和咬地停顿，在 `dist/mud-scene.js` 调整镜头与粒子。美术由 Canvas 绘制，音效由 Web Audio 实时合成。运行 `node tools/check_mud_race.js` 检查过早松手、打滑、完美连击、计分和整局结算。

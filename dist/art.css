@@ -78,3 +78,9 @@
   .art-lightbox>div{gap:5px}
   .art-lightbox strong{width:100%}
 }
+.weekly-readings .weekly-stealth{border-color:#c2ef5d;background:#24352d;color:#f6ffe8}
+.weekly-stealth .review-label,.weekly-stealth h2 a{color:var(--lime)}
+.weekly-stealth .race-launch{margin-top:12px;font-size:13px;padding:7px 11px;border:1px solid #719459}
+.stealth-pair,.stealth-rule{background:#eaf1dd;color:#30432e;padding:12px 15px;border-left:3px solid #72903b;font-size:14px;line-height:1.7}
+.stealth-rule{margin:10px 0}
+.art-card>.watch-link{font-size:14px}

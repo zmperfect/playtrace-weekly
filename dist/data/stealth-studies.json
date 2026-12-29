@@ -1,0 +1,893 @@
+[
+  {
+    "id": "ref-metal-gear-solid",
+    "title": "合金装备",
+    "titleEn": "Metal Gear Solid",
+    "year": 1998,
+    "releaseDate": "1998-09-03",
+    "yearNote": "1998 年 9 月 3 日在日本 PlayStation 首发。商店和图集对应《大师合集》收录的初代，区别于后来的《孪蛇》重制版。",
+    "yearSourceUrl": "https://www.konami.com/mg/archive/mg25th/truth/mgs.html",
+    "genres": [
+      "潜行",
+      "动作",
+      "潜行与敌人 AI"
+    ],
+    "tags": [
+      "合金装备系列",
+      "合金装备1",
+      "潜龙谍影",
+      "潛龍諜影",
+      "MGS",
+      "MGS1",
+      "雷达视野",
+      "噪音调查",
+      "潜行与敌人 AI",
+      "合金装备"
+    ],
+    "mechanics": [
+      "观察巡逻路线",
+      "制造声响引开警卫",
+      "脱离视线等待搜索结束"
+    ],
+    "core": "躲在货箱后看雷达，等警卫的视野转开，再决定慢慢爬过水坑，还是故意踩响水面后绕到另一侧。警卫去查的是水声传来的地方，你可以趁他离岗穿过空出来的路。",
+    "lesson": "听见声音和亲眼发现玩家有两种完全不同的后果。前者能被利用，后者会让雷达失效。最有意思的选择是要不要主动把眼前的危险变成一次调动守卫的机会。",
+    "sourceLabel": "KONAMI · 雷达图例与警戒模式",
+    "sourceUrl": "https://metalgear.konami.net/manual/mc1/mgs1/ps4/en/page08.html",
+    "url": "https://store.steampowered.com/app/2131630/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "Game Informer 的 Kyle Hilliard 谈潜入前的观察",
+      "url": "https://gameinformer.com/b/features/archive/2015/05/03/the-essentials-metal-gear-solid.aspx",
+      "text": "Hilliard 回忆，每进一个房间都得先探看拐角、确认摄像头位置，甚至留意金属地板上的脚步声和雪地里的足迹。巡逻路线可以预判，被发现的代价仍然让人紧张。"
+    },
+    "designNote": {
+      "title": "警卫头转过来了，他究竟知道多少？",
+      "sections": [
+        {
+          "heading": "踩出水声后，先看他往哪走",
+          "text": "货运码头的水坑给同一条近路两种走法。跑过去会溅水，爬行或贴墙经过则能保持安静。警卫听见声音会离开巡逻路线，走向声源，查无异常再折返。想借机绕行，得给自己留一条离开声源的路。",
+          "sources": [
+            {
+              "label": "KONAMI · 货运码头与停机坪",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs1/pc/en/page19.html"
+            },
+            {
+              "label": "KONAMI · 声音调查、警报与搜索",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs1/ps4/en/page10.html"
+            }
+          ]
+        },
+        {
+          "heading": "红色扇区还给你留着机会",
+          "text": "打开雷达时，普通巡逻兵的蓝色扇区标示视野。调查声音时扇区变红，这时你还可以观察他朝哪边转。真正暴露后雷达会离线，得借掩体切断视线，等警报和后续搜索都结束，才能再靠雷达规划路线。",
+          "sources": [
+            {
+              "label": "KONAMI · 雷达图例与警戒模式",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs1/ps4/en/page08.html"
+            },
+            {
+              "label": "KONAMI · 声音调查、警报与搜索",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs1/ps4/en/page10.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家能否分清警卫正在查声源，还是已经看见了自己？",
+      "impact": "如果警卫一听见声音就持续追着玩家拐弯，主动制造噪音便毫无价值。如果只换颜色却看不出他要去哪，玩家也很难敢从背后经过。",
+      "test": "让玩家在同一水坑跑过后立刻绕进箱子背面。第一轮只显示警卫朝向，第二轮在声源留下一圈短暂的水纹，并让警卫到水坑停步张望。请玩家指出他会在哪停，观察下一轮是否主动借声绕行。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雨夜收件人",
+        "days": 1,
+        "keep": "让巡逻者去查最后一次响声，给绕行留一小段时间。",
+        "change": "玩家是取信的小猫，跑过积水会惊动看门犬，也能慢慢走过保持安静。",
+        "build": "画两条巷子、两个水坑和一只往返的狗。按住加速，松开慢走，拿到信再回到起点。",
+        "playtest": "观察第二趟有没有人先踩远处水坑，再走原本被狗堵住的近路。"
+      },
+      {
+        "title": "断电的展厅",
+        "days": 2,
+        "keep": "暴露后失去俯视信息，迫使玩家提前记住藏身处。",
+        "change": "夜班修复师要把画送回展柜。被探照灯扫到后平面图断电五秒，只能看身边一小圈。",
+        "build": "摆三块隔板、两盏转灯和一个展柜。做一档常亮地图、一档临时熄灯，允许原地快速重试。",
+        "playtest": "对比两档里玩家出发前会不会先看退路，失去地图后能否找到刚才路过的隔板。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#192B32",
+        "#455D62",
+        "#7A9393",
+        "#79DBAC"
+      ],
+      "composition": "通道和箱子把冷灰色场地切成长方形。俯视镜头能看清拐角，右上方的绿色雷达又给出了巡逻兵的朝向。",
+      "motion": "停机坪上的光斑比角色宽得多。看它沿地面扫过，再看角色贴着箱边移动，两种速度决定了空当有多长。",
+      "solo": "用顶视色块搭出木箱和过道，给警卫画一块随朝向旋转的半透明扇形，踩水时加两圈波纹。",
+      "difficulty": "友好",
+      "source": "https://samurai-gamers.com/metal-gear-solid/main-story-walkthrough-2/",
+      "shots": [
+        "https://samurai-gamers.com/wp-content/uploads/2023/08/Metal-Gear-Solid-MGS-How-to-Get-SOCOM-MGS1.jpg",
+        "https://samurai-gamers.com/wp-content/uploads/2023/08/Metal-Gear-Solid-MGS-Nuclear-Warhead-Storage-Building-Walkthrough.jpg",
+        "https://samurai-gamers.com/wp-content/uploads/2023/08/Metal-Gear-Solid-MGS-How-to-Use-Nikita-1-MGS1.jpg",
+        "https://samurai-gamers.com/wp-content/uploads/2023/08/Metal-Gear-MGS-Communications-Tower-Building-Snowfield-Walkthrough-1-MGS1.jpg"
+      ],
+      "styles": [
+        "低多边形",
+        "复古艺术",
+        "科幻工业"
+      ],
+      "captions": [
+        "货车里的 SOCOM",
+        "俯看仓库通道",
+        "从上方引导遥控导弹",
+        "高处的平台与雷达"
+      ]
+    },
+    "awards": [],
+    "image": "https://samurai-gamers.com/wp-content/uploads/2023/08/Metal-Gear-Solid-MGS-How-to-Get-SOCOM-MGS1.jpg",
+    "stealthStudy": {
+      "group": "视野与伪装",
+      "order": 1,
+      "rule": "把雷达和停机坪分开看一次。雷达能告诉你警卫面朝哪边，地上的光斑才告诉你什么时候能过。"
+    },
+    "video": {
+      "id": "BV1Bmn5zuEax",
+      "url": "https://www.bilibili.com/video/BV1Bmn5zuEax/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "-IDDQ",
+      "title": "停机坪上，什么时候能穿过探照灯？",
+      "format": "实机",
+      "segment": {
+        "start": 956,
+        "end": 986,
+        "cue": "从俯视画面右上角的绿色雷达看起。斯内克沿箱子外侧移动，光斑从停机坪扫过。镜头切到车厢里时，留意地上出现的 SOCOM 字样。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 956,
+            "end": 966,
+            "label": "对照雷达和场地"
+          },
+          {
+            "start": 966,
+            "end": 979,
+            "label": "沿箱边避开亮区"
+          },
+          {
+            "start": 979,
+            "end": 986,
+            "label": "钻进货车找装备"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-metal-gear-solid-2-sons-of-liberty",
+    "title": "合金装备2：自由之子",
+    "titleEn": "Metal Gear Solid 2: Sons of Liberty",
+    "year": 2001,
+    "releaseDate": "2001-11-13",
+    "yearNote": "2001 年 11 月 13 日在北美 PS2 首发，同月 29 日登陆日本。商店链接为《大师合集》移植版，图集选自油轮篇。",
+    "yearSourceUrl": "https://collected.games/catalog/games/metal-gear-solid-2-sons-of-liberty/",
+    "genres": [
+      "潜行",
+      "动作",
+      "潜行与敌人 AI"
+    ],
+    "tags": [
+      "合金装备系列",
+      "潜龙谍影2",
+      "潛龍諜影2",
+      "合金装备2",
+      "MGS2",
+      "油轮篇",
+      "大贝壳",
+      "无线电",
+      "协同搜索",
+      "环境交互",
+      "潜行与敌人 AI",
+      "合金装备"
+    ],
+    "mechanics": [
+      "投掷空弹匣转移注意",
+      "观察警卫呼叫同伴",
+      "绕开增援和搜索队"
+    ],
+    "core": "先隔着拐角观察警卫，再敲墙把他引近，或把空弹匣扔到远处让他走开。一旦被目击，警卫可以用无线电叫来同伴，刚才只要看住一个人的走廊，回来时可能得重找出口。",
+    "lesson": "敲墙和扔空弹匣都能制造声音，区别在于能不能把声源放到自己够不着的地方。警卫也会把信息传给同伴。玩家既要决定让谁听见，又得考虑他接下来会告诉谁。",
+    "sourceLabel": "KONAMI · 发现、搜索与加强巡逻",
+    "sourceUrl": "https://metalgear.konami.net/manual/mc1/mgs2/pc/en/page12.html",
+    "url": "https://store.steampowered.com/app/2131640/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "HonestGamers 的 Kieran Greyloch 评油轮篇的环境互动",
+      "url": "https://www.honestgamers.com/26/playstation-2/metal-gear-solid-2-sons-of-liberty/review.html",
+      "text": "Greyloch 特别提到湿脚印、影子和被破坏的物件都可能引起注意，空弹匣又能用来转移视线。他欣赏油轮篇把这些细节放在一起的做法，也觉得后半段能充分利用它们的场合少了。"
+    },
+    "designNote": {
+      "title": "怎样从一个人的转头，读出整条走廊的变化？",
+      "sections": [
+        {
+          "heading": "把声源放到门的另一边",
+          "text": "贴墙敲击，警卫朝你所在的墙走来。抛出空弹匣，响声则留在落点，按键时长还能改变投掷距离。观察门口的警卫离岗后会经过哪一侧，比单看他有没有听见更重要。",
+          "sources": [
+            {
+              "label": "KONAMI · 贴墙敲击",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs2/pc/en/page05.html"
+            },
+            {
+              "label": "KONAMI · 空弹匣的抛掷和声音",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs2/pc/en/page22.html"
+            },
+            {
+              "label": "KONAMI · 声音调查与巡逻",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs2/pc/en/page09.html"
+            }
+          ]
+        },
+        {
+          "heading": "等搜索队离开，再数一次人",
+          "text": "油轮上的警卫发现入侵者后会用无线电呼叫同伴。脱离视线后，敌人还会搜索附近。搜索结束又有一段加强警戒，在部分区域巡逻人数会增加。原路返回前，值得停在墙角再观察一轮。",
+          "sources": [
+            {
+              "label": "KONAMI · 油轮甲板与警卫的无线电呼叫",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs2/pc/en/page26.html"
+            },
+            {
+              "label": "KONAMI · 发现、搜索与加强巡逻",
+              "url": "https://metalgear.konami.net/manual/mc1/mgs2/pc/en/page12.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家看懂谁亲眼见过自己，谁只收到同伴传来的消息？",
+      "impact": "如果远处的人立刻知道玩家躲进了哪扇门，切断视线就失去意义。如果呼叫同伴后看不出巡逻有何变化，玩家也没有理由停下来重新观察。",
+      "test": "让试玩者在守卫呼叫时拐进岔路。两版都让同伴先赶去报告地点，第二版加一声接听提示和一次朝向变化。请试玩者预判下一扇会被检查的门，再看他会不会提前换路。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "闭馆后的硬币",
+        "days": 1,
+        "keep": "声音的落点决定巡逻者离开的方向。",
+        "change": "两台清扫车听见硬币会去回收，只有离落点最近的那台会接单。玩家要让运货车通过两道窄门。",
+        "build": "俯视房间摆两道门和三枚硬币，按住蓄力、松手投币。让接单的车亮灯，捡完硬币沿原路返回。",
+        "playtest": "看试玩者能否让同一台车连续接单，给运货车多留几秒通行时间。"
+      },
+      {
+        "title": "灯塔接力",
+        "days": 2,
+        "keep": "一个观察者发现目标，另一个根据收到的消息前往查看。",
+        "change": "两座灯塔轮流照亮海面，第一座只能把最后看见小船的格子发给第二座，发信要两秒。",
+        "build": "画一张方格海图、三座小岛和两个转动的光束。用两下闪光表示发信进度，让船穿过海峡到达港口。",
+        "playtest": "让玩家在信号发送前后各绕一次岛，看他能否预判第二束光会先照哪里，再利用旧位置脱身。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#172B32",
+        "#385057",
+        "#85958C",
+        "#D2AE64"
+      ],
+      "composition": "油轮的金属走廊和栈桥把前进方向收得很窄。门框、扶栏和舱壁标出可以停步观察的位置。",
+      "motion": "跟着巡逻兵经过走廊，留意镜头从侧面切到头顶的瞬间。两个人的脚步方向比远处的脸更容易分辨。",
+      "solo": "用同一套舱门和栏杆拼出两层船舱，给警卫补转身、举手通话两个动作，远处用小灯回应呼叫。",
+      "difficulty": "适中",
+      "source": "https://portforward.com/games/walkthroughs/Metal-Gear-Solid-2-Sons-of-Liberty/1.-Tanker-Chapter.htm",
+      "shots": [
+        "https://portforward.com/games/walkthroughs/Metal-Gear-Solid-2-Sons-of-Liberty/metal-gear-solid-2-sons-of-liberty-4-small.webp",
+        "https://portforward.com/games/walkthroughs/Metal-Gear-Solid-2-Sons-of-Liberty/metal-gear-solid-2-sons-of-liberty-6-small.webp",
+        "https://portforward.com/games/walkthroughs/Metal-Gear-Solid-2-Sons-of-Liberty/metal-gear-solid-2-sons-of-liberty-26-small.webp",
+        "https://portforward.com/games/walkthroughs/Metal-Gear-Solid-2-Sons-of-Liberty/metal-gear-solid-2-sons-of-liberty-28-small.webp"
+      ],
+      "styles": [
+        "科幻工业",
+        "复古艺术",
+        "低多边形"
+      ],
+      "captions": [
+        "船舱走廊的守卫",
+        "B 层甲板巡逻兵",
+        "轮机舱楼梯",
+        "轮机舱栈桥"
+      ]
+    },
+    "awards": [],
+    "image": "https://portforward.com/games/walkthroughs/Metal-Gear-Solid-2-Sons-of-Liberty/metal-gear-solid-2-sons-of-liberty-4-small.webp",
+    "stealthStudy": {
+      "group": "声响与调查",
+      "order": 3,
+      "rule": "这次只跟在身后，没惊动巡逻兵。想象把空弹匣扔到楼梯口，他转身去查时，会不会恰好堵住出口？"
+    },
+    "video": {
+      "id": "BV144411w7k3",
+      "url": "https://www.bilibili.com/video/BV144411w7k3/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "cp999999999",
+      "title": "隔着几步跟进，能在拐角甩开警卫吗？",
+      "format": "实机",
+      "segment": {
+        "start": 889,
+        "end": 919,
+        "cue": "穿过舱门进入 B 层。俯视镜头里先找出走在前面的警卫，再看斯内克从他身后经过，趁两人路线分开转上楼梯。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 889,
+            "end": 900,
+            "label": "穿过油轮舱门"
+          },
+          {
+            "start": 900,
+            "end": 910,
+            "label": "盯住前方巡逻兵"
+          },
+          {
+            "start": 910,
+            "end": 919,
+            "label": "转进楼梯间"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-metal-gear-solid-peace-walker",
+    "title": "合金装备：和平行者",
+    "titleEn": "Metal Gear Solid: Peace Walker",
+    "year": 2010,
+    "releaseDate": "2010-04-29",
+    "yearNote": "按 2010 年 4 月 29 日日本 PSP 版首发收录。日本的主机 HD 版于 2011 年推出，商店链接和截图取自后来的大师合集版。",
+    "yearSourceUrl": "https://www.konami.com/mg/archives/jp/ja/",
+    "genres": [
+      "潜行",
+      "动作",
+      "潜行与敌人 AI"
+    ],
+    "tags": [
+      "潜龙谍影",
+      "合金装备",
+      "和平行者",
+      "MGS PW",
+      "MGSPW",
+      "富尔顿回收",
+      "母基地",
+      "招募",
+      "非致命潜入",
+      "敌人 AI",
+      "合金装备系列"
+    ],
+    "mechanics": [
+      "等巡逻兵落单",
+      "从背后举枪逼降",
+      "用富尔顿气球回收",
+      "按特长分配基地岗位"
+    ],
+    "core": "绕过一个哨兵就能继续前进，但想把他招进母基地，得先留活口。趁他落单，从背后举枪逼降，或用麻醉枪让他睡着。再靠近装上富尔顿气球，把人送回基地，按能力安排工作。",
+    "lesson": "一条本来可以安全绕过的巡逻线，忽然值得再走近几步。基地缺研发人员时，看到落单的士兵，玩家会忍不住多想一句，能不能赶在下一班巡逻回来前把他带走？",
+    "sourceLabel": "KONAMI · 富尔顿回收和母基地",
+    "sourceUrl": "https://metalgear.konami.net/manual/mc2/mgspw/xbox/en/page22.html",
+    "url": "https://store.steampowered.com/app/2492660/",
+    "action": "查看 Steam 合集版",
+    "criticNote": {
+      "label": "Push Square 的 Sammy Barker · 短任务与基地成长",
+      "url": "https://www.pushsquare.com/reviews/psp/metal_gear_solid_peace_walker",
+      "text": "Sammy Barker 喜欢那些几分钟就能完成的额外任务。即使只玩一小会儿，也可能招到新人。把他们分到研发班能研究装备，分到食堂则有助于维持士气。"
+    },
+    "designNote": {
+      "title": "已经能绕过去了，为什么还愿意折回来？",
+      "sections": [
+        {
+          "heading": "同伴的脚步决定你还剩多少时间",
+          "text": "从背后举枪，守卫会放弃抵抗。只要支援没到、场面没进入警报，他就会保持不动。可旁边的巡逻兵听到异常会离开原路调查，没发现问题才折返。观察第二个人什么时候转身，往往比盯着已经投降的那个人更有用。",
+          "sources": [
+            {
+              "label": "KONAMI · 逼降与搜身",
+              "url": "https://metalgear.konami.net/manual/mc2/mgspw/xbox/en/page15.html"
+            },
+            {
+              "label": "KONAMI · 巡逻、调查和警戒阶段",
+              "url": "https://metalgear.konami.net/manual/mc2/mgspw/xbox/en/page11.html"
+            }
+          ]
+        },
+        {
+          "heading": "上一关的守卫，能帮下一关做准备",
+          "text": "让人睡着只解决眼前的通行问题。多走到他身边，用回收装置把他送走，结算后就多了一个能安排岗位的人。把合适的人分到研发班，班组等级上升，能研究的装备也随之增加。玩家上一趟多冒的险，在下一趟出发前有了回报。",
+          "sources": [
+            {
+              "label": "KONAMI · 富尔顿回收和母基地",
+              "url": "https://metalgear.konami.net/manual/mc2/mgspw/xbox/en/page22.html"
+            },
+            {
+              "label": "KONAMI · 按能力分配人员",
+              "url": "https://www.konami.com/mg/archive/mgs_pw/jp/base/staff.html"
+            },
+            {
+              "label": "Push Square 的 Sammy Barker · 短任务与基地成长",
+              "url": "https://www.pushsquare.com/reviews/psp/metal_gear_solid_peace_walker"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家看出被逼降的守卫还可能恢复行动，并判断自己来不来得及回收？",
+      "impact": "如果只把目标画成一动不动，玩家就容易把他当成已经解决的障碍。等同伴赶到才出现警报，很难想到出错的是靠近时机。",
+      "test": "固定两名守卫的路线和回收耗时。第一轮只显示投降动作，第二轮在同伴接近时加脚步方位提示。让试玩者在出手前说出可能从哪边来人，记录被打断后第二次能否换个时机。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "只剩一个拖钩",
+        "days": 2,
+        "keep": "绕过巡逻目标可以过关，多走几步把它带走，下一关就多一种能力。",
+        "change": "让两台巡逻机器人分别带着照明和开锁模块。你只有一个拖钩，趁它们背对你时长按一秒拆下模块，也可以空手离开。",
+        "build": "用两张俯视小地图和两条固定巡逻线。第二张图放一条黑走廊和一道锁门，带来的模块能打通其中一条近路，外围始终能走。",
+        "playtest": "重玩时交换两个模块的位置。看玩家会为想走的近路追到远处，还是继续挑最近的一台。"
+      },
+      {
+        "title": "快递上天",
+        "days": 1,
+        "keep": "身边的目标已经静止，远处巡逻者的折返会打断回收。",
+        "change": "屋顶上有三只包裹。按住给气球充气，松手就泄气。巡逻灯扫到半充气的气球会没收包裹，点响对面的铃能让灯暂时转向。",
+        "build": "一块屋顶、一个会转动的扇形灯和一只铃。每局三十秒，规定气球充满需要两秒，记录飞走的包裹数。",
+        "playtest": "比较灯立刻折返和先停半秒再折返。观察玩家能否主动松手保住包裹，并利用下一次扫灯间隙。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#384431",
+        "#8D925D",
+        "#BFA67A",
+        "#E7D998"
+      ],
+      "composition": "丛林和军服都偏灰绿，近景人物很容易融进植被。画面上缘的警戒提示和敌人头顶的小标记，把状态变化从繁杂的枝叶里分了出来。",
+      "motion": "回收时，狭窄的横向通道里突然多了一组竖直上升的绳索。看清人已经离地，就可以把注意力挪回下一道门。",
+      "solo": "用深浅两层树影遮住角色下半身，保留头肩和头顶符号。缩小到手机屏幕后，先检查朝向和警戒变化还能否被看清。",
+      "difficulty": "适中",
+      "source": "https://metalgear.konami.net/manual/mc2/mgspw/xbox/en/page11.html",
+      "styles": [
+        "写实风格",
+        "自然写实",
+        "历史写实"
+      ],
+      "shots": [
+        "https://metalgear.konami.net/manual/mc2/mgspw/xbox/en/img/11_04.png",
+        "https://www.konami.com/mg/archive/mgs_pw/jp/imgs/cate_howto/pw1_043_urn.jpg",
+        "https://cdn.mos.cms.futurecdn.net/2f5b200d6400890755924f74926f5958.jpg",
+        "https://www.vgchartz.com/games/pics/metal-gear-solid-peace-walker_20746.jpg"
+      ],
+      "captions": [
+        "守卫头顶的反应标志",
+        "近距离接触守卫",
+        "透过瞄具观察铁桥",
+        "母基地的人员列表"
+      ],
+      "realismNote": "军服和植被共用灰绿的底色。试着只看树干间露出的头肩，比较警戒符号出现前后，辨认巡逻方向有多快。",
+      "sourceLabel": "图 1 · 警戒",
+      "shotSources": [
+        {
+          "label": "图 2 · 近身",
+          "url": "https://www.konami.com/mg/archive/mgs_pw/jp/howto/technic.html"
+        },
+        {
+          "label": "图 3 · 瞄准",
+          "url": "https://www.gamesradar.com/metal-gear-solid-peace-walker-review/"
+        },
+        {
+          "label": "图 4 · 基地",
+          "url": "https://www.vgchartz.com/article/257896/metal-gear-solid-peace-walker/"
+        }
+      ]
+    },
+    "awards": [],
+    "image": "https://metalgear.konami.net/manual/mc2/mgspw/xbox/en/img/11_04.png",
+    "stealthStudy": {
+      "group": "路径与撤离",
+      "order": 5,
+      "rule": "本来可以径直离开，想回收人却得多停几秒。算一算从靠近到气球升起，附近的巡逻兵能走多远。"
+    },
+    "video": {
+      "id": "BV1rS4y1j7xE",
+      "url": "https://www.bilibili.com/video/BV1rS4y1j7xE/?p=44",
+      "page": 44,
+      "provider": "bilibili",
+      "creator": "大逆の蓝",
+      "title": "为了把一名士兵带走，得多走几步？",
+      "format": "第 44 集 · 实机",
+      "segment": {
+        "start": 43,
+        "end": 73,
+        "cue": "先看玩家怎样利用木箱和门洞接近倒地的士兵。留意绳索绷直，士兵被气球提起，再看玩家什么时候已经在奔向下一个目标。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 43,
+            "end": 54,
+            "label": "绕过木箱进门"
+          },
+          {
+            "start": 54,
+            "end": 64,
+            "label": "靠近士兵挂上气球"
+          },
+          {
+            "start": 64,
+            "end": 73,
+            "label": "回收后转向下一人"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-metal-gear-solid-v-ground-zeroes",
+    "title": "合金装备 V：原爆点",
+    "titleEn": "Metal Gear Solid V: Ground Zeroes",
+    "year": 2014,
+    "releaseDate": "2014-03-18",
+    "yearNote": "按 2014 年 3 月 18 日美洲主机版首发收录。本作是《幻痛》的独立序章。",
+    "yearSourceUrl": "https://www.konami.com/games/us/en/topics/10/",
+    "genres": [
+      "潜行",
+      "动作",
+      "潜行与敌人 AI"
+    ],
+    "tags": [
+      "潜龙谍影",
+      "合金装备5",
+      "合金装备V",
+      "原爆点",
+      "MGSV GZ",
+      "MGS5",
+      "欧米伽营地",
+      "多路径潜入",
+      "最后目击点",
+      "撤离",
+      "敌人 AI",
+      "合金装备系列",
+      "合金装备"
+    ],
+    "mechanics": [
+      "在高处标记守卫",
+      "选探照灯间隙或岩壁绕行",
+      "切断视线后改道",
+      "带人撤往直升机降落点"
+    ],
+    "core": "站在欧米伽营地外的高处，用望远镜标出巡逻兵，再挑进营地的路。可以贴近哨塔处理守卫，也能攀上岩石从边缘绕过。救出人质之后，还要找一条能把人扛到直升机旁的路。",
+    "lesson": "最短的路一直在变。守卫离岗去查可疑动静，原来封死的路口就空了。如果已经惊动对方，绕到掩体另一头，反而可能比沿原路退回更安全。",
+    "sourceLabel": "KONAMI · 欧米伽营地与自由潜入路线",
+    "sourceUrl": "https://www.konami.com/games/us/en/topics/10/",
+    "url": "https://store.steampowered.com/app/311340/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "PC Gamer 的 Andy Kelly · 守卫如何回应可疑动静",
+      "url": "https://www.pcgamer.com/metal-gear-solid-v-ground-zeroes-review/",
+      "text": "Andy Kelly 留意到，守卫瞥见人影会用无线电报告并前去确认。这时急着制服他，可能引来更多人查看。等他先汇报一切正常，有时反而省事。"
+    },
+    "designNote": {
+      "title": "同一座营地，怎样让玩家临时改道？",
+      "sections": [
+        {
+          "heading": "从第一座哨塔就能看出两条路",
+          "text": "营救奇科时，探照灯旁的岩石既能挡视线，也能爬上去。靠近塔下，得处理眼前的守卫。沿岩石边缘绕过去，守卫还留在原处，回程仍要留意他。两条路都能抵达围栏，但会给撤离留下不同的问题。",
+          "sources": [
+            {
+              "label": "Gamepressure · 营救奇科的可选路线",
+              "url": "https://www.gamepressure.com/mgs5groundzeroes/extracting-chico/z960ab"
+            },
+            {
+              "label": "KONAMI · 欧米伽营地与自由潜入路线",
+              "url": "https://www.konami.com/games/us/en/topics/10/"
+            }
+          ]
+        },
+        {
+          "heading": "让搜索队扑向你刚才站过的地方",
+          "text": "被看见后，守卫可以喊话或用无线电通知同伴。若成功甩开他们，搜索会暂时集中在最后一次看见你的区域。这时可以一边沿掩体转移，一边看标记往哪里聚拢，再从他们身后穿过刚空出来的路口。",
+          "sources": [
+            {
+              "label": "KONAMI · 敌人通报与最后目击点",
+              "url": "https://www.konami.com/mg/mgs5/gz/webmanual/xb360/en/p0060.html"
+            },
+            {
+              "label": "PC Gamer 的 Andy Kelly · 守卫如何回应可疑动静",
+              "url": "https://www.pcgamer.com/metal-gear-solid-v-ground-zeroes-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "当玩家躲到墙后，怎样让他知道敌人要搜的是刚才露头的路口？",
+      "impact": "如果守卫转向没有理由可循，玩家容易觉得自己隔墙也会被追踪，只敢在原地等警报解除，地图上连通的侧路就失去了作用。",
+      "test": "让试玩者在同一处被看见，再从墙后选择左右两个出口。第一遍只显示警报，第二遍在最后目击点留下短暂的手电光圈。记录玩家能否猜中守卫下一次停步的位置，并利用另一条路离开。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雨夜借路",
+        "days": 1,
+        "keep": "巡逻者会去最后看见人的地方，离开时让出一条通道。",
+        "change": "你是一只要溜进厨房的小猫。故意从门边露头，再钻进只有猫能走的墙洞，把看门人引到另一侧。",
+        "build": "画一堵带洞的长墙、两个门口和一个手电光锥。看门人只会巡逻、追到最后目击点、原地寻找和返回。碰到饭碗就赢。",
+        "playtest": "第一轮让看门人立刻返回，第二轮让他寻找三秒。看玩家会不会主动露头，把追赶变成开路的手段。"
+      },
+      {
+        "title": "两手都满了",
+        "days": 2,
+        "keep": "营救目标后，进来时好走的路未必适合回去。",
+        "change": "空手能翻过矮墙，抱着刚出炉的蛋糕只能走门。绕远路可以先按住开关，把侧门永久打开。",
+        "build": "做一块庭院、一堵矮墙、一扇侧门和两名按固定路线移动的巡逻员。四十秒内取到蛋糕并送回起点，记下去程和回程路线。",
+        "playtest": "首局结束后只展示两条行走轨迹。观察第二局玩家是否愿意在去程多走几步，给抱蛋糕的回程开门。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#162330",
+        "#344550",
+        "#79969A",
+        "#E3D4AA"
+      ],
+      "composition": "雨夜用蓝灰色连起岩壁、围栏和地面，冷暗的营地里散着几块暖亮的灯区。高塔和围栏的剪影给绕行路线提供了路标。",
+      "motion": "探照灯扫过岩石时，亮斑先铺开，再被岩石截断。顺着这道亮暗边缘看，能提前找到下一次移动的空当。",
+      "solo": "把背景压成两层蓝灰剪影，用扇形遮罩扫过岩石和围栏。雨线只在光束里变亮，先让玩家看清挡光的位置。",
+      "difficulty": "适中",
+      "source": "https://www.gamepressure.com/mgs5groundzeroes/extracting-chico/z960ab",
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "历史写实"
+      ],
+      "shots": [
+        "https://www.gamepressure.com/mgs5groundzeroes/gfx/word/585286407.jpg",
+        "https://www.gamepressure.com/mgs5groundzeroes/gfx/word/585286423.jpg",
+        "https://www.gamepressure.com/mgs5groundzeroes/gfx/word/585286438.jpg",
+        "https://www.gamepressure.com/mgs5groundzeroes/gfx/word/585286454.jpg"
+      ],
+      "captions": [
+        "哨塔附近的岩石与绕行入口",
+        "藏进灌木等待车辆驶过",
+        "沿围栏接近岗亭",
+        "从塔上确认营地内的目标"
+      ],
+      "realismNote": "留意同一块岩石在雨夜中怎样被探照灯照亮。明暗交界把掩体的位置和暴露的方向同时交代清楚。"
+    },
+    "awards": [],
+    "image": "https://www.gamepressure.com/mgs5groundzeroes/gfx/word/585286407.jpg",
+    "stealthStudy": {
+      "group": "路径与撤离",
+      "order": 6,
+      "rule": "铁网能挡住脚步，却让人看得见里面。开锁前先看岗哨，再想一想，回程扛着人还能走这条路吗？"
+    },
+    "video": {
+      "id": "BV1Vt411Q77p",
+      "url": "https://www.bilibili.com/video/BV1Vt411Q77p/?p=18",
+      "page": 18,
+      "provider": "bilibili",
+      "creator": "随义のfreely",
+      "title": "铁门上了锁，为什么先要隔网瞄一眼？",
+      "format": "第 18 集 · 实机",
+      "segment": {
+        "start": 660,
+        "end": 690,
+        "cue": "雨夜沿围栏摸到门口，准星先越过铁丝网看向远处的守卫。等开锁图标消失，跟着红色标记看玩家如何穿过路障旁的空当。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 660,
+            "end": 669,
+            "label": "沿围栏靠近"
+          },
+          {
+            "start": 669,
+            "end": 680,
+            "label": "隔网观察再开锁"
+          },
+          {
+            "start": 680,
+            "end": 690,
+            "label": "穿门贴近路障"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-metal-gear-rising-revengeance",
+    "title": "合金装备崛起：复仇",
+    "titleEn": "Metal Gear Rising: Revengeance",
+    "year": 2013,
+    "releaseDate": "2013-02-19",
+    "yearNote": "2013 年 2 月 19 日在美洲首发，登陆 PS3 和 Xbox 360。Steam 的 2014 年 1 月 9 日是 PC 版发售日。",
+    "yearSourceUrl": "https://www.platinumgames.com/works/metal-gear-rising-revengeance",
+    "genres": [
+      "动作",
+      "动作手感",
+      "潜行与敌人 AI"
+    ],
+    "tags": [
+      "合金装备崛起",
+      "潜龙谍影崛起",
+      "MGRR",
+      "雷电",
+      "弹反",
+      "精准招架",
+      "剑模式",
+      "斩夺",
+      "潜行",
+      "敌人反击",
+      "刃狼",
+      "合金装备系列",
+      "合金装备"
+    ],
+    "mechanics": [
+      "绕到背后或迎击来招",
+      "抓住敌人失衡的瞬间",
+      "瞄准红框斩夺补给"
+    ],
+    "core": "敌人还没发现雷电时，可以从背后或上方突袭。正面交锋时，朝来袭的敌人推摇杆并按轻攻击，时机够准就会自动还击。抓住对手动不了的几秒，进入剑模式，切过红框再按提示斩夺，补回生命和能量。",
+    "lesson": "最有意思的是弹反后的半拍。普通敌人可能已经失去平衡，剑术高手却能把你的反击再挡回来。先看对方的刀有没有收住，才知道该瞄准弱点，还是再接一刀。",
+    "sourceLabel": "KONAMI 官方操作手册 · 忍者处决、招架、剑模式与斩夺",
+    "sourceUrl": "https://www.konami.com/mg/archive/mgr/jp/webmanual/technique.html",
+    "url": "https://store.steampowered.com/app/235460/METAL_GEAR_RISING_REVENGEANCE/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "PC Gamer · Andy Kelly 的 PC 版评测",
+      "url": "https://www.pcgamer.com/metal-gear-rising-revengeance-review/",
+      "text": "Andy Kelly 认为，战斗的难处在于同时看清几名敌人各自的出手节奏。他尤其喜欢斩夺成功后立刻补满生命的满足感，也指出混战中镜头突然转动会妨碍判断来袭方向。"
+    },
+    "designNote": {
+      "title": "同一个巡逻兵，绕后和迎击分别能换来什么？",
+      "sections": [
+        {
+          "heading": "先看他有没有发现你",
+          "text": "R-01 的街区里，巡逻兵和大型无人机在同一片场地活动。等巡逻兵背过身再贴近，可以抢先解决一人，紧接着就有机会斩夺。若迎面被看见，得先在几名敌人之间辨认是谁抬手，选择朝谁出刀。绕路省下的是同时要盯的攻击方向。",
+          "sources": [
+            {
+              "label": "Gamepressure · R-01 的巡逻兵与刃狼",
+              "url": "https://www.gamepressure.com/mgsrevengeance/r-01-coup-detat/z25cd6"
+            },
+            {
+              "label": "KONAMI 官方操作手册 · 忍者处决、招架、剑模式与斩夺",
+              "url": "https://www.konami.com/mg/archive/mgr/jp/webmanual/technique.html"
+            }
+          ]
+        },
+        {
+          "heading": "反击之后，等对手给出答案",
+          "text": "提早接住来招只能挡住，等到快碰上时再接，雷电会立刻还击。若敌人把反击弹回，就得继续招架。若对手失衡，再把注意力从刀尖移到身体上的红框。剑模式里切过红框只是第一步，还得及时取走修复单元，才能把这次防守变成补给。",
+          "sources": [
+            {
+              "label": "白金工作室 · 动作设计师田浦贵久讲解招架与反击",
+              "url": "https://www.platinumgames.com/official-blog/article/4717"
+            },
+            {
+              "label": "KONAMI 官方操作手册 · 忍者处决、招架、剑模式与斩夺",
+              "url": "https://www.konami.com/mg/archive/mgr/jp/webmanual/technique.html"
+            },
+            {
+              "label": "PC Gamer · Andy Kelly 的 PC 版评测",
+              "url": "https://www.pcgamer.com/metal-gear-rising-revengeance-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "几名敌人同时逼近时，怎么让玩家分辨挡住、反击命中和反击被挡回？",
+      "impact": "三种结果都可能有撞击火花。若镜头也跟着转，玩家容易以为可以放心瞄准弱点，结果刚切换操作就挨了下一刀。",
+      "test": "固定一名近敌和一名侧面来敌，安排六次不同结果的交锋。第一轮只放火花，第二轮给失衡和再出招各加一个不同的持刀姿势。让试玩者每次选继续防守或瞄准，记录哪一类误判减少了。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "反弹擂台",
+        "days": 1,
+        "keep": "精准接招有机会反攻，对手也能把反击挡回来。",
+        "change": "球飞到身前时按一下，按早了只能挡停，贴身按才会把球打回。对手举盾会再弹一次，放下盾才会丢分。先得三分获胜。",
+        "build": "画两块挡板和一颗球。对手在回球途中做出举盾或放盾动作，失手后自动发下一球。",
+        "playtest": "先让对手在接球前举盾，再改成碰球那一刻才举。看玩家能否靠观察连续接住两次回球。"
+      },
+      {
+        "title": "借电过哨",
+        "days": 2,
+        "keep": "从背后突袭和正面反击都能争取瞄准弱点的机会。",
+        "change": "小车的电量持续减少。等哨兵转身绕后，或迎着扫描波按键，都能让它短暂停机。划线穿过电池就能补电，赶在断电前通过三道门。",
+        "build": "用俯视方格、扇形视野和直线扫描波做一条走廊。哨兵只会巡逻、警戒、停机，停机一秒时显示电池和划线提示。",
+        "playtest": "让玩家带满电和半电各走一次，观察电量吃紧时，是否有人放弃绕行，改用正面迎击抢时间。"
+      }
+    ],
+    "feelStudy": {
+      "kind": "deflect",
+      "focus": "看对手起手、刀刃接触和再出手的时机",
+      "sourceLabel": "白金工作室 · 动作设计师田浦贵久讲解招架与反击",
+      "sourceUrl": "https://www.platinumgames.com/official-blog/article/4717",
+      "exercise": "从碰撞处认出反击机会",
+      "build": "把来招简化成三颗依次飞向竖线的光点。先提前按住做普通格挡，再在光点贴近竖线时轻点试弹反。两版判定相同，只改变成功时的提示。",
+      "a": "弹反时光点弹走，接触处只闪一个小亮点。",
+      "b": "光点照样弹走，接触处多一圈向外扩散的亮环和火星。",
+      "test": "先遮住结果文字，各玩一轮。每次碰撞后马上说出是挡住还是弹回，再核对。哪种提示既能认出弹反，又看得清下一颗光点？"
+    },
+    "artBrief": {
+      "palette": [
+        "#25313B",
+        "#A8B5BE",
+        "#52C5EB",
+        "#F05037"
+      ],
+      "composition": "灰白装甲和街区建筑占据大部分画面。剑模式里，蓝色标记告诉你哪些部位能切开，红框则点出修复单元的位置。",
+      "motion": "实机选了背景简单的 VR 任务。看暗色的机械腿如何切进亮黄色地面，再看接触时白光扩散的方向。截图里则能比较同样的动作放回复杂的街景后有多显眼。",
+      "solo": "先画灰色关节人，用两帧姿势区分失衡和准备回击。切换慢动作时只叠一条切线和红框，省去实时切割模型。",
+      "difficulty": "适中",
+      "source": "https://www.gamepressure.com/mgsrevengeance/r-01-coup-detat/z25cd6",
+      "styles": [
+        "科幻工业",
+        "写实风格",
+        "科幻写实"
+      ],
+      "shots": [
+        "https://www.gamepressure.com/mgsrevengeance/gfx/word/261649759.jpg",
+        "https://www.gamepressure.com/mgsrevengeance/gfx/word/261649837.jpg",
+        "https://www.gamepressure.com/mgsrevengeance/gfx/word/261649712.jpg",
+        "https://www.gamepressure.com/mgsrevengeance/gfx/word/261649666.jpg"
+      ],
+      "captions": [
+        "迎击刃狼",
+        "瞄准敌人手臂",
+        "绕后接近巡逻兵",
+        "观察街区守卫与人质"
+      ]
+    },
+    "awards": [],
+    "image": "https://www.gamepressure.com/mgsrevengeance/gfx/word/261649759.jpg",
+    "stealthStudy": {
+      "group": "接敌与反击",
+      "order": 8,
+      "rule": "把目光从雷电的刀移到对手的腿。它什么时候蓄力、什么时候逼近？刀光能确认接触，能否追击还得看对手的下一步。"
+    },
+    "video": {
+      "id": "BV1uW41147gq",
+      "url": "https://www.bilibili.com/video/BV1uW41147gq/?p=4",
+      "page": 4,
+      "provider": "bilibili",
+      "creator": "游零依",
+      "title": "换了对手，出刀的距离要跟着变多少？",
+      "format": "VR 任务 · 第 4 集 · 实机",
+      "segment": {
+        "start": 16,
+        "end": 46,
+        "cue": "先看近身一击后的得分，再盯住下一台高脚机器。两边迅速接近，刀光和火星闪过后又拉开。重看时只盯双方脚下的间距，猜下一刀从哪儿来。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 16,
+            "end": 25,
+            "label": "近身收招"
+          },
+          {
+            "start": 25,
+            "end": 37,
+            "label": "看长腿对手起手"
+          },
+          {
+            "start": 37,
+            "end": 46,
+            "label": "交锋后重新拉开"
+          }
+        ]
+      }
+    }
+  }
+]

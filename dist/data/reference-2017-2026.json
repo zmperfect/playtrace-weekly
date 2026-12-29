@@ -513,16 +513,28 @@
           "heading": "一剑打中了，眼睛和耳朵各能分辨什么？",
           "text": "在原视频约 00:48，金色光圈亮起。到 00:49，雾刃魔身上出现伤害数字，右下角显示三连。光效让人跟得上靠近敌人的动作，数字落在谁身上让人确认目标，连击数则把几次命中连起来。北方凛在评测里还举过一个声音的例子。另一场戏中北洛换用木棍，敲击声和剑声听得出差别。可以用同一段挥击动画换两种声音，试试闭眼还能不能辨出材质。",
           "sources": [
-            { "label": "影驰机友会 · 雾刃魔实机", "url": "https://www.bilibili.com/video/BV1dt411Q7w1/?t=39" },
-            { "label": "游民星空 · 北方凛的武器体验", "url": "https://www.gamersky.com/review/201811/1127080.shtml" }
+            {
+              "label": "影驰机友会 · 雾刃魔实机",
+              "url": "https://www.bilibili.com/video/BV1dt411Q7w1/?t=39"
+            },
+            {
+              "label": "游民星空 · 北方凛的武器体验",
+              "url": "https://www.gamersky.com/review/201811/1127080.shtml"
+            }
           ]
         },
         {
           "heading": "八连之后，玩家能多快改变主意？",
           "text": "约 00:52，连击数升到八。红色弧线亮起后北洛向左撤，到 00:56 又已近身打出两连。烛龙说，角色可以边跑边拔剑，也可以用闪避打断正在施放的特技。动作衔接让人来得及改主意，耐力则让撤退有代价。北洛能及时撤开，也因为沙地左边留着路。北方凛记下过另一种体验，小怪一旦把人围住，看清预警也可能出不去。测试这类战斗时，值得分别问「看见了吗」和「看见后走得了吗」。",
           "sources": [
-            { "label": "上海烛龙 · 攻防与耐力规则", "url": "https://gjqt3.wangyuan.com/2018/07/24/000010.shtml" },
-            { "label": "触乐 · 研发组谈动作衔接与场地", "url": "https://www.chuapp.com/article/285967.html" }
+            {
+              "label": "上海烛龙 · 攻防与耐力规则",
+              "url": "https://gjqt3.wangyuan.com/2018/07/24/000010.shtml"
+            },
+            {
+              "label": "触乐 · 研发组谈动作衔接与场地",
+              "url": "https://www.chuapp.com/article/285967.html"
+            }
           ]
         },
         {
@@ -534,8 +546,14 @@
             "caption": "上海烛龙官方场景截图。沿着两排布架之间的空隙，可以从染池一直看到远山。"
           },
           "sources": [
-            { "label": "上海烛龙 · 鄢陵场景与染织", "url": "https://gjqt3.wangyuan.com/2018/03/13/000003.shtml" },
-            { "label": "研发组访谈 · 北洛的衣装细节", "url": "https://gjqt3.wangyuan.com/2018/06/29/000008.shtml" }
+            {
+              "label": "上海烛龙 · 鄢陵场景与染织",
+              "url": "https://gjqt3.wangyuan.com/2018/03/13/000003.shtml"
+            },
+            {
+              "label": "研发组访谈 · 北洛的衣装细节",
+              "url": "https://gjqt3.wangyuan.com/2018/06/29/000008.shtml"
+            }
           ]
         },
         {
@@ -547,17 +565,32 @@
             "caption": "上海烛龙官方皮影画面。先遮住花纹，只看人物外轮廓和两件兵器的位置。"
           },
           "sources": [
-            { "label": "上海烛龙 · 戏曲与皮影原图", "url": "https://gjqt3.wangyuan.com/2018/11/16/001021.shtml" },
-            { "label": "触乐 · 龙宫关卡制作访谈", "url": "https://www.chuapp.com/article/285967.html" }
+            {
+              "label": "上海烛龙 · 戏曲与皮影原图",
+              "url": "https://gjqt3.wangyuan.com/2018/11/16/001021.shtml"
+            },
+            {
+              "label": "触乐 · 龙宫关卡制作访谈",
+              "url": "https://www.chuapp.com/article/285967.html"
+            }
           ]
         },
         {
           "heading": "离开战场之后，下一场战斗从哪里开始？",
           "text": "星蕴可以在战斗外调整。打开星蕴图，是学一招新的、强化常用特技，还是添一个被动效果？上一战里哪些招真正有机会用，能给这道题一个答案。家园把准备的时间拉得更长。探索带回材料后，工匠还要研究配方，才能按方制作饰品。星蕴让玩家立刻换一种打法试试，工坊则让路上捡到的材料有了以后值得回来看一眼的用途。",
           "sources": [
-            { "label": "上海烛龙 · 星蕴分支与调整", "url": "https://gjqt3.wangyuan.com/2018/07/31/000012.shtml" },
-            { "label": "上海烛龙 · 家园探索与工匠", "url": "https://gjqt3.wangyuan.com/2018/09/06/000020.shtml" },
-            { "label": "上海烛龙 · 研究和制作饰品", "url": "https://gjqt3.wangyuan.com/2018/11/15/001020.shtml" }
+            {
+              "label": "上海烛龙 · 星蕴分支与调整",
+              "url": "https://gjqt3.wangyuan.com/2018/07/31/000012.shtml"
+            },
+            {
+              "label": "上海烛龙 · 家园探索与工匠",
+              "url": "https://gjqt3.wangyuan.com/2018/09/06/000020.shtml"
+            },
+            {
+              "label": "上海烛龙 · 研究和制作饰品",
+              "url": "https://gjqt3.wangyuan.com/2018/11/15/001020.shtml"
+            }
           ]
         }
       ]
@@ -1977,7 +2010,8 @@
     "yearSourceUrl": "https://www.konami.com/games/eu/en/products/mgs3r/",
     "genres": [
       "潜行",
-      "动作"
+      "动作",
+      "潜行与敌人 AI"
     ],
     "tags": [
       "合金装备系列",
@@ -1998,27 +2032,39 @@
       "MGS3 重制版"
     ],
     "mechanics": [
+      "环境迷彩",
+      "哨兵观察",
+      "移动噪声",
       "体力管理",
       "食物菜单",
       "食用记录"
     ],
     "designChallenge": {
-      "focus": "能吃的新东西要把「以前尝过吗」和「现在需不需要补体力」摆到同一次选择里，菜单才会引起好奇。",
-      "impact": "满屏数据只有回复量显眼时，稀奇的果子也只会按数值排序，玩家没有理由记住哪种东西曾经试过。",
-      "test": "做六种果实的背包和三个体力状态。轮换显示库存、食用次数的位置，记下试玩者第一次体力充足时会不会尝新品，以及下次能否认出它。"
+      "focus": "在树叶、砖墙和阴影挤满画面时，玩家需要看清哨兵的朝向，还要认得刚才相中的下一处掩体。",
+      "impact": "瞄准时看清了目标，放下枪却找不到门，玩家就只能在原地转镜头，错过刚刚争取到的时间。",
+      "test": "搭一段墙、两棵树和一扇门。让人瞄准后立刻指出出口，分别试纯暗门洞和带一道亮门框的版本。记录转错方向的次数和放下瞄具到起跑的时间。"
     },
-    "core": "斯内克行动时会消耗体力，途中捡到的食物可以先存进背包，再挑时机吃掉。菜单里的果实有自己的模型，也记着吃过几次。玩家可以留着它补体力，也可以现在尝尝这颗刚捡到的果实。",
-    "lesson": "留意果实模型下方的「食用次数 0」。斯内克包里已经有两份俄罗斯仿芒果，却连一口也没尝过。菜单把「我有多少」和「我试过没有」同时摆了出来，让一份备用补给也有了让人想点开的理由。",
-    "sourceLabel": "PlayStation · 《食蛇者》重制版的体力与食物系统",
-    "sourceUrl": "https://www.playstation.com/en-us/games/metal-gear-solid-delta-snake-eater/",
+    "core": "在树林和建筑之间移动，靠姿势、迷彩和掩体降低暴露的机会。遇到路口，先观察巡逻兵，选择等他经过、安静绕行，或短暂出手清出一条路。",
+    "lesson": "同一段空地，蹲着走比较安静，跑过去却能缩短暴露时间。把下一个掩体放在看得见的位置，玩家才有把握为了抢这几秒主动冒险。",
+    "sourceLabel": "GameFAQs · 迷彩、噪声与警戒",
+    "sourceUrl": "https://gamefaqs.gamespot.com/ps5/407572-metal-gear-solid-delta-snake-eater/faqs/82115/gameplay-mechanics",
     "criticNote": {
       "label": "Tom’s Guide · Tony Polanco",
       "url": "https://www.tomsguide.com/gaming/metal-gear-solid-delta-snake-eater-review",
-      "text": "Tony Polanco 提到，移动会消耗体力，要吃东西还得专门打开菜单，从途中收集的食物里挑一样。他觉得这套操作说起来琐碎，做起来却意外地让人满足。"
+      "text": "Tony Polanco 提到，移动会消耗体力，要吃东西还得专门打开菜单，从途中收集的食物里挑一样。他觉得这套操作说起来琐碎，做起来却意外地让人满足。",
+      "heading": "延伸测评 · 野外补给"
     },
     "url": "https://store.steampowered.com/app/2417610/",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/header.jpg",
     "prototypeIdeas": [
+      {
+        "title": "林间最后十米",
+        "keep": "安全的地方可以慢慢等，跨过空地要选择速度。",
+        "change": "一次只控制一只送信的小鸟。轻点走一步，按住快速跑，但踩过枯叶会让附近的猫回头。",
+        "build": "画两丛草、一条枯叶带和一只来回扭头的猫。给猫加视野扇形和一次听声转头，跑到对岸就结束。",
+        "playtest": "把枯叶分别放在起点和终点，观察玩家会不会自己换成先走后跑、先跑后走。两关都一直按住就过，说明转头还不够有威胁。",
+        "days": 1
+      },
       {
         "title": "云端列车试吃簿",
         "keep": "每份点心既能补充精神，也能让试吃簿多记一种新口味。",
@@ -2029,20 +2075,99 @@
       }
     ],
     "video": {
+      "id": "BV1rHeozPELo",
+      "url": "https://www.bilibili.com/video/BV1rHeozPELo/?p=2",
+      "page": 2,
       "provider": "bilibili",
-      "id": "BV1EHvPz7E5g",
-      "cid": 31949130920,
-      "page": 8,
-      "title": "俄罗斯仿芒果 · 从树梢到食物菜单（第 8 P）",
-      "creator": "lzlzmc",
-      "url": "https://www.bilibili.com/video/BV1EHvPz7E5g/?p=8",
+      "creator": "11的游戏世界",
+      "title": "从墙边起身之前，先要确认谁的位置？",
+      "format": "第 2 集 · 实机",
       "segment": {
+        "start": 1904,
+        "end": 1934,
+        "cue": "斯内克沿砖墙蹲行，树后出现一名哨兵。留意镜头切进瞄准视角，再看他怎样从树旁快速穿过，沿着箱子和墙根跑进阴影里的门。",
+        "basis": "visual",
         "method": "editor",
-        "start": 9,
-        "end": 32,
-        "cue": "先看镜头从树梢移回地上的拾取物。约 00:25，玩家打开「食物」菜单。到 00:29，右侧列出两份俄罗斯仿芒果，左侧果实模型下方仍写着「食用次数 0」。"
+        "moments": [
+          {
+            "start": 1904,
+            "end": 1913,
+            "label": "贴墙找出哨兵"
+          },
+          {
+            "start": 1913,
+            "end": 1920,
+            "label": "举枪确认前路"
+          },
+          {
+            "start": 1920,
+            "end": 1934,
+            "label": "越过空地进门"
+          }
+        ]
+      }
+    },
+    "stealthStudy": {
+      "group": "接敌与反击",
+      "order": 7,
+      "rule": "在举枪前暂停，找出下一处能藏身的墙角。哨兵一旦让出这段路，迟一秒起跑，还能赶在下一次暴露前到达吗？",
+      "previous": {
+        "provider": "bilibili",
+        "id": "BV1EHvPz7E5g",
+        "cid": 31949130920,
+        "page": 8,
+        "title": "俄罗斯仿芒果 · 从树梢到食物菜单（第 8 P）",
+        "creator": "lzlzmc",
+        "url": "https://www.bilibili.com/video/BV1EHvPz7E5g/?p=8",
+        "segment": {
+          "method": "editor",
+          "start": 9,
+          "end": 32,
+          "cue": "先看镜头从树梢移回地上的拾取物。约 00:25，玩家打开「食物」菜单。到 00:29，右侧列出两份俄罗斯仿芒果，左侧果实模型下方仍写着「食用次数 0」。"
+        },
+        "silent": false
       },
-      "silent": false
+      "previousLabel": "背包里的食用记录"
+    },
+    "designNote": {
+      "title": "为什么要先蹲着走，最后却跑起来？",
+      "sections": [
+        {
+          "heading": "把下一段路拆成两截",
+          "text": "砖墙边能停，树和门之间却有一段空地。蹲下时先借墙挡住身体，把镜头挪到能看清哨兵的位置。等到前方的威胁被处理，再把时间花在快速通过空地上。重看时试着标出玩家第一次愿意站起来的那一帧。",
+          "sources": [
+            {
+              "label": "GameFAQs · 迷彩、噪声与警戒",
+              "url": "https://gamefaqs.gamespot.com/ps5/407572-metal-gear-solid-delta-snake-eater/faqs/82115/gameplay-mechanics"
+            }
+          ]
+        },
+        {
+          "heading": "视野和脚步分开考虑",
+          "text": "林地里要同时想两件事，身上的图案和背景搭不搭，脚步又会不会惊动旁边的人。射击时对准一个方向很容易，放下瞄具后能马上认出要进的门，才能把刚才的观察换成行动。",
+          "sources": [
+            {
+              "label": "GameFAQs · 迷彩、噪声与警戒",
+              "url": "https://gamefaqs.gamespot.com/ps5/407572-metal-gear-solid-delta-snake-eater/faqs/82115/gameplay-mechanics"
+            }
+          ]
+        },
+        {
+          "heading": "延伸实机 · 背包里没尝过的果子",
+          "text": "斯内克行动时会消耗体力，途中捡到的食物可以先存进背包，再挑时机吃掉。菜单里的果实有自己的模型，也记着吃过几次。玩家可以留着它补体力，也可以现在尝尝这颗刚捡到的果实。留意果实模型下方的「食用次数 0」。斯内克包里已经有两份俄罗斯仿芒果，却连一口也没尝过。菜单把「我有多少」和「我试过没有」同时摆了出来，让一份备用补给也有了让人想点开的理由。",
+          "sources": [
+            {
+              "label": "PlayStation · 《食蛇者》重制版的体力与食物系统",
+              "url": "https://www.playstation.com/en-us/games/metal-gear-solid-delta-snake-eater/"
+            }
+          ]
+        },
+        {
+          "heading": "延伸实验 · 背包里没尝过的果子",
+          "text": "能吃的新东西要把「以前尝过吗」和「现在需不需要补体力」摆到同一次选择里，菜单才会引起好奇。满屏数据只有回复量显眼时，稀奇的果子也只会按数值排序，玩家没有理由记住哪种东西曾经试过。做六种果实的背包和三个体力状态。轮换显示库存、食用次数的位置，记下试玩者第一次体力充足时会不会尝新品，以及下次能否认出它。",
+          "sources": []
+        }
+      ]
     }
   },
   {

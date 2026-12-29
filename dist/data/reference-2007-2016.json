@@ -159,7 +159,8 @@
     "year": 2008,
     "genres": [
       "潜行",
-      "动作"
+      "动作",
+      "潜行与敌人 AI"
     ],
     "tags": [
       "合金装备系列",
@@ -170,14 +171,17 @@
       "OctoCamo",
       "MGS",
       "合金装备4",
-      "潛龍諜影4"
+      "潛龍諜影4",
+      "合金装备"
     ],
     "mechanics": [
       "自动复制表面花纹",
-      "伪装指数反馈"
+      "伪装指数反馈",
+      "贴墙潜伏",
+      "视觉与听觉分离"
     ],
-    "core": "斯内克的章鱼迷彩服能复制场景表面的花纹。视频里，斯内克靠上海报旁的墙，深色的衣袖慢慢变成墙面的砂灰色。右上角的 CAMO 百分比也跟着变。",
-    "lesson": "可以遮住右上角再看一次。只看袖口，能猜出迷彩服刚刚取了哪里的花纹吗？再露出指数，观察数值是在变色前跳动，还是等纹理显出来才变化。",
+    "core": "贴住墙或伏在地上，等章鱼迷彩取到接触面的花纹，再找守卫视线偏开的时机移动。贴墙能多藏一会儿，也意味着必须先停下来。",
+    "lesson": "初代让你盯着敌人转头，四代让你先看自己的衣袖。把隐蔽过程画在角色身上，玩家就能在等待时检查位置，甚至提前挑好下一块落脚的地面。",
     "designChallenge": {
       "focus": "墙面和地板纹理不同时，章鱼迷彩该复制哪一面，最好能从斯内克贴靠的姿势判断出来。",
       "impact": "袖子变成墙色，指数却像在按脚下的地毯算，玩家就只敢盯着百分比试位置。",
@@ -194,6 +198,14 @@
     "yearSourceUrl": "https://www.konami.com/games/eu/en/products/mgs4/",
     "prototypeIdeas": [
       {
+        "title": "会褪色的信使",
+        "keep": "贴靠一块表面，身体逐渐染上相同纹路。",
+        "change": "离开墙后，借来的条纹只保留两秒。把信送到同样花纹的邮筒前，得赶在颜色褪完以前经过灯下。",
+        "build": "一屏放两种花墙、一盏来回扫的灯和两个邮筒。按住靠墙染色，松开就自动横穿街道。",
+        "playtest": "同一关轮流显示倒计时和逐渐褪色的衣袖。观察第二次出发时，玩家能不能主动把松手时机调对。",
+        "days": 1
+      },
+      {
         "title": "给壁画补一块",
         "keep": "让角色身上的图案逐渐变成它刚接触过的表面。",
         "change": "借到的花纹只能带走一份。把它印进壁画上形状相同的缺口，就能补好一块画。",
@@ -205,19 +217,92 @@
     "yearNote": "2008 年对应 PS3 原作。所选片段来自 2019 年上传的初章实况。",
     "image": "https://www.konami.com/products_master/eu_publish/mgs4/eu/en/images/65_mgs4_gamemain.jpg",
     "video": {
-      "provider": "bilibili",
       "id": "BV1MJ411e77J",
-      "url": "https://www.bilibili.com/video/BV1MJ411e77J/?p=1",
-      "title": "【实况/解说/中字】合金装备4 ：爱国者之枪 - 完结",
-      "creator": "laolulululu",
+      "url": "https://www.bilibili.com/video/BV1MJ411e77J/",
       "page": 1,
-      "cid": 138506096,
+      "provider": "bilibili",
+      "creator": "laolulululu",
+      "title": "靠上墙以后，哪一刻才算藏好了？",
+      "format": "实机",
       "segment": {
-        "start": 1734,
-        "end": 1762,
-        "cue": "OctoCamo 提示收起后，盯住海报右侧那截深色衣袖。斯内克贴近浅墙，肩膀和胳膊逐渐染上墙面的砂灰色。再看右上角 CAMO 的百分比。",
-        "method": "editor"
+        "start": 1740,
+        "end": 1770,
+        "cue": "操作提示收起后，先盯海报旁的深色衣袖。贴住墙面，衣袖逐渐变成砂灰色。再把视线移到右上角的 CAMO 指数，看斯内克挪到墙边时它怎样变化。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1740,
+            "end": 1748,
+            "label": "辨认原来的衣色"
+          },
+          {
+            "start": 1748,
+            "end": 1760,
+            "label": "贴墙看衣袖显纹"
+          },
+          {
+            "start": 1760,
+            "end": 1770,
+            "label": "移到墙边看指数"
+          }
+        ]
       }
+    },
+    "stealthStudy": {
+      "group": "视野与伪装",
+      "order": 2,
+      "rule": "试着挡住右上角的数值，先猜迷彩取自墙还是地面。再看探出身体时，哪个变化最先暴露了你。",
+      "previous": {
+        "provider": "bilibili",
+        "id": "BV1MJ411e77J",
+        "url": "https://www.bilibili.com/video/BV1MJ411e77J/?p=1",
+        "title": "【实况/解说/中字】合金装备4 ：爱国者之枪 - 完结",
+        "creator": "laolulululu",
+        "page": 1,
+        "cid": 138506096,
+        "segment": {
+          "start": 1734,
+          "end": 1762,
+          "cue": "OctoCamo 提示收起后，盯住海报右侧那截深色衣袖。斯内克贴近浅墙，肩膀和胳膊逐渐染上墙面的砂灰色。再看右上角 CAMO 的百分比。",
+          "method": "editor"
+        }
+      },
+      "previousLabel": "章鱼迷彩的操作提示"
+    },
+    "designNote": {
+      "title": "一面墙怎样教会玩家保持静止？",
+      "sections": [
+        {
+          "heading": "先读衣袖，再读百分比",
+          "text": "斯内克贴墙以后，章鱼迷彩把墙面的颜色和花纹搬到衣服上。衣袖就在玩家注视的地方，可以直接拿它和背后的沙灰色墙面比。右上角的数字回答另一个问题，同一个人换了姿势以后，现在有多难被看见？",
+          "sources": [
+            {
+              "label": "KONAMI · 大师合集版手册中的章鱼迷彩与 CAMO 指数",
+              "url": "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/page09.html"
+            }
+          ]
+        },
+        {
+          "heading": "一条指数回答不了所有问题",
+          "text": "墙角外的路看上去已经空了，起身却会同时改变两件事。身体会离开匹配的背景，移动也可能发出脚步声。看守卫能否看见你和能否听见你，要分开判断。试着先不离墙，只把镜头挪向路口，再决定第一步要走多快。",
+          "sources": [
+            {
+              "label": "KONAMI · 迷彩与隐蔽",
+              "url": "https://metalgear.konami.net/manual/mc2/mgs4/pc/en/page18.html"
+            },
+            {
+              "label": "KONAMI · 操作与移动",
+              "url": "https://metalgear.konami.net/manual/mc2/mgs4/pc/en/page09.html"
+            }
+          ]
+        },
+        {
+          "heading": "延伸实机 · 提示消失之后",
+          "text": "可以遮住右上角再看一次。只看袖口，能猜出迷彩服刚刚取了哪里的花纹吗？再露出指数，观察数值是在变色前跳动，还是等纹理显出来才变化。",
+          "sources": []
+        }
+      ]
     }
   },
   {
@@ -1666,7 +1751,8 @@
     "yearSourceUrl": "https://www.konami.com/games/us/en/topics/34/",
     "genres": [
       "潜行",
-      "动作"
+      "动作",
+      "潜行与敌人 AI"
     ],
     "tags": [
       "合金装备系列",
@@ -1685,30 +1771,43 @@
       "动物收集",
       "母基地",
       "MGS",
-      "合金装备V"
+      "合金装备V",
+      "合金装备"
     ],
     "mechanics": [
+      "声响诱导",
+      "调查声源",
+      "拐角近身",
       "支线探索",
       "回收反馈",
       "基地动物收集"
     ],
-    "core": "在「拯救迷途羔羊」这项支线里，羊本身就是任务目标。走到它身边，画面会显示气球图标和回收成功率。按下回收后，羊真的在眼前升起来。羊离地几秒后，画面才弹出支线完成的提示。",
-    "lesson": "回看羊离地到任务完成提示出现之间的几秒。玩家已经转身，仍能从接连弹出的通知知道它到了哪里。收集还留下一个以后能去看的地方，基地的动物保护平台会收容从各地送回的动物。",
+    "core": "先选一个能藏住身体的转角，发出声音，让原本远处的守卫离开岗位。等他绕过障碍走到手边再制伏，也可以趁他离岗绕开。",
+    "lesson": "同一个守卫沿原路巡逻时，决定权在他手里。发出一声响动，玩家就能挑选相遇的位置。守卫绕桶的几步把结果提前演给你看，你还有时间改变主意。",
     "designChallenge": {
-      "focus": "羊被气球提起与真正送回基地之间有一段等待，人转身后仍要知道这次回收进行到了哪一步。",
-      "impact": "离地就显示完成，稍后的回执像重复报喜。全程静默，又让人停下来等，甚至返回原地再找一次。",
-      "test": "用一只纸羊做回收演示，依次挂气球、离开视野、登记入栏。让人第二步就转去做另一件事，分别用一条完成提示和一前一后两次反馈，看他何时认定羊已到达。"
+      "focus": "守卫听见声音后，应该去找发声时的位置。玩家绕到另一侧以后，守卫能不能发现这次转移，要看他获得了什么新线索。",
+      "impact": "守卫隔墙追着玩家转弯，会显得他知道得太多。毫无停顿就掉头回岗，又让人不知道他刚才有没有听见。",
+      "test": "用一堵 L 形墙、一只桶和一名守卫。发声后分别留在原位、绕去墙后、走过守卫视野。每次先让玩家画出守卫将走的线，再对照实际路线。"
     },
-    "sourceLabel": "Piggyback ·《幻痛》官方指南「Wild Animals」（PDF 第 34 页）",
-    "sourceUrl": "https://www.piggyback.com/us/wp-content/uploads/sites/6/2020/04/MGSV_UE_003-055_150903_ML.pdf#page=34",
+    "sourceLabel": "GameRevolution · 用义肢声响吸引守卫",
+    "sourceUrl": "https://www.gamerevolution.com/originals/11706-become-a-big-boss-with-these-mgsv-the-phantom-pain-tips-and-tricks",
     "criticNote": {
       "label": "The Guardian · Simon Parkin",
       "url": "https://www.theguardian.com/technology/2015/sep/03/metal-gear-solid-v-the-phantom-pain-review-greatest-stealth-game-ever",
-      "text": "Simon Parkin 特别写到基地里可以亲自走访的鸟舍和兽栏。一次外出时顺手送走的动物，回家后还有位置可找。他认为这些逐渐积起来的痕迹让基地有了家的感觉。"
+      "text": "Simon Parkin 特别写到基地里可以亲自走访的鸟舍和兽栏。一次外出时顺手送走的动物，回家后还有位置可找。他认为这些逐渐积起来的痕迹让基地有了家的感觉。",
+      "heading": "延伸测评 · 母基地"
     },
     "url": "https://store.steampowered.com/app/287700/",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/header.jpg",
     "prototypeIdeas": [
+      {
+        "title": "叮一声就跑",
+        "keep": "让守卫去找刚才传出声音的地点。",
+        "change": "偷走展柜里的糖果，铃铛只响一次。响铃后可以和守卫绕着同一张桌子走反方向。",
+        "build": "俯视一间小屋，画一张长桌和两个出口。点击桌角响铃，守卫转头、走过去、停一拍再返回。玩家点地面移动。",
+        "playtest": "一版守卫立即转身，另一版先侧耳再迈步。看哪版能让试玩者不靠箭头也敢反向绕桌，并问他为什么敢走。",
+        "days": 1
+      },
       {
         "title": "回家的发条动物",
         "keep": "在外面发现的小东西，会在回家后成为房间里看得见的变化。",
@@ -1719,20 +1818,99 @@
       }
     ],
     "video": {
+      "id": "BV1cC4y1a7Qy",
+      "url": "https://www.bilibili.com/video/BV1cC4y1a7Qy/?p=20",
+      "page": 20,
       "provider": "bilibili",
-      "id": "BV1F4411T7dN",
-      "page": 1,
-      "cid": 96019028,
-      "creator": "惜缘欢颜",
-      "title": "支线 47 · 拯救迷途羔羊（第 1 P）",
-      "url": "https://www.bilibili.com/video/BV1F4411T7dN/?p=1",
+      "creator": "貳丫蛋_",
+      "title": "怎么让守卫自己走进拐角？",
+      "format": "第 20 集 · 实机",
       "segment": {
+        "start": 11,
+        "end": 41,
+        "cue": "先记住守卫和蓝色油桶的距离。指令轮盘收起后，守卫绕过桶向铁皮墙靠近。等到近身提示出现，玩家才出手把他放倒。",
+        "basis": "visual",
         "method": "editor",
-        "start": 838,
-        "end": 864,
-        "cue": "约 14:08，羊身旁出现气球图标和 100%。约 14:11，羊的四蹄离地，玩家已经转身向前走。再看 14:17 左右的右上角，「SIDE OPS COMPLETE」这时才出现。"
+        "moments": [
+          {
+            "start": 11,
+            "end": 21,
+            "label": "在拐角选好位置"
+          },
+          {
+            "start": 21,
+            "end": 32,
+            "label": "引守卫绕过油桶"
+          },
+          {
+            "start": 32,
+            "end": 41,
+            "label": "等近身提示再动手"
+          }
+        ]
+      }
+    },
+    "stealthStudy": {
+      "group": "声响与调查",
+      "order": 4,
+      "rule": "先猜守卫会在哪儿停下。守卫走向刚才传出声音的拐角，玩家就有机会把距离缩短到伸手可及。",
+      "previous": {
+        "provider": "bilibili",
+        "id": "BV1F4411T7dN",
+        "page": 1,
+        "cid": 96019028,
+        "creator": "惜缘欢颜",
+        "title": "支线 47 · 拯救迷途羔羊（第 1 P）",
+        "url": "https://www.bilibili.com/video/BV1F4411T7dN/?p=1",
+        "segment": {
+          "method": "editor",
+          "start": 838,
+          "end": 864,
+          "cue": "约 14:08，羊身旁出现气球图标和 100%。约 14:11，羊的四蹄离地，玩家已经转身向前走。再看 14:17 左右的右上角，「SIDE OPS COMPLETE」这时才出现。"
+        },
+        "silent": false
       },
-      "silent": false
+      "previousLabel": "迷途羔羊的回收过程"
+    },
+    "designNote": {
+      "title": "从蓝色油桶到墙角，守卫知道了什么？",
+      "sections": [
+        {
+          "heading": "声音能替你改变一条巡逻线",
+          "text": "在掩体后用义肢发出响声，守卫会朝声音的位置靠近。先看油桶两边有几条路，猜他从哪边过来。墙面挡住了彼此的视线，却没挡住你发出的邀请。",
+          "sources": [
+            {
+              "label": "GameRevolution · 用义肢声响吸引守卫",
+              "url": "https://www.gamerevolution.com/originals/11706-become-a-big-boss-with-these-mgsv-the-phantom-pain-tips-and-tricks"
+            }
+          ]
+        },
+        {
+          "heading": "别把注意力全放在提示图标上",
+          "text": "盯住守卫走过油桶的那几步。早一步伸手，守卫还在墙外。再等一会儿，他会看见墙后的玩家。给关卡加一个显眼的桶，玩家就有了衡量距离的尺子，重试时能知道上一次早了还是晚了。",
+          "sources": [
+            {
+              "label": "Gamer Guides · 制造动静与转移注意",
+              "url": "https://www.gamerguides.com/metal-gear-solid-v-the-phantom-pain/guide/the-basics-6/gameplay-9/stealth-and-combat/distractions"
+            }
+          ]
+        },
+        {
+          "heading": "延伸实机 · 羊什么时候算到家？",
+          "text": "在「拯救迷途羔羊」这项支线里，羊本身就是任务目标。走到它身边，画面会显示气球图标和回收成功率。按下回收后，羊真的在眼前升起来。羊离地几秒后，画面才弹出支线完成的提示。回看羊离地到任务完成提示出现之间的几秒。玩家已经转身，仍能从接连弹出的通知知道它到了哪里。收集还留下一个以后能去看的地方，基地的动物保护平台会收容从各地送回的动物。",
+          "sources": [
+            {
+              "label": "Piggyback ·《幻痛》官方指南「Wild Animals」（PDF 第 34 页）",
+              "url": "https://www.piggyback.com/us/wp-content/uploads/sites/6/2020/04/MGSV_UE_003-055_150903_ML.pdf#page=34"
+            }
+          ]
+        },
+        {
+          "heading": "延伸实验 · 羊什么时候算到家？",
+          "text": "羊被气球提起与真正送回基地之间有一段等待，人转身后仍要知道这次回收进行到了哪一步。离地就显示完成，稍后的回执像重复报喜。全程静默，又让人停下来等，甚至返回原地再找一次。用一只纸羊做回收演示，依次挂气球、离开视野、登记入栏。让人第二步就转去做另一件事，分别用一条完成提示和一前一后两次反馈，看他何时认定羊已到达。",
+          "sources": []
+        }
+      ]
     }
   },
   {
