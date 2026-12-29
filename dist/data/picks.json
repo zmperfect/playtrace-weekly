@@ -18304,5 +18304,2438 @@
         ]
       }
     }
+  },
+  {
+    "id": "ref-dead-as-disco",
+    "title": "亡命迪斯科",
+    "titleEn": "Dead as Disco",
+    "year": 2026,
+    "releaseDate": "2026-05-05",
+    "yearNote": "2026 年 5 月 5 日在 Steam 开启抢先体验。这里看当前单人战斗，招式和关卡仍会调整。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3404260/",
+    "genres": [
+      "动作",
+      "节奏",
+      "格斗",
+      "口碑精选"
+    ],
+    "tags": [
+      "死亡迪斯科",
+      "节奏格斗",
+      "卡点",
+      "围攻",
+      "反击",
+      "闪避",
+      "连招",
+      "Brain Jar Games",
+      "抢先体验"
+    ],
+    "mechanics": [
+      "踩拍出招",
+      "跨目标连击",
+      "按预警反击"
+    ],
+    "sourceLabel": "Steam ·《亡命迪斯科》",
+    "sourceUrl": "https://store.steampowered.com/app/3404260/",
+    "url": "https://store.steampowered.com/app/3404260/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "冲进人群出拳、踢腿，看到身后有人起手就转身反击，或者闪开换个目标。人物动作会跟着音乐落拍，偶尔没踩准也能把架打下去。等连续几下命中和鼓点对齐，一场围攻就像一段编过的舞。",
+    "lesson": "看第一次换目标时，角色从这边滑向另一边用了多久。跨过空地的动作刚好能接上下一记重拍，玩家在挑下一个对手时，也是在安排自己下一拍站哪里。",
+    "criticNote": {
+      "label": "Finger Guns ·《亡命迪斯科》评测",
+      "url": "https://fingerguns.net/features/2026/05/05/dead-as-disco-early-access-review-pc-abba-bit-of-this/",
+      "text": "Finger Guns 觉得普通敌人的出手提示清楚，少踩中一拍也不会吃大亏。真正让评测者忙起来的，是首领把远距离招式和近身连段交替着用，跟拍之余还得学会换位。"
+    },
+    "designNote": {
+      "title": "怎样让不会打节拍的人也能把一串动作接下去？",
+      "sections": [
+        {
+          "heading": "先让下一个动作看得见",
+          "text": "人群里总有几个对手同时出现在视野内。找出第一个给出攻击提示的人，看看从他抬手到碰到主角之间，是否还来得及把眼前这拳打完。",
+          "sources": [
+            {
+              "label": "Steam ·《亡命迪斯科》",
+              "url": "https://store.steampowered.com/app/3404260/"
+            },
+            {
+              "label": "Finger Guns ·《亡命迪斯科》评测",
+              "url": "https://fingerguns.net/features/2026/05/05/dead-as-disco-early-access-review-pc-abba-bit-of-this/"
+            }
+          ]
+        },
+        {
+          "heading": "留一小段赶路的动作",
+          "text": "从一个敌人切到另一个时，把起步、接近和命中分开看。滑步占去一部分拍子，命中只需要一个清楚的瞬间。试着听出哪一步最贴着鼓点。",
+          "sources": [
+            {
+              "label": "Steam ·《亡命迪斯科》",
+              "url": "https://store.steampowered.com/app/3404260/"
+            },
+            {
+              "label": "Finger Guns ·《亡命迪斯科》评测",
+              "url": "https://fingerguns.net/features/2026/05/05/dead-as-disco-early-access-review-pc-abba-bit-of-this/"
+            }
+          ]
+        },
+        {
+          "heading": "一拍里可以换几种回答",
+          "text": "同样面对敌人起手，原地反击能继续缠住他，闪开则能换位置。打首领时如果还要留心远处的威胁，这两种回答会把接下来的一串动作带到不同地方。",
+          "sources": [
+            {
+              "label": "Finger Guns ·《亡命迪斯科》评测",
+              "url": "https://fingerguns.net/features/2026/05/05/dead-as-disco-early-access-review-pc-abba-bit-of-this/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "如何让命中落在拍上，按键时又不觉得迟钝？",
+      "impact": "整段动作都等下一拍才开始，玩家会怀疑按键没生效。若每次都立刻命中，音乐又很难和拳脚合在一起。",
+      "test": "做八次打沙袋的灰盒。一版按下立刻完成动作，另一版立刻抬手，只在临近下一拍时略调出拳时长。分别记下有人补按了几次，再让旁观者指出哪几拳看起来最有力。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "鼓点传包裹",
+        "days": 1,
+        "keep": "按下立即起手，包裹落手时正好合拍。",
+        "change": "四名快递员围成一圈，点谁就把包裹扔给谁。隔一位要飞两拍，近邻只飞一拍，收件人头顶会提前亮起截止时间。",
+        "build": "四个圆点、一件包裹、八组订单。用闪灯和短促敲击给出节拍，飞行时画一条抛物线。",
+        "playtest": "先让人静音试玩，再加节拍。观察他们会不会提前两拍选好远处的接手人。"
+      },
+      {
+        "title": "街灯拳馆",
+        "days": 2,
+        "keep": "在连续动作中插入一次换位。",
+        "change": "街上每次亮起两盏灯，点近灯就把沙包推过去，点远灯则贴地滑过它。下一盏坏灯会在半拍前闪烁，必须绕开。",
+        "build": "三条短街、五只摆动的沙包、十六次亮灯。只画滑步和推手两个动作，漏一次保留节拍继续。",
+        "playtest": "一版失误立即重开，一版失误只断连击。比较第一次手忙脚乱后，哪版的人更快接上后四拍。"
+      }
+    ],
+    "pickStudy": {
+      "group": "近战与腾挪",
+      "order": 91,
+      "edition": "让换目标也踩上拍子",
+      "rule": "看一次从近处对手转向远处对手的连击。看清脚先动还是拳先动，再听最重的那一拍落在什么动作上。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.4,
+      "count": 16640,
+      "positive": 16204,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3404260/",
+      "date": "2026-12-30"
+    },
+    "releaseStatus": "抢先体验",
+    "artBrief": {
+      "palette": [
+        "#E53898",
+        "#34DABC",
+        "#F4C54D",
+        "#231941"
+      ],
+      "styles": [
+        "风格化 3D",
+        "霓虹光效",
+        "潮流平面"
+      ],
+      "composition": "舞台的轮廓灯把角色从人群里勾出来，脚和拳常能伸进一片颜色不同的背景。将灰色场地与彩灯舞台放在一起，能看清哪些动作光靠剪影就成立。",
+      "motion": "把视线放在踢腿后那一小段收势上。角色转向下一位对手时，舞台灯光和身体的摆动能不能让人提前猜中下一个方向？",
+      "solo": "用两个深色人形和一块纯色背景做三次对打。命中时给脚尖一帧亮边，让衣摆比躯干晚一点停，先把转向和落脚做清楚。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/3404260/",
+      "sourceLabel": "Steam ·《亡命迪斯科》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3404260/e2d601c2bffa8b0afcbd4b9cdeb64b7a0c62c557/ss_e2d601c2bffa8b0afcbd4b9cdeb64b7a0c62c557.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3404260/7ad4e4e85be1215a75615cd3e4225026fd74c716/ss_7ad4e4e85be1215a75615cd3e4225026fd74c716.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3404260/2dbdcc35f6bacc96fdfe68bf17b847051252f6a7/ss_2dbdcc35f6bacc96fdfe68bf17b847051252f6a7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3404260/2a8c9beb84036485b9de8a2de2d99bd2d8d65d77/ss_2a8c9beb84036485b9de8a2de2d99bd2d8d65d77.1920x1080.jpg"
+      ],
+      "captions": [
+        "霓虹灯下的一次踢击，伸出去的腿把交手方向画得很清楚。",
+        "场地换成灰色，人物之间的空隙和站位比灯效更显眼。",
+        "绿色灯光铺满舞台，近处的人物轮廓仍然突出。",
+        "巨大的金色人形占据背景，前景的动作有了鲜明的大小参照。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3404260/e2d601c2bffa8b0afcbd4b9cdeb64b7a0c62c557/ss_e2d601c2bffa8b0afcbd4b9cdeb64b7a0c62c557.1920x1080.jpg",
+    "video": {
+      "id": "BV1WvRJBYEGA",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1WvRJBYEGA/",
+      "provider": "bilibili",
+      "creator": "宇都宫此泉",
+      "title": "如何把换目标变成连击的一部分？",
+      "format": "抢先体验 · 舞池混战 · 实机",
+      "segment": {
+        "start": 495,
+        "end": 525,
+        "cue": "看右边的节拍数从 48 走到 123。敌人绕到背后时，先看黄外套往哪边转，再看落拳的方向。换人、跨步、击中都跟着同一条计数走，跑向下个对手也有了节奏。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 495,
+            "end": 503,
+            "label": "认准右侧节拍数"
+          },
+          {
+            "start": 503,
+            "end": 517,
+            "label": "在围攻中转向"
+          },
+          {
+            "start": 517,
+            "end": 525,
+            "label": "贴近下一人把连击续下去"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-queens-domain",
+    "title": "女王魔域",
+    "titleEn": "Queen’s Domain",
+    "year": 2026,
+    "releaseDate": "2026-10-30",
+    "yearNote": "按 Steam 版正式发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1799840/",
+    "genres": [
+      "动作",
+      "动作角色扮演",
+      "角色扮演",
+      "平台跳跃",
+      "口碑精选"
+    ],
+    "tags": [
+      "女王之域",
+      "Queen's Domain",
+      "第一人称近战",
+      "空中冲刺",
+      "复古奇幻",
+      "银河城",
+      "体力",
+      "探索",
+      "圣剑"
+    ],
+    "mechanics": [
+      "留体力再出手",
+      "副武器牵制",
+      "空中冲刺探路"
+    ],
+    "sourceLabel": "Steam ·《女王魔域》",
+    "sourceUrl": "https://store.steampowered.com/app/1799840/",
+    "url": "https://store.steampowered.com/app/1799840/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "用第一人称视角探索一座上下贯通的岛。面对怪物，先看剩余体力，再选挥砍、蓄力还是扔出副武器。拿到圣剑以后，可以在空中向前冲，过去隔着深坑望见的石台就有机会落脚了。",
+    "lesson": "新能力最动人的展示，往往是第一次回到旧地方。曾经绕了很久的路，现在从高处一跃就能过去。玩家记得自己上次的脚程，这次飞过去有多痛快，根本不用弹出数字来说明。",
+    "criticNote": {
+      "label": "PC Gamer ·《女王魔域》评测",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
+      "text": "PC Gamer 的评测者觉得开场还没有关键移动能力时，前半小时尤其难熬。后来第一次走进陌生区域仍要步步为营，再回来找漏掉的东西却很轻松，这个反差让他乐于反复穿行。"
+    },
+    "designNote": {
+      "title": "多给一次空中冲刺，为什么整座岛都像变小了？",
+      "sections": [
+        {
+          "heading": "体力决定靠近的时机",
+          "text": "攻击的威力会受当前体力影响。先用投掷武器试探，还是等一口体力再踏进近战距离，取决于面前这段空地够不够人走位。",
+          "sources": [
+            {
+              "label": "Steam ·《女王魔域》",
+              "url": "https://store.steampowered.com/app/1799840/"
+            },
+            {
+              "label": "RPG Site · 体力、投掷和风之宝石",
+              "url": "https://www.rpgsite.net/review/21673-queens-domain-review"
+            }
+          ]
+        },
+        {
+          "heading": "让人先看到去不了的地方",
+          "text": "圣剑让人能在空中冲过裂隙。第一次来到高处时，找一找对岸平台和坑壁中段的开口。落点只要能提前看见，以后拿到移动能力就有明确的去处。",
+          "sources": [
+            {
+              "label": "Steam ·《女王魔域》",
+              "url": "https://store.steampowered.com/app/1799840/"
+            },
+            {
+              "label": "PC Gamer ·《女王魔域》评测",
+              "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/"
+            },
+            {
+              "label": "RPG Site · 体力、投掷和风之宝石",
+              "url": "https://www.rpgsite.net/review/21673-queens-domain-review"
+            }
+          ]
+        },
+        {
+          "heading": "一段距离有了两种走法",
+          "text": "风之宝石增加后，一次离地能连续冲刺多次。原来得从坑底绕一圈的地方，后来可以直接横越。比较前后需要认几个路口，比单看冲刺距离更能体会变化。",
+          "sources": [
+            {
+              "label": "Steam ·《女王魔域》",
+              "url": "https://store.steampowered.com/app/1799840/"
+            },
+            {
+              "label": "PC Gamer ·《女王魔域》评测",
+              "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/"
+            },
+            {
+              "label": "RPG Site · 体力、投掷和风之宝石",
+              "url": "https://www.rpgsite.net/review/21673-queens-domain-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "第一人称看不到脚，怎么知道自己能不能落上去？",
+      "impact": "远处石台在视野里很小，起跳点又藏在屏幕下沿。差一点够不到时，玩家分不清是能力不够，还是离崖边还有一步就提前冲了。",
+      "test": "用刚好能过、差一点和必须二段冲刺三组间距。一版平台边缘全一样，另一版沿崖口铺等宽石砖。先请试玩者估距离再起跳，比较哪版更能预判。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "渡风信差",
+        "days": 2,
+        "keep": "多一次位移，让旧地图出现近道。",
+        "change": "第一趟信只能沿屋脊跑，每送到一个屋顶能借一阵风横渡一条小巷。回程风力用一次少一次，得决定哪条近路最值。",
+        "build": "俯视八座房，三处收件点，画出第一趟脚印。两分钟内回邮局，看省了多少步。",
+        "playtest": "让人出发前先圈一个想抄的近道，回来对照脚印。有没人发现省得最多的其实是另一条巷？"
+      },
+      {
+        "title": "潮间石阶",
+        "days": 1,
+        "keep": "先估落点，再决定什么时候跨出去。",
+        "change": "退潮时石阶一块块冒头，按住蓄力决定跨多远，落在湿滑石面会多滑半格。每次涨潮只有一个高处能站稳。",
+        "build": "侧面十二块等宽石阶，三档跳距，两次潮汐。用脚边的刻度表现蓄力，不显示预测落点。",
+        "playtest": "把石头纹理换成统一颜色重玩，看玩家是凭相对距离判断，还是只记住了过关顺序。"
+      }
+    ],
+    "pickStudy": {
+      "group": "近战与腾挪",
+      "order": 92,
+      "edition": "拿到圣剑再走旧路",
+      "rule": "找一处隔着沟壑就能看见的落点。先沿地形猜一条步行路线，再看用几次空中冲刺能把弯路截掉。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.1,
+      "count": 21249,
+      "positive": 20418,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1799840/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#5B6758",
+        "#B1AF84",
+        "#9C6EB8",
+        "#D5BE87"
+      ],
+      "styles": [
+        "复古艺术",
+        "黑暗奇幻",
+        "低多边形"
+      ],
+      "composition": "远处的建筑和桥在粗糙岩壁间留下清楚的轮廓。近处武器占着视野一角，画面中央仍给对岸平台和狭小开口留出足够空间。",
+      "motion": "空中位移时对比近处岩壁划过画面的速度和远处地标变大的速度。两者差得越明显，玩家越容易感觉自己刚跨过一条深沟。",
+      "solo": "用低面数石块搭一座高塔和两条回廊。从三个路口都能瞥见同一个塔尖，再给可落脚的石沿刷一条稍亮的颜色。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1799840/",
+      "sourceLabel": "Steam ·《女王魔域》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/d5d3eed2239ee8c3b218ee19e93d185d21ad17f0/ss_d5d3eed2239ee8c3b218ee19e93d185d21ad17f0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/cebd8ec0eead3f1f81591c1eae7d9b49169a6a07/ss_cebd8ec0eead3f1f81591c1eae7d9b49169a6a07.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/b9b6f63d75e5a05c7d4663bb05118207c6055779/ss_b9b6f63d75e5a05c7d4663bb05118207c6055779.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/a864ff0077dce9b2523175db58d956f5fa9de88f/ss_a864ff0077dce9b2523175db58d956f5fa9de88f.1920x1080.jpg"
+      ],
+      "captions": [
+        "远景在层叠地形之间露出来，先看哪一处轮廓能当路标。",
+        "翼状光线向两侧张开，画面中央还看得见前方去向。",
+        "紫色亮光从暗处浮出来，把目光拉向眼前的交互区域。",
+        "桥从近处通向另一端，沿着桥面可以量出两侧的距离。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/d5d3eed2239ee8c3b218ee19e93d185d21ad17f0/ss_d5d3eed2239ee8c3b218ee19e93d185d21ad17f0.1920x1080.jpg",
+    "video": {
+      "id": "BV1ZiCzzAEAS",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1ZiCzzAEAS/",
+      "provider": "bilibili",
+      "creator": "旭日之记忆",
+      "title": "没有俯视图，怎么量出棍子的长度？",
+      "format": "遗迹 · 骷髅战士 · 实机",
+      "segment": {
+        "start": 1682,
+        "end": 1712,
+        "cue": "让石阶留在视野边缘，数一数对手从楼梯前走到面前用了多久。蓝色命中效果一闪，脚下剩下一堆骨头。回想刚才手里的木棍挡住了多少视野，什么时候能安心靠近？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1682,
+            "end": 1690,
+            "label": "以台阶为参照估距离"
+          },
+          {
+            "start": 1690,
+            "end": 1698,
+            "label": "贴身出击看蓝光"
+          },
+          {
+            "start": 1698,
+            "end": 1712,
+            "label": "低头确认结果再上楼"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-idols-of-ash",
+    "title": "灰烬神像",
+    "titleEn": "Idols of Ash",
+    "year": 2026,
+    "releaseDate": "2026-04-09",
+    "yearNote": "按 Steam 版正式发售日收录，中文标题采用意译。",
+    "yearSourceUrl": "https://store.steampowered.com/app/4450800/",
+    "genres": [
+      "动作",
+      "平台跳跃",
+      "高速移动",
+      "口碑精选"
+    ],
+    "tags": [
+      "钩索",
+      "抓钩",
+      "下坠",
+      "速降",
+      "巨型蜈蚣",
+      "攀爬",
+      "追逐",
+      "第一人称恐怖",
+      "Leafy Games"
+    ],
+    "mechanics": [
+      "锚点缓降",
+      "半空补钩",
+      "摆荡借力"
+    ],
+    "sourceLabel": "Steam ·《灰烬神像》",
+    "sourceUrl": "https://store.steampowered.com/app/4450800/",
+    "url": "https://store.steampowered.com/app/4450800/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "要从深坑边缘一路下到最底下，身后的巨型蜈蚣也在往下追。可以先把钩索挂牢，再沿绳慢慢放低。也可以直接跳出去，在坠落中抓住侧壁，借一段弧线甩到更远的石台上。",
+    "lesson": "把镜头盯在绳子第一次绷直的位置。早一点挂，安心但慢。晚一点挂，腾出的下落距离让人紧张，也可能给下一次摆荡攒够速度。追兵让这两种选择都有必须使用的时刻。",
+    "criticNote": {
+      "label": "PC Gamer ·《灰烬神像》评测",
+      "url": "https://www.pcgamer.com/games/horror/i-need-you-to-play-this-unbelievably-tense-2-hour-horror-about-descending-into-hell-with-a-grappling-hook/",
+      "text": "PC Gamer 的作者第一次被蜈蚣追上时气得退出，后来又惦记那根钩索。重新进去后，他学会辨认能抓住的岩面、预留合适的绳长，逐渐敢在坠落途中再出钩。"
+    },
+    "designNote": {
+      "title": "向下走这么容易，钩索为什么值得反复练？",
+      "sections": [
+        {
+          "heading": "先体验一段稳稳的下降",
+          "text": "站在边缘把脚下的岩面当锚点，顺绳下降到长度尽头。回头看挂钩位置，再找下一块凸出的岩壁，玩家先有了估算绳长的参照。",
+          "sources": [
+            {
+              "label": "Steam ·《灰烬神像》",
+              "url": "https://store.steampowered.com/app/4450800/"
+            },
+            {
+              "label": "PC Gamer ·《灰烬神像》评测",
+              "url": "https://www.pcgamer.com/games/horror/i-need-you-to-play-this-unbelievably-tense-2-hour-horror-about-descending-into-hell-with-a-grappling-hook/"
+            }
+          ]
+        },
+        {
+          "heading": "把挂钩推迟半秒",
+          "text": "先跳再挂，选择锚点的时间变短，能接触的岩面也跟着下移。成功的那一瞬间，镜头从直落改成绕着支点摆，上一秒的危险正好成了横向移动的动力。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《灰烬神像》评测",
+              "url": "https://www.pcgamer.com/games/horror/i-need-you-to-play-this-unbelievably-tense-2-hour-horror-about-descending-into-hell-with-a-grappling-hook/"
+            }
+          ]
+        },
+        {
+          "heading": "追兵改变能接受的风险",
+          "text": "慢慢找下一块石头很稳，却会把时间留给从上方追下来的蜈蚣。观察第一次连续跳出两块平台前，玩家有没有回头，还是只顾着搜寻前方的挂点。",
+          "sources": [
+            {
+              "label": "Steam ·《灰烬神像》",
+              "url": "https://store.steampowered.com/app/4450800/"
+            },
+            {
+              "label": "PC Gamer ·《灰烬神像》评测",
+              "url": "https://www.pcgamer.com/games/horror/i-need-you-to-play-this-unbelievably-tense-2-hour-horror-about-descending-into-hell-with-a-grappling-hook/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让人分得清绳子抓空了，还是已经挂上、尚未绷紧？",
+      "impact": "两种情况下角色都还在往下掉。只给一条细线，玩家可能以为没挂上而误松手，直到撞到下一层才知道自己刚才做了什么。",
+      "test": "做一段三十米的竖井。挂上时让锚点亮一下，绳子绷紧时再用一声短响。和只有细线的版本对比，数一数挂稳后又立刻误松的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "电梯井接力",
+        "days": 1,
+        "keep": "先跳出去，再找东西把下坠改成摆荡。",
+        "change": "维修球从井口自由落下，手指按住最近的磁钉就绕它画弧，松开沿切线飞走。每层有一枚印章，盖得越多越好。",
+        "build": "一根竖井，左右各六颗磁钉，单指按住与松开。到井底就结算，保留上一次的轨迹。",
+        "playtest": "把磁钉吸附范围增大一倍，比较新手成功摆出去几次，有没有因此挂到不想要的钉。"
+      },
+      {
+        "title": "雨棚快递",
+        "days": 2,
+        "keep": "用逼近的危险推动玩家改用更快的路线。",
+        "change": "纸箱从高楼一路滑下，按住撑伞能横移接住窗里递出的包裹，松手加速。上方漏下的雨水会浸湿纸箱，停太久会丢件。",
+        "build": "画两列窗、一道下移的雨幕和一把可收放的伞。四十五秒到地面，干燥包裹才计分。",
+        "playtest": "同一关先关再开雨幕。看玩家在哪扇窗第一次主动跳过眼前的包裹，争取下方连着的两件。"
+      }
+    ],
+    "pickStudy": {
+      "group": "近战与腾挪",
+      "order": 93,
+      "edition": "先跳下去，半空再挂钩",
+      "rule": "挑一次先下坠后挂钩的动作。记住挂上、绳子绷直、身体甩出去这三个瞬间，哪两个之间的等待最紧张？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.5,
+      "count": 3972,
+      "positive": 3872,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/4450800/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#202A28",
+        "#5E6654",
+        "#9D7653",
+        "#E08A48"
+      ],
+      "styles": [
+        "低多边形",
+        "剪影光影",
+        "黑暗奇幻"
+      ],
+      "composition": "岩壁围成一个很深的竖向空间，远处逐渐隐进暗色。绳索是一条跨过大片空白的细线，沿着它能把自己和远处一个支点连起来。",
+      "motion": "下坠时看近处岩壁向上掠过，绳子绷紧后视线又往侧面甩开。即便看不见整个人，墙面滑动的方向也交代了身体正在怎样转弯。",
+      "solo": "用两层深浅不同的岩壁和几块凸台搭一个竖井。把绳子画成略亮的曲线，绷紧时再拉直，先关掉镜头晃动检查能不能感到受力变化。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/4450800/",
+      "sourceLabel": "Steam ·《灰烬神像》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4450800/15ec85df6992228c6fc83f5ff616cede03cb3308/ss_15ec85df6992228c6fc83f5ff616cede03cb3308.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4450800/fdf197ef793797554f3775c217364acd2ec61ab2/ss_fdf197ef793797554f3775c217364acd2ec61ab2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4450800/09fb520e9cf2b302b8f16890cd0b3f47960820fa/ss_09fb520e9cf2b302b8f16890cd0b3f47960820fa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4450800/9041c4053809ad77a533e416c93901bba6789bdc/ss_9041c4053809ad77a533e416c93901bba6789bdc.1920x1080.jpg"
+      ],
+      "captions": [
+        "一条绳索伸向岩面，视线能顺着绳子找到挂点。",
+        "深洞向下收进黑暗，近处的岩沿和远处洞壁隔开了距离。",
+        "一小块火光照亮周围，给昏暗的下行路线留了一个参照。",
+        "暗绿色笼住岩壁，边缘露出的亮面勾出地形的高低。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4450800/15ec85df6992228c6fc83f5ff616cede03cb3308/ss_15ec85df6992228c6fc83f5ff616cede03cb3308.1920x1080.jpg",
+    "video": {
+      "id": "BV1wYDiBNE2C",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1wYDiBNE2C/",
+      "provider": "bilibili",
+      "creator": "皮脚姨米",
+      "title": "为什么下坠时反而要盯着侧墙？",
+      "format": "速通 · 垂直井道 · 实机",
+      "segment": {
+        "start": 57,
+        "end": 87,
+        "cue": "看井壁的砖缝从眼前掠过，先找一个能挂钩的突出边缘。视角会贴墙、偏转、再落向暗处。用亮色的绳子判断哪一刻在拉住人，哪一刻又可以松手。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 57,
+            "end": 65,
+            "label": "辨认深井的边缘"
+          },
+          {
+            "start": 65,
+            "end": 78,
+            "label": "贴墙寻找下一处落差"
+          },
+          {
+            "start": 78,
+            "end": 87,
+            "label": "看亮绳与视角偏转"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-vampire-crawlers",
+    "title": "吸血鬼爬行者",
+    "titleEn": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+    "year": 2026,
+    "releaseDate": "2026-04-21",
+    "yearNote": "Steam 版于 2026 年 4 月 21 日正式发售。商店完整中文名为《吸血鬼爬行者：屠戮地牢的吸血鬼幸存者》。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3265700/",
+    "genres": [
+      "卡牌",
+      "牌组构筑",
+      "策略",
+      "Roguelike",
+      "连锁与滚雪球",
+      "口碑精选"
+    ],
+    "tags": [
+      "吸血鬼幸存者",
+      "屠戮地牢的吸血鬼幸存者",
+      "回合制",
+      "万能牌",
+      "法力",
+      "卡牌连击",
+      "地牢",
+      "poncle"
+    ],
+    "mechanics": [
+      "按费用接龙",
+      "万能牌续连",
+      "连续输入结算"
+    ],
+    "sourceLabel": "Steam ·《吸血鬼爬行者》",
+    "sourceUrl": "https://store.steampowered.com/app/3265700/",
+    "url": "https://store.steampowered.com/app/3265700/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "第一人称闯地牢，遇敌就翻出一手武器牌。沿着零费、一费、二费的顺序出牌，后面的效果会被前一张放大。万能牌可以续上更长的连击，升级拿牌时就得考虑自己最常缺哪一档。",
+    "lesson": "算完牌序，打出去有多快也由玩家决定。一手熟悉的连招可以飞快甩完，碰到关键选择又能停下来慢慢想。回合制战斗也能让人产生手上越打越顺的快感。",
+    "criticNote": {
+      "label": "PC Gamer ·《吸血鬼爬行者》评测",
+      "url": "https://www.pcgamer.com/games/roguelike/vampire-crawlers-review/",
+      "text": "PC Gamer 批评前期可选牌太少，很多回合只要顺着费用点一遍，几乎不用判断。评测者建议尽早扩充手牌，多几个候选动作，排顺序才有意思。"
+    },
+    "designNote": {
+      "title": "一手牌可以连续甩完，哪里还该让人停下来想？",
+      "sections": [
+        {
+          "heading": "第一张便宜牌先开路",
+          "text": "拿零费的鞭子接一费的大蒜，后者能打出比单用更高的伤害。先看哪张牌因为前一张打出而亮起，再追它造成的第二波伤害。",
+          "sources": [
+            {
+              "label": "Steam ·《吸血鬼爬行者》",
+              "url": "https://store.steampowered.com/app/3265700/"
+            },
+            {
+              "label": "Nintendo Life · 连击如何放大伤害和护甲",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors"
+            }
+          ]
+        },
+        {
+          "heading": "同费牌争同一个位置",
+          "text": "连击能放大伤害，也能强化护甲。若一张进攻牌和一张防御牌都能接到眼前这一步，就得先看对面还剩多少血，再决定把倍率送给谁。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《吸血鬼爬行者》评测",
+              "url": "https://www.pcgamer.com/games/roguelike/vampire-crawlers-review/"
+            },
+            {
+              "label": "Nintendo Life · 连击如何放大伤害和护甲",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors"
+            }
+          ]
+        },
+        {
+          "heading": "熟悉的部分让手快起来",
+          "text": "玩家可以慢慢计算，也能连续发出出牌指令。观察一串牌打到哪儿突然变慢，是缺了承上启下的费用，还是准备打出万能牌继续往后接？",
+          "sources": [
+            {
+              "label": "Steam ·《吸血鬼爬行者》",
+              "url": "https://store.steampowered.com/app/3265700/"
+            },
+            {
+              "label": "PC Gamer ·《吸血鬼爬行者》评测",
+              "url": "https://www.pcgamer.com/games/roguelike/vampire-crawlers-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样避免每回合都只剩按数字从小到大点一遍？",
+      "impact": "能接上的牌总共就一张时，倍率再高也只是重复动作。若每一步都弹窗确认，快节奏连击又会被反复打断。",
+      "test": "做十手固定牌。一版只能顺着费用走，另一版在第二步安排同费的「立刻收尾」和「再抽两张」。先让人对付残血小怪，再换成厚血首领，看哪一手开始有人改变牌序。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "夜市翻锅",
+        "days": 1,
+        "keep": "让前几步的小动作放大收尾的效果。",
+        "change": "出锅前按火候从小到大投食材，辣椒可以越过一次断档。相同火候的葱加香、蛋加饱腹，要看这一桌客人点了什么。",
+        "build": "一口锅、十二张食材、三种订单。每桌二十秒，连续投料时只闪锅边火苗，不等结算文字。",
+        "playtest": "做两个同火候的收尾选项，交换客人偏好。观察玩家有没有为了留下一个蛋而提前结束这锅。"
+      },
+      {
+        "title": "霓虹接线员",
+        "days": 2,
+        "keep": "算清路线后可以一口气按完。",
+        "change": "电流沿递增编号送到路灯。同号岔口一边点亮眼前街区，另一边给远处的灯箱储能。每晚只有一次可以反着接。",
+        "build": "六个按键、两排灯、五张固定街图。确认第一键后允许连续输入，每次落错只烧掉当前分支。",
+        "playtest": "回放同一张街图，比较第二次在哪一处停顿。若所有人都在第一格犹豫，先把远处灯箱能照亮的范围画出来。"
+      }
+    ],
+    "pickStudy": {
+      "group": "地牢与构筑",
+      "order": 94,
+      "edition": "把手牌打成一串连击",
+      "rule": "先数连击里相邻两张牌的费用差，再找一次同费分岔。把这一步的倍率留给防御，后面还能照原顺序打完吗？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.7,
+      "count": 23204,
+      "positive": 22438,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3265700/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#2F1F33",
+        "#BE4A3E",
+        "#F7C860",
+        "#547EAB"
+      ],
+      "styles": [
+        "像素艺术",
+        "复古艺术",
+        "黑暗奇幻"
+      ],
+      "composition": "上半屏容纳迎面而来的敌群，手牌横放在下方。费用占着固定角落，连击数字和法术再热闹，眼睛仍然知道下一步要去哪里找牌。",
+      "motion": "盯住一张低费牌出手后，下方哪张牌先有反应。上方火焰还在扩散时，手能不能先准备下一张，是这类快节奏出牌最值得看的地方。",
+      "solo": "做一排五张手牌和三只剪影怪。每张卡优先画大号费用，压暗不可接的牌，攻击特效只在敌人那半屏播放。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/3265700/",
+      "sourceLabel": "Steam ·《吸血鬼爬行者》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265700/b13c774f5b111e8be93312d1f98fa11ed7e3a981/ss_b13c774f5b111e8be93312d1f98fa11ed7e3a981.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265700/e7344f7a845d930240c9878d4aaa79dd36092298/ss_e7344f7a845d930240c9878d4aaa79dd36092298.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265700/bc5f3cc013039fad50386ca46520cda9e75d15e7/ss_bc5f3cc013039fad50386ca46520cda9e75d15e7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265700/2cebe23f9d4169afa40e877f7dba12d5b811a4cf/ss_2cebe23f9d4169afa40e877f7dba12d5b811a4cf.1920x1080.jpg"
+      ],
+      "captions": [
+        "底部手牌横排展开，费用和眼前的敌群能放在一起比较。",
+        "火焰铺开，占据大半个战斗视野，下方仍然留着手牌区。",
+        "宝箱正对镜头，战斗之间多了一个值得停下来的目标。",
+        "地图把走过的房间和通路摊开，方便回头找还没探过的岔路。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265700/b13c774f5b111e8be93312d1f98fa11ed7e3a981/ss_b13c774f5b111e8be93312d1f98fa11ed7e3a981.1920x1080.jpg",
+    "video": {
+      "id": "BV1jJo4BCELa",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1jJo4BCELa/",
+      "provider": "bilibili",
+      "creator": "潘多拉Pikiyo",
+      "title": "同样一手牌，哪一张值得留到后面？",
+      "format": "地牢 · 出牌 · 实机",
+      "segment": {
+        "start": 316,
+        "end": 346,
+        "cue": "进入战斗后，比较手牌左上角的费用和右边蓝色数字。卡牌一张张变少，蓝色数值归零，连击却叠到了四。等下一批敌人出现，试着提前排出自己的出牌顺序。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 316,
+            "end": 324,
+            "label": "拿到新牌进入遭遇"
+          },
+          {
+            "start": 324,
+            "end": 332,
+            "label": "看费用与可用点数"
+          },
+          {
+            "start": 332,
+            "end": 346,
+            "label": "对照四连击和下一手牌"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-hades-ii",
+    "title": "哈迪斯2",
+    "titleEn": "Hades II",
+    "year": 2025,
+    "releaseDate": "2025-09-25",
+    "yearNote": "2024 年 5 月 6 日开启抢先体验，按 2025 年 9 月 25 日 Steam 1.0 正式版收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1145350/",
+    "genres": [
+      "动作",
+      "动作角色扮演",
+      "Roguelike",
+      "角色扮演",
+      "口碑精选"
+    ],
+    "tags": [
+      "Hades 2",
+      "哈迪斯 2",
+      "黑帝斯2",
+      "黑帝斯 II",
+      "墨利诺厄",
+      "法阵",
+      "蓄力",
+      "祝福",
+      "Supergiant Games"
+    ],
+    "mechanics": [
+      "法阵留敌",
+      "长按变招",
+      "祝福改打法"
+    ],
+    "sourceLabel": "Steam ·《哈迪斯2》",
+    "sourceUrl": "https://store.steampowered.com/app/1145350/",
+    "url": "https://store.steampowered.com/app/1145350/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Best Action Game",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2025"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Game of the Year",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2025/12/the-game-awards-2025-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Best Game Direction",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2025/12/the-game-awards-2025-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Best Art Direction",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2025/12/the-game-awards-2025-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Best Score and Music",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2025/12/the-game-awards-2025-winners-announced"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2025,
+        "category": "Best Independent Game",
+        "status": "nominee",
+        "url": "https://www.gematsu.com/2025/12/the-game-awards-2025-winners-announced"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Animation",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2026,
+        "category": "Game Design",
+        "status": "nominee",
+        "url": "https://www.bafta.org/awards/games/?award-year=2026"
+      },
+      {
+        "event": "GDCA",
+        "year": 2026,
+        "category": "Best Visual Art",
+        "status": "nominee",
+        "url": "https://gamechoiceawards.com/recipients/"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Action Game of the Year",
+        "status": "winner",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=545"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Outstanding Achievement in Game Design",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=545"
+      },
+      {
+        "event": "D.I.C.E. Awards",
+        "year": 2026,
+        "category": "Outstanding Achievement in Game Direction",
+        "status": "nominee",
+        "url": "https://www.interactive.org/games/game_developer_details.asp?idAward=2026&idGameDeveloper=545"
+      }
+    ],
+    "core": "每次出发挑一把武器，沿途拿诸神祝福改变招式。先在地面画出法阵拦住追来的小怪，自己冲到圈外，再决定是马上回身连击，还是耗费魔力蓄出一次更强的招式。",
+    "lesson": "留意主动停下来的那一刻。玩家先把追兵拦在法阵里，才敢腾出半秒蓄力。这段蓄力时间是自己靠站位争取来的，放出去时便格外痛快。",
+    "criticNote": {
+      "label": "Game Informer ·《哈迪斯2》评测",
+      "url": "https://gameinformer.com/review/hades-ii/godlike-indeed",
+      "text": "Game Informer 用双刃举例，点按会连续斩刺，长按后的 Ω 招式却能移到敌人身后爆发。评测者还提到自己打到约第四十次出发，仍在发现新武器和没见过的祝福。"
+    },
+    "designNote": {
+      "title": "面对一群紧追不放的敌人，什么时候才有空蓄力？",
+      "sections": [
+        {
+          "heading": "把追兵暂时留在原地",
+          "text": "普通敌人走进法阵后会被束缚，玩家却可以冲出去。看一眼法阵画在哪里，圈住了多少人，还有几只从侧面绕过来。守关者不会像普通敌人那样被困住。",
+          "sources": [
+            {
+              "label": "Destructoid · 法阵怎样为蓄力争取时间",
+              "url": "https://www.destructoid.com/hades-2-melinoe-zagreus-gameplay/"
+            },
+            {
+              "label": "Mobalytics · 法阵对普通敌人与守关者的区别",
+              "url": "https://mobalytics.gg/hades-2/guides/casts"
+            }
+          ]
+        },
+        {
+          "heading": "长按有时连落点都变了",
+          "text": "普通攻击、特技和法阵都可以长按，花魔力换来额外效果。双刃的蓄力攻击还会改变角色位置，出手前得顺便看一眼敌人身后。",
+          "sources": [
+            {
+              "label": "Game Informer ·《哈迪斯2》评测",
+              "url": "https://gameinformer.com/review/hades-ii/godlike-indeed"
+            },
+            {
+              "label": "Destructoid · 法阵怎样为蓄力争取时间",
+              "url": "https://www.destructoid.com/hades-2-melinoe-zagreus-gameplay/"
+            }
+          ]
+        },
+        {
+          "heading": "选祝福时回想上一间房",
+          "text": "一局中能拿到许多强化。刚才若总被小怪贴住，下一次挑祝福时便可以优先照顾控场或远程输出。再进一间房，留意起手第一招有没有变化。",
+          "sources": [
+            {
+              "label": "Steam ·《哈迪斯2》",
+              "url": "https://store.steampowered.com/app/1145350/"
+            },
+            {
+              "label": "Game Informer ·《哈迪斯2》评测",
+              "url": "https://gameinformer.com/review/hades-ii/godlike-indeed"
+            },
+            {
+              "label": "Mobalytics · 法阵对普通敌人与守关者的区别",
+              "url": "https://mobalytics.gg/hades-2/guides/casts"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让蓄力值得冒险，又不把战斗拖成每次都先等一等？",
+      "impact": "只给高伤害，玩家容易见人就按住。若蓄力总被打断，又会慢慢忘了长按还有别的用途。",
+      "test": "只做一间房、两拨追兵。一版长按只提高伤害，另一版长按还能换到敌人身后。记录多少次是在包围圈里主动按住，多少次是清完场才敢用。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "落印巡夜",
+        "days": 2,
+        "keep": "先把追兵留在原地，再找一个放心出手的位置。",
+        "change": "在巷子里拖动灯笼，脚下每走三步落一枚印。松手时最后三枚印围成三角，暂时定住里面的影子。停在圈外才能蓄一束光把它们收走。",
+        "build": "一块空地、六只追兵、三枚可见印记。单指移动，松开自动蓄光，九十秒结算。",
+        "playtest": "对比提前显示三角轮廓和松手后才显示的版本，看看玩家会不会为多圈住一只影子主动折返。"
+      },
+      {
+        "title": "回身割麦",
+        "days": 1,
+        "keep": "长按会改变收招位置。",
+        "change": "小推车在麦田里自动前行。点按收一条窄带，按住后松手能翻到平行田埂并扫过两行，落地前得避开石块。",
+        "build": "三条跑道、两种收割宽度和十组固定石块。画出翻身后的车影，四十五秒比总收成。",
+        "playtest": "看玩家有没有在麦子很少的地方也主动用蓄力换道。如果总为多收一排才长按，给下一行加一道提前可见的石墙。"
+      }
+    ],
+    "pickStudy": {
+      "group": "地牢与构筑",
+      "order": 95,
+      "edition": "自己争取半秒蓄力",
+      "rule": "看玩家在哪里放下法阵，又冲到哪一边。留在圈外的敌人，会不会打断接下来的蓄力？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.7,
+      "count": 117591,
+      "positive": 112528,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1145350/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#224F47",
+        "#76E5B5",
+        "#AE67C8",
+        "#F5C688"
+      ],
+      "styles": [
+        "手绘插画",
+        "黑暗奇幻",
+        "漫画风格",
+        "霓虹光效"
+      ],
+      "composition": "俯视地面保留大片可读的暗色，法阵、冲刺轨迹和攻击弧线靠高亮颜色占住前景。切到对白，笔触和人物轮廓变成阅读重点，战斗里的亮色仍会出现。",
+      "motion": "先看冲刺留在地面的短线，再看斜向光束经过哪一块区域。两种线条同时出现时，仍然能判断角色去了哪里、攻击还会扫到哪里。",
+      "solo": "画一个暗色小院、两个剪影敌人和一圈薄荷色法阵。冲刺余影只留两帧，蓄力用从外往内收的线，最后再补击中特效。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/1145350/",
+      "sourceLabel": "Steam ·《哈迪斯2》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/ss_b88cb7b48a86f07a7288bf37141f6558279f9bfc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ae77a1a82d045d44aa13cdf89681e069bd149884.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/ss_93a2b3a39788031aac115b2edeebcefe585d6c8d.1920x1080.jpg"
+      ],
+      "captions": [
+        "冲刺拉出一条短亮痕，把刚才站的位置和落点分开。",
+        "斜向光束横过场地，地面被切成几块不同的走位空间。",
+        "对话时人物插画移到前景，服装和面部轮廓都看得更清楚。",
+        "林地里透出荧光，细小的亮点和大片深色树影形成层次。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.1920x1080.jpg",
+    "video": {
+      "id": "BV1xdS2BNEof",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1xdS2BNEof/",
+      "provider": "bilibili",
+      "creator": "逆风局守卫者-老穆",
+      "title": "脚下的法阵能管到多远？",
+      "format": "正式版 · 高热度战斗 · 实机",
+      "segment": {
+        "start": 695,
+        "end": 725,
+        "cue": "先盯住地面的圆环，再看主角冲出去多远。敌人从柱子两边过来，火焰和下一圈范围交叠。留意最后一次闪开攻击的位置，看看这一场结束后给了哪些强化选择。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 695,
+            "end": 703,
+            "label": "找到圈内目标"
+          },
+          {
+            "start": 703,
+            "end": 711,
+            "label": "拉开距离避开追击"
+          },
+          {
+            "start": 711,
+            "end": 725,
+            "label": "绕柱换位后选强化"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-megabonk",
+    "title": "Megabonk",
+    "titleEn": "Megabonk",
+    "year": 2025,
+    "releaseDate": "2025-09-18",
+    "yearNote": "按 Steam 版正式发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3405340/",
+    "genres": [
+      "动作",
+      "射击",
+      "Roguelike",
+      "高速移动",
+      "连锁与滚雪球",
+      "口碑精选"
+    ],
+    "tags": [
+      "3D幸存者",
+      "幸存者类",
+      "自动攻击",
+      "神龛",
+      "法典",
+      "强化书",
+      "滑板骷髅",
+      "刷怪",
+      "vedinad"
+    ],
+    "mechanics": [
+      "三维绕群",
+      "守点取强化",
+      "限时找传送门"
+    ],
+    "sourceLabel": "Steam ·《Megabonk》",
+    "sourceUrl": "https://store.steampowered.com/app/3405340/",
+    "url": "https://store.steampowered.com/app/3405340/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "带着自动攻击的武器在三维地图里跑，拾取经验、开箱、找神龛。想拿到神龛奖励，就要顶着追兵在圈里待一阵。还得记住首领传送门在哪，计时归零后最后一波怪潮就会追上来。",
+    "lesson": "想办法让玩家自己决定什么时候刹车。满地图狂奔是常态，神龛却要求人留在一个小圈里。这几秒迫使人回头看看追来的怪，再估一次手里的火力够不够。",
+    "criticNote": {
+      "label": "FullCleared ·《Megabonk》评测",
+      "url": "https://fullcleared.com/reviews/megabonk-review/",
+      "text": "FullCleared 把定时出现的小首领和敌潮看作检验配装的机会。几秒就能打掉，接下来便可以投资移动速度、绕路找资源，或者主动提高难度。"
+    },
+    "designNote": {
+      "title": "会自动打怪的角色，为什么还要冒险停下来？",
+      "sections": [
+        {
+          "heading": "给奔跑一个去处",
+          "text": "宝箱、商人和神龛散在地形各处。追着经验走能快速升级，主动爬到高处看一圈却有机会找到下一件关键道具。注意玩家第一次大幅转动视角是在找什么。",
+          "sources": [
+            {
+              "label": "Steam ·《Megabonk》",
+              "url": "https://store.steampowered.com/app/3405340/"
+            },
+            {
+              "label": "FullCleared ·《Megabonk》评测",
+              "url": "https://fullcleared.com/reviews/megabonk-review/"
+            },
+            {
+              "label": "PC Gamer · 三维地图和限时探索",
+              "url": "https://www.pcgamer.com/games/roguelike/megabonk-review/"
+            }
+          ]
+        },
+        {
+          "heading": "在小圈里缩短绕路半径",
+          "text": "神龛要求角色在范围内停留一段时间。拉着怪群跑大圈时很安全，进了神龛就要在一小片地方转身、起跳、从边缘擦过去。",
+          "sources": [
+            {
+              "label": "FullCleared ·《Megabonk》评测",
+              "url": "https://fullcleared.com/reviews/megabonk-review/"
+            },
+            {
+              "label": "PC Gamer · 三维地图和限时探索",
+              "url": "https://www.pcgamer.com/games/roguelike/megabonk-review/"
+            }
+          ]
+        },
+        {
+          "heading": "用同一波敌人量出成长",
+          "text": "强化书能同时影响多件武器。下一次遇到一整波敌人，不妨数一数要绕几圈才能清场。若刚到身边就倒下一片，绕路开箱的时间也跟着多了。",
+          "sources": [
+            {
+              "label": "FullCleared ·《Megabonk》评测",
+              "url": "https://fullcleared.com/reviews/megabonk-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让高速奔跑的人提前发现值得停留的目标？",
+      "impact": "地形、敌人、经验点、宝箱都在争夺视线。把奖励塞在角落，新手只会在平地上兜圈。若每处都画上大箭头，又不必自己找路了。",
+      "test": "做一圈有高坡的训练场。神龛一版只在脚下画圈，另一版添一根从坡后也看得见的细光柱。比较首次靠近用了多久，再数多少人看见追兵后选择绕开。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "小行星牧场",
+        "days": 2,
+        "keep": "跑得越快，停下来收获越考验时机。",
+        "change": "拖着一群小星星绕行星跑，卫星经过时在阴影里停留两秒就能孵出一颗护卫星。阴影会移动，背后的陨石也不会停。",
+        "build": "三圈同心轨道、一道转动的阴影和十颗陨石。拖动切轨，松手减速，九十秒统计护卫星数量。",
+        "playtest": "把停留改为连续两秒和累计两秒各试一次，比较玩家主动冲进阴影又及时退出的频率。"
+      },
+      {
+        "title": "夜市清扫赛",
+        "days": 1,
+        "keep": "倒计时不断逼近，仍有东西值得绕路去拿。",
+        "change": "扫地车会自动吸走沿路纸屑。拐进窄巷能伸长刷头，却会错过直路。清场车从后面慢慢追来，到出口才结算。",
+        "build": "俯视环路、三个岔口、两种刷头。每轮一分钟，路边路牌预告巷子里藏的工具。",
+        "playtest": "让刷头长度在车身上直接可见。观察第二轮玩家是否为第一把刷头走远路，又从哪一条巷子开始放弃升级。"
+      }
+    ],
+    "pickStudy": {
+      "group": "地牢与构筑",
+      "order": 96,
+      "edition": "怪群追上前先占神龛",
+      "rule": "看角色什么时候停止绕大圈，转到一小块区域里反复走位。是为了等强化生效，还是在争取拾取掉落物的机会？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.1,
+      "count": 103893,
+      "positive": 97804,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3405340/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#D6A24D",
+        "#8351A4",
+        "#75B5D9",
+        "#F0EDC6"
+      ],
+      "styles": [
+        "低多边形",
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "composition": "第三人称镜头把角色压在近处，远方地标和大怪从低矮敌群上方露出来。地面有意留得简单，方便读出弹道、掉落物和可以穿过去的空地。",
+      "motion": "跟着一次起跳看地平线如何下移，再看怪群在脚下合拢的速度。角色落地后能不能从同一侧跑出去，比清场数字更能说明这次跳跃有没有用。",
+      "solo": "用圆球和方块搭一片起伏沙地，给一只大怪夸张的高度，再让几十个小怪追着玩家跑。先关掉伤害数字，检查转镜头后是否还能找到出口。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/3405340/",
+      "sourceLabel": "Steam ·《Megabonk》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/ce4d8d24a3731a91490ab92b8687f07314c600b9/ss_ce4d8d24a3731a91490ab92b8687f07314c600b9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/b1e906ba6bbac4b9017fb786a1b2d88ec3b41578/ss_b1e906ba6bbac4b9017fb786a1b2d88ec3b41578.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/37fee9ad83231587004b29d0532b9309d1efd8df/ss_37fee9ad83231587004b29d0532b9309d1efd8df.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/1d012ef02e5fbd1ed8245a62d60d620b25e84856/ss_1d012ef02e5fbd1ed8245a62d60d620b25e84856.1920x1080.jpg"
+      ],
+      "captions": [
+        "大怪高出周围一截，从远处就能找到它和角色的相对位置。",
+        "沙漠里大块暖色地面铺开，远处物体的剪影十分明显。",
+        "横向激光扫过视野，注意它和地面的高度差。",
+        "夜色压低了场景亮度，攻击光效在敌群上方更醒目。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/ce4d8d24a3731a91490ab92b8687f07314c600b9/ss_ce4d8d24a3731a91490ab92b8687f07314c600b9.1920x1080.jpg",
+    "video": {
+      "id": "BV1vLntzBEkC",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1vLntzBEkC/",
+      "provider": "bilibili",
+      "creator": "广弈JNGY",
+      "title": "能一直跑，为什么还要回头绕同一块石头？",
+      "format": "森林 · 首领追逐 · 实机",
+      "segment": {
+        "start": 138,
+        "end": 168,
+        "cue": "先看骨头飞出去的方向，再把注意力转到脚下的红圈。沿石墙转向时，新来的大块头也开始追。试着用拐弯前后两条血量的变化判断，哪段路线打得最有效。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 138,
+            "end": 147,
+            "label": "跟着骨头找目标"
+          },
+          {
+            "start": 147,
+            "end": 158,
+            "label": "红圈逼近时绕石块"
+          },
+          {
+            "start": 158,
+            "end": 168,
+            "label": "两条血量一起下降"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-far-far-west",
+    "title": "遥遥西土",
+    "titleEn": "Far Far West",
+    "year": 2026,
+    "releaseDate": "2026-04-28",
+    "yearNote": "2026 年 4 月 28 日在 Steam 开启抢先体验，法术组合和关卡仍可能调整。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3124540/",
+    "genres": [
+      "射击",
+      "动作",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "Far Far West",
+      "西部牛仔",
+      "联机合作",
+      "FPS",
+      "第一人称射击",
+      "法术联动",
+      "机械马",
+      "赏金",
+      "抢先体验"
+    ],
+    "mechanics": [
+      "骑马接任务",
+      "元素组合",
+      "协作撤离"
+    ],
+    "sourceLabel": "Steam ·《遥遥西土》",
+    "sourceUrl": "https://store.steampowered.com/app/3124540/",
+    "url": "https://store.steampowered.com/app/3124540/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "一到四名机械牛仔骑马出发，完成悬赏再设法撤离。下马后可以边跑边开枪，往敌群脚下铺法术，再用另一种元素接上去。队友一起行动时，先把怪引到同一片地面，往往比各追一只省力。",
+    "lesson": "观察第一位玩家铺完法术后，第二个人把准星移向哪里。地面留下一小块能被别人利用的东西，队友就知道刚才发生了什么，也能决定下一发要不要往那儿打。",
+    "criticNote": {
+      "label": "Gamereactor ·《遥遥西土》评测",
+      "url": "https://www.gamereactor.eu/far-far-west-1714343/",
+      "text": "Gamereactor 喜欢端着霰弹枪不停跳动，也试过靠武器、法术和强化守住一处位置。作者觉得没有固定职业让人很容易换打法，赶路的机械马却偶尔会卡在树和仙人掌上。"
+    },
+    "designNote": {
+      "title": "同伴已经打出第一招，怎么让人自然想到要接第二招？",
+      "sections": [
+        {
+          "heading": "先用脚步把敌人聚起来",
+          "text": "敌人追得紧时，沿着开阔地边跑边回头射击，队伍就有机会把散开的怪引成一列。先看领跑的人何时拐弯，再看后面的人何时开始集中开火。",
+          "sources": [
+            {
+              "label": "Steam ·《遥遥西土》",
+              "url": "https://store.steampowered.com/app/3124540/"
+            },
+            {
+              "label": "Gamereactor ·《遥遥西土》评测",
+              "url": "https://www.gamereactor.eu/far-far-west-1714343/"
+            }
+          ]
+        },
+        {
+          "heading": "地面上留一块能接招的东西",
+          "text": "酸系法术遇到火焰或电击，会触发对应的爆炸效果。留意酸液落下和爆发之间隔了多久，这段间隔就是第二个人看见并作出回应的机会。",
+          "sources": [
+            {
+              "label": "Destructoid · 抢先体验版法术组合",
+              "url": "https://www.destructoid.com/all-spell-combos-and-interactions-in-far-far-west/"
+            }
+          ]
+        },
+        {
+          "heading": "连招之后还得换地方",
+          "text": "完成悬赏后要带着队伍脱身。刚才守住一处空地很有用，准备转移时却要给队友让出一条上马的路。看看枪口何时从最密的敌群转向前进方向。",
+          "sources": [
+            {
+              "label": "Steam ·《遥遥西土》",
+              "url": "https://store.steampowered.com/app/3124540/"
+            },
+            {
+              "label": "Gamereactor ·《遥遥西土》评测",
+              "url": "https://www.gamereactor.eu/far-far-west-1714343/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "四个人一起开火，怎样看出是谁接上了哪片法术？",
+      "impact": "个人攻击、地面持续效果和组合爆发全是亮色时，队友很难判断还要不要再补一下。越是混乱，合作反而越像巧合。",
+      "test": "让两人打同一波目标。一版只放爆炸，另一版先给可接招的地面留一圈稳定轮廓，触发后立刻消失。统计双方主动接招和对空地重复施法的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "冰铺夜班",
+        "days": 1,
+        "keep": "先手留痕，后手沿着痕迹做点事。",
+        "change": "一人按住画冷凝线，另一人点在线上让一排冰棍脱模。冷凝线三秒后融化，太早出手又只收得到半排。",
+        "build": "一块六乘六的模具板，两人共用一台电脑，一人用方向键画线，另一人用鼠标点收。每轮四十五秒。",
+        "playtest": "不给语音提示，观察第一局结束前会不会形成「画一排、点一次」的配合。再插入两格先融化的模具。"
+      },
+      {
+        "title": "牛仔邮车",
+        "days": 2,
+        "keep": "把追来的东西领到同伴准备好的地方。",
+        "change": "一人拖着失控的邮袋在院子里绕圈，另一人在地上盖邮戳。信袋掠过同色邮戳就自动归档，错色会把队尾甩出去。",
+        "build": "俯视小院、三种邮袋、两个可挪动的邮戳。车手用键盘，分拣员用鼠标，倒计时两分钟。",
+        "playtest": "交换角色重玩。看常用动作从追着车挪邮戳，变成提前把邮戳放在车手将要经过的拐角，需要几轮。"
+      }
+    ],
+    "pickStudy": {
+      "group": "射击与配合",
+      "order": 97,
+      "edition": "给队友留一手法术",
+      "rule": "先只看地上有颜色的范围。下一次伤害来自直接开枪、范围里的持续效果，还是有人又往这里补了一招？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.7,
+      "count": 38159,
+      "positive": 36518,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3124540/",
+      "date": "2026-12-30"
+    },
+    "releaseStatus": "抢先体验",
+    "artBrief": {
+      "palette": [
+        "#C57636",
+        "#72D6DF",
+        "#785099",
+        "#E7BE79"
+      ],
+      "styles": [
+        "风格化 3D",
+        "低多边形",
+        "卡通造型"
+      ],
+      "composition": "西部荒野铺出大块暖色地表，枪身和手臂留在近处。蓝色冰块和其他异常效果不必靠文字解释，离得很远也能看出哪一处地方发生了变化。",
+      "motion": "开火时先看枪口上扬，再回头看远处敌人的动作。两段亮光分开后，玩家才好判断是枪口还有火花，还是弹着点已经触发第二个效果。",
+      "solo": "搭一块土黄色空地和几根高低不同的木柱。只给可以连招的区域上冷色，触发时让地面轮廓先收缩再扩散。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/3124540/",
+      "sourceLabel": "Steam ·《遥遥西土》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/382c09a543d499fa5ef783636d9668342d8da607/ss_382c09a543d499fa5ef783636d9668342d8da607.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/be643fa4289c12afae0d96b12f599a7820d82672/ss_be643fa4289c12afae0d96b12f599a7820d82672.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/630b5ff60c116a5cc52903b6c9ddb5c23ad095ad/ss_630b5ff60c116a5cc52903b6c9ddb5c23ad095ad.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/a3699242068ccf5cb88c627bd276b3889ebab673/ss_a3699242068ccf5cb88c627bd276b3889ebab673.1920x1080.jpg"
+      ],
+      "captions": [
+        "枪口亮起的一瞬间，沿着枪身能把视线送到远处交火点。",
+        "敌人从前方逼近，角色轮廓和身后的地形错开了层次。",
+        "成块的蓝色冰晶占住地面，远处也容易认出这一片效果范围。",
+        "镜头来到水边，钓鱼时的第一人称画面露出大片水面。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/382c09a543d499fa5ef783636d9668342d8da607/ss_382c09a543d499fa5ef783636d9668342d8da607.1920x1080.jpg",
+    "video": {
+      "id": "BV1Zu5n6oETs",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Zu5n6oETs/",
+      "provider": "bilibili",
+      "creator": "灭吟弄月",
+      "title": "什么时候值得收枪换招？",
+      "format": "抢先体验 · 枪与法术 · 实机",
+      "segment": {
+        "start": 143,
+        "end": 173,
+        "cue": "选好强化后往前赶，镜头从远处的目标抬到半空，再压回地面。注意敌群里的蓝光和紧接着的枪口火光。地面效果还在持续时，双手又能做什么？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 143,
+            "end": 152,
+            "label": "选完强化赶往交火点"
+          },
+          {
+            "start": 152,
+            "end": 164,
+            "label": "抬头锁定空中目标"
+          },
+          {
+            "start": 164,
+            "end": 173,
+            "label": "回到地面用枪补伤害"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-pragmata",
+    "title": "识质存在",
+    "titleEn": "PRAGMATA",
+    "year": 2026,
+    "releaseDate": "2026-04-16",
+    "yearNote": "按 Steam 美区商店标示的 2026 年 4 月 16 日收录。休和戴安娜由同一名玩家操作。",
+    "yearSourceUrl": "https://store.steampowered.com/app/3357650/",
+    "genres": [
+      "射击",
+      "动作",
+      "解谜",
+      "口碑精选"
+    ],
+    "tags": [
+      "卡普空",
+      "Capcom",
+      "戴安娜",
+      "休",
+      "月球基地",
+      "TPS",
+      "第三人称射击",
+      "单人双角色",
+      "连线解谜"
+    ],
+    "mechanics": [
+      "瞄准时连线",
+      "暴露弱点",
+      "喷射闪避"
+    ],
+    "sourceLabel": "Steam ·《识质存在》",
+    "sourceUrl": "https://store.steampowered.com/app/3357650/",
+    "url": "https://store.steampowered.com/app/3357650/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Game Direction",
+        "status": "nominee",
+        "url": "https://www.gpb.org/news/2026/12/10/the-game-awards-all-2026-winners-and-nominees"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Action / Adventure",
+        "status": "nominee",
+        "url": "https://www.gpb.org/news/2026/12/10/the-game-awards-all-2026-winners-and-nominees"
+      },
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Players' Voice",
+        "status": "nominee",
+        "url": "https://www.gpb.org/news/2026/12/10/the-game-awards-all-2026-winners-and-nominees"
+      }
+    ],
+    "core": "休负责移动和射击，戴安娜同时在瞄准界面里解一道连线题。把起点接到终点，敌人的装甲就会打开，露出更容易受伤的部位。碰上敌人准备扑来，要立刻结束连线开枪，还是绕远一点多拿个效果？",
+    "lesson": "战场上的危险决定一道小题有多难。同一块方格，独处时会想顺路拿齐奖励，旁边有敌人抬手时就只想接通最近的出口。解题时间和躲避空间用的是同一份注意力。",
+    "criticNote": {
+      "label": "PC Gamer ·《识质存在》评测",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-review/",
+      "text": "PC Gamer 的评测者发现自己最大的危险是盯着连线界面看得太入神，结果忘了躲。吸引他继续尝试的是枪械也能反过来帮忙，诱饵能引开敌人，有些弹药还能让题面变小。"
+    },
+    "designNote": {
+      "title": "只用一名玩家，怎么让解谜和开枪像两个人在接力？",
+      "sections": [
+        {
+          "heading": "连线时，敌人还在靠近",
+          "text": "瞄准目标后，戴安娜负责连线，休仍能移动。先找画面边缘的一台机器人，比较连线开始和结束时它离主角有多远。",
+          "sources": [
+            {
+              "label": "Steam ·《识质存在》",
+              "url": "https://store.steampowered.com/app/3357650/"
+            },
+            {
+              "label": "PC Gamer ·《识质存在》评测",
+              "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-review/"
+            }
+          ]
+        },
+        {
+          "heading": "绕一步，换一段更长的机会",
+          "text": "最短路线能尽快打开弱点，绕过额外节点则可能增加伤害或限制敌人移动。若旁边还有敌人瞄着自己，这几步就得用躲避换来。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《识质存在》评测",
+              "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-review/"
+            }
+          ]
+        },
+        {
+          "heading": "用枪为下一道题争取时间",
+          "text": "诱饵能把眼前的威胁引开，黏着弹还能缩小连线盘面。观察玩家下一次举枪前有没有先做准备，再看他敢不敢专门拐到较远的奖励格。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《识质存在》评测",
+              "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家盯着小方格时，怎么让他还看得见侧面的危险？",
+      "impact": "方格太抢眼，人会忽略场地。方格太淡，连线中途又得重新找起点。一处警告若恰好压住下一格，哪边都难处理。",
+      "test": "做一个三乘三连线盘，外侧两个圆点交替冲来。一版把警告贴屏幕边缘，另一版让连线盘靠近危险的一侧轻闪。记录受击次数、连错次数和绕路拿奖励的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "暴雨送电",
+        "days": 1,
+        "keep": "同一段时间里既要接通线路，又要躲开逼近的危险。",
+        "change": "单指在九格里拖线给灯塔送电。线每往左或右走一步，海上的救生艇也跟着横移一格。远处的电池更值钱，却可能把船带向礁石。",
+        "build": "一个九格盘、三条水道和两种亮度的灯。礁石从上往下漂，四十五秒内尽量点亮更多灯塔。",
+        "playtest": "记录玩家有几次故意绕开电池。若每个人都只走最短路，就让一次满电能顺便照亮下一段航道。"
+      },
+      {
+        "title": "橱窗快照",
+        "days": 2,
+        "keep": "开拍之前，多走一步能换来更好的结果。",
+        "change": "游行队伍不断经过，摄影师要在取景器边缘把焦点连到角色身上。路过笑脸格能提高评分，绕太远主角就会走出画面。",
+        "build": "六位匀速行人、四个焦点和两枚奖励格。点按切换焦点，松手自动拍照，每局留下三张照片。",
+        "playtest": "让试玩者先看照片再看分数。哪次故意放弃笑脸格，反而拍到了最满意的构图？"
+      }
+    ],
+    "pickStudy": {
+      "group": "射击与配合",
+      "order": 98,
+      "edition": "一边躲一边把线接完",
+      "rule": "选一次装甲打开前的连线。视线先留在方格外，看看敌人还在做什么。再回放一遍，判断多走两格值不值。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 96.5,
+      "count": 38471,
+      "positive": 37112,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/3357650/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#C0C6CB",
+        "#384554",
+        "#43B5E1",
+        "#F1B64D"
+      ],
+      "styles": [
+        "写实风格",
+        "科幻写实",
+        "科幻工业"
+      ],
+      "composition": "硬质金属走廊和舱体延伸出明确的透视线，两位角色的轮廓叠在画面近处。把蓝色光效和远方的亮面区分开，才能在复杂背景中找到此刻的目标。",
+      "motion": "沿着走廊看喷射移动，近处墙线迅速掠过，角色和瞄准方向还要保持稳定。注意位移停住后过了多久，眼睛才重新找到想打的部位。",
+      "solo": "用一条重复门框的灰色走廊测试侧滑。先只留一块蓝色面板和一枚橙色危险标记，来回移动时两者都能辨认，再往墙上加细节。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/3357650/",
+      "sourceLabel": "Steam ·《识质存在》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/8913ab7128c72ddd1b407c274e9615b2f6e658a2/ss_8913ab7128c72ddd1b407c274e9615b2f6e658a2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/24bebf802a598b3d5d6838828cf074e4445ec939/ss_24bebf802a598b3d5d6838828cf074e4445ec939.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/5b6a007e52e0b2d4a36b74736ea2fa416830bf6f/ss_5b6a007e52e0b2d4a36b74736ea2fa416830bf6f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.1920x1080.jpg"
+      ],
+      "captions": [
+        "两位角色同处近景，厚重装具和小小的人形叠出鲜明的体形差。",
+        "沿走廊喷射移动时，墙面平行线把视线引到冲刺方向。",
+        "蓝光在冷灰色设备之间亮起，明暗分出近处人物和远处空间。",
+        "远景拉开后，月球设施的规模能从角色与建筑的大小差中看出来。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/8913ab7128c72ddd1b407c274e9615b2f6e658a2/ss_8913ab7128c72ddd1b407c274e9615b2f6e658a2.1920x1080.jpg",
+    "video": {
+      "id": "BV1fUJ76wE36",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1fUJ76wE36/",
+      "provider": "bilibili",
+      "creator": "奥利维诺（画面署名 DarkPlayerBrett）",
+      "title": "该多连一个格子，还是现在就开火？",
+      "format": "首领战 · 连线与射击 · 实机",
+      "segment": {
+        "start": 60,
+        "end": 90,
+        "cue": "首领靠近时，右边的方格亮起来。第一遍只看外面那台机器还在往哪儿动，第二遍追踪连线路线。等到中间的弱点露出来，玩家已经在贴身距离连续开火了。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 60,
+            "end": 72,
+            "label": "先看双方的距离"
+          },
+          {
+            "start": 72,
+            "end": 81,
+            "label": "同时观察方格和机体"
+          },
+          {
+            "start": 81,
+            "end": 90,
+            "label": "趁弱点暴露开火"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-mouse-pi-for-hire",
+    "title": "神探杰克鼠",
+    "titleEn": "MOUSE: P.I. For Hire",
+    "year": 2026,
+    "releaseDate": "2026-04-16",
+    "yearNote": "按 Steam 版正式发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2416450/",
+    "genres": [
+      "射击",
+      "动作",
+      "叙事冒险",
+      "口碑精选"
+    ],
+    "tags": [
+      "MOUSE",
+      "私家侦探",
+      "橡皮管动画",
+      "黑白动画",
+      "爵士",
+      "复古射击",
+      "FPS",
+      "第一人称射击",
+      "Fumi Games"
+    ],
+    "mechanics": [
+      "跑动换枪",
+      "近身踢击",
+      "环境连带伤害"
+    ],
+    "sourceLabel": "Steam ·《神探杰克鼠》",
+    "sourceUrl": "https://store.steampowered.com/app/2416450/",
+    "url": "https://store.steampowered.com/app/2416450/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Art Direction",
+        "status": "nominee",
+        "url": "https://www.gpb.org/news/2026/12/10/the-game-awards-all-2026-winners-and-nominees"
+      }
+    ],
+    "core": "当私家侦探查线索，追进黑白动画般的街区。交火时边冲刺边换枪，贴近后可以直接踢开对手，也能瞄准周围的爆炸桶和陷阱。学会跑墙、滑翔和钩索后，还能回到旧地点找高处的通路。",
+    "lesson": "先看一次近身命中后的轮廓，再看敌人原来站的地方。夸张的伸缩和跌倒既制造笑点，也把「这个位置还挡不挡路」演给玩家看。黑白画面里，动作本身就是一条战斗提示。",
+    "criticNote": {
+      "label": "PC Gamer ·《神探杰克鼠》评测",
+      "url": "https://www.pcgamer.com/games/fps/mouse-pi-for-hire-review/",
+      "text": "PC Gamer 特别喜欢在立体场景里观察二维手绘的枪械换弹和敌人反应。更让评测者意外的是，即使没有彩色路标，依靠场地形状仍能迅速找到出口、补给和危险。"
+    },
+    "designNote": {
+      "title": "拿掉颜色以后，怎样让人第一眼看懂枪战？",
+      "sections": [
+        {
+          "heading": "先留出能跑过的空地",
+          "text": "看房间里哪几道门、哪一排掩体有清楚的亮暗边。战斗时忙着看对手，玩家仍能从旁边的一块空白推断哪里可以通过。",
+          "sources": [
+            {
+              "label": "Steam ·《神探杰克鼠》",
+              "url": "https://store.steampowered.com/app/2416450/"
+            },
+            {
+              "label": "PC Gamer ·《神探杰克鼠》评测",
+              "url": "https://www.pcgamer.com/games/fps/mouse-pi-for-hire-review/"
+            }
+          ]
+        },
+        {
+          "heading": "敌人贴脸时，换一种动作",
+          "text": "对手冲到枪口前，可以后撤找距离，也能接上踢击。留意踢完以后准星附近空出了多大地方，玩家是否立刻把下一发转向远处。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《神探杰克鼠》评测",
+              "url": "https://www.pcgamer.com/games/fps/mouse-pi-for-hire-review/"
+            },
+            {
+              "label": "CGMagazine · 冲刺、踢击和环境道具",
+              "url": "https://www.cgmagonline.com/review/mouse-p-i-for-hire-pc"
+            }
+          ]
+        },
+        {
+          "heading": "把场景也算进攻击手段",
+          "text": "爆炸桶和陷阱可以影响一片敌人。先看怪物走到哪儿，再决定什么时候引爆。一次命中带来多个反应时，分别追踪最先动的物件和最后才落下来的敌人。",
+          "sources": [
+            {
+              "label": "CGMagazine · 冲刺、踢击和环境道具",
+              "url": "https://www.cgmagonline.com/review/mouse-p-i-for-hire-pc"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "动作越夸张越好笑，可它会不会挡住下一次瞄准？",
+      "impact": "换枪时的大幅摆动、近处的手绘烟雾、敌人倒下的轮廓都可能经过准星。若这一刻还有敌人逼近，玩家就得额外花时间找回目标。",
+      "test": "做两只前后错开的黑白靶，一版命中后向正中弹起，另一版向画面侧面翻滚。量第二发命中用时，再问哪一版更让人觉得第一枪有劲。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "纸靶剧院",
+        "days": 1,
+        "keep": "让命中后的夸张动作帮人看清下一步。",
+        "change": "纸靶被点中后会沿折痕倒下。打左边和打右边会翻向不同方向，翻倒后既能拍中另一只靶，也可能盖住要保护的灯。",
+        "build": "纯黑白舞台，六张折纸、两盏灯。用一次点按位置决定翻倒方向，三十秒内争取连锁。",
+        "playtest": "把击中后的停顿分别设成零和八十毫秒。数玩家成功预判下一张纸会倒向哪边的次数。"
+      },
+      {
+        "title": "暗房追影",
+        "days": 2,
+        "keep": "在没有颜色提示的场地里边跑边找目标。",
+        "change": "手电只有一束窄光，鼠标横扫舞台，按下闪光灯会让纸偶的影子停半秒。抓住帽檐轮廓朝左的影子得分，错拍就让舞台转向。",
+        "build": "三种帽子、两层布景、三个来回移动的纸偶。照片只留下剪影，结算时看哪一帧拍错了。",
+        "playtest": "先只看静止截图辨认，再以两种速度滚动背景。找出从哪档速度开始，帽子的细节已经来不及读。"
+      }
+    ],
+    "pickStudy": {
+      "group": "射击与配合",
+      "order": 99,
+      "edition": "黑白画面里的命中反馈",
+      "rule": "盯一名挨打的敌人，看看轮廓先变形还是先后退。它让开准星以后，能不能立刻看清后面那一个？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.5,
+      "count": 17546,
+      "positive": 16574,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/2416450/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#151515",
+        "#F2F0E7",
+        "#81817E",
+        "#3D3D3B"
+      ],
+      "styles": [
+        "复古艺术",
+        "漫画风格",
+        "手绘插画",
+        "剪影光影"
+      ],
+      "composition": "黑白画面把深色轮廓、浅色地面和中间调布景分开。角色和手里武器像平面画片，墙角、树干和道路却能靠透视交代深度。",
+      "motion": "留意近处手臂伸长和收回的速度差，再看远处的敌人怎样跟着变形。即使只逐帧看外轮廓，也能辨认哪一张是命中时刻。",
+      "solo": "先画一张只有黑白灰的房间，贴上两个会缩扁再弹开的纸片靶。禁止用红色命中点，试着只靠造型和运动把击中与落空分开。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/2416450/",
+      "sourceLabel": "Steam ·《神探杰克鼠》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1421d042bc447e6cc39ce8d794006dd4e6e9d19a/ss_1421d042bc447e6cc39ce8d794006dd4e6e9d19a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/a0c2188ff0e0b874783af8657b1e24132a6b2285/ss_a0c2188ff0e0b874783af8657b1e24132a6b2285.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/b20217214fcb03c7f3052cd8112249ae1b3a5328/ss_b20217214fcb03c7f3052cd8112249ae1b3a5328.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f5d74224092ac266c628e51bab60267c560146de/ss_f5d74224092ac266c628e51bab60267c560146de.1920x1080.jpg"
+      ],
+      "captions": [
+        "拳头伸到画面近处，手套和手臂靠粗黑边从背景里分开。",
+        "林地用几层明暗不同的树干铺出纵深，通路留在空隙里。",
+        "线索板上的纸片和标记把调查过程摆在墙上，战斗节奏暂时慢下来。",
+        "骷髅形象由高反差的黑白块面组成，表情隔着一段距离也能看懂。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1421d042bc447e6cc39ce8d794006dd4e6e9d19a/ss_1421d042bc447e6cc39ce8d794006dd4e6e9d19a.1920x1080.jpg",
+    "video": {
+      "id": "BV1SvdeBQEvZ",
+      "page": 2,
+      "url": "https://www.bilibili.com/video/BV1SvdeBQEvZ/?p=2",
+      "provider": "bilibili",
+      "creator": "11的游戏世界",
+      "title": "黑白画面靠什么让一次命中跳出来？",
+      "format": "街头遭遇 · 手枪与拳头 · 实机",
+      "segment": {
+        "start": 186,
+        "end": 216,
+        "cue": "先留意黑墙前的白色准星和枪口闪光。靠近以后手枪换成两只手套，同样是攻击，近处打出一圈小烟团。比较远近两次动作，各留了多少视野给下一个目标？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 186,
+            "end": 194,
+            "label": "从暗处辨认目标"
+          },
+          {
+            "start": 194,
+            "end": 202,
+            "label": "看枪口和准星反馈"
+          },
+          {
+            "start": 202,
+            "end": 216,
+            "label": "换拳头看烟圈散开"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-how-to-fish",
+    "title": "渔力全开",
+    "titleEn": "How to Fish",
+    "year": 2026,
+    "releaseDate": "2026-08-20",
+    "yearNote": "按 Steam 版正式发售日收录。支持单人或最多四人合作。",
+    "yearSourceUrl": "https://store.steampowered.com/app/4001890/",
+    "genres": [
+      "休闲",
+      "动作",
+      "社交协作",
+      "射击",
+      "口碑精选"
+    ],
+    "tags": [
+      "如何钓鱼",
+      "海钓",
+      "物理喜剧",
+      "荒岛",
+      "抛竿",
+      "收线",
+      "多人合作",
+      "Dazed Games"
+    ],
+    "mechanics": [
+      "钓获物落地",
+      "岸上追逐",
+      "卖鱼换装备"
+    ],
+    "sourceLabel": "Steam ·《渔力全开》",
+    "sourceUrl": "https://store.steampowered.com/app/4001890/",
+    "url": "https://store.steampowered.com/app/4001890/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "船撞上小岛，先捡贝类换钱，买鱼竿抛线。咬钩了就把鱼拉上岸，接下来还得追。鱼会满地蹦，大家伙甚至会还手。把渔获卖掉换趁手的工具，再开船去下一座岛。",
+    "lesson": "大多数钓鱼小游戏里，收线成功就能领奖。这里把奖励往后挪了一步。鱼落在哪儿、会往哪边蹦、哪个朋友离得最近，全都变成了能临场发挥的动作。",
+    "criticNote": {
+      "label": "GamingOnLinux ·《渔力全开》评测",
+      "url": "https://www.gamingonlinux.com/2026/08/how-to-fish-is-another-brilliantly-funny-online-co-op-game/",
+      "text": "GamingOnLinux 的编辑和朋友玩了好几个小时，觉得钓鱼、卖鱼和升级本身就挺放松。好几次翻车却是自己人手忙脚乱闹出来的，一条比预想中凶的大鱼就足以把场面搅乱。"
+    },
+    "designNote": {
+      "title": "让鱼先落在地上，能多出多少玩法？",
+      "sections": [
+        {
+          "heading": "给收线留一个落点",
+          "text": "鱼咬钩之前还是熟悉的等待。等它跃出水面，看玩家把视线从水里移到哪里。需要看清落点时，一小片平地也会变成重要资源。",
+          "sources": [
+            {
+              "label": "Steam ·《渔力全开》",
+              "url": "https://store.steampowered.com/app/4001890/"
+            },
+            {
+              "label": "PC Gamer · 收线之后鱼会去哪儿",
+              "url": "https://www.pcgamer.com/games/sim/the-latest-cooperative-craze-is-a-physics-based-fishing-simulator-where-you-can-launch-your-catch-into-the-air-and-no-scope-it-with-a-sniper-rifle/"
+            }
+          ]
+        },
+        {
+          "heading": "让别人有机会接手",
+          "text": "上岸的鱼还会扑腾，钓它的人往往还面朝水面。离落点更近的同伴可以先追过去。留意第一句提醒是「上钩了」还是「它跑到后面了」。",
+          "sources": [
+            {
+              "label": "GamingOnLinux ·《渔力全开》评测",
+              "url": "https://www.gamingonlinux.com/2026/08/how-to-fish-is-another-brilliantly-funny-online-co-op-game/"
+            },
+            {
+              "label": "PC Gamer · 收线之后鱼会去哪儿",
+              "url": "https://www.pcgamer.com/games/sim/the-latest-cooperative-craze-is-a-physics-based-fishing-simulator-where-you-can-launch-your-catch-into-the-air-and-no-scope-it-with-a-sniper-rifle/"
+            }
+          ]
+        },
+        {
+          "heading": "升级改变下一趟怎么收场",
+          "text": "小鱼可以卖钱，大鱼还会反击。换了新工具后，等待咬钩这一段差别不大，真正变化的是上岸后几个人要怎样围住目标。",
+          "sources": [
+            {
+              "label": "Steam ·《渔力全开》",
+              "url": "https://store.steampowered.com/app/4001890/"
+            },
+            {
+              "label": "GamingOnLinux ·《渔力全开》评测",
+              "url": "https://www.gamingonlinux.com/2026/08/how-to-fish-is-another-brilliantly-funny-online-co-op-game/"
+            },
+            {
+              "label": "PC Gamer · 收线之后鱼会去哪儿",
+              "url": "https://www.pcgamer.com/games/sim/the-latest-cooperative-craze-is-a-physics-based-fishing-simulator-where-you-can-launch-your-catch-into-the-air-and-no-scope-it-with-a-sniper-rifle/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "物件飞出去很好笑，找不回来怎么办？",
+      "impact": "鱼一跃过头顶就离开第一人称视野。太常掉进石缝里，刚才辛苦收线会显得白费。落点永远在脚边，队友又不必接手。",
+      "test": "同一片岸边让鱼按五条弧线落下。一版只播落水声，另一版加落地扬沙和一声有方向的扑腾。记录玩家转身后几秒找回目标，以及同伴是否抢先接到。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "接住热馒头",
+        "days": 1,
+        "keep": "产物飞出设备后，再靠人接一次。",
+        "change": "计时到点，蒸锅把馒头顶到空中。按下开盖时机决定弹向左还是右，拖动竹篮接住。漏掉的馒头会在灶台上再弹一下。",
+        "build": "两口锅、一只篮子、三条抛物线。单指点锅或拖篮，九十秒计分，给第二次弹跳画一个短影子。",
+        "playtest": "统计二次弹跳救回了多少个。若大家都等第二跳，再给首跳接住的馒头加一颗红枣。"
+      },
+      {
+        "title": "码头滚桶",
+        "days": 2,
+        "keep": "一个人完成上半程，另一个人要临场接住下半程。",
+        "change": "吊车把货桶卸在斜坡上，桶会顺坡滚。甲按住控制吊钩落点，乙拉起三道挡板，把不同颜色的桶送入相应仓门。",
+        "build": "侧面一条坡、三个分岔、两色桶。先让两人共用键盘，每局运十二桶，允许桶互相碰撞。",
+        "playtest": "先把落点固定，再交给甲自由选择。观察两人会不会说出「往上一点，我这边来不及」。"
+      }
+    ],
+    "pickStudy": {
+      "group": "联机与整活",
+      "order": 100,
+      "edition": "鱼上岸了还得追",
+      "rule": "从鱼离开水面那一刻开始数。玩家的视线往哪儿转，几秒后才重新找到鱼？旁边的人有没有机会先动手？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.9,
+      "count": 104157,
+      "positive": 99867,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/4001890/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#65A9C4",
+        "#DDB37C",
+        "#486A53",
+        "#EA7A4C"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "composition": "海天线和水面留出宽阔的背景，竿、线、渔获靠近视野中央。岸上的烤架、石头和树把空地切成几段，刚好让人分辨东西落在了哪儿。",
+      "motion": "收线前先看水面的动静，离水后改看渔获的飞行弧线。转身寻找落点的速度，能看出物件的大小和颜色够不够醒目。",
+      "solo": "用一根能弯的线和一只椭圆画渔获。空中加一个随高度变化的地面影子，落地时把身体压扁一瞬，再弹回正常形状。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/4001890/",
+      "sourceLabel": "Steam ·《渔力全开》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/2a912cdbf746286400cece1ca607ac077c11a1dc/ss_2a912cdbf746286400cece1ca607ac077c11a1dc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48/ss_5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2/ss_e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/3c10ad99000bdcf9cd99509de59d2a1351496690/ss_3c10ad99000bdcf9cd99509de59d2a1351496690.1920x1080.jpg"
+      ],
+      "captions": [
+        "收线时渔获被拉到视野近处，钓线把它和手上的竿连起来。",
+        "带刺的圆形轮廓格外醒目，离远一点也能分辨出它和普通小鱼的区别。",
+        "视线转向岸上的烤架，钓上来的东西接下来有了新去处。",
+        "镜头一路抬到树上，刚才沿水面寻找目标的视角也跟着翻了过来。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/2a912cdbf746286400cece1ca607ac077c11a1dc/ss_2a912cdbf746286400cece1ca607ac077c11a1dc.1920x1080.jpg",
+    "video": {
+      "id": "BV1CjaQ6NEin",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1CjaQ6NEin/",
+      "provider": "bilibili",
+      "creator": "北极虾士",
+      "title": "鱼离开水面后，为什么还得马上低头？",
+      "format": "三人联机 · 岸边收竿 · 实机",
+      "segment": {
+        "start": 263,
+        "end": 293,
+        "cue": "看完鱼的黑色剪影，重新盯住水面。收竿后镜头突然转向脚边，准星从海面移到还在地上的渔获。等钱数改变，手又换回鱼竿，下一轮几乎不用等待。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 263,
+            "end": 271,
+            "label": "扫一眼未知鱼种"
+          },
+          {
+            "start": 271,
+            "end": 279,
+            "label": "盯着水面收线"
+          },
+          {
+            "start": 279,
+            "end": 293,
+            "label": "低头处理渔获再抛竿"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-meccha-chameleon",
+    "title": "超级变色龙",
+    "titleEn": "MECCHA CHAMELEON",
+    "year": 2026,
+    "releaseDate": "2026-06-09",
+    "yearNote": "按 Steam 版正式发售日收录，中文标题采用玩家常用译名。",
+    "yearSourceUrl": "https://store.steampowered.com/app/4704690/",
+    "genres": [
+      "社交协作",
+      "休闲",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "变色龙捉迷藏",
+      "画画躲猫猫",
+      "拟态",
+      "取色器",
+      "绘画",
+      "伪装",
+      "观察",
+      "多人派对",
+      "LEMORION"
+    ],
+    "mechanics": [
+      "选点摆姿势",
+      "取色涂装",
+      "限时找人"
+    ],
+    "sourceLabel": "Steam ·《超级变色龙》",
+    "sourceUrl": "https://store.steampowered.com/app/4704690/",
+    "url": "https://store.steampowered.com/app/4704690/",
+    "action": "查看 Steam 商店",
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2026,
+        "category": "Best Multiplayer",
+        "status": "nominee",
+        "url": "https://www.gpb.org/news/2026/12/10/the-game-awards-all-2026-winners-and-nominees"
+      }
+    ],
+    "core": "躲藏的人先找位置、摆姿势，再用吸管吸取背景颜色，直接往纯白的身体上画。画一段砖缝、接一截桌腿，或者把自己涂成装饰品。搜寻的一方要在时间用完前把所有人找齐。",
+    "lesson": "先把人摆成合适的轮廓，再谈颜色。露在墙外的一只胳膊怎么涂都像胳膊，缩到画框里，补上两条和边框接得上的线，别人可能就从眼前跑过去了。",
+    "criticNote": {
+      "label": "PC Gamer ·《超级变色龙》评测",
+      "url": "https://www.pcgamer.com/games/sports/meccha-chameleon-review/",
+      "text": "PC Gamer 的作者会模仿石墙纹理、灌木和雕像上的马鞍。他发现一段毫无遮掩的走廊墙也能藏人，只要位置刚好高过路过的人习惯盯着看的地方。"
+    },
+    "designNote": {
+      "title": "手里只有几笔颜色，怎样让对方从面前走过去？",
+      "sections": [
+        {
+          "heading": "找地方也在花画画时间",
+          "text": "躲藏和涂色共用准备时间。多绕一圈也许能找到更像自己的物件，却可能来不及涂完最后一片白色。先看玩家什么时候决定不再换地方。",
+          "sources": [
+            {
+              "label": "Steam ·《超级变色龙》",
+              "url": "https://store.steampowered.com/app/4704690/"
+            },
+            {
+              "label": "PC Gamer ·《超级变色龙》评测",
+              "url": "https://www.pcgamer.com/games/sports/meccha-chameleon-review/"
+            }
+          ]
+        },
+        {
+          "heading": "借旁边物品的轮廓",
+          "text": "姿势能让身体贴住墙角、桌底或装饰物。取色以后先铺大色块，再沿背景补几段线。对比只涂颜色和补上接缝后，哪一部分身体最先消失。",
+          "sources": [
+            {
+              "label": "Steam ·《超级变色龙》",
+              "url": "https://store.steampowered.com/app/4704690/"
+            },
+            {
+              "label": "PC Gamer ·《超级变色龙》评测",
+              "url": "https://www.pcgamer.com/games/sports/meccha-chameleon-review/"
+            }
+          ]
+        },
+        {
+          "heading": "换位想象搜寻者会看哪里",
+          "text": "跑过一条走廊时，目光可能直奔敞开的门口。把自己安放在视线上方，或者藏进一排重复的装饰里，都在利用对方筛选信息的习惯。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《超级变色龙》评测",
+              "url": "https://www.pcgamer.com/games/sports/meccha-chameleon-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "画得差的人也能赢一局，画得好的人还值得多画几笔吗？",
+      "impact": "如果取色后一键铺满就能躲好，画笔没了用处。若必须像素级对齐才有机会，第一次玩的人只会躲到角落。",
+      "test": "用同一张图各玩一轮。先只给三种姿势和整块上色，第二轮再给五笔细画。记录同一位置被发现的时间，区分靠选点和靠补细节得到的收益。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "藏进招牌里",
+        "days": 1,
+        "keep": "先找轮廓，再用几笔补齐背景。",
+        "change": "一人把弯折的霓虹管塞进街景，最多补画三笔。另一人接过手机，有十秒钟指出哪块招牌多了东西。",
+        "build": "一张手绘街道、四根可旋转线段和吸色按钮。藏好后抹掉编辑边框，换人前显示空白交接页。",
+        "playtest": "给找的人看原图和不给看各玩一轮。哪版更常出现「我刚才明明盯着这儿看过」？"
+      },
+      {
+        "title": "行李带上的替身",
+        "days": 2,
+        "keep": "用重复的物体分散观察者注意力。",
+        "change": "一条行李带不断送出箱子。第一人给一只小包挑外形、贴两张标签，第二人在运动中找出伪装的小包，点错一次就少一次机会。",
+        "build": "六种箱子、三种包形、四张标签。一台电脑轮流玩，传送带走三圈，第二圈反向。",
+        "playtest": "让涂装者事先预测对手第一眼会看哪个箱子，观察反向后是否还会忽略同一处。"
+      }
+    ],
+    "pickStudy": {
+      "group": "联机与整活",
+      "order": 101,
+      "edition": "把人画进背景里",
+      "rule": "先别看人物在哪里，用三秒试着找人。让你起疑的是没接上的花纹、凸出来的轮廓，还是不合常理的位置？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 89.4,
+      "count": 104303,
+      "positive": 93290,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/4704690/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#F1D6AC",
+        "#569A87",
+        "#D57756",
+        "#5D7693"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "composition": "场景里的图案都能被玩家借来遮住自己。靠墙的一条横线、框边的直角和重复物件的间距，同时也是搜寻者可以反过来检查的线索。",
+      "motion": "看镜头从正面移到侧面的一刻。正面已经对齐的图案，可能因为身体比墙面凸出一点而突然断开，移动视角本身就成了找人的手段。",
+      "solo": "做一面带两道花纹的墙、一只可旋转纸片人和三个固定观察角度。用取色和粗笔刷就能验证哪种断线最容易被发现。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/4704690/",
+      "sourceLabel": "Steam ·《超级变色龙》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/6c0a47cc2fba1b160901d1553637a764198bdc98/ss_6c0a47cc2fba1b160901d1553637a764198bdc98.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/b5a025eff8156f561590b3863ee5628353d5d41c/ss_b5a025eff8156f561590b3863ee5628353d5d41c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/25f5c021fcaf118dee1ed17d638a35c05f0eec2f/ss_25f5c021fcaf118dee1ed17d638a35c05f0eec2f.1920x1080.jpg"
+      ],
+      "captions": [
+        "调色工具放在场景旁，能对照背景为白色身体选颜色。",
+        "人形贴进框里，框线帮忙遮住了身体的一部分边缘。",
+        "牛的花纹占据画面一角，试着比较黑白块面的走向有没有断开。",
+        "走廊里重复的墙面和地面把视线引向深处，近处反而容易漏看。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/6c0a47cc2fba1b160901d1553637a764198bdc98/ss_6c0a47cc2fba1b160901d1553637a764198bdc98.1920x1080.jpg",
+    "video": {
+      "id": "BV1fyTt6hEKA",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1fyTt6hEKA/",
+      "provider": "bilibili",
+      "creator": "红箭红",
+      "title": "把人藏进一堆涂鸦，哪块颜色最容易露馅？",
+      "format": "躲藏方 · 自由视角 · 实机",
+      "segment": {
+        "start": 24,
+        "end": 54,
+        "cue": "先看墙角那排灰柜子，给自己三秒找躲起来的人。等视角往侧面挪，再看墙上成片的彩色线条。柜门、管道和遮在前面的零件，哪一个让轮廓最难认出来？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 24,
+            "end": 32,
+            "label": "从墙角开始找"
+          },
+          {
+            "start": 32,
+            "end": 46,
+            "label": "看涂鸦和柜门的边线"
+          },
+          {
+            "start": 46,
+            "end": 54,
+            "label": "换到侧面找破绽"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-super-battle-golf",
+    "title": "超级高尔夫大乱斗",
+    "titleEn": "Super Battle Golf",
+    "year": 2026,
+    "releaseDate": "2026-02-19",
+    "yearNote": "按 Steam 版正式发售日收录，最多八人同时打球。",
+    "yearSourceUrl": "https://store.steampowered.com/app/4069520/",
+    "genres": [
+      "体育",
+      "社交协作",
+      "休闲",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "超级高尔夫大战",
+      "多人高尔夫",
+      "同步开球",
+      "挥杆",
+      "果岭",
+      "派对",
+      "道具干扰",
+      "竞速"
+    ],
+    "mechanics": [
+      "同时开球",
+      "落点竞速",
+      "道具阻拦"
+    ],
+    "sourceLabel": "Steam ·《超级高尔夫大乱斗》",
+    "sourceUrl": "https://store.steampowered.com/app/4069520/",
+    "url": "https://store.steampowered.com/app/4069520/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "所有人同时开球，比谁先把球送进洞。挥杆角度和力度由自己控制，球场里除了沙坑、水塘，还有一群等不及你慢慢瞄准的朋友。可以先把球打远，也可以顺势击倒前面那位对手，给自己抢出一点时间。",
+    "lesson": "只把「轮流打」改成「一起打」，高尔夫的时间压力就变了。多瞄一秒本来只有好处，现在却可能眼看着另一个人把球推了进去。哪怕先关掉所有道具，这条规则也值得单独试一次。",
+    "criticNote": {
+      "label": "Gaming.net ·《超级高尔夫大乱斗》评测",
+      "url": "https://www.gaming.net/reviews/super-battle-golf-review-pc/",
+      "text": "Gaming.net 的作者原本只想和朋友打几洞，结果一路在争球车、避开干扰，还忙着阻止对方出杆。他觉得比赛里最热闹的部分，常常发生在两次挥杆之间。"
+    },
+    "designNote": {
+      "title": "所有人同时出杆以后，为什么连短推都变紧张了？",
+      "sections": [
+        {
+          "heading": "安全的一杆也有时间成本",
+          "text": "大力打过水面，落点可能失控。拆成两杆绕开水面更稳，别人却也在向前跑。先看第一杆落地，再比较谁能更快做出下一次挥杆。",
+          "sources": [
+            {
+              "label": "Steam ·《超级高尔夫大乱斗》",
+              "url": "https://store.steampowered.com/app/4069520/"
+            },
+            {
+              "label": "Gaming.net ·《超级高尔夫大乱斗》评测",
+              "url": "https://www.gaming.net/reviews/super-battle-golf-review-pc/"
+            }
+          ]
+        },
+        {
+          "heading": "同一个球可以瞄两个目标",
+          "text": "球可以往洞口送，也能打倒前方对手。若对方刚好走到两者之间，这一杆就可能兼顾前进与干扰。看看玩家会不会愿意稍等一下再打。",
+          "sources": [
+            {
+              "label": "Steam ·《超级高尔夫大乱斗》",
+              "url": "https://store.steampowered.com/app/4069520/"
+            },
+            {
+              "label": "PC Gamer · 同时开球与场地干扰",
+              "url": "https://www.pcgamer.com/games/sports/super-battle-golf-improves-the-worlds-least-interesting-sport-by-letting-you-blast-your-competitors-with-orbital-lasers/"
+            }
+          ]
+        },
+        {
+          "heading": "球洞把分散的人重新拉到一起",
+          "text": "球车、道具和不同路线把队伍分开，临近旗杆又重新聚到一块。最短的推杆反而最容易被人打断，因为大家此时都在看同一个小目标。",
+          "sources": [
+            {
+              "label": "Steam ·《超级高尔夫大乱斗》",
+              "url": "https://store.steampowered.com/app/4069520/"
+            },
+            {
+              "label": "Gaming.net ·《超级高尔夫大乱斗》评测",
+              "url": "https://www.gaming.net/reviews/super-battle-golf-review-pc/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让被撞的人还有机会出手？",
+      "impact": "连续受干扰会让瞄准全白费，落后的玩家也可能索性不管自己的球，专盯别人捣乱。可若碰撞完全不改变局面，大家又会各走各的。",
+      "test": "做一洞二十秒的短赛，一版被撞后重新瞄准，另一版保留刚才的方向并给半秒防连撞。记最后三米内最长多久没能挥杆，换位再问哪个版本更想重赛。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "双人弹盖赛",
+        "days": 1,
+        "keep": "大家同时蓄力，抢先出手就能打乱别人的计划。",
+        "change": "两只瓶盖在餐桌上抢同一个杯垫。按住时方向持续旋转，松手弹出。弹中对方会把它推走，自己也会被反弹。",
+        "build": "两枚瓶盖分别绑定两个键，画三个杯垫和四块餐巾障碍。每局先碰完三个杯垫的人赢。",
+        "playtest": "第一轮关闭互撞，第二轮打开。观察谁第一次故意错过正对杯垫的角度，改去撞另一只瓶盖。"
+      },
+      {
+        "title": "站台甩箱赛",
+        "days": 2,
+        "keep": "终点相同，把路线选择和干扰放在一起。",
+        "change": "两名乘客各推一箱行李冲向车门。按住就瞄准，松手送出行李，人要追上去才能再推。走自动步道更快，另一头却只容得下一个箱子。",
+        "build": "俯视车站、两条路、一部移动步道。两人各用一个键，先把人和箱子一起送上车就得一分。",
+        "playtest": "把狭窄出口从车门前移动到路线中段，看人们开始抢位置的时间是否也提前。"
+      }
+    ],
+    "pickStudy": {
+      "group": "联机与整活",
+      "order": 102,
+      "edition": "大家同时开球抢时间",
+      "rule": "看靠近球洞的最后两杆。旁边的人一追上来，领先者会少瞄一会儿直接打，还是先回头干扰对方？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.0,
+      "count": 11110,
+      "positive": 10448,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/4069520/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#98CC61",
+        "#547E3D",
+        "#77BBDC",
+        "#FCF7E6"
+      ],
+      "styles": [
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "composition": "球场用大片绿色托住很小的白球，旗杆给所有人一个共同方向。几名玩家聚到终点时，服装颜色和身体轮廓又成了分清对手的线索。",
+      "motion": "开球先追球离地的弧线，再看角色追过去要多久。被撞飞时，身体翻转的方向比数字提示更快交代谁碰了谁。",
+      "solo": "用两片绿色平面、一面高旗和两名不同颜色的圆柱球手做试验。球影贴地，挥杆留一道短弧，碰撞时只让被撞的人翻一次。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/4069520/",
+      "sourceLabel": "Steam ·《超级高尔夫大乱斗》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4069520/a5a795c4e9219e61e01737e267fef7e9aadbe4da/ss_a5a795c4e9219e61e01737e267fef7e9aadbe4da.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4069520/6f509fd3cf712ee3557fcbaa8f24ea3035d7530b/ss_6f509fd3cf712ee3557fcbaa8f24ea3035d7530b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4069520/d1c2940cce43448a11bc2f232b95d08819b25def/ss_d1c2940cce43448a11bc2f232b95d08819b25def.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4069520/2e90632f818b8f7457edee5b5be38bc0ebcfd5b3/ss_2e90632f818b8f7457edee5b5be38bc0ebcfd5b3.1920x1080.jpg"
+      ],
+      "captions": [
+        "开球位置向前铺开大片球道，能先估这一杆该往哪里送。",
+        "几名球手同时朝旗杆靠近，落点和对手挤进同一片果岭。",
+        "蓝色冰块突兀地立在草地上，一眼就能定位哪里受到了干扰。",
+        "撞击把角色甩离原来的位置，身体的倾斜方向交代了力从哪边来。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4069520/a5a795c4e9219e61e01737e267fef7e9aadbe4da/ss_a5a795c4e9219e61e01737e267fef7e9aadbe4da.1920x1080.jpg",
+    "video": {
+      "id": "BV1njSQBTEZb",
+      "page": 3,
+      "url": "https://www.bilibili.com/video/BV1njSQBTEZb/?p=3",
+      "provider": "bilibili",
+      "creator": "一离粒子",
+      "title": "身边有人捣乱，最后两米还敢慢慢瞄吗？",
+      "format": "多人对局 · 海岛果岭 · 实机",
+      "segment": {
+        "start": 356,
+        "end": 386,
+        "cue": "先看倒计时，落水以后还要赶回球边。球手重新站好时，旁边的人已经在动。比较跨海这一杆的角度和洞边最后一下的力度，看追赶和瞄准在抢哪几秒。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 356,
+            "end": 369,
+            "label": "看落水耽误了几秒"
+          },
+          {
+            "start": 369,
+            "end": 379,
+            "label": "重瞄对面的旗子"
+          },
+          {
+            "start": 379,
+            "end": 386,
+            "label": "两米处收力推杆"
+          }
+        ]
+      }
+    }
   }
 ]
