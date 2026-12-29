@@ -869,7 +869,7 @@ function inCsComparison() {
 }
 
 function updateNavigation() {
-  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -884,6 +884,13 @@ function render() {
   if (location.hash !== "#racing-lab") window.stopRacingLab?.();
   const lab = simulationRoute();
   if (!lab || main.firstElementChild?.dataset.sim !== lab) window.stopSimLab?.();
+  if (location.hash === "#mud-jump") {
+    stopVideo();
+    if (main.firstElementChild?.id !== "mud-jump") main.replaceChildren(mudJumpGame());
+    document.title = "泥潭弹射赛车 · 游感周刊";
+    return;
+  }
+  window.stopMudJump?.();
   if (lab) {
     stopVideo();
     if (main.firstElementChild?.dataset.sim !== lab) main.replaceChildren(simulationLab(lab));

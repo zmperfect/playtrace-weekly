@@ -55,6 +55,7 @@ function renderVehicleNav(nav, filters) {
   if (filters.genre !== simulationTag) labs.append(racingLabLink());
   labs.append(album);
   nav.replaceChildren(topics, labs);
+  if (!filters.view && filters.genre !== racingTag) nav.append(mudJumpFeature());
   if (filters.genre === racingTag) nav.append(racingGroups(filters));
   if (filters.genre === simulationTag) nav.append(racingGroups(filters, ["飞行与降落","公路货运","泥地越野","山路操控","铁路驾驶"]));
 }
@@ -145,6 +146,7 @@ function simulationLab(lab) {
   back.href = libraryUrl({genre:simulationTag});
   const tabs = element("div","sim-tabs");
   tabs.append(back,...Object.keys(simModes).filter(k => k !== lab).map(simLink),racingLabLink());
+  if (lab === "mud") tabs.append(mudJumpLink());
   const stage = element("div","race-stage");
   const bar = element("div","race-progress"), fill = element("i");
   bar.append(fill);

@@ -47,6 +47,10 @@
 
 ## 十二月选读
 
+从[模拟驾驶](https://zmperfect.github.io/playtrace-weekly/#library?genre=模拟驾驶)点进[《泥潭弹射赛车》](https://zmperfect.github.io/playtrace-weekly/#mud-jump)，在 90 秒内挑战距离、撞箱和完美连击。单指按住赛道或油门，指针进绿区时松开。电脑可以长按空格键。途中按住加速，进入下个泥潭会自动蓄力。每连续 3 次完美弹射，第三次就会有氮气加速。倒计时从第一次按下开始，切走页面会暂停，最高分和音效偏好仅存于本机浏览器。
+
+在 `dist/mud-race.js` 调整蓄力区间、起跳速度和咬地停顿，在 `dist/mud-scene.js` 调整镜头与粒子。美术由 Canvas 绘制，音效由 Web Audio 实时合成。运行 `node tools/check_mud_race.js` 检查过早松手、打滑、完美连击、计分和整局结算。
+
 [载具手感](https://zmperfect.github.io/playtrace-weekly/#library?genre=载具手感) 汇总 8 款模拟驾驶和 16 款赛车。[模拟驾驶](https://zmperfect.github.io/playtrace-weekly/#library?genre=模拟驾驶) 里每款都配了 30 秒实机、三个回看点和两个小原型点子。B 站播放器会从选段起点播放，到点后仍可继续看。[模拟驾驶画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=模拟驾驶&view=art) 共 29 张截图，条目在 `dist/data/simulation-studies.json`。
 
 三个 A/B 试玩都能用方向键或屏幕按钮同步操控两侧，也可以看固定操作的演示。它们用简化参数模拟游戏手感，数值只适合在试玩内比较。
