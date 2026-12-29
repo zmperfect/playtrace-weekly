@@ -242,6 +242,7 @@ dialog h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.055em;line-height:1.13
 .media-playing>.cover-button,.media-playing>.save{display:none}
 .feature-media.media-playing{background:#10120f;align-items:center}
 .player-stage{display:grid;place-items:center;position:relative;min-height:200px;aspect-ratio:16/9;width:100%;background:#10120f;color:#fff}
+.player-stage.portrait{aspect-ratio:3/4;max-height:72vh}
 .player-stage>video,.player-stage>iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;background:#10120f}
 .player-error{padding:15px;text-align:center;font-size:13px}
 .player-error .watch-original{color:var(--lime)}
@@ -397,6 +398,16 @@ dialog h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.055em;line-height:1.13
 .paired-footage .watch-toggle:has(.study-poster)[aria-expanded=false]::after{background:linear-gradient(0deg,rgba(12,19,8,.9),transparent 48%)}
 .paired-footage .watch-bar>.watch-original{margin-left:auto}
 .paired-footage .watch-range{margin-top:0}
+.gallery-link{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;background:#e9efd9;border-radius:6px;overflow:hidden;padding-bottom:7px;margin-bottom:8px;color:#34421e;font-size:13px;font-weight:700}
+.gallery-link:hover,.gallery-link:focus-visible{background:var(--lime)}
+.gallery-link .icon{width:13px;height:13px}
+.gallery-frames{display:flex;justify-content:center;gap:4px;width:100%;aspect-ratio:16/9;background:#1c211e}
+.gallery-frames:empty{display:none}
+.gallery-frames img{min-width:0;width:100%;height:100%;object-fit:contain}
+.gallery-frames img:only-child{object-fit:cover}
+button.gallery-link{width:100%;padding:0 0 7px;scroll-margin-top:84px}
+.gallery-link[aria-expanded=true] .gallery-frames{flex-direction:column;aspect-ratio:auto}
+.gallery-link[aria-expanded=true] img{height:auto;max-height:72vh;object-fit:contain}
 .combat-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin-bottom:14px}
 .combat-compare select{width:100%;min-width:0;padding:10px 12px;border:1px solid #94a379;border-radius:6px;background:#fffefa;color:#2f4020;font:700 15px var(--sans);cursor:pointer}
 .combat-compare select:focus-visible,.combat-more>summary:focus-visible{outline:3px solid #718c00;outline-offset:2px}

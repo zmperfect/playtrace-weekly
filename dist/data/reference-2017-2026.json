@@ -9284,5 +9284,1437 @@
       }
     },
     "awards": []
+  },
+  {
+    "id": "ref-zhao-yun-yu-a-dou",
+    "title": "赵云与阿斗",
+    "year": 2026,
+    "yearNote": "2026 年 6 月上线微信小游戏，微信内搜「赵云与阿斗」。TapTap 单列的试玩版标注为测试，日期和状态分开看。",
+    "yearSourceUrl": "https://youxichaguan.com/archives/212122",
+    "genres": [
+      "策略",
+      "卡牌",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "微信小游戏",
+      "文字塔防",
+      "合成",
+      "双人对抗",
+      "手游",
+      "短平快手游",
+      "微信已上线",
+      "有实机"
+    ],
+    "mechanics": [
+      "馒头征兵",
+      "同阶合兵",
+      "按序拼将名"
+    ],
+    "core": "两边各守一路，看谁的阿斗先被打倒。花馒头抽到「弓」就能拖上场自动射击，两张同级的「弓」还能合并。抽到「赵」却得等「云」，凑齐姓名、排对顺序，才有武将出手。",
+    "lesson": "最后一格留给「赵」，这一波就少一张能打的牌。看见对面先漏了兵，你可能马上放弃等武将，补一名弓手，争取比对方多撑几秒。",
+    "sourceLabel": "游戏茶馆 · 拼字、布阵与对抗规则",
+    "sourceUrl": "https://www.tmtpost.com/8040263.html",
+    "url": "https://www.taptap.cn/app/865519",
+    "action": "TapTap 试玩版（测试）",
+    "image": "https://img-tc.tapimg.com/market/images/b7b77333c277870093e5fb508ba20304.png/_tap_screenshot.jpg",
+    "criticNote": {
+      "label": "游戏茶馆 · 阿斗受伤后的反攻机会",
+      "url": "https://www.tmtpost.com/8040263.html",
+      "text": "游戏茶馆记录了一种冒险打法。阿斗受伤会补给馒头，有玩家故意漏过小兵，把这笔补给立刻花在征兵上。代价是下一波能容忍的失误也少了。"
+    },
+    "designNote": {
+      "title": "一张不能攻击的「赵」，凭什么占一格？",
+      "sections": [
+        {
+          "heading": "合兵也是腾地方",
+          "text": "同种同级的两张兵牌合成一张，省出的位置让你有余地收下半个武将。下一次征兵的价值，取决于上一手有没有把格子腾出来。",
+          "sources": [
+            {
+              "label": "游戏茶馆 · 拼字、布阵与对抗规则",
+              "url": "https://www.tmtpost.com/8040263.html"
+            }
+          ]
+        },
+        {
+          "heading": "盯对面决定要等多久",
+          "text": "双方同时守，先失守就输。试着同时看两条路的末端，同一张没凑齐的字牌，在两边都安全和对方快撑不住时，值得等的时间完全不同。",
+          "sources": [
+            {
+              "label": "TapTap · 双方守卫与胜负条件",
+              "url": "https://www.taptap.cn/app/865519"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家自己决定一张孤字值不值得留？",
+      "impact": "补字来得太快，武将每次都该等。等得太久，抽到单字反而成了每局都想清掉的废牌。",
+      "test": "固定前两波敌人和手牌，只改配对字出现在第 2 抽还是第 5 抽。记录玩家第几次肯清掉孤字，以及清掉后能否靠补兵守住。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "半张符",
+        "days": 1,
+        "keep": "眼前少一份火力，换下一轮的强力组合。",
+        "change": "把没拼完的符纸做成一次性盾。撕掉能挡一次，留下就能等另一半拼成雷符。",
+        "build": "一条路、三个符位，敌人每秒走一格。每三秒发一张，四轮后固定发右半张，合成就清场。",
+        "playtest": "让第一只怪在右半张到达前一秒碰到门。看玩家愿不愿意让门挨一下。"
+      },
+      {
+        "title": "灯塔告急",
+        "days": 2,
+        "keep": "最后几格生命也能当作反攻的本钱。",
+        "change": "防线每漏一只飞蛾，灯塔暗一格，同时吐出两颗可安炮的火星。",
+        "build": "单屏做五盏灯、三个炮位和六波飞蛾。点炮位能花两颗火星装炮，也能主动熄灯取火。",
+        "playtest": "一版只在漏怪时给火星，另一版允许主动熄灯。看第二版有没有人开局就熄灯抢先架炮。"
+      }
+    ],
+    "releaseStatus": "微信已上线",
+    "pick": {
+      "order": 1,
+      "group": "拼字守城",
+      "duration": "按波次推进，局长不固定"
+    },
+    "awards": [],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1SGNR6nEnz",
+      "url": "https://www.bilibili.com/video/BV1SGNR6nEnz/",
+      "creator": "何如天性凉薄",
+      "title": "手里只有半个武将，先补兵还是留格子？",
+      "format": "微信小游戏对局",
+      "segment": {
+        "start": 31,
+        "end": 61,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "只盯下半场。先看「弓」升到二级，接着看金色的「黄」和「忠」怎么从手牌挪到第二排。武将开始射击后，再看手里多出了几个空位。",
+        "moments": [
+          {
+            "start": 31,
+            "end": 38,
+            "label": "整理兵牌"
+          },
+          {
+            "start": 38,
+            "end": 46,
+            "label": "凑齐两字"
+          },
+          {
+            "start": 46,
+            "end": 61,
+            "label": "黄忠出手"
+          }
+        ]
+      },
+      "portrait": true
+    }
+  },
+  {
+    "id": "ref-tun-cheng",
+    "title": "吞城",
+    "year": 2026,
+    "releaseDate": "2026-12-17",
+    "yearNote": "TapTap 标注上线日期为 2026 年 12 月 17 日，目前开放测试试玩。",
+    "yearSourceUrl": "https://www.taptap.cn/app/1173226",
+    "genres": [
+      "休闲",
+      "动作",
+      "极简操作",
+      "连锁与滚雪球",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "旋涡",
+      "破坏",
+      "物理坍塌",
+      "进化",
+      "茶杯工作室",
+      "手游",
+      "TapTap",
+      "测试中",
+      "短平快手游",
+      "有实机"
+    ],
+    "mechanics": [
+      "旋臂削弱楼脚",
+      "吞噬扩张",
+      "按街区选进化"
+    ],
+    "sourceLabel": "茶杯工作室 · 进化模式与体育场路线",
+    "sourceUrl": "https://www.taptap.cn/app/1173226",
+    "url": "https://www.taptap.cn/app/1173226",
+    "action": "TapTap 试玩",
+    "image": "https://img-tc.tapimg.com/market/images/96a9b068f6331bff74527947cdf1e12b.png/_tap_appicon_m.jpg",
+    "releaseStatus": "测试中",
+    "pick": {
+      "order": 2,
+      "group": "绕楼拆支撑",
+      "duration": "90 秒"
+    },
+    "awards": [],
+    "core": "按住屏幕拖着旋涡扫街。先卷起小车扩大直径，碰上高楼就让旋臂贴着楼脚走，削弱支撑，等楼层塌下来再吞。进化模式在直径达到 8、16、22 米时各选一次能力。",
+    "lesson": "绕楼一圈，停在最后一个还撑着的角上。窗框先歪，整排楼板接连落进旋涡。最值得学的几秒就发生在你松手之后，倒下来的方向还能告诉你，刚才哪一刀切得最深。",
+    "criticNote": {
+      "label": "TapTap · 玩家评价与制作人 RockNPE 回复",
+      "url": "https://www.taptap.cn/app/1173226/review",
+      "text": "有两位玩家都提到大楼很难吞。制作人建议先用旋臂削弱楼体。这个误会很有意思，玩家学会了把车对准中心吸，碰到楼却要改用边缘。"
+    },
+    "designNote": {
+      "title": "怎样让人看懂楼为什么倒？",
+      "sections": [
+        {
+          "heading": "同一座看台，走两条路",
+          "text": "按开发者建议，先沿体育场外圈走，再从中场穿过。只看最先掉下来的那一块看台，能不能从缺口倒推出刚才走过的路线？",
+          "sources": [
+            {
+              "label": "茶杯工作室 · 开发者的话",
+              "url": "https://www.taptap.cn/app/1173226"
+            }
+          ]
+        },
+        {
+          "heading": "选完能力，再选下一条街",
+          "text": "拿到雷暴，沿着电线走能牵起一串车。拿到熔岩，就值得先找燃油去烧支撑。两次升级都能加快破坏，但会把人引到不同的地方。",
+          "sources": [
+            {
+              "label": "TapTap · 进化路线",
+              "url": "https://www.taptap.cn/app/1173226"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "如何让第一次玩的人知道要用旋臂磨楼脚？",
+      "impact": "如果中心撞墙和边缘切割看起来一样，玩家会在原地等着楼自己消失。",
+      "test": "固定一栋四角支撑的楼。先只做碎石，再给擦过的柱子加裂纹和偏斜。比较两版玩家从第一次碰壁到主动绕楼所用的时间。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "拆台高手",
+        "days": 1,
+        "keep": "最后一个支点被切断，整片结构跟着落下。",
+        "change": "拆一座吊台只准划两刀，落下的箱子要砸中地上的印章。一刀可以划断多根绳。",
+        "build": "画一块木板、三个吊点和一个目标。切掉吊点后，木板绕剩下的吊点转动，全部断开才下落。",
+        "playtest": "把印章从正中移到最左侧，看玩家会不会故意留住一根绳，让木板先倾斜。"
+      },
+      {
+        "title": "扫街磁铁",
+        "days": 2,
+        "keep": "选择能力会改变手指接下来的路线。",
+        "change": "磁铁只有外圈带电。每吃满十枚铁钉，就能选吸走同色整排，或把电传给相邻铁钉。",
+        "build": "用圆环碰撞、两色钉子和三条街道做一张固定地图，三十秒结算。",
+        "playtest": "连续两局换一种能力，比较玩家会不会从沿街直走改成往密集处拐。"
+      }
+    ],
+    "video": {
+      "provider": "taptap",
+      "id": "app/1173226",
+      "url": "https://www.taptap.cn/app/1173226",
+      "creator": "茶杯工作室",
+      "title": "拆一座桥，先卷走哪一块？",
+      "format": "点顶部「实机画面」",
+      "segment": {
+        "start": 1,
+        "end": 31,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先跟着车旁的小旋涡走。约 9 秒看桥面从中间断开，17 秒看楼体倒进风眼，27 秒暂停看三张强化牌。"
+      }
+    },
+    "gallery": {
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/22c1c64da8698acc71766f8f64867345.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/cbf7777ff1e3852fb741f7c3949f4383.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/3d3f28e9a52ae8dd3fd8428437dbb45d.jpg/_tap_screenshot.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-dan-zhu-ling-di",
+    "title": "弹珠领地",
+    "year": 2026,
+    "releaseDate": "2026-12-17",
+    "yearNote": "TapTap 标注上线日期为 2026 年 12 月 17 日，目前开放测试试玩。",
+    "yearSourceUrl": "https://www.taptap.cn/app/1172156",
+    "genres": [
+      "休闲",
+      "策略",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "弹球",
+      "涂地",
+      "残局",
+      "人机对战",
+      "vikchan",
+      "手游",
+      "TapTap",
+      "测试中",
+      "短平快手游",
+      "有实机"
+    ],
+    "mechanics": [
+      "反弹翻色",
+      "蓄势冲刺",
+      "断桥守缺口"
+    ],
+    "sourceLabel": "vikchan · 经典对战与残局挑战",
+    "sourceUrl": "https://www.taptap.cn/moment/882480052086769094",
+    "url": "https://www.taptap.cn/app/1172156",
+    "action": "TapTap 试玩",
+    "image": "https://img-tc.tapimg.com/market/images/86696ac76f905fea69c9be6d01630ae2.png/_tap_appicon_m.jpg",
+    "releaseStatus": "测试中",
+    "pick": {
+      "order": 3,
+      "group": "弹球抢地",
+      "duration": "经典模式 60 秒"
+    },
+    "awards": [],
+    "core": "蓝橙两球自己反弹，撞上对方的格子就翻成己方颜色。经典模式一分钟后按占地多少定胜负。看准角度按住瞄准，松手冲出去，每六秒才能再冲一次。",
+    "lesson": "有条窄桥只差一格就能切断，对手却正朝桥头弹回来。现在打，缺口很快会被补上。等它蹭过墙角再松手，才有机会守满两秒，多换一颗球替你跑。",
+    "criticNote": {
+      "label": "vikchan · 开测帖里的残局示范",
+      "url": "https://www.taptap.cn/moment/882480052086769094",
+      "text": "开发者给了一道只剩两成地的残局。十五秒里先想办法多召一颗球，再撑到结束。盯住一条桥，比盯着整盘来回跳的占地数字更容易找到第一步。"
+    },
+    "designNote": {
+      "title": "球自己跑，手上还剩什么决定？",
+      "sections": [
+        {
+          "heading": "瞄准的是两秒后的空位",
+          "text": "把对方即将反弹的方向也算进去。切断窄桥还要把缺口守住两秒，准头一样的两球，早一点打就可能白费。",
+          "sources": [
+            {
+              "label": "vikchan · 断桥与副球",
+              "url": "https://www.taptap.cn/moment/882480052086769094"
+            }
+          ]
+        },
+        {
+          "heading": "给领先的一方一个停下来的理由",
+          "text": "火力模式可以击破对方主球，也可以占到八成地并守住五秒。快达标时，追一颗残血球要付出的代价是把自己身后的地盘让出来。",
+          "sources": [
+            {
+              "label": "TapTap · 火力模式胜利条件",
+              "url": "https://www.taptap.cn/app/1172156"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "如何让玩家在一片翻色里看清哪一格能改变局势？",
+      "impact": "看不到断桥位置和守住缺口的进度，冲刺很容易变成冷却结束就按。",
+      "test": "同一残局跑两次，一版只展示面积，一版在断口画两秒倒计时。观察第二次出手前，玩家会不会先等敌球弹远。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "抢灯塔",
+        "days": 1,
+        "keep": "自动反弹，偶尔一次出手能改变局面。",
+        "change": "球扫过的地砖只亮三秒。连起两端灯塔才得分，冲刺只用来接最后一格。",
+        "build": "做七乘七棋盘，两座固定灯塔和一颗球。用格子计时器熄灯，每次着色后检查连通。",
+        "playtest": "看第二局玩家会不会在断线前主动留一次冲刺。"
+      },
+      {
+        "title": "守住裂口",
+        "days": 2,
+        "keep": "打穿容易，守住才算成功。",
+        "change": "每次冲刺后原地留一面短墙，能弹开对手，也会挡住自己。守住桥头两秒得一分。",
+        "build": "做一条窄桥、两颗等速球和一面两秒后消失的墙，对手只做直线反弹。",
+        "playtest": "把墙的持续时间从一秒改到两秒，观察玩家会不会为了挡回程球而改变出手位置。"
+      }
+    ],
+    "video": {
+      "provider": "taptap",
+      "id": "app/1172156",
+      "url": "https://www.taptap.cn/app/1172156",
+      "creator": "vikchan",
+      "title": "什么时候值得用掉一次冲刺？",
+      "format": "点顶部「实机画面」",
+      "segment": {
+        "start": 0,
+        "end": 22,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "选「实机画面」，跳过宣传片。先认蓝橙边界，13 秒看中线几格反复易手，最后盯下方黑色障碍旁的蓝球，看看冲刺改掉了哪条路线。"
+      }
+    },
+    "gallery": {
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/6d80bce5bed42d67cea7076d75bc40f0.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/57e7f94002d797f5bbf0418fa3e7843e.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/ccfb2dc62c162a1358ab1cb5a9bccc8a.png/_tap_screenshot.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-lie-bian-jie-dian",
+    "title": "裂变节点",
+    "year": 2026,
+    "releaseDate": "2026-12-14",
+    "yearNote": "TapTap 标注上线日期为 2026 年 12 月 14 日，目前开放测试试玩。",
+    "yearSourceUrl": "https://www.taptap.cn/app/1159789",
+    "genres": [
+      "休闲",
+      "Roguelike",
+      "连锁与滚雪球",
+      "极简操作",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "采矿",
+      "单指",
+      "过载",
+      "增量",
+      "温温工作室",
+      "手游",
+      "TapTap",
+      "测试中",
+      "短平快手游",
+      "有实机"
+    ],
+    "mechanics": [
+      "拖动力场切矿",
+      "过载三选一",
+      "限时击破母核"
+    ],
+    "sourceLabel": "温温工作室 · 单局规则与局外成长",
+    "sourceUrl": "https://www.taptap.cn/moment/881981605575394686",
+    "url": "https://www.taptap.cn/app/1159789",
+    "action": "TapTap 试玩",
+    "image": "https://img-tc.tapimg.com/market/images/74c81a6face018013394de6c112af079.jpg/_tap_appicon_m.jpg",
+    "releaseStatus": "测试中",
+    "pick": {
+      "order": 4,
+      "group": "划屏连锁采矿",
+      "duration": "45 秒"
+    },
+    "awards": [],
+    "core": "拖动力场贴近矿石，切割会自动进行。打碎节点攒满过载，从三张强化牌里挑一张。四十五秒一局，最后十二秒枢纽母核出现，打掉它能引爆全屏，让本局碎屑多六成。",
+    "lesson": "这局选了连锁电弧，手指就会往成片的小矿上带。可最后十二秒，刚才最省事的清场手段要面对一个硬目标。倒计时一到，你就知道前两次选牌有没有给自己留后手。",
+    "criticNote": {
+      "label": "温温工作室 · 给第一批玩家的说明",
+      "url": "https://www.taptap.cn/moment/881981605575394686",
+      "text": "开发者特地征集小屏设备上的遮挡反馈。力场中心往指尖上方挪，能露出切割位置，却可能让屏幕底部的矿更难碰到。单手操作最值得先测的是四个角。"
+    },
+    "designNote": {
+      "title": "四十五秒里，什么时候该换目标？",
+      "sections": [
+        {
+          "heading": "手指离开之前，先看下一处矿",
+          "text": "富矿快消失了，手下的精英核还差一下。只要两处目标隔得够远，移动本身就有代价。试着估一估赶路要花多久，再决定要不要补这一刀。",
+          "sources": [
+            {
+              "label": "TapTap · 富矿与精英核",
+              "url": "https://www.taptap.cn/app/1159789"
+            }
+          ]
+        },
+        {
+          "heading": "给第二次尝试留一把尺",
+          "text": "每日矿层固定机体、刷怪次序和发牌次序。重开时只换第一张牌，就能比较提前扩大范围和先堆伤害，哪条路更早攒出下一次过载。",
+          "sources": [
+            {
+              "label": "温温工作室 · 每日异变矿层",
+              "url": "https://www.taptap.cn/moment/881984586026844183"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让指尖不挡住切割中心，又够得着边缘的矿？",
+      "impact": "固定向上偏移能看清矿石，拖到底时却可能留下一条打不到的空白。一次漏矿就足以改变末段能不能再拿一张牌。",
+      "test": "在四角和中央各放一块矿。比较固定偏移与靠近边缘时逐渐缩短偏移两版，记录漏掉的位置和反复拖回的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "追光采蜜",
+        "days": 1,
+        "keep": "追快消失的目标，还是先拿眼前稳稳的一分？",
+        "change": "花只在光斑经过时开放，停满半秒采到花蜜。攒齐五滴就能选择加大采集圈或让光斑减速。",
+        "build": "用一个可拖动圆、一条来回移动的亮带和十二朵花。每轮三十秒，花的位置固定。",
+        "playtest": "让同一个人玩两轮，看他会不会放弃快熄灭的花，提前赶往亮带下一站。"
+      },
+      {
+        "title": "末班破冰船",
+        "days": 2,
+        "keep": "前半程追求清得快，最后几秒检验能不能打得深。",
+        "change": "船身碰碎浮冰攒蒸汽。每次升级选加宽船头或装一根钻头，最后十秒必须钻穿港口厚冰。",
+        "build": "手指左右控制小船，只做薄冰群和一道有耐久的冰墙。两次二选一，靠岸时按剩余时间计分。",
+        "playtest": "让试玩者先全选宽船头再混选，观察有没有一次明知会少扫一行也愿意换钻头。"
+      }
+    ],
+    "video": {
+      "provider": "taptap",
+      "id": "moment/884950818313211615",
+      "url": "https://www.taptap.cn/moment/884950818313211615",
+      "creator": "User328009522",
+      "title": "一条划过矿点的路线，怎么变成一片雷暴？",
+      "format": "视频帖",
+      "segment": {
+        "start": 0,
+        "end": 16,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "盯住光圈和绿色矿点的距离。第 3 秒出现过载选牌，约 10 秒看电弧扫过矿群。末尾的分支图是局外升级。"
+      }
+    },
+    "gallery": {
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/86c946626cdc088486fb47b91bc0d9cb.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/820f217a7cf12126f7e0e0d5ee8bbbcc.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/ae7daa569cf3ea7bcf7a3b46c6856d86.png/_tap_screenshot.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-ma-yi-qiang-fan-tian",
+    "title": "蚂蚁抢翻天",
+    "year": 2026,
+    "releaseDate": "2026-12-18",
+    "yearNote": "开发者公告定于 2026 年 12 月 18 日 10 点上线。TapTap 页面标题仍标「测试」，页面提供试玩 Demo，这里按测试版收录。",
+    "yearSourceUrl": "https://www.taptap.cn/moment/881466974264099304",
+    "genres": [
+      "休闲",
+      "策略",
+      "动作",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "蚁群",
+      "搬运",
+      "抢食",
+      "人机对战",
+      "盼哥工作室",
+      "手游",
+      "TapTap",
+      "测试中",
+      "短平快手游",
+      "有实机"
+    ],
+    "mechanics": [
+      "拖动觅食",
+      "松手回巢",
+      "空手冲刺截货"
+    ],
+    "sourceLabel": "盼哥工作室 · 试玩公告与赛制",
+    "sourceUrl": "https://www.taptap.cn/moment/881466974264099304",
+    "url": "https://www.taptap.cn/app/1158287",
+    "action": "TapTap 试玩",
+    "image": "https://img-tc.tapimg.com/market/images/b8e880337cb80ec18dce5f0957030fc8.jpg/_tap_appicon_m.jpg",
+    "releaseStatus": "测试中",
+    "pick": {
+      "order": 5,
+      "group": "蚁群运货截击",
+      "duration": "约 1～2 分钟"
+    },
+    "awards": [],
+    "core": "从一只红蚂蚁开始，点食物或拖动带队，松手自动回巢。搬回食物扩充蚁群，和三支电脑队抢分。经典赛最后二十秒会出现一块值 240 分的蛋糕，空手冲刺可以从对方手里截走它。",
+    "lesson": "那块蛋糕先让对手搬一程，反而可能更划算。你能空手守在它回家的路上，等它靠近再冲出去。可要是扑空，这一趟连面包屑都没捡到。",
+    "criticNote": {
+      "label": "盼哥工作室 · 开发者的测试记录",
+      "url": "https://www.taptap.cn/app/1158287",
+      "text": "开发者举过一局红队以 790 比 825 落后的例子。截到蛋糕后，送回巢里才涨到 1030 分。观察重点是从抢到手到真正进账的这段路。"
+    },
+    "designNote": {
+      "title": "怎样让空着手也有用？",
+      "sections": [
+        {
+          "heading": "手里有货，路线就变了",
+          "text": "松手能自动回家，空手才有拦截机会。快到终场时，即使脚边有食物也可以先不捡，给自己留下截住对手的可能。",
+          "sources": [
+            {
+              "label": "盼哥工作室 · 经典赛空手冲刺",
+              "url": "https://www.taptap.cn/moment/881466974264099304"
+            }
+          ]
+        },
+        {
+          "heading": "一样的冲刺，换一个时机",
+          "text": "抢食时等对方送上门，蜂巢夺蜜时要找穿过蜂群的空隙。可以对照两个模式，看按下冲刺前，眼睛先盯着目标，还是先看哪里能安全通过。",
+          "sources": [
+            {
+              "label": "盼哥工作室 · 自由赛制说明",
+              "url": "https://www.taptap.cn/moment/881466974264099304"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "末段大奖值多少，才既能翻盘，又值得从开局认真搬？",
+      "impact": "蛋糕太贵，双方都只等最后二十秒。太便宜，落后的人根本不愿冒险拦截。",
+      "test": "固定对手的搬运速度，分别让大奖值两趟、四趟、六趟普通货。统计开场空等多久、末段尝试拦截几次，以及领先者是否还愿意出门。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "空车快递",
+        "days": 1,
+        "keep": "交货才计分，手里没货也能威胁对方。",
+        "change": "两辆小车在三条车道上往返。空车能换道截件，装上包裹就只能直行回站。",
+        "build": "画三条线和两个货站，对手按固定路线走。玩家点车道派车，自动返程，四十秒结算。",
+        "playtest": "让对手最后送一次大件，观察玩家会不会提早一趟空车出发。"
+      },
+      {
+        "title": "最后一勺",
+        "days": 2,
+        "keep": "所有人抢最后一份大奖时，走小路也有机会。",
+        "change": "桌中央的大汤勺要两秒才能装满，四角小勺一碰就能装。拿到汤后，路上撞到别的勺会洒掉一半。",
+        "build": "俯视一张餐桌，拖动一把勺，两把电脑勺按固定路线往返，最后十秒才放大汤勺。",
+        "playtest": "把交叉路口从一个加到三个，看玩家是否会放弃大勺，靠绕边连送两次超过对手。"
+      }
+    ],
+    "video": {
+      "provider": "taptap",
+      "id": "moment/881309691588643757",
+      "url": "https://www.taptap.cn/moment/881309691588643757",
+      "creator": "官方账号 taptap",
+      "title": "抢到蛋糕，怎样才能把分数带回家？",
+      "format": "视频帖",
+      "segment": {
+        "start": 0,
+        "end": 18,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "看红队。先在紫队旁截走汉堡，约 12 秒盯住场中那块值 240 分的蛋糕，最后看红色蚁群退回左下角，分数才跳出来。原帖标注含 AI 合成内容。"
+      }
+    },
+    "gallery": {
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/52dba6ed0fd7f1b1041350aacf944ae9.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/30f1d35c473c5e8541f8ca89a4ae6321.jpg/_tap_screenshot.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-lao-wan-jiu-pao",
+    "title": "捞完就跑",
+    "titleEn": "",
+    "year": 2026,
+    "releaseDate": "2026-12-17",
+    "yearNote": "TapTap 标注的测试上线日期为 2026 年 12 月 17 日，目前为测试中。",
+    "yearSourceUrl": "https://www.taptap.cn/app/1157356",
+    "genres": [
+      "动作",
+      "射击",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "搜打撤",
+      "拾荒",
+      "竖屏",
+      "单手",
+      "射击",
+      "机器人",
+      "倒计时",
+      "小豆丸工作室",
+      "TapTap",
+      "安卓",
+      "iOS",
+      "手游",
+      "短平快手游",
+      "测试中",
+      "有实机"
+    ],
+    "mechanics": [
+      "开箱搜零件",
+      "自动替换低价物",
+      "驻足撤离"
+    ],
+    "core": "操纵一台快没电的机器人，进机械厂开箱找零件。点敌人锁定开火，也可以绕过去。十格背包满了，新货会自动顶掉最便宜的那件。三分钟内得在绿色撤离区站满 2.5 秒，才能把收获带出去。",
+    "lesson": "最后十秒，箱子只隔一堵墙。你算了算，来回八秒，够了吧？可到了出口还得站上 2.5 秒。最让人懊恼的一局，往往是明明已经跑进绿圈，眼看进度条就差一点。",
+    "sourceLabel": "小豆丸工作室 · 十格背包与撤离倒计时",
+    "sourceUrl": "https://www.taptap.cn/app/1157356",
+    "url": "https://www.taptap.cn/app/1157356",
+    "action": "TapTap 试玩",
+    "image": "https://img-tc.tapimg.com/market/images/0fb56ed2ebbc0ec4a8ceb558b214624e.png/_tap_appicon_m.jpg",
+    "criticNote": {
+      "label": "小豆丸工作室 · 开发者的话",
+      "url": "https://www.taptap.cn/app/1157356",
+      "text": "小豆丸工作室想把玩家的注意力留给两件事，哪个箱子值得绕路，哪个敌人可以放过。背包替人清掉便宜货，就是为了让判断发生在地图上。"
+    },
+    "designNote": {
+      "title": "背包已经满了，为什么还会多跑一趟？",
+      "sections": [
+        {
+          "heading": "把一箱货换算成几秒钟",
+          "text": "玩家不用停下来清背包，开箱随手就能做。回头看一眼路上的敌人，想想要为这箱货多绕多远，这才是开箱的代价。",
+          "sources": [
+            {
+              "label": "TapTap · 背包自动替换",
+              "url": "https://www.taptap.cn/app/1157356"
+            }
+          ]
+        },
+        {
+          "heading": "进绿圈还要等",
+          "text": "留意剩下 45、20、10 秒时的撤离提醒。第一次适合找出口，最后一次就得把站定的时间也扣掉。可以比较哪一次提醒真正让你调头。",
+          "sources": [
+            {
+              "label": "TapTap · 撤离提醒与读条",
+              "url": "https://www.taptap.cn/app/1157356"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让人输在自己多贪了一箱，且清楚知道差了几秒？",
+      "impact": "如果玩家跑到终点才知道还得等，第一次失败会像规则临时变了。",
+      "test": "固定最后一个箱子到出口的距离。甲版进圈才显示读条，乙版在倒计时旁提前留出 2.5 秒色块。记录两版有多少人进圈后超时，问他们下次会在哪一秒调头。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "末班电车",
+        "days": 1,
+        "keep": "顺路再拿一点，错过车就全丢。",
+        "change": "商店离站台很近，但大包行李上车要多验一秒。",
+        "build": "一张俯视街区、三个商店、一个车门，倒计时 30 秒。按行李件数算验票时间。",
+        "playtest": "在最后一家店停下时，玩家会主动放弃一件行李吗？"
+      },
+      {
+        "title": "救生绳",
+        "days": 2,
+        "keep": "每多救一个，都会重新估算回程。",
+        "change": "船后每拖一个救生圈，转弯半径就变大。",
+        "build": "用圆点和折线画船与拖绳，摆四块礁石、六个落水点，涨潮前驶回港口。",
+        "playtest": "第二局玩家会把难拐的礁石区留到最后，还是趁船短先去救人？"
+      }
+    ],
+    "releaseStatus": "测试中",
+    "pick": {
+      "order": 6,
+      "group": "搜打撤",
+      "duration": "3 分钟"
+    },
+    "awards": [],
+    "video": {
+      "provider": "taptap",
+      "id": "app/1157356",
+      "url": "https://www.taptap.cn/app/1157356",
+      "creator": "小豆丸工作室",
+      "title": "已经走到出口，为什么还要打开背包？",
+      "format": "点顶部「实机画面」",
+      "segment": {
+        "start": 0,
+        "end": 15,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "白色机器人贴着绿色撤离区停下，约 8 秒打开背包清点零件，关掉后才进圈。看 13 秒左右的结算，想想再走一趟值不值。"
+      }
+    },
+    "gallery": {
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/08fd6084e09c042d0598bf8e5465ad9f.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/2cf2a0da5de7c185702fb23970473213.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/81ea0d44d269cb6697927c145dca782b.png/_tap_screenshot.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-yi-qiu-qing-ping",
+    "title": "一球清屏：弹珠肉鸽",
+    "titleEn": "",
+    "year": 2026,
+    "releaseDate": "2026-12-12",
+    "yearNote": "TapTap 标注的测试上线日期为 2026 年 12 月 12 日，目前为测试中。",
+    "yearSourceUrl": "https://www.taptap.cn/app/1152049",
+    "genres": [
+      "休闲",
+      "Roguelike",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "打砖块",
+      "弹珠",
+      "竖屏",
+      "物理弹射",
+      "连锁爆炸",
+      "三选一",
+      "H5",
+      "轻办工作室",
+      "TapTap",
+      "安卓",
+      "iOS",
+      "手游",
+      "短平快手游",
+      "测试中",
+      "有实机"
+    ],
+    "mechanics": [
+      "拉线预瞄",
+      "墙面反弹",
+      "波间三选一"
+    ],
+    "core": "拖动手指预览反弹路线，松手放出一串弹珠。赶在方阵压过底线前，借墙把球送进缝里，引爆连锁炸弹。每波结束选一项强化，第 5、10 波遇到精英，第 15 波对上首领。",
+    "lesson": "正面打最近的一块最保险。偏几度擦墙，球却可能钻进砖墙背后，来回撞出一整排连击。刚选了分裂，再看同一道窄缝，你会开始琢磨怎么把更多球塞进去。",
+    "sourceLabel": "轻办工作室 · 弹道预览与逐波强化",
+    "sourceUrl": "https://www.taptap.cn/app/1152049",
+    "url": "https://www.taptap.cn/app/1152049",
+    "action": "TapTap 试玩",
+    "image": "https://img-tc.tapimg.com/market/images/8926af98e4dd0cd20bb1b519a4141709.jpg/_tap_appicon_m.jpg",
+    "criticNote": {
+      "label": "轻办工作室 · 开发者的话",
+      "url": "https://www.taptap.cn/app/1152049",
+      "text": "轻办工作室希望玩家很快就能发出第一球，之后每波都想换一种搭配。开发者还特意提到两倍速和一键召回，方便玩家跳过最后几颗球的等待。"
+    },
+    "designNote": {
+      "title": "怎么让选强化这一步，改变下一次瞄准？",
+      "sections": [
+        {
+          "heading": "同一堵墙有两种打法",
+          "text": "分裂和穿透都能多打几块。试着先找适合分裂球来回撞的空腔，再找穿透球能直取的纵列。如果两次都瞄向同一个地方，强化带来的选择就少了。",
+          "sources": [
+            {
+              "label": "TapTap · 分裂棱镜与穿透光束",
+              "url": "https://www.taptap.cn/app/1152049"
+            }
+          ]
+        },
+        {
+          "heading": "最后一颗球值不值得等",
+          "text": "爆炸过后只剩几颗球慢慢弹。还有机会碰到炸弹就加速看完，没机会就召回。结束这一轮的时机也交给了玩家。",
+          "sources": [
+            {
+              "label": "TapTap · 两倍速与一键召回",
+              "url": "https://www.taptap.cn/app/1152049"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "辅助线画多长，既能瞄准，又让反弹保留惊喜？",
+      "impact": "提示太短，窄缝全靠蒙。把后续落点都画完，玩家又可能花十几秒才肯松手。",
+      "test": "同一排砖留一个侧面缺口。甲版只预览到碰墙，乙版再多画一次反射。比较首发用时、钻进缺口的次数，以及失败后是否知道该往哪边修正。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "借墙染色",
+        "days": 1,
+        "keep": "一杆经过几次反弹，连着清掉整片目标。",
+        "change": "碰哪面墙就染哪种颜色，只有同色砖才会碎。",
+        "build": "做两面彩墙、两色砖和一颗球，预览第一段反射，三发内清场。",
+        "playtest": "玩家会为了变色，故意放过面前的砖先往反方向打吗？"
+      },
+      {
+        "title": "回程引信",
+        "days": 2,
+        "keep": "先瞄好，再欣赏整条路线同时爆开。",
+        "change": "去程碰砖只贴引信，再点一次，球原路返回并按倒序引爆。",
+        "build": "记录球的折线路径，做相邻爆炸与三张固定小关，每关只有一次回收机会。",
+        "playtest": "在第一串砖后面再摆一枚炸弹，看玩家会马上收球，还是等它多弹一次。"
+      }
+    ],
+    "releaseStatus": "测试中",
+    "pick": {
+      "order": 7,
+      "group": "弹射清屏",
+      "duration": "3–5 分钟"
+    },
+    "awards": [],
+    "video": {
+      "provider": "taptap",
+      "id": "app/1152049",
+      "url": "https://www.taptap.cn/app/1152049",
+      "creator": "轻办工作室",
+      "title": "同样一串球，为什么要瞄砖块的侧边？",
+      "format": "点顶部「实机画面」",
+      "segment": {
+        "start": 0,
+        "end": 19,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "开场看虚线折向右侧的 14 点方块。第 5 秒选完强化，再盯 12 秒左右那条斜线，比较预览的落点和整串弹珠反弹的方向。"
+      }
+    },
+    "gallery": {
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/d88568fede19b6d5c7561799448096fe.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/02fbdf8849c86e0cc2ecb8b342623883.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/9cf4b60347f0927c71cfaecd7e118be2.png/_tap_screenshot.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-zhi-mo-3-fen-zhong-yu",
+    "title": "只摸3分钟鱼",
+    "titleEn": "",
+    "year": 2026,
+    "releaseDate": "2026-11-25",
+    "yearNote": "TapTap 标注的测试上线日期为 2026 年 11 月 25 日，目前为测试中。",
+    "yearSourceUrl": "https://www.taptap.cn/app/1094726",
+    "genres": [
+      "休闲",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "摸鱼",
+      "竖屏",
+      "水族箱",
+      "观察",
+      "收集",
+      "按住上提",
+      "旋风小钻风的工作室",
+      "TapTap",
+      "安卓",
+      "iOS",
+      "手游",
+      "短平快手游",
+      "测试中",
+      "有实机"
+    ],
+    "mechanics": [
+      "沿岸试探",
+      "扣住等满条",
+      "上提揭晓"
+    ],
+    "core": "按住浑水，沿岸一点点摸索。摸到硬边就绕，碰到游动的东西就扣住，等进度条走满再往上一提。三分钟按入篓总重算成绩，抓到的鱼可以卖掉，也能带回缸里养。",
+    "lesson": "水面起了大浪，手底下又碰到一块软东西。要追着浪走，还是等手里这个先露出水面？最有意思的瞬间是稳稳提起来，却发现自己刚才小心翼翼抓住的是一块湿木头。",
+    "sourceLabel": "旋风小钻风的工作室 · 沿岸摸鱼与称重",
+    "sourceUrl": "https://www.taptap.cn/app/1094726",
+    "url": "https://www.taptap.cn/app/1094726",
+    "action": "TapTap 试玩",
+    "image": "https://img-tc.tapimg.com/market/images/8d6aa993c7da732747d3a8542d08e1d8.png/_tap_appicon_m.jpg",
+    "criticNote": {
+      "label": "旋风小钻风的工作室 · 开发者的话",
+      "url": "https://www.taptap.cn/app/1094726",
+      "text": "制作人想还原小时候伸手进水摸鱼的经历。先用手试，抓住后得忍住别急着提，最后才看清是什么。他还邀请玩家指出哪里没看懂该怎么操作。"
+    },
+    "designNote": {
+      "title": "看不清鱼，怎么让手指知道下一步往哪走？",
+      "sections": [
+        {
+          "heading": "给第一次扑空留条线索",
+          "text": "大鱼受惊可能躲进草根、石缝或沙底。翻开窝口后可以回头再找。试试第一次扑空时，你能不能说出自己接下来想摸的那个位置。",
+          "sources": [
+            {
+              "label": "TapTap · 窝口与受惊后的藏身处",
+              "url": "https://www.taptap.cn/app/1094726"
+            }
+          ]
+        },
+        {
+          "heading": "一条鱼可以有两种价值",
+          "text": "称重看的是三分钟里捞了多少，放进缸里却可以慢慢起名、投喂。留意自己最想带回去的那条，是否恰好也是最重的那条。",
+          "sources": [
+            {
+              "label": "TapTap · 制作人介绍鱼缸玩法",
+              "url": "https://www.taptap.cn/moment/874770907309018538?group_id=1739347"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家的拇指正好挡着落点，怎么让人分清碰到了什么？",
+      "impact": "如果试探时的差异都藏在指腹下，提上木头只会让人觉得运气差，下一次也无从改进。",
+      "test": "放入会移动的鱼和静止的木头。甲版只在指尖下显示波纹，乙版让波纹延伸到手指两侧。每次上提前先猜是什么，比较十次里的猜中率。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "口袋找钥匙",
+        "days": 1,
+        "keep": "看不到东西，只能顺着边缘试探，最后提起来验证。",
+        "change": "触到钥匙齿会连续跳出几个小波纹，硬币的边缘一直平滑。",
+        "build": "在黑色矩形里藏两枚硬币和一把钥匙，用轮廓碰撞驱动波纹，限时 20 秒取一次。",
+        "playtest": "第二次玩家会沿着物体边缘滑一圈再拿吗？"
+      },
+      {
+        "title": "雪下寻铃",
+        "days": 2,
+        "keep": "追着偶尔出现的线索找目标，抓到还得稳住。",
+        "change": "铃铛藏在积雪下，拖得太快就把它推走，停下时才能听见远近。",
+        "build": "做一个白色场地、三只铃铛、简单音量衰减和一条积雪轨迹，停稳一秒自动挖开。",
+        "playtest": "把计时压到 30 秒，玩家还愿意在靠近目标时停下来听一次吗？"
+      }
+    ],
+    "releaseStatus": "测试中",
+    "pick": {
+      "order": 8,
+      "group": "盲摸抓鱼",
+      "duration": "3 分钟"
+    },
+    "awards": [],
+    "video": {
+      "provider": "taptap",
+      "id": "moment/875058808328555520",
+      "url": "https://www.taptap.cn/moment/875058808328555520",
+      "creator": "旋风小钻风",
+      "title": "水下看不清时，哪一刻该往上提？",
+      "format": "视频帖",
+      "segment": {
+        "start": 0,
+        "end": 15,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看左岸那只手，触到东西后跟着向上箭头看。后半段换到水族箱，刚刚摸到的鱼成了可以留下来养的锦鲤。"
+      }
+    },
+    "gallery": {
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/eea66623bf8c2e3f0f52ae34a023ac67.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/e844a6153d1f4d6fa5f47a2b851c130d.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/1fd6a58c9dfe6dc053eede12352930af.jpg/_tap_screenshot.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-xing-gang-luan-dou",
+    "title": "星港乱斗",
+    "titleEn": "",
+    "year": 2026,
+    "releaseDate": "2026-12-08",
+    "yearNote": "TapTap 标注的测试上线日期为 2026 年 12 月 8 日，目前为测试中。开发者介绍写单局约 3 分钟，这段实机开头的计时器仍有 3 分 49 秒。",
+    "yearSourceUrl": "https://www.taptap.cn/app/1141365",
+    "genres": [
+      "动作",
+      "射击",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "多人竞技",
+      "晶体争夺",
+      "冲刺",
+      "护盾",
+      "横屏",
+      "节气地图",
+      "深圳市浩浩知趣互动科技有限公司",
+      "TapTap",
+      "安卓",
+      "iOS",
+      "手游",
+      "短平快手游",
+      "测试中",
+      "有实机"
+    ],
+    "mechanics": [
+      "抢先收集",
+      "冲刺抢位",
+      "护盾脱身"
+    ],
+    "core": "十二名守卫同场抢能量晶体，先攒够目标数量的一方赢。横屏移动，冲刺抢位，开火逼退对手，必要时开盾。每局随机换一张节气主题地图，还可以用房间码约朋友对战。",
+    "lesson": "你还差一颗晶体，眼前的人也快凑齐了。开枪能逼他让路，可绕到侧面直接冲过去也许更快。最后几步里，最重要的判断是这一枪还值不值得打。",
+    "sourceLabel": "深圳市浩浩知趣互动科技有限公司 · 十二人争夺能量晶体",
+    "sourceUrl": "https://www.taptap.cn/app/1141365",
+    "url": "https://www.taptap.cn/app/1141365",
+    "action": "TapTap 试玩",
+    "image": "https://img-tc.tapimg.com/market/images/073d223a46fefc8c2929ad041e26ac65.jpg/_tap_appicon_m.jpg",
+    "criticNote": {
+      "label": "深圳市浩浩知趣互动科技有限公司 · 开发者的话",
+      "url": "https://www.taptap.cn/app/1141365",
+      "text": "开发团队希望玩家进场就能读懂局势。深色场地上突出发光的角色与晶体，换到不同天气和植被的地图还会重新调色。团队称 25 张节气地图花掉的制作时间最多。"
+    },
+    "designNote": {
+      "title": "怎么让玩家一边打架，一边还记得要抢什么？",
+      "sections": [
+        {
+          "heading": "先看晶体，再看交火",
+          "text": "试着跟住一名正在追人的角色。如果旁边还有晶体，观察他什么时候放弃追击。只要拾取能直接推进胜利，场上的空当就可能比打赢一场更值钱。",
+          "sources": [
+            {
+              "label": "TapTap · 晶体胜利条件",
+              "url": "https://www.taptap.cn/app/1141365"
+            }
+          ]
+        },
+        {
+          "heading": "换天气也要看得清",
+          "text": "把大雪和大暑两种场地放在一起想想，亮背景上还认得出晶体吗？可以先把画面缩到手机大小，看看第一眼找到的是角色、晶体还是装饰。",
+          "sources": [
+            {
+              "label": "TapTap · 开发者谈节气地图调色",
+              "url": "https://www.taptap.cn/app/1141365"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "晶体、玩家和射击特效同时发光时，还能看出该往哪抢吗？",
+      "impact": "只靠亮度和颜色，换一套场景就可能看错目标。三分钟一局，几次误判就足够把人带进一场无关胜负的混战。",
+      "test": "用同一段乱战做两版，一版晶体只换颜色，一版再加菱形轮廓和固定节奏的脉冲。分别换深浅两种背景，计时让试玩者指出最近的两颗。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "抢座快车",
+        "days": 1,
+        "keep": "用冲刺抢在对手前面，目标比追人重要。",
+        "change": "每次鸣笛只开放一把座椅，冲过头就得多绕半圈。",
+        "build": "做一条环形跑道、四个座位和两个沿轨道跑的电脑对手。先坐到三次就赢。",
+        "playtest": "倒数响起时，玩家会提前减速卡位，还是一直按冲刺？"
+      },
+      {
+        "title": "搬光入库",
+        "days": 2,
+        "keep": "在人群里选路线，判断什么时候需要保护自己。",
+        "change": "开盾能挡推挤，却会把身边的光点弹开，必须收盾才能收集。",
+        "build": "一张小方场、三个只追最近光点的电脑对手、一个带冷却的圆盾，60 秒比收集数。",
+        "playtest": "把三颗光点挤在争夺最激烈的位置，看玩家会不会主动找一瞬间收盾。"
+      }
+    ],
+    "releaseStatus": "测试中",
+    "pick": {
+      "order": 9,
+      "group": "抢晶竞技",
+      "duration": "约 3 分钟，实机计时更长"
+    },
+    "awards": [],
+    "video": {
+      "provider": "taptap",
+      "id": "app/1141365",
+      "url": "https://www.taptap.cn/app/1141365",
+      "creator": "星港乱斗",
+      "title": "带着晶体还要不要追人？",
+      "format": "点顶部「实机画面」",
+      "segment": {
+        "start": 0,
+        "end": 28,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先认底部的「携带」和「已存」，再看角色绕过树丛追击。约 15 秒出现复活倒计时，回来时再看两个数字。打赢遭遇战和存够晶体是两件事。"
+      }
+    },
+    "gallery": {
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/96ea9f22a68a87f6789fec49d381663c.jpg/_tap_screenshot.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-hotshot-rider-delivery-battle",
+    "title": "Hotshot Rider: Delivery Battle",
+    "titleEn": "Hotshot Rider: Delivery Battle",
+    "year": 2026,
+    "releaseDate": "2026-10-10",
+    "yearNote": "2026 年 10 月 10 日上架 iOS。这里选的是 12 月改版后的八骑手抢单玩法，早期版本主打躲避僵尸。",
+    "yearSourceUrl": "https://appinsider.io/app/hotshot-rider-delivery-battle-6817649203",
+    "genres": [
+      "竞速",
+      "射击",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "iOS",
+      "摩托送餐",
+      "抢单",
+      "限时对抗",
+      "手游",
+      "短平快手游",
+      "美区已上线",
+      "仅截图"
+    ],
+    "mechanics": [
+      "取送餐补武器",
+      "车头瞄准",
+      "击倒抢包"
+    ],
+    "core": "三分钟里和七名电脑骑手抢小费。进店停一下取餐，送到顾客门前收钱，取餐和交单都能拿武器。开火只打车头正前方，击倒对手还能捡走他的餐包。",
+    "lesson": "车头同时是方向盘和准星。前车一拐，你要么也拐过去追着打，要么保持直线抢先交单。最后三十秒小费翻倍，丢一包餐可能直接换掉第一名。",
+    "sourceLabel": "PlayCode365 · 八骑手送餐战规则",
+    "sourceUrl": "https://playcode365.com/delivery-survival/",
+    "url": "https://apps.apple.com/us/app/hotshot-rider-delivery-battle/id6817649203",
+    "action": "App Store 美区",
+    "image": "https://playcode365.com/media/delivery-survival/ko-1.jpg",
+    "criticNote": {
+      "label": "Inven · 制作人复盘电脑骑手的行为",
+      "url": "https://www.inven.co.kr/board/party/6568/839",
+      "text": "作者提到，早期电脑骑手忙着互殴，食物掉了一地也没人送。他后来让载货够多的骑手优先送单，又限制了同时追赶同一目标的人数。"
+    },
+    "designNote": {
+      "title": "为什么多拿一单就会有点慌？",
+      "sections": [
+        {
+          "heading": "跑得快，才有子弹",
+          "text": "拿餐和送达都会补武器。拐去店里取餐，下一段路就有了开火的资本。让最基本的送货动作同时完成备战，玩家不用专程离开赛道捡枪。",
+          "sources": [
+            {
+              "label": "PlayCode365 · 八骑手送餐战规则",
+              "url": "https://playcode365.com/delivery-survival/"
+            }
+          ]
+        },
+        {
+          "heading": "钱还在车上",
+          "text": "对手能捡走掉出的餐包，带得越多，被击倒那一刻损失越大。盯着一辆满载的车，看它是顺路再接一单，还是径直交货。",
+          "sources": [
+            {
+              "label": "Inven · 多单风险与掉包",
+              "url": "https://www.inven.co.kr/board/party/6568/839"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让追车有利可图，又不至于所有人都放弃送货？",
+      "impact": "人人都去追领先者，货物就会堆在同一个路口。反过来，如果绕路打车永远比直送亏，开火键就没有存在感。",
+      "test": "固定路网和发单顺序，对比追同一人最多一辆车和最多三辆车。记下每分钟的送达数、捡包后实际送达数和首名易手次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "拐弯就放空",
+        "days": 1,
+        "keep": "对准别人开火，需要先牺牲自己的路线。",
+        "change": "车头朝前自动打出套索，钩到前车可偷一箱货，但会被它拖着走一秒。",
+        "build": "只画一个有岔路的环道，放一辆电脑小车和两个交货点。玩家点左右选岔路，按住套索键等目标进直线。",
+        "playtest": "让运货车在交货点前拐走。看玩家第二圈会不会主动松手，保住自己的交货路线。"
+      },
+      {
+        "title": "满载亮灯",
+        "days": 2,
+        "keep": "多带一件，潜在回报和被截走的风险一起上升。",
+        "change": "每多捡一箱，车灯照得更远，巡逻车也能从更远的地方发现你。",
+        "build": "俯视街区放六箱货、两辆巡逻车和一个仓库。亮灯半径画成圈，触碰巡逻车掉一箱，六十秒结算。",
+        "playtest": "把第三箱放在巡逻区边缘。记录玩家第一次丢货后会不会改成两箱一送。"
+      }
+    ],
+    "releaseStatus": "美区已上线",
+    "pick": {
+      "order": 10,
+      "group": "骑手抢单",
+      "duration": "3 分钟"
+    },
+    "awards": [],
+    "gallery": {
+      "title": "追上送餐骑手，为什么还得先调车头？",
+      "cue": "看右下角开火键、路中央被击倒的骑手和右上角地图。武器只能向车头前方发射，要截单就得先放弃最短送餐路线。",
+      "url": "https://playcode365.com/delivery-survival/",
+      "source": "PlayCode365",
+      "shots": [
+        "https://playcode365.com/media/delivery-survival/ko-1.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-dastardly-night-rally",
+    "title": "Dastardly Night Rally",
+    "titleEn": "Dastardly Night Rally",
+    "year": 2026,
+    "releaseDate": "2026-12-12",
+    "yearNote": "2026 年 12 月 12 日在 iPhone 上架。",
+    "yearSourceUrl": "https://appshunter.io/ios/app/dastardly-night-rally/id6846541135",
+    "genres": [
+      "竞速",
+      "休闲",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "iPhone",
+      "夜间驾驶",
+      "计时挑战",
+      "单人开发",
+      "手游",
+      "短平快手游",
+      "美区已上线",
+      "仅截图"
+    ],
+    "mechanics": [
+      "反光桩读弯",
+      "入弯前减速",
+      "按里程计分"
+    ],
+    "core": "一只手拖动方向，另一只手按住油门，九十秒内看能开多远。黑暗中靠路边的反光桩判断弯向，看到橙黄色箭头就要准备减速，入弯过快会滑向外侧。",
+    "lesson": "越过坡顶才看得见下一段路。直道上多踩半秒能赚距离，可眼下看不见的那道急弯，可能让你把刚赚的路程全赔回去。",
+    "sourceLabel": "Gerard Knight · App Store 驾驶与计分规则",
+    "sourceUrl": "https://apps.apple.com/us/app/dastardly-night-rally/id6846541135",
+    "url": "https://apps.apple.com/us/app/dastardly-night-rally/id6846541135",
+    "action": "App Store 美区",
+    "image": "https://dastardlyknight.com/img/games/nightrally-mountain.jpg",
+    "criticNote": {
+      "label": "Gerard Knight · 侧滑强度和随机路段编号",
+      "url": "https://apps.apple.com/us/app/dastardly-night-rally/id6846541135",
+      "text": "作者给了关闭、轻微、完整三档侧滑，随机路还有可分享的编号。选同一段路只换侧滑强度，很容易分清自己是看错弯向，还是速度收得太晚。"
+    },
+    "designNote": {
+      "title": "路面几乎看不见，什么时候该收油？",
+      "sections": [
+        {
+          "heading": "两排亮点画出路形",
+          "text": "先看近处反光桩确定自己在路中的位置，再看远处那对桩向哪边偏。远近两组点分开承担了摆正车身和预判下一弯的任务。",
+          "sources": [
+            {
+              "label": "Gerard Knight · App Store 驾驶与计分规则",
+              "url": "https://apps.apple.com/us/app/dastardly-night-rally/id6846541135"
+            }
+          ]
+        },
+        {
+          "heading": "只给险弯加一条提示",
+          "text": "普通弯靠反光桩读方向，急弯额外给橙黄色箭头。玩家见到颜色就有理由先松油门，等看清路形再决定转多少。",
+          "sources": [
+            {
+              "label": "Gerard Knight · App Store 驾驶与计分规则",
+              "url": "https://apps.apple.com/us/app/dastardly-night-rally/id6846541135"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "车速越快，急弯提示究竟要提前多少？",
+      "impact": "如果箭头总在固定距离出现，高速时可能刚看清就已经来不及刹。提示出现得太早，玩家又会在直道上白白慢行。",
+      "test": "录下同一个弯的两档入弯速度。甲版在弯前固定距离亮箭头，乙版在预计到弯前一秒亮。统计看见提示后到松油用了多久，以及冲出路面的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雾里送信",
+        "days": 1,
+        "keep": "用极少的亮点预判线路，在速度和安全之间取舍。",
+        "change": "按着油门时能见度越来越低，松开半秒就能看清前方整段弯道。",
+        "build": "用俯视滚动的两列圆点画路，左右拖动小车。按住加速时裁掉远端圆点，碰边减速，跑四十五秒算距离。",
+        "playtest": "安排一段连续反向弯。看玩家会不会在第一弯结束前短松一次，主动偷看第二弯。"
+      },
+      {
+        "title": "一闪过弯",
+        "days": 2,
+        "keep": "在同一条路上反复练习提前量。",
+        "change": "车灯由玩家点亮，每次只照半秒，全程只有六次。",
+        "build": "做一条含四个岔路的固定夜路。车速恒定，路标只有开灯时才可见，左右点按选岔路，走错罚三秒。",
+        "playtest": "一版标明下个路口还有几秒，另一版只给远处闪点。看玩家在哪一版愿意把最后一闪留到终点。"
+      }
+    ],
+    "releaseStatus": "美区已上线",
+    "pick": {
+      "order": 11,
+      "group": "夜路读弯",
+      "duration": "90 秒"
+    },
+    "awards": [],
+    "gallery": {
+      "title": "只给两排亮点，你能提前看出弯向吗？",
+      "cue": "第一张是山路，第二张是林道。先遮住上方路线图，靠路边反光桩猜下一个弯，再对照小地图，想想该在哪里松油门。",
+      "url": "https://dastardlyknight.com/#:~:text=Dastardly%20Night%20Rally",
+      "source": "开发者官网",
+      "shots": [
+        "https://dastardlyknight.com/img/games/nightrally-mountain.jpg",
+        "https://dastardlyknight.com/img/games/nightrally-forest.jpg"
+      ]
+    }
+  },
+  {
+    "id": "ref-lastick",
+    "title": "Lastick",
+    "titleEn": "Lastick",
+    "year": 2026,
+    "releaseDate": "2026-12-01",
+    "yearNote": "美区 App Store 版本记录显示 2026 年 12 月 1 日发布 1.0。本次选择计时模式。",
+    "yearSourceUrl": "https://apps.apple.com/us/app/lastick/id6834805210",
+    "genres": [
+      "休闲",
+      "极简操作",
+      "短平快",
+      "短平快手游"
+    ],
+    "tags": [
+      "iOS",
+      "单指操作",
+      "时机判断",
+      "限时挑战",
+      "手游",
+      "短平快手游",
+      "美区已上线",
+      "仅截图"
+    ],
+    "mechanics": [
+      "旋转指针",
+      "金心精准命中",
+      "点错扣时"
+    ],
+    "core": "看指针绕环转，进入绿色扇区时点一下，打中正中的金色区域就算完美。计时模式从六十秒开始倒数，点错会额外扣时，没把握可以让指针再转一圈。",
+    "lesson": "绿区边缘已经能稳拿一次命中，金心还要再等一瞬。手慢了可以忍住不点，但表还在走。只用一个按键，就有了保底、冒险和放过这一圈三种决定。",
+    "sourceLabel": "Lastick · App Store 命中规则与三种模式",
+    "sourceUrl": "https://apps.apple.com/us/app/lastick/id6834805210",
+    "url": "https://apps.apple.com/us/app/lastick/id6834805210",
+    "action": "App Store 美区",
+    "image": "https://img-tc.tapimg.com/market/images/a113b31c65d86ab4003f992a53b2740b.png/_tap_screenshot.jpg",
+    "criticNote": {
+      "label": "TapTap · Lastick 玩法说明",
+      "url": "https://www.taptap.cn/app/1119295",
+      "text": "玩法说明把主动按错和让指针空转分开处理。经典模式下，按错才掉命。换到限时模式，空转也会消耗剩下的秒数，迟疑开始有了代价。"
+    },
+    "designNote": {
+      "title": "只改失误的代价，按键时机会变吗？",
+      "sections": [
+        {
+          "heading": "把「敢按」和「按得准」分开",
+          "text": "较宽的绿色区域先让人知道这次按对了，正中金色区域再给一个更小的目标。留意第一次刚好擦边命中后，下一圈你会不会多等一下。",
+          "sources": [
+            {
+              "label": "Lastick · App Store 命中规则与三种模式",
+              "url": "https://apps.apple.com/us/app/lastick/id6834805210"
+            }
+          ]
+        },
+        {
+          "heading": "给手指一次反悔机会",
+          "text": "这圈没点，指针还会回来。经典模式可以耐心等下一次，限时模式却要算算，剩下的时间还够不够再转一圈。",
+          "sources": [
+            {
+              "label": "Lastick · App Store 命中规则与三种模式",
+              "url": "https://apps.apple.com/us/app/lastick/id6834805210"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家知道自己早了还是晚了？",
+      "impact": "目标很窄时，指针在触摸后继续移动一小段，就会让人误以为刚才点中了。只显示失败，下一次也无从修正。",
+      "test": "固定转速和目标大小，一版只有成功或失败，另一版在触点位置留一条短线并标早晚。比较玩家连续三次命中的角度误差有没有缩小。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "落印",
+        "days": 1,
+        "keep": "放过一次和按错一次的代价不同。",
+        "change": "传送带上的包裹只经过一次。盖在白框里得一分，正中加三分，盖歪就得停机一秒擦印。",
+        "build": "画一条传送带和一枚固定印章，包裹随机间隔出现，点屏幕落印，三十秒统计总分。",
+        "playtest": "先慢后快送来两只包裹。看玩家会不会放过已经错位的第一只，保住第二只的机会。"
+      },
+      {
+        "title": "借一拍",
+        "days": 2,
+        "keep": "用一个窄目标诱使玩家晚一点出手。",
+        "change": "打中金心就攒一次慢放，下一圈可长按减速，松手时判定命中。",
+        "build": "画一条来回摆动的针和三段靶区，慢放最多存一次。二十次机会，连续命中三次就缩小靶区。",
+        "playtest": "一版慢放自动触发，一版自己决定何时用。记录玩家会不会专门留到靶区缩小以后。"
+      }
+    ],
+    "releaseStatus": "美区已上线",
+    "pick": {
+      "order": 12,
+      "group": "单指卡点",
+      "duration": "计时模式最多 60 秒"
+    },
+    "awards": [],
+    "gallery": {
+      "title": "指针已经进了绿区，要不要再等一下？",
+      "cue": "先看第一张里绿弧中央的金色小段，再看第二张的 PERFECT 和连击数。第三张列出三种模式，计时挑战里，等下一圈也要花时间。",
+      "url": "https://www.taptap.cn/app/1119295?os=ios",
+      "source": "TapTap iOS",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/a113b31c65d86ab4003f992a53b2740b.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/5628ea219e46a93d7f929eecc440a6ee.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/85f7d5ac790cc61e754d1f69d23e664b.png/_tap_screenshot.jpg"
+      ]
+    }
   }
 ]

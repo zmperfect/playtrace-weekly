@@ -47,6 +47,8 @@
 
 ## 十二月选读
 
+[短平快手游 · 12 款](https://zmperfect.github.io/playtrace-weekly/#library?genre=短平快手游) 可筛选[有实机的 9 款](https://zmperfect.github.io/playtrace-weekly/#library?genre=短平快手游&q=有实机)和 [TapTap 测试中的 8 款](https://zmperfect.github.io/playtrace-weekly/#library?genre=短平快手游&q=测试中)。《赵云与阿斗》可在周刊内看 30 秒拼字对战，TapTap 片段链接到原帖或游戏页的「实机画面」。另 3 款美区手游附可放大的截图。每款都有局长说明、制作难点和两个原型点子。
+
 [12 月 29 日加选 · 年末新游](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游) 可以分开看 [6 款正式上线的游戏](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=正式上线)、[2 款抢先体验作品](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=抢先体验)和[《元气骑士》新关卡「数据中心」](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=新关卡)。每段实机 29–30 秒，附三个回看时间点、制作难点和两个原型点子。
 
 发行状态截至 2026 年 12 月 29 日。《牌武者》和《WHAT THE BOOM AM I?》处于抢先体验，后者用的是开放前的多人实况。《DUNGEON ARTIFACT》已转正式版。《OneShot：松饼篇》本月免费登陆 Steam。《元气骑士》按原作发行年份筛选，卡片上标出 8.9.0 新关卡更新日期。

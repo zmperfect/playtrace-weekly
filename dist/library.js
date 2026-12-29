@@ -4,7 +4,9 @@ const feelTag = "动作手感";
 const animeActionTag = "二次元动作";
 const animePicks = "二次元新游";
 const yearEndPicks = "年末新游";
+const mobilePicks = "短平快手游";
 const selectionFilters = new Map([
+  [mobilePicks, ["全部手游", "有实机", "测试中", "微信小游戏", "美区已上线"]],
   [animePicks, ["全部新游", "可直接游玩", "测试前瞻"]],
   [yearEndPicks, ["全部选游", "正式上线", "抢先体验", "新关卡"]]
 ]);
@@ -91,7 +93,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = [mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
@@ -563,6 +565,7 @@ function studyPlayer(game, article, media, { segment, scrollOnPlay = true, useSt
     const poster = element("img", "study-poster");
     poster.alt = "";
     poster.loading = "lazy";
+    poster.referrerPolicy = "no-referrer";
     poster.src = posterUrl;
     poster.addEventListener("error", () => poster.remove(), { once: true });
     play.prepend(poster);
@@ -757,12 +760,13 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
     meta.replaceChildren(element("strong", "release-badge preview", status));
   } else if (status) {
     const badge = element("strong", "release-badge", status);
-    if (status === "抢先体验") badge.classList.add("preview");
+    if (status === "抢先体验" || status.includes("测试")) badge.classList.add("preview");
     if (game.reference?.pick?.updateDate) {
       meta.replaceChildren(badge, document.createTextNode(game.reference.pick.updateDate + " 更新"));
     } else meta.prepend(badge);
   }
-  const group = game.reference?.pick?.group;
+  const pick = game.reference?.pick;
+  const group = [pick?.duration, pick?.group].filter(Boolean).join(" · ");
   meta.append(element("span", "", group || (game.issueId ? "周刊选游" : game.referenceLabel || "历年参考")));
   if (selection) {
     const genre = genresOf(game).find(name => designTopics.has(name));
@@ -780,6 +784,7 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
   if (imageUrl && !compact && !(topic && game.feelStudy)) {
     const image = element("img", "library-thumb");
     image.alt = "";
+    image.referrerPolicy = "no-referrer";
     image.loading = "lazy";
     image.decoding = "async";
     image.addEventListener("error", () => image.remove(), { once: true });
@@ -794,7 +799,7 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
     const source = game.reference || game;
     const question = source.tags?.includes(designSelection)
       ? source.video?.title : topic?.focus?.[source.id] || source.video?.title;
-    footage.append(element("h4", "study-title", question || "实机观察"), media, studyPlayer(game, article, media, { useStudy: false }));
+    footage.append(element("h4", "study-title", question || source.gallery?.title || "实机观察"), media, studyPlayer(game, article, media, { useStudy: false }));
     const more = element("details", "combat-more");
     more.append(element("summary", "", "玩法拆解、制作难点与原型点子"), referenceDigest(game) || reviewDigest(game) || "", designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
     if (selection) more.append(genreLinks(game), yearEvidence(game) || "", awardEvidence(game));
@@ -901,6 +906,7 @@ function refreshLibraryResults() {
   if (designPicks) intro.textContent = "精选 15 款，每段实机约半分钟。选一个专题，可以把两款放在一起看。六个专题还收进了 6 款旧作，方便对照。";
   if (newGames) intro.textContent = "12 月上半月发售的 12 款游戏，含《雷曼：传奇再叙》重制版。点封面看半分钟实机，点时间重看关键动作。";
   if (filters.genre === animePicks) intro.textContent = "点封面看半分钟实机，点时间回看关键操作。开放状态截至 2026 年 12 月 26 日，测试画面可能与正式版不同。";
+  if (filters.genre === mobilePicks) intro.textContent = "12 款手游，先看一局有多长，再看哪一步最让人想重来。首款可在页内播放，8 款点开 TapTap 看原片，另 3 款附玩法截图。状态核对于 2026 年 12 月 29 日。";
   if (filters.genre === yearEndPicks) intro.textContent = "8 款游戏和《元气骑士》的新关卡「数据中心」。点封面看半分钟实机，点时间回看关键动作。发行状态截至 2026 年 12 月 29 日。";
   for (const menu of document.querySelectorAll(".selection-nav")) {
     menu.hidden = menu.dataset.genre !== filters.genre;

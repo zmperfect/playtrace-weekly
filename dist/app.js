@@ -176,6 +176,45 @@ function watchLink(url, text, accessibleName) {
   return link;
 }
 
+// TapTap's player only works on its own site. Use the public page, never a temporary stream URL.
+function gallerySection(game) {
+  const gallery = game.gallery;
+  const part = selectedSegment(game.video);
+  const url = safeUrl(part ? game.video.url : gallery.url);
+  if (!url) return document.createDocumentFragment();
+  const section = element("section", "watch");
+  const label = part ? "去 TapTap 看实机" : "查看大图";
+  const link = part
+    ? watchLink(url, label, `《${game.title}》${label}，在新标签页打开`)
+    : button("", label, () => {
+        const expanded = link.getAttribute("aria-expanded") !== "true";
+        link.setAttribute("aria-expanded", String(expanded));
+        link.lastChild.textContent = expanded ? "收起大图" : label;
+        link.scrollIntoView({ block: "start" });
+      });
+  if (!part) link.setAttribute("aria-expanded", "false");
+  link.className = "gallery-link";
+  const frames = element("span", "gallery-frames");
+  for (const shot of gallery.shots) {
+    const src = safeUrl(shot);
+    if (!src) continue;
+    const image = element("img");
+    image.alt = "";
+    image.loading = "lazy";
+    image.referrerPolicy = "no-referrer";
+    image.addEventListener("error", () => image.remove(), { once: true });
+    image.src = src;
+    frames.append(image);
+  }
+  link.prepend(frames);
+  section.append(link, element("p", "watch-range", part
+    ? `${clockTime(part.start)}–${clockTime(part.end)} · ${game.video.format} · ${game.video.creator}`
+    : "仅截图 · 暂未找到可核验的实机录像"));
+  section.append(element("p", "watch-cue", part?.cue || gallery.cue));
+  if (!part) section.append(watchLink(url, gallery.source + " · 图源", `查看《${game.title}》截图出处`));
+  return section;
+}
+
 function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
   const video = game.video;
   const original = playableSource(video);
@@ -183,11 +222,12 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
   const previewPart = selectedSegment(video?.preview);
   const preferOriginal = original && originalPart && (!previewPart || previewPart.method === "official");
   const preview = playablePreview(video);
-  if (!original && !preview) return document.createDocumentFragment();
+  if (!original && !preview) return game.gallery ? gallerySection(game) : document.createDocumentFragment();
 
   let source = preferOriginal ? original : preview || original;
   let clip = source === preview ? video.preview : video;
   const stage = element("div", "player-stage");
+  if (video.portrait) stage.classList.add("portrait");
   stage.id = "player-" + game.id;
   stage.hidden = true;
   mediaBox.append(stage);
@@ -646,6 +686,7 @@ function openDetail(game, opener, target = "") {
   const actions = element("div", "dialog-actions");
   actions.append(gameLink(game, "primary"), bookmark(game, true));
   wrap.append(actions);
+  if (game.gallery) wrap.append(gallerySection(game));
   wrap.append(issueUpdate(game), awardEvidence(game));
   const digest = reviewDigest(game);
   if (digest) wrap.append(digest);
