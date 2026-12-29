@@ -886,13 +886,16 @@
     "year": 2010,
     "genres": [
       "策略",
+      "回合制策略 TBS",
       "模拟策略"
     ],
     "mechanics": [
       "六角格站位",
-      "同类单位占格"
+      "同类单位占格",
+      "城市轰击",
+      "城邦外交"
     ],
-    "core": "在六角格地图上推进，同一格不能塞两支战斗单位。窄山口里，前排能否换位，取决于你有没有给后排留路。",
+    "core": "选址建城，研究科技，训练部队。陆地上的战斗单位各占一个六角格，弓手可以隔着前排射击。守城时，城市自己也能开火。走到山口前，先给前排留一条撤回来的路。",
     "lesson": "每格只准一支队伍，会让让路本身成为战术。地图必须留有绕行或轮换的位置，否则拥堵只剩下排队。",
     "designChallenge": {
       "focus": "每个六角格只容一支战斗单位时，山口得有地方让受伤的前排退出来。",
@@ -907,28 +910,127 @@
       {
         "title": "山口换班",
         "keep": "在窄路上替另一队腾出位置。",
-        "change": "所有队伍先写下移动指令，再同时执行；同一落点发生冲突时双方都留下。",
+        "change": "所有队伍先写下移动指令，再同时执行。同一落点发生冲突时双方都留下。",
         "build": "摆七枚六角纸片、三枚队伍棋子，用六回合把伤员送到谷外。",
         "playtest": "玩家会在第二次堵车前安排哪队先退到侧边？",
         "days": 1
+      },
+      {
+        "title": "最后一支箭",
+        "days": 1,
+        "keep": "同一块地面会被几处火力覆盖。",
+        "change": "两座哨塔共享一支箭。敌人每轮沿岔路前进，盾卫可以挡住其中一路一轮。",
+        "build": "画两条六格小路，摆两枚哨塔和一枚盾卫。每轮先挪盾卫，再选一塔射击，撑过五轮。",
+        "playtest": "第二局把一座塔挪远一格，看玩家还会不会在同一处拦人。"
       }
     ],
     "yearNote": "按原版收录，未并入后续资料片的制度。",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/header.jpg?t=1724341158",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_84ee7ab3b0148a260359f8d5a78a2ab9033aa695.1920x1080.jpg",
     "video": {
       "provider": "bilibili",
       "id": "BV1jt411q7aU",
       "url": "https://www.bilibili.com/video/BV1jt411q7aU/",
-      "title": "文明5 德国刷野早战开局",
+      "title": "敌人走到城下，为什么弓手可以原地不动？",
       "creator": "caesarfox",
       "page": 1,
       "cid": 66493732,
       "segment": {
-        "start": 1748,
-        "end": 1764,
-        "cue": "敌兵逼近汉堡，玩家先让城市轰击，再选弓手远程补射。左下角弹出战果预估，确认后屏幕上方报出伤害，弓手留在自己的格子里。",
-        "method": "editor"
-      }
+        "start": 1738,
+        "end": 1768,
+        "cue": "等画面从海岸切回汉堡，先找城北两个挨着的单位。城市远程攻击后再看左下角，弓手的战果预估和上方伤害提示先后出现。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1738,
+            "end": 1747,
+            "label": "从海边切回汉堡，敌军逼近"
+          },
+          {
+            "start": 1747,
+            "end": 1756,
+            "label": "城市先攻击，观察目标上方的提示"
+          },
+          {
+            "start": 1756,
+            "end": 1768,
+            "label": "弓手补射，再切回沿海战线"
+          }
+        ]
+      },
+      "format": "德国早战 · 汉堡城防 · 实机"
+    },
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "文明5",
+      "文明 5",
+      "文明五",
+      "文明V",
+      "席德·梅尔的文明5",
+      "Civilization 5",
+      "Civ5",
+      "Civ V",
+      "4X",
+      "城邦",
+      "六角格",
+      "远程支援"
+    ],
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "criticNote": {
+      "label": "PC Gamer ·《文明 V》评测",
+      "url": "https://www.pcgamer.com/civilisation-v-review/",
+      "text": "PC Gamer 认为，站位的重要性几乎追上了军事科技。把城市也当成一个固定火力点，再看城外那一格，守兵往前多走一步，可能就少了一轮支援。"
+    },
+    "designNote": {
+      "title": "一队伤兵退回来，要经过多少自己人？",
+      "sections": [
+        {
+          "heading": "先看城市能打到哪儿",
+          "text": "让敌军走到城边，它就可能同时进入城市和弓手的射程。守军可以先轰击再补射。前排只要守住通道，就能把下一回合留给后面的远程部队。",
+          "sources": [
+            {
+              "label": "Firaxis / 2K · 原版规则手册",
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/manuals/Civ_V_Manual_EN_Combined.pdf"
+            },
+            {
+              "label": "PC Gamer ·《文明 V》评测",
+              "url": "https://www.pcgamer.com/civilisation-v-review/"
+            }
+          ]
+        },
+        {
+          "heading": "给撤退留一个空格",
+          "text": "河岸和山脉会把队伍挤到一条线上。前排受伤时，后面的格子如果都塞满了人，增援再多也很难展开。出发前先找一处能错身的空地。",
+          "sources": [
+            {
+              "label": "Firaxis / 2K · 原版规则手册",
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/manuals/Civ_V_Manual_EN_Combined.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "开战以前就能改变战线",
+          "text": "看邻近的城邦卡在什么地方。争取它成为盟友可能在边界上多出一支友军，直接进攻则得派人去围城。花在外交上的钱也会改变主力从哪儿走。",
+          "sources": [
+            {
+              "label": "Steam ·《文明 V》",
+              "url": "https://store.steampowered.com/app/8930/Sid_Meiers_Civilization_V/"
+            },
+            {
+              "label": "Firaxis / 2K · 原版规则手册",
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/manuals/Civ_V_Manual_EN_Combined.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    "tbsStudy": {
+      "order": 1,
+      "group": "文明与发展",
+      "edition": "文明5 · 城防与射程",
+      "rule": "如果把这名弓手换成近战单位，打完这一下，它会站在哪里？下回合谁还守得住城？"
     }
   },
   {

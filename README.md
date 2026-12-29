@@ -47,7 +47,11 @@
 
 ## 十二月选读
 
-[即时战略 RTS](https://zmperfect.github.io/playtrace-weekly/#library?genre=即时战略+RTS) 新收录 12 款，分为经典基地建设、英雄与微操、经济与文明、战术与创新四组。每款都有半分钟实机、三个回看点、设计难点和两个原型点子。部分微操片段选用自定义测试或练习。B 站视频会从选段起点播放，30 秒后可以继续看原片。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=即时战略+RTS&view=art) 收录 48 张实机截图。条目存放在 `dist/data/rts-studies.json`。游戏库合计 274 款。
+[回合制策略 TBS](https://zmperfect.github.io/playtrace-weekly/#library?genre=回合制策略+TBS) 新收录 10 款，补充《文明 V》和《陷阵之志》，游戏库共 284 款。按文明与发展、内政与战争、英雄与军团、战棋与战术分成四组，每组三款。每款都有半分钟实机、三个回看点、设计难点和两个原型点子。B 站视频从选段起点播放，半分钟后会继续播放原片。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=回合制策略+TBS&view=art) 共 48 张图。新增条目在 `dist/data/tbs-studies.json`，两款旧作沿用原有条目和收藏编号。
+
+[试玩《十回合征服》](https://zmperfect.github.io/playtrace-weekly/#ten-turns) 每回合花 3 点行动，十回合内攻破红城。点蓝军再点亮格就能移动或进攻。第一回合可以让盾兵占左矿、骑兵上桥，再在矿边招弓手。结束回合前可以撤销。运行 `node tools/check_ten_turns.js` 可验证行动、经济、兵种克制、两种难度下的通关路线和超时结算。
+
+[即时战略 RTS](https://zmperfect.github.io/playtrace-weekly/#library?genre=即时战略+RTS) 新收录 12 款，分为经典基地建设、英雄与微操、经济与文明、战术与创新四组。每款都有半分钟实机、三个回看点、设计难点和两个原型点子。部分微操片段选用自定义测试或练习。B 站视频会从选段起点播放，30 秒后可以继续看原片。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=即时战略+RTS&view=art) 收录 48 张实机截图。条目存放在 `dist/data/rts-studies.json`。当期游戏库合计 274 款。
 
 [试玩《两分钟坦克大战》](https://zmperfect.github.io/playtrace-weekly/#tank-rush) 用一根手指指挥蓝方。点矿区占矿，点下方按钮造车，拖动带队、松手自动射击。试试先用重坦和火箭车守住左矿，再点红方基地集火。首次下令或造车后开始计时。运行 `node tools/check_tank_rush.js` 可验证指令、经济、交火、增援和胜负结算。
 

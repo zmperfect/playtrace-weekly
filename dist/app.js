@@ -785,6 +785,7 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
+  const tbs = issue.tbsStudy || (issue === issues[0] && issues.find(entry => entry.tbsStudy)?.tbsStudy);
   const rts = issue.rtsStudy || (issue === issues[0] && issues.find(entry => entry.rtsStudy)?.rtsStudy);
   const defense = issue.defenseStudy || (issue === issues[0] && issues.find(entry => entry.defenseStudy)?.defenseStudy);
   const duel = issue.cardStudy || (issue === issues[0] && issues.find(entry => entry.cardStudy)?.cardStudy);
@@ -794,6 +795,7 @@ function weekly() {
   const simulation = issue.simulation || (issue === issues[0] && issues.find(entry => entry.simulation)?.simulation);
   const racingSelection = issue.racingSelection || (issue === issues[0] && issues.find(entry => entry.racingSelection)?.racingSelection);
   for (const [note, label, className, gameName, gameRoute] of [
+    [tbs, "回合制策略专题", "weekly-tabletop", "十回合征服", "#ten-turns"],
     [rts, "即时战略专题", "weekly-tabletop", "两分钟坦克大战", "#tank-rush"],
     [defense, "塔防专题", "weekly-tabletop", "边拆边守", "#break-guard"],
     [duel, "卡牌专题", "weekly-tabletop", "三路对决", "#lane-duel"],
@@ -909,7 +911,7 @@ function inCsComparison() {
 }
 
 function updateNavigation() {
-  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush", "#dice-town", "#auto-arena", "#lane-duel", "#break-guard", "#tank-rush"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush", "#dice-town", "#auto-arena", "#lane-duel", "#break-guard", "#tank-rush", "#ten-turns"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -925,6 +927,7 @@ function render() {
   const lab = simulationRoute();
   if (!lab || main.firstElementChild?.dataset.sim !== lab) window.stopSimLab?.();
   if (location.hash !== "#mahjong-rush") window.stopMahjongRush?.();
+  if (location.hash !== "#ten-turns") window.stopTenTurns?.();
   if (location.hash !== "#tank-rush") window.stopTankRush?.();
   if (location.hash !== "#break-guard") window.stopBreakGuard?.();
   if (location.hash !== "#lane-duel") window.stopLaneDuel?.();
@@ -937,6 +940,12 @@ function render() {
     return;
   }
   window.stopMudJump?.();
+  if (location.hash === "#ten-turns") {
+    stopVideo();
+    if (main.firstElementChild?.id !== "ten-turns") main.replaceChildren(tenTurns());
+    document.title = "十回合征服 · 游感周刊";
+    return;
+  }
   if (location.hash === "#tank-rush") {
     stopVideo();
     if (main.firstElementChild?.id !== "tank-rush") main.replaceChildren(tankRush());

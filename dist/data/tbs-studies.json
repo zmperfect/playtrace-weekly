@@ -1,0 +1,1925 @@
+[
+  {
+    "id": "ref-civilization-vi",
+    "title": "文明 VI",
+    "titleEn": "Sid Meier’s Civilization VI",
+    "year": 2016,
+    "releaseDate": "2016-10-21",
+    "yearNote": "按 2K 公布的 PC 全球发售日收录。以下相邻加成以标准规则为例。",
+    "yearSourceUrl": "https://ir.take2games.com/static-files/da0066d5-f870-4d23-8343-fa97313ee565#page=1",
+    "genres": [
+      "策略",
+      "回合制策略 TBS",
+      "模拟策略"
+    ],
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "文明6",
+      "文明 6",
+      "文明六",
+      "文明VI",
+      "席德·梅尔的文明6",
+      "Civilization 6",
+      "Civ6",
+      "Civ VI",
+      "4X",
+      "城市规划",
+      "区域",
+      "学院",
+      "商业中心"
+    ],
+    "mechanics": [
+      "区域选址",
+      "地块产出",
+      "相邻加成",
+      "奇观占地"
+    ],
+    "sourceLabel": "文明百科 · 区域规划",
+    "sourceUrl": "https://www.civilopedia.net/zh-CN/standard-rules/districts/intro/",
+    "url": "https://store.steampowered.com/app/289070/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "城市要在周围的六角格上建学院、商业中心和奇观。学院靠山能多产科技值，商业中心靠河能多赚金币。河流恰好绕过山脚的时候，两项计划就开始抢同一块地。",
+    "lesson": "先遮住相邻加成数字，试着从山脉和河道猜两处落点。再问一句，学院往旁边挪一格要少多少科技值，能不能换来一个好得多的商业中心？同一条河就这样影响了两次决定。",
+    "criticNote": {
+      "label": "PC Gamer ·《文明 VI》评测",
+      "url": "https://www.pcgamer.com/civilization-6-review/",
+      "text": "PC Gamer 的评测里，作者为了给航天项目留地，迟迟没建剧院广场，结果文化进度落后了。空地也有成本，这一局要先盖什么，取决于想怎样赢。"
+    },
+    "designNote": {
+      "title": "山脚这块河岸，该给学院还是商人？",
+      "sections": [
+        {
+          "heading": "先数山，再看地上的产出",
+          "text": "标准规则下，普通学院每紧邻一格山脉，就多一点科技值。先找被山环抱的地块，再看那块地原来能收多少粮食。拿走一块好田，新城也许就得更久才能长大。",
+          "sources": [
+            {
+              "label": "文明百科 · 学院",
+              "url": "https://www.civilopedia.net/zh-CN/standard-rules/districts/district_campus/"
+            },
+            {
+              "label": "文明百科 · 区域规划",
+              "url": "https://www.civilopedia.net/zh-CN/standard-rules/districts/intro/"
+            }
+          ]
+        },
+        {
+          "heading": "给第二座区域留位置",
+          "text": "普通商业中心临河能得到两点金币加成。如果城内只有一处河岸，而山脚还有别的落点，学院少挨一座山，能让两座区域都吃到地形的好处。",
+          "sources": [
+            {
+              "label": "文明百科 · 学院",
+              "url": "https://www.civilopedia.net/zh-CN/standard-rules/districts/district_campus/"
+            },
+            {
+              "label": "文明百科 · 商业中心",
+              "url": "https://www.civilopedia.net/zh-CN/standard-rules/districts/district_commercial_hub/"
+            }
+          ]
+        },
+        {
+          "heading": "把奇观也放回地图",
+          "text": "奇观要占独立的地块，还有各自的建造条件。试着在回合结束前指出一格将来有用的空地，再看几轮后，是哪项眼前的需求让玩家改变了主意。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《文明 VI》评测",
+              "url": "https://www.pcgamer.com/civilization-6-review/"
+            },
+            {
+              "label": "Steam ·《文明 VI》",
+              "url": "https://store.steampowered.com/app/289070/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样把几年后才会发生的用地冲突讲清楚？",
+      "impact": "只亮出眼前能加几分，玩家很容易选中最高的一格。等下一座区域解锁，才发现唯一的河岸早已用掉。",
+      "test": "准备同一座城的两版开局。第二版允许先把下一座区域的虚影放上去。记录第一次落子的位置，再请玩家说说主动放弃了什么。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "两岸三铺",
+        "days": 1,
+        "keep": "两个设施会为同一处好位置竞争。",
+        "change": "一条弯河旁依次开茶馆、渡口和客栈。茶馆喜欢树荫，渡口必须临水，客栈要挨着渡口。三张牌同时明示。",
+        "build": "摆九枚六角地块，画河和树。每放一张牌就划掉占用的地块，三步后数星。",
+        "playtest": "把茶馆的最佳位置设在唯一渡口旁，观察第二局玩家先给谁留位。"
+      },
+      {
+        "title": "留一块空地",
+        "days": 2,
+        "keep": "今天空下的位置可能要到最后才派得上用场。",
+        "change": "每轮空地少收一枚租金。第三轮才会开通的车站能让相邻小店的收入翻倍，线路会提前公布。",
+        "build": "一幅十二格街区，两条固定线路，六轮结算。允许在计划建站处插一面小旗。",
+        "playtest": "让玩家重玩同一线路，比较两次少收的租金和最终多赚的钱。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#D6B86C",
+        "#679946",
+        "#2F708A",
+        "#F0DBA7"
+      ],
+      "styles": [
+        "微缩景观",
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "composition": "未探明的地区像印在旧纸上的山水，探过的地面才有明亮草色。白色山尖和弯曲河道给选址提供了醒目的参照。",
+      "motion": "切到地块产出视图，粮食和生产力图标盖在田野上。把图标和底下的农田、树林对照，就知道盖楼要让出什么。",
+      "solo": "用七块浅色六角板做一座城，山尖、河道各用一种轮廓。选中建筑时只点亮影响收益的邻格。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/289070/",
+      "sourceLabel": "Steam ·《文明 VI》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/ss_cf53258cb8c4d283e52cf8dce3edf8656f83adc6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/ss_7f598198526afc260d939a98af4d76d95f5349e4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/ss_b2bf12299c38214fe520af0f724a6349d17ed330.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/ss_f501156a69223131ee8b12452f3003698334e964.1920x1080.jpg"
+      ],
+      "captions": [
+        "彩色山谷四周，未探明的地貌仍画在泛黄纸面上",
+        "河流绕过旧金山的城墙，麦田上方亮着地块产出图标",
+        "海港边打开城市详情，岸上建筑与海上的渔船同时可见",
+        "两城隔着一片树林，攻城器械停在边界旁"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/ss_cf53258cb8c4d283e52cf8dce3edf8656f83adc6.1920x1080.jpg",
+    "tbsStudy": {
+      "order": 2,
+      "group": "文明与发展",
+      "edition": "文明6 · 德国区域规划",
+      "rule": "选一簇规划标记，把中心那枚往外挪一格。它还挨着几块原本相邻的区域？"
+    },
+    "video": {
+      "id": "BV1Ji4y1h7VQ",
+      "url": "https://www.bilibili.com/video/BV1Ji4y1h7VQ/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "黏糊糊的鳗鱼娘",
+      "title": "地还没开工，为什么先在湖边摆满图钉？",
+      "format": "德国 · 地图钉布局演示 · 实机",
+      "segment": {
+        "start": 504,
+        "end": 534,
+        "cue": "盯住湖泊、河流和山脉之间的空地，看玩家从图标中挑选标记。拉远后找到两簇颜色相似的规划，再看他为什么回去查科技树。图钉代表计划中的区域。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 504,
+            "end": 513,
+            "label": "从地形切入图钉选择界面"
+          },
+          {
+            "start": 513,
+            "end": 522,
+            "label": "放回大地图，对照两组相邻标记"
+          },
+          {
+            "start": 522,
+            "end": 534,
+            "label": "查看科技树，再回到规划过的地块"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-old-world",
+    "title": "旧世界",
+    "titleEn": "Old World",
+    "year": 2021,
+    "releaseDate": "2021-07-01",
+    "yearNote": "按 Epic 游戏商城正式版首发日收录。Steam 版在 2022 年推出。",
+    "yearSourceUrl": "https://mohawkgames.com/2021/07/01/old-world-releases-today/",
+    "genres": [
+      "策略",
+      "回合制策略 TBS",
+      "模拟策略"
+    ],
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "旧世",
+      "舊世界",
+      "旧世界",
+      "OldWorld",
+      "4X",
+      "古典时代",
+      "命令值",
+      "指令点",
+      "王朝",
+      "王位继承",
+      "正统性"
+    ],
+    "mechanics": [
+      "全境共用命令",
+      "单位疲劳",
+      "家族治城",
+      "王位继承"
+    ],
+    "sourceLabel": "Mohawk Games · 命令、家族与继承",
+    "sourceUrl": "https://mohawkgames.com/oldworld/gameplay/",
+    "url": "https://store.steampowered.com/app/597180/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "一回合能下的命令由全国共用。只要还有余力，一支部队可以连续赶路，但多走几次，那边的工人就可能得停工。城由贵族家族管理，君主会老去，继承人要接手前人留下的关系和边界。",
+    "lesson": "把开局和边境告急的回合并排看。平时很自然的一步探路，到了打仗时就要和前线争最后一道命令。试着指出一支明明还能动，玩家却决定让它留在原地的队伍。",
+    "criticNote": {
+      "label": "PC Gamer ·《旧世界》评测",
+      "url": "https://www.pcgamer.com/old-world-review/",
+      "text": "PC Gamer 的作者提到，军队和工人越多，越要接受有些单位这回合就该闲着。把每个人都用一遍的习惯放下之后，留哪几个人不动也成了判断局势的办法。"
+    },
+    "designNote": {
+      "title": "最后一道命令，留给工人还是边军？",
+      "sections": [
+        {
+          "heading": "只盯一支急行军",
+          "text": "隔着几座山的部队可以在同一轮里连续移动。每走一段都得看剩余命令，还得顾及部队的疲劳。把前线救回来以后，回头看今天还有几件事能办。",
+          "sources": [
+            {
+              "label": "Mohawk Games · 命令、家族与继承",
+              "url": "https://mohawkgames.com/oldworld/gameplay/"
+            },
+            {
+              "label": "Steam ·《旧世界》",
+              "url": "https://store.steampowered.com/app/597180/"
+            }
+          ]
+        },
+        {
+          "heading": "开工和打仗用同一笔额度",
+          "text": "战斗、营建和一部分人物事务都可能耗费命令。先把紧急调动要花的量留出来，再处理习惯性的探图和修建，就能少遇到只差最后一步的窘境。",
+          "sources": [
+            {
+              "label": "Mohawk Games · 命令、家族与继承",
+              "url": "https://mohawkgames.com/oldworld/gameplay/"
+            },
+            {
+              "label": "PC Gamer ·《旧世界》评测",
+              "url": "https://www.pcgamer.com/old-world-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把国王也算进来",
+          "text": "完成抱负、修成奇观等成就会提高统治者的正统性，往后每轮能获得更多命令。等继承人接位，城市仍交给那些家族管理，之前给谁分了几座城依旧要紧。",
+          "sources": [
+            {
+              "label": "Mohawk Games · 命令、家族与继承",
+              "url": "https://mohawkgames.com/oldworld/gameplay/"
+            },
+            {
+              "label": "Steam ·《旧世界》",
+              "url": "https://store.steampowered.com/app/597180/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "全国共用命令时，怎么让远处那件没做成的事也被看到？",
+      "impact": "玩家可能只盯着正在移动的一队兵。直到工人没法开工，才意识到部队刚才多走的最后一步用了哪份额度。",
+      "test": "在地图边上放一张待办单，让本回合已经负担不起的事项变灰。给同一批试玩者两场边境告急，比较他们发现会误工的时间。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "三封急信",
+        "days": 1,
+        "keep": "给一处多下一道命令，另一处就得等。",
+        "change": "三个村子共用三封信。每封可以叫人修堤、送粮或撤离。下一轮水位提前标在河岸。",
+        "build": "画一条河、三个村子和五张固定水位卡。允许同一个村子收到两封信。",
+        "playtest": "记录玩家第一次放弃修堤转去撤人的时刻，看看他们算的是水位还是剩余信件。"
+      },
+      {
+        "title": "交班之前",
+        "days": 2,
+        "keep": "上一位管理者的分配会留下长期影响。",
+        "change": "你先当三轮港务长，再接手下一任的工作。前任要尽快开通三座码头，接任者得让两家船行都有活干，才能得到足够船只。",
+        "build": "六轮、一张三港地图、两条船行关系条。第三轮交接时保留合同，换一张得分卡。",
+        "playtest": "重开后观察玩家会不会宁可慢一轮，也把第二个码头交给另一家。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#B69A70",
+        "#535E3A",
+        "#34647C",
+        "#55332D"
+      ],
+      "styles": [
+        "微缩景观",
+        "历史写实",
+        "手绘插画",
+        "写实风格"
+      ],
+      "composition": "土黄山脊和深蓝海面分隔各城。家谱与婚约画面压暗同一幅地图，用明亮的人像和细金线把注意力从国界移到人际关系上。",
+      "motion": "先看地图上方还剩几道命令。弹出人物事件时，对照左右两侧的肖像，分清这次选择会影响谁。",
+      "solo": "把头像缩成四枚纹章，点开城名只亮起正在管理它的家族。地表只画山口、海湾和道路。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/597180/",
+      "sourceLabel": "Steam ·《旧世界》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597180/ss_d61c3e34afd086cecf43c7d2bccdd5fde6c2fcf1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597180/ca6e1200aa0f99311005344121fc5e829cebb5eb/ss_ca6e1200aa0f99311005344121fc5e829cebb5eb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597180/ss_af3c3394ac662b0e051ddbe81f3c43737707245a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597180/ss_beac7b76f069fa349b4c0821923467fe7b7af04c.1920x1080.jpg"
+      ],
+      "captions": [
+        "山口前多支部队靠拢，右侧仍列着人物头像",
+        "一艘船离开岸线，蓝色边界沿着海湾展开",
+        "继承关系图压暗地图，连线从上一代指向数名子女",
+        "一份婚约把两幅人物肖像和两个答复放在同一页"
+      ],
+      "realismNote": "把山口和海岸当作地图上的路标。领地扩张时，边界会改变，山脉与海湾还在原来的位置。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597180/ss_d61c3e34afd086cecf43c7d2bccdd5fde6c2fcf1.1920x1080.jpg",
+    "tbsStudy": {
+      "order": 3,
+      "group": "文明与发展",
+      "edition": "巴比伦 · 行动与家族",
+      "rule": "在事件窗口出现时暂停，记住原本想在林地做的事。处理完家族的决定后，还能马上接上刚才的计划吗？"
+    },
+    "video": {
+      "id": "BV19F411A7KQ",
+      "url": "https://www.bilibili.com/video/BV19F411A7KQ/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "籽岷",
+      "title": "刚在林子里选好行动，为什么突然要处理一桩婚事？",
+      "format": "巴比伦 · 王室事件 · 实机",
+      "segment": {
+        "start": 1065,
+        "end": 1095,
+        "cue": "留意左侧指令和画面中央泛绿的林地。金光出现后，人物选择打断了地图操作。对照事件前后的地块和右侧人物栏，再看玩家从哪里继续。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1065,
+            "end": 1077,
+            "label": "林地亮起，查看可用指令"
+          },
+          {
+            "start": 1077,
+            "end": 1087,
+            "label": "切入人物事件，查看联姻选项"
+          },
+          {
+            "start": 1087,
+            "end": 1095,
+            "label": "确认后回到林地，再移向海岸"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-romance-of-the-three-kingdoms-9",
+    "title": "三国志9",
+    "titleEn": "Romance of the Three Kingdoms IX",
+    "year": 2003,
+    "releaseDate": "2003-03-14",
+    "yearNote": "按日本 Windows 本篇发售日收录。画廊选用 2003 年日文原版实机，Steam 链接为后来的威力加强版合集。",
+    "yearSourceUrl": "https://game.watch.impress.co.jp/docs/20030224/san9.htm",
+    "genres": [
+      "策略",
+      "模拟策略",
+      "回合制策略 TBS"
+    ],
+    "tags": [
+      "TBS",
+      "SLG",
+      "回合制策略",
+      "回合制战略",
+      "三国志 9",
+      "三国志IX",
+      "三國志9",
+      "三國志IX",
+      "三国志九",
+      "三國志九",
+      "三国志 IX",
+      "三國志 IX",
+      "三国",
+      "光荣",
+      "ROTK9",
+      "ROTK IX",
+      "SAN9",
+      "威力加强版",
+      "三国志9PK",
+      "三国志IX威力加强版",
+      "君主制",
+      "兵法",
+      "旬",
+      "同步结算",
+      "内政与战争"
+    ],
+    "mechanics": [
+      "一旬十天",
+      "战略与进行分段",
+      "武将分工",
+      "阵形与兵法",
+      "同图交战"
+    ],
+    "sourceLabel": "光荣 · 《三國志 IX》战略与进行阶段",
+    "sourceUrl": "https://www.gamecity.ne.jp/products/products/ee/Rlsan9.htm",
+    "url": "https://store.steampowered.com/app/628050/?l=schinese",
+    "action": "查看 Steam 威力加强版",
+    "awards": [],
+    "core": "以君主身份统筹一张大地图。战略阶段派人开垦、整修城墙，再为出征部队选好武将、阵形、兵法和目标。进入进行阶段，各方同时行动十天。路上遇到谁，哪位武将先发动兵法，都可能让下一旬的计划变样。",
+    "lesson": "把目光留在两军还没相遇的空地上。先猜他们会在哪儿碰头，等十天走完，再看哪个意外让你改了下一道命令。最有意思的几秒经常发生在玩家不能动手的时候。",
+    "criticNote": {
+      "label": "4Gamer · 朝倉哲也评《三國志 IX》",
+      "url": "https://www.4gamer.net/review/sangoku9/sangoku9.html",
+      "text": "朝倉哲也注意到，按攻城需求编好的部队，可能在半道就被敌军截住。他也提到战斗跨旬后，君主还有机会增援，甚至争取对面的武将。看似漫长的交战，给了外交和用人插手的时间。"
+    },
+    "designNote": {
+      "title": "十天不能改令，出发前最该多想哪一步？",
+      "sections": [
+        {
+          "heading": "先算这个人何时能回来",
+          "text": "有些差事会让武将离开驻地。远赴别处招揽人才，来回可能跨过好几旬。派出能干的武将之前，先看看邻城动向。万一对方下旬就出兵，谁来带队守城？",
+          "sources": [
+            {
+              "label": "GAME Watch · 《三國志 IX》内政与战场实录",
+              "url": "https://game.watch.impress.co.jp/docs/20030326/san9.htm"
+            }
+          ]
+        },
+        {
+          "heading": "攻城之前还得走到城下",
+          "text": "一队人带什么兵法、结什么阵，出发时就要想好。假如通往城门的路只有一个山口，敌方在山口接战，原本为最后一段准备的优势可能一次也用不上。",
+          "sources": [
+            {
+              "label": "光荣 · 《三國志 IX》战略与进行阶段",
+              "url": "https://www.gamecity.ne.jp/products/products/ee/Rlsan9.htm"
+            },
+            {
+              "label": "4Gamer · 朝倉哲也评《三國志 IX》",
+              "url": "https://www.4gamer.net/review/sangoku9/sangoku9.html"
+            }
+          ]
+        },
+        {
+          "heading": "战斗还没结束，决策机会先到了",
+          "text": "地图上交战的部队并不会在旬末凭空消失。下一次下令时，可以给这场未完的仗补一支援军，或请邻国向对方后方施压。一条外交消息也能改变同一处战场的局面。",
+          "sources": [
+            {
+              "label": "4Gamer · 朝倉哲也评《三國志 IX》",
+              "url": "https://www.4gamer.net/review/sangoku9/sangoku9.html"
+            },
+            {
+              "label": "光荣特库摩 · 《三國志》系列四十周年回顾",
+              "url": "https://www.gamecity.com.tw/sangokushi40th/tch/history/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "十天自动推进时，怎样让人看懂究竟是哪一步判断错了？",
+      "impact": "几支队伍同时移动，玩家可能只看到兵力忽然减少。若看不出前锋提前接敌、援军晚到，重试时就只能换个武将碰运气。",
+      "test": "固定两支友军、一座桥和一支拦路队。第一版只报最终损失，第二版在地图上各标出首次接敌和援军到达的日期。请试玩者指出下次该让谁先走，再重试一次。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "桥头碰面",
+        "days": 1,
+        "keep": "大家同时出发，提前猜两队在哪里碰头。",
+        "change": "两辆雪橇分别送来火种和木柴，必须同一天到达桥头。出发前只能给其中一辆安排一次停靠。",
+        "build": "两条各十格的路，冰面多滑一格。点一个休息站，按下出发后十步自动走完。",
+        "playtest": "换一下冰面位置，看玩家会不会沿两条路各数一次，再决定谁该等。"
+      },
+      {
+        "title": "修桥的人出差了",
+        "days": 2,
+        "keep": "能干的人一旦派出去，就会错过其他任务。",
+        "change": "唯一的工匠能留城修闸，也能花两轮去上游架桥，让粮车永久少绕一截路。水位每轮上涨。",
+        "build": "八轮、一座水闸和一条运粮线，公开下一轮雨量。运回五车粮且水闸没破就赢。",
+        "playtest": "把第一次暴雨从第三轮推到第四轮，观察玩家是否提前派人出门。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#79764D",
+        "#543E34",
+        "#D6BA88",
+        "#344D83"
+      ],
+      "styles": [
+        "复古艺术",
+        "东方美学",
+        "微缩景观"
+      ],
+      "composition": "城墙和山脊围出狭窄的可走地带，小旗把队伍钉在地图上。武将开口时，浅色对话框从小旗旁冒出来，视线随即从城池转到具体的人。",
+      "motion": "在地图上认准一面旗，等兵法或单挑画面结束，再回到它原先的位置。看那里的队伍是继续赶路，还是被拖住了。",
+      "solo": "用三种深浅的底色区分平地、山脊和城墙。让旗子带着队伍编号走，战报只从事件发生点浮起，两秒后缩成可回看的小记号。",
+      "difficulty": "适中",
+      "source": "https://www.4gamer.net/review/sangoku9/sangoku9.html",
+      "sourceLabel": "图 1–3 · 4Gamer 日文原版实机",
+      "shotSources": [
+        {
+          "label": "图 4 · GAME Watch 原版实机",
+          "url": "https://game.watch.impress.co.jp/docs/20030326/san9.htm"
+        }
+      ],
+      "shots": [
+        "https://www.4gamer.net/review/sangoku9/img/san9_01.jpg",
+        "https://www.4gamer.net/review/sangoku9/img/san9_09.jpg",
+        "https://www.4gamer.net/review/sangoku9/img/san9_02.jpg",
+        "https://game.watch.impress.co.jp/docs/20030326/san09.jpg"
+      ],
+      "captions": [
+        "城门前的数支部队挤在一起，武将对话框贴着队伍展开",
+        "山脊之间只留一条窄道，城外的旗号和对话提示交战位置",
+        "吕布与夏侯惇单挑，红蓝队列围出中央的空场",
+        "战略视角下，关口挡在两座城之间，右边展开了命令菜单"
+      ]
+    },
+    "image": "https://www.4gamer.net/review/sangoku9/img/san9_01.jpg",
+    "tbsStudy": {
+      "group": "内政与战争",
+      "order": 4,
+      "edition": "孙策篇 · 按旬下令",
+      "rule": "比较画面左上角阶段切换前后的操作。要是推进到一半才发现另一边也需要增援，你最想改掉刚才的哪条命令？"
+    },
+    "video": {
+      "id": "BV17hysB5E5Z",
+      "url": "https://www.bilibili.com/video/BV17hysB5E5Z/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "该回家了叭",
+      "title": "为什么下完令，地图还要自己走一段？",
+      "format": "孙策篇 · 从下令到推进 · 实机",
+      "segment": {
+        "start": 610,
+        "end": 640,
+        "cue": "看左上角的阶段文字。武将对话结束后，城边还可以打开指令。切到进行阶段，镜头在几座据点之间跳转，留意水边那道亮光和随后的部队变化。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 610,
+            "end": 621,
+            "label": "选择武将，再看水边据点的指令"
+          },
+          {
+            "start": 621,
+            "end": 628,
+            "label": "进入进行阶段，镜头移到另一座城"
+          },
+          {
+            "start": 628,
+            "end": 640,
+            "label": "水边出现闪光，视角继续跟随部队"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-romance-of-the-three-kingdoms-11",
+    "title": "三国志11",
+    "titleEn": "Romance of the Three Kingdoms XI",
+    "year": 2006,
+    "releaseDate": "2006-03-17",
+    "yearNote": "按日本 Windows 本篇发售日收录。画廊为 2006 年日文原版实机，Steam 链接为后来的威力加强版合集。",
+    "yearSourceUrl": "https://www.4gamer.net/games/024/G002453/",
+    "genres": [
+      "策略",
+      "模拟策略",
+      "回合制策略 TBS"
+    ],
+    "tags": [
+      "TBS",
+      "SLG",
+      "回合制策略",
+      "回合制战略",
+      "三国志 11",
+      "三国志XI",
+      "三國志11",
+      "三國志XI",
+      "三国志十一",
+      "三國志十一",
+      "三国志 XI",
+      "三國志 XI",
+      "三国",
+      "光荣",
+      "ROTK11",
+      "ROTK XI",
+      "SAN11",
+      "威力加强版",
+      "三国志11PK",
+      "三国志XI威力加强版",
+      "六角格",
+      "战棋",
+      "水墨",
+      "内政与战争"
+    ],
+    "mechanics": [
+      "一旬十天",
+      "六角格布阵",
+      "设施邻接",
+      "战法位移",
+      "气力管理"
+    ],
+    "sourceLabel": "光荣 · 《三國志 11》内政设施与技巧",
+    "sourceUrl": "https://www.gamecity.ne.jp/products/products/ee/Rlsan11.htm",
+    "url": "https://store.steampowered.com/app/628070/?l=schinese",
+    "action": "查看 Steam 威力加强版",
+    "awards": [],
+    "core": "当上君主，在同一张六角格地图里盖市场、备兵装、调部队。每旬轮到你时，逐队安排移动和战法。枪兵能把敌人推出一格，弩兵能覆盖一片，先动哪支队伍决定了后面还有什么好机会。",
+    "lesson": "试着盯住敌人背后的空格。把他推向同伴，弩兵就有机会一箭打到好几队。换个方向，又能把他送进火种。打赢这一仗的念头，往往从看见一块空地开始。",
+    "criticNote": {
+      "label": "4Gamer · K.サワノフ评《三國志 11》",
+      "url": "https://www.4gamer.net/review/san11/san11.shtml",
+      "text": "K.サワノフ 在评测里举了两个配合的例子。在狭路上，骑兵直接突破，能和身后的友军前后夹击。枪兵把对手推到一处，又能让弩兵乱射一次打中多队。两种打法都要先想好下一队从哪里接手。"
+    },
+    "designNote": {
+      "title": "同样六个邻格，城边算收入，阵前算落点",
+      "sections": [
+        {
+          "heading": "城边最好的地块留给谁",
+          "text": "造币设施能令相邻市场的收益提高一半。假如城边只剩四块地，新盖一座造币设施，贴住三个市场，就能赚到相当于四个半市场的钱。换到边角上只能挨着一家，直接多盖市场可能更划算。",
+          "sources": [
+            {
+              "label": "光荣 · 《三國志 11》内政设施与技巧",
+              "url": "https://www.gamecity.ne.jp/products/products/ee/Rlsan11.htm"
+            },
+            {
+              "label": "4Gamer · K.サワノフ评《三國志 11》",
+              "url": "https://www.4gamer.net/review/san11/san11.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "补给后方也会变成前线",
+          "text": "每座城可以开发的格数有限。道路另一头还是敌城时，你会想在门口就备好兵舍和锻冶设施。拿下邻城后，重新看这片地，原本急着保留的军工位置也可以改成粮仓与农场。",
+          "sources": [
+            {
+              "label": "4Gamer · K.サワノフ评《三國志 11》",
+              "url": "https://www.4gamer.net/review/san11/san11.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "先定落点，再选出手顺序",
+          "text": "出征前，武将的兵科适性会限制能用的战法。接敌后还得算气力。若想用突刺把人推到火种上，先找出那一格，再倒推枪兵要站在哪边、哪支友军得先挪开。",
+          "sources": [
+            {
+              "label": "光荣特库摩 · 《三國志》系列四十周年回顾",
+              "url": "https://www.gamecity.com.tw/sangokushi40th/tch/history/"
+            },
+            {
+              "label": "4Gamer · K.サワノフ评《三國志 11》",
+              "url": "https://www.4gamer.net/review/san11/san11.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同一招换个方向就有另一种结果，如何让玩家在出手前看懂连招？",
+      "impact": "只标攻击范围，玩家很难发现位移能把人送到陷阱上。若替玩家把后续所有动作全画出来，又会挤满六角格，盖住地形。",
+      "test": "做两块相同的小棋盘。第一块只显示可攻击范围，第二块在选中目标时多画一个落点虚影，点亮受影响的陷阱。请新玩家尝试两次行动解决三个敌人，记录首次主动借用陷阱的回合。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "推到一块儿",
+        "days": 1,
+        "keep": "先改变站位，再打范围伤害。",
+        "change": "两辆清雪车各行动一次。一辆把雪堆推开一格，另一辆只清理自己周围的六格。清空所有积雪才过关。",
+        "build": "画十九个六角格，放四堆雪。点车再点方向，预览推雪落点。手工摆五道只差一格的题，允许随时撤回。",
+        "playtest": "把第一关的一堆雪挪到边缘，观察玩家会不会先找清雪车最后该停在哪，再回来选推雪方向。"
+      },
+      {
+        "title": "城门搬家",
+        "days": 2,
+        "keep": "同一块地在前线和后方的价值会变化。",
+        "change": "一条商路上有三座小镇。每送到两车货，关口就向前挪一站，只有现任关口的修车铺才接得到活。",
+        "build": "每镇七格，放货栈、集市和修车铺。每轮只准建或拆一格，货栈给相邻集市加钱。八轮后算送达量和余钱。",
+        "playtest": "公开下一次关口前移的时间，看看玩家是否会预留一块地，还是每次搬家后才急着拆除集市。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#58664F",
+        "#A2A46F",
+        "#BBC4AE",
+        "#7B4937"
+      ],
+      "styles": [
+        "东方美学",
+        "微缩景观",
+        "风格化 3D"
+      ],
+      "composition": "淡墨一样的山脊与河岸围出明亮的平地。收回六角格后像一张山水长卷，选中部队，细线与亮色立刻把可走的地面分成棋格。",
+      "motion": "看一次战法结束后，哪些旗号离开了原来的格子。再看单挑时镜头如何压低，用两匹马的交错和刀光把一次接触放大。",
+      "solo": "给平地铺低对比度纸纹。选人时只描可行动区域的外圈，推击时让旗帜和底盘一起滑到新格，原格留一瞬淡影。",
+      "difficulty": "适中",
+      "source": "https://www.4gamer.net/review/san11/san11.shtml",
+      "sourceLabel": "4Gamer · 日文原版实机",
+      "shots": [
+        "https://www.4gamer.net/review/san11/img/01-03.jpg",
+        "https://www.4gamer.net/review/san11/img/02-02.jpg",
+        "https://www.4gamer.net/review/san11/img/02-04.jpg",
+        "https://www.4gamer.net/review/san11/img/04-02.jpg"
+      ],
+      "captions": [
+        "山脚下城池与绿旗相邻，部队面板打开，六角格标出可选地面",
+        "下邳旁的河道划开地图，近岸两排设施紧靠在一起",
+        "蓝白色特效斜穿两队之间，格线保留了双方的位置关系",
+        "单挑切到近景，两骑贴身交锋，金色刀光划出一道弧"
+      ]
+    },
+    "image": "https://www.4gamer.net/review/san11/img/01-03.jpg",
+    "tbsStudy": {
+      "group": "内政与战争",
+      "order": 5,
+      "edition": "十一代 · 设施封路",
+      "rule": "沿河边的小路数格子。把阵的控制范围和火球占住的格子叠在一起，猜猜对面还剩几条真正能走的路线。"
+    },
+    "video": {
+      "id": "BV1BSHWeVEN9",
+      "url": "https://www.bilibili.com/video/BV1BSHWeVEN9/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "三国游戏基地",
+      "title": "火球还没点燃，为什么山口已经过不去了？",
+      "format": "设施演示 · 火球堵路 · 实机",
+      "segment": {
+        "start": 21,
+        "end": 51,
+        "cue": "先对比阵和火球的占格，再看两段实机里画出的红色箭头。想象移走绿色框中的一个设施，敌军还会在哪一格被迫停下？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 21,
+            "end": 30,
+            "label": "并排比较阵和火球"
+          },
+          {
+            "start": 30,
+            "end": 39,
+            "label": "回到前线，看设施摆在队伍哪一侧"
+          },
+          {
+            "start": 39,
+            "end": 51,
+            "label": "沿红箭头找水边缺口，再对照山口"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-romance-of-the-three-kingdoms-14",
+    "title": "三国志14",
+    "titleEn": "Romance of the Three Kingdoms XIV",
+    "year": 2020,
+    "releaseDate": "2020-01-16",
+    "yearNote": "采用日本 Windows 本篇发售日。画廊收录 Steam 商店标注为开发中版本的官方实机画面，个别界面与正式版可能有差异。",
+    "yearSourceUrl": "https://www.4gamer.net/games/472/G047208/",
+    "genres": [
+      "策略",
+      "模拟策略",
+      "回合制策略 TBS"
+    ],
+    "tags": [
+      "TBS",
+      "SLG",
+      "回合制策略",
+      "回合制战略",
+      "三国志 14",
+      "三国志XIV",
+      "三國志14",
+      "三國志XIV",
+      "三国志十四",
+      "三國志十四",
+      "三国志 XIV",
+      "三國志 XIV",
+      "三国",
+      "光荣",
+      "ROTK14",
+      "ROTK XIV",
+      "SAN14",
+      "三国志14PK",
+      "威力加强版",
+      "三国志14威力加强版",
+      "兵站",
+      "断粮",
+      "补给线",
+      "占地",
+      "内政与战争"
+    ],
+    "mechanics": [
+      "命令书分配",
+      "按旬同步推进",
+      "占领府与土地",
+      "阵形与机动",
+      "切断兵站"
+    ],
+    "sourceLabel": "光荣特库摩 · 《三國志 14》兵站与阵形",
+    "sourceUrl": "https://www.gamecity.com.tw/sangokushi14/system-battle.html",
+    "url": "https://store.steampowered.com/app/872410/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "每旬先花命令书安排人手，给部队指定目标，再看各方同时推进十天。夺下区域中心的「府」可以获得当地收入。沿途占领的土地还要连回出征地，敌人一旦截断最后一条通路，前线部队就会掉士气。",
+    "lesson": "顺着最强那支敌军往回看。若留给它运粮的路只剩一格宽，你就有理由让正面部队原地多撑一旬，把最快的一队送去抢那块看起来空无一物的地。",
+    "criticNote": {
+      "label": "4Gamer · 徳岡正肇试玩《三國志 14》发售前版本",
+      "url": "https://www.4gamer.net/games/472/G047208/20191224078/",
+      "text": "徳岡正肇在发售前试玩时提醒，月初会收到钱粮，紧接着两旬的赤字容易让人误判。他建议查各城整月收支。开局粮食亏得太快，可能是派去占地的人太多，也可能值得先赔一点粮，换一片新地盘。"
+    },
+    "designNote": {
+      "title": "前线还在赢，为什么该先回头看路？",
+      "sections": [
+        {
+          "heading": "拿下府，给下一旬留下人手",
+          "text": "攻占府后，这片区域可以给你带来收入。派哪位武将负责开发，还要花本旬的命令书。试着在下令结束前再扫一遍新占的地方，看看哪些已变成自己的颜色，却还没安排人打理。",
+          "sources": [
+            {
+              "label": "光荣特库摩 · 《三国志14》官方指南，攻略的诀窍",
+              "url": "https://www.gamecity.com.tw/manual/sangokushi14/sc/7200.html"
+            },
+            {
+              "label": "4Gamer · 徳岡正肇试玩《三國志 14》发售前版本",
+              "url": "https://www.4gamer.net/games/472/G047208/20191224078/"
+            },
+            {
+              "label": "光荣特库摩 · 《三國志 14》兵站与阵形",
+              "url": "https://www.gamecity.com.tw/sangokushi14/system-battle.html"
+            }
+          ]
+        },
+        {
+          "heading": "开路和铺宽道路是两件事",
+          "text": "阵形和兵力会影响队伍经过时能占多少地。鹤翼能铺开较宽的地带，机动见长的锥行则适合绕后。直奔目标抢到的几天，可能得靠另一支队伍跟上来拓宽后路才能保住。",
+          "sources": [
+            {
+              "label": "光荣特库摩 · 《三國志 14》兵站与阵形",
+              "url": "https://www.gamecity.com.tw/sangokushi14/system-battle.html"
+            }
+          ]
+        },
+        {
+          "heading": "要切的是最后一条路",
+          "text": "补给要靠己方控制的土地连回出征地。切断一条近路，敌人仍有机会从另一侧绕回去。等到所有通路都被截断，对面才会受士气下降、状态异常等影响，此时再让正面部队反攻。",
+          "sources": [
+            {
+              "label": "光荣特库摩 · 《三國志 14》兵站与阵形",
+              "url": "https://www.gamecity.com.tw/sangokushi14/system-battle.html"
+            },
+            {
+              "label": "光荣特库摩 · 《三国志14》官方指南，阶段的流程",
+              "url": "https://www.gamecity.com.tw/manual/sangokushi14/sc/3200.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "领土不断变色时，怎样让人一眼看出哪一格关系到整支军队的补给？",
+      "impact": "只画一根最短路径会让玩家误以为踩上去就能断粮。把每一条备选路线都画出来，又会淹没小路、旗帜和部队。",
+      "test": "摆两张地图，一张只有一道关口，另一张多一条山间小路。点中敌军时勾亮仍与出征地相连的地块，让玩家先猜占哪一格会断粮，再对照结算结果。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后一盏灯",
+        "days": 1,
+        "keep": "只要还有一条通路，远处的目标就能得到补给。",
+        "change": "你要让山顶灯塔亮满六夜。风暴每晚吹断一段电线，白天只能补一格，可以提前铺第二条线。",
+        "build": "一张七乘七的方格图，标出电站、灯塔和下次风暴格。每晚从电站向四邻查找，能连到灯塔就亮灯。",
+        "playtest": "第四夜让风暴落在主线上，观察玩家会不会在此前两夜先修一条绕路。"
+      },
+      {
+        "title": "邮差和铺路车",
+        "days": 2,
+        "keep": "跑得快和占得宽分别交给两队。",
+        "change": "邮差每轮走三格，铺路车只走一格却能同时铺好两侧。沙尘每轮埋掉一段窄路，送到的包裹要连回邮局才算数。",
+        "build": "两枚棋子、三个村庄、八轮。点选各自的目的地后一起前进，用虚线提前显示沙尘落点，每轮末结算新送达的村庄。",
+        "playtest": "把第三个村庄移到侧边，看看玩家是否改派铺路车守在岔口，让邮差单独跑最后一段。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#71815B",
+        "#CCA55C",
+        "#4B7D95",
+        "#994A39"
+      ],
+      "styles": [
+        "东方美学",
+        "微缩景观",
+        "风格化 3D"
+      ],
+      "composition": "山地和河流保留自然色，蓝绿等势力颜色薄薄盖在地面。地名和武将头像悬在上方，路线点串从命令面板一路引向地图深处。",
+      "motion": "跟着一支队伍看它身后的颜色如何连成片。交战时先看火光和烟尘聚在哪里，再沿边界往回找，检查大军后方有没有被切开的窄口。",
+      "solo": "地形只画浅色等高线，归属色压到三成透明度。选中队伍时临时提亮能走通的地块，断开的一瞬只在缺口处跳一下警示色。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/872410/?l=schinese",
+      "sourceLabel": "Steam · 官方开发中版本实机图集",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/872410/ss_7169c2f687e1b11c094d5bd88a28538b3a8bdef1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/872410/ss_8ae4525403095f943ecd5a16e6aabcd2c3ce31fc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/872410/ss_097298785f2c188e46ecffda3278595ce41d8334.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/872410/ss_e938e931b8eb2dd5f7cc0d21c4db331be7aa3f15.1920x1080.jpg"
+      ],
+      "captions": [
+        "左侧展开命令，黄色路线点沿河岸延伸到地图上的部队",
+        "蓝绿交界处燃起火光，右上方是宛，武将头像沿战线排开",
+        "秋色树林环绕城门，蓝色通道旁的黑烟和火光标出交锋处",
+        "两岸夹出一条窄水道，红蓝船队交会，船尾拖出白色水纹"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/872410/ss_7169c2f687e1b11c094d5bd88a28538b3a8bdef1.1920x1080.jpg",
+    "tbsStudy": {
+      "group": "内政与战争",
+      "order": 6,
+      "edition": "十四代 · 占地扩张与兵站攻防",
+      "rule": "挑一支向前推进的部队，沿着它身后的地色追到出征地。哪一段最窄？如果对手抢走那一格，旁边还有没有另一条同色通路？"
+    },
+    "video": {
+      "id": "BV1e5411A7k1",
+      "url": "https://www.bilibili.com/video/BV1e5411A7k1/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "蜜语加盐",
+      "title": "部队快到城下了，身后那条窄路还有人守吗？",
+      "format": "西征武威 · 兵站争夺 · 实机",
+      "segment": {
+        "start": 115,
+        "end": 145,
+        "cue": "先认清右侧城池和进军路线。交战时顺着黄褐色地带往左看，镜头拉回后方时，找出夹在两段领地中间的异色地块。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 115,
+            "end": 124,
+            "label": "从军令画面切到山间通道"
+          },
+          {
+            "start": 124,
+            "end": 134,
+            "label": "部队在城前会合，关注背后的地色"
+          },
+          {
+            "start": 134,
+            "end": 145,
+            "label": "回看后方，跟着另一队兵找粮道缺口"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-heroes-of-might-and-magic-3",
+    "title": "英雄无敌3",
+    "titleEn": "Heroes of Might and Magic III: The Restoration of Erathia",
+    "year": 1999,
+    "releaseDate": "1999-02-28",
+    "yearNote": "按《埃拉西亚的光复》原版首发日收录。Steam 链接和画廊截图来自 2015 年的高清版。 实机选自《死亡阴影》的光辉岁月战役。",
+    "yearSourceUrl": "https://www.ubisoft.com/en-gb/games/heroes-of-might-and-magic-iii/editions/complete",
+    "genres": [
+      "策略",
+      "回合制策略 TBS"
+    ],
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "回合策略",
+      "英雄与军团",
+      "魔法门之英雄无敌3",
+      "魔法门之英雄无敌 III",
+      "英雄无敌三",
+      "英雄无敌 3",
+      "英三",
+      "埃拉西亚的光复",
+      "英雄无敌3高清版",
+      "Heroes of Might & Magic III",
+      "Heroes of Might and Magic 3",
+      "Heroes III",
+      "HoMM3",
+      "H3",
+      "奇幻",
+      "城镇建设",
+      "分兵骗反击"
+    ],
+    "mechanics": [
+      "按天规划行军",
+      "城镇每周添兵",
+      "分队承受反击",
+      "带着战损赶下一场"
+    ],
+    "sourceLabel": "Heroes III Wiki · 近战反击、次数与例外",
+    "sourceUrl": "https://staroceans.com/hero3/Retaliation",
+    "url": "https://store.steampowered.com/app/297000/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "英雄每天带兵走一段路，沿路拿资源、占矿、打守卫，城里造兵营、攒钱招兵。交战时一枚棋子代表整队生物，剩下多少就带多少去下一仗。等到新的一周，兵营里又会多一批可招的新兵。",
+    "lesson": "眼前两队敌人都能打赢，先打哪队？抢矿时骑兵若被反击打掉一半，后面的守桥人就难过了。再打一遍，拆出一只小兵先吃反击，也许今天就能过桥，明天还能顺路回城接兵。",
+    "criticNote": {
+      "label": "Linux Journal · J. Neil Doane 评《英雄无敌3》",
+      "url": "https://www.linuxjournal.com/article/4684",
+      "text": "Doane 举了个很具体的例子。周一把主力打光了，城里的新兵要下周才会再长出来。这几天还得靠手上的残兵挡住敌人。让他迟迟不肯关游戏的，正是再走几天就能完成的下一个小计划。"
+    },
+    "designNote": {
+      "title": "为什么值得为一场稳赢的仗重排队伍？",
+      "sections": [
+        {
+          "heading": "把下一仗摆在路边",
+          "text": "地图上能同时看见矿、守卫和更远的路口。先挑一个今天想赶到的地方，再看中间这场仗。即便胜负毫无悬念，打完还剩多少射手，依然会左右下一步往哪儿走。",
+          "sources": [
+            {
+              "label": "Linux Journal · J. Neil Doane 评《英雄无敌3》",
+              "url": "https://www.linuxjournal.com/article/4684"
+            }
+          ]
+        },
+        {
+          "heading": "用一只小兵换全队安全",
+          "text": "普通敌军一轮通常只能近战反击一次。让一支只有一只兵的小队先贴上去，吃掉那次反击，再让主力围上来。碰到能无限反击的皇家狮鹫，这招就失效了。",
+          "sources": [
+            {
+              "label": "Heroes III Wiki · 近战反击、次数与例外",
+              "url": "https://staroceans.com/hero3/Retaliation"
+            }
+          ]
+        },
+        {
+          "heading": "新兵在城里等，英雄却在前线",
+          "text": "新的一周会给城内兵营添库存，钱要另外付，英雄也得把人接走。早一天拿下矿能添收入，多走一天回城却可能让对手先过桥。试着从下一次补兵日倒推今天的路线。",
+          "sources": [
+            {
+              "label": "Heroes 3 Wiki · 每周兵源增长",
+              "url": "https://heroes.thelazy.net/index.php/Growth"
+            },
+            {
+              "label": "Linux Journal · J. Neil Doane 评《英雄无敌3》",
+              "url": "https://www.linuxjournal.com/article/4684"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让玩家在开打前就明白，少损失几名士兵能换来什么。",
+      "impact": "只在战斗结束时弹出胜利，很容易把惨胜也当成好结果。等主力在下一个路口打不过守卫，玩家可能已经忘了上一仗损失在哪。",
+      "test": "做两场相连的战斗，一版只显示本场伤亡，另一版同时显示下一座桥的守军。看玩家会不会为了留住射手，主动改第一场的出手顺序。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "替身先上",
+        "days": 1,
+        "keep": "设法消耗敌军一整队每轮仅有的一次反击。",
+        "change": "玩家能从自己任意一队拆出一个纸人，只活一轮。敌方有一个每轮反击一次的卫兵和一个会连续反击的卫兵。",
+        "build": "用六个相邻格、三个兵力数字和反击标记。点队伍再点目标，三轮内夺旗，按剩余总人数计分。",
+        "playtest": "交换两个卫兵的位置，观察第二局玩家会不会先查反击标记再拆队。"
+      },
+      {
+        "title": "赶上周一的船",
+        "days": 2,
+        "keep": "把战损带到下一站，让补给日影响走哪条路。",
+        "change": "只有一艘船每七天靠岸。玩家要在它离港前，带尽可能多的队员从山里赶回码头。",
+        "build": "画八个路口和两条岔道，短路有守卫，长路能捡补给。点相邻路口走一天，交战时二选一，损兵硬闯或耗一天绕行。",
+        "playtest": "给同一张地图多一天时间，看玩家是否从硬闯改成绕路，最后多带回几个人。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#365232",
+        "#C69F58",
+        "#782026",
+        "#81756B"
+      ],
+      "composition": "冒险图把路口、矿点和城池都画成小模型，灰路从大片绿地里穿过。进城后视角贴近屋顶，到了战场又把地面压成横向舞台，每队脚边只留一小块人数牌。",
+      "motion": "先在大图上沿石路找城门，再看进城后底部的两排兵格。战斗里同一组兵换成侧面造型，受击后把目光落回脚边，就能读到真正付出的代价。",
+      "solo": "画一段分岔路、一座城、三种轮廓差异大的小兵。地图和战场复用同一面阵营旗，把人数牌从草地拖到深色泥地上检查对比度。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/297000/?l=schinese",
+      "sourceLabel": "Steam · 实机图集",
+      "styles": [
+        "复古艺术",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297000/ss_548367faf1cfa549c88585cb9b01f13b05b05ab7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297000/ss_d2717ddb45b659475a035862804e4de6a2ddc528.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297000/ss_06b7cd77b34ac524c79ba5633de6b279eb434b9d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297000/ss_12d48a38009033b68dce541a8a41438590b3d354.1920x1080.jpg"
+      ],
+      "captions": [
+        "石路绕过河湾，黑色城堡立在岔口上方，右上角是整张地图的缩影",
+        "墓园的灰色尖塔层层叠起，下方两排兵格铺在红色面板上",
+        "护城河和塔楼把攻守双方隔开，城外左侧立着攻城器械",
+        "两道岩脊夹出通道，火焰人形与双翼巨兽在上方交锋"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297000/ss_548367faf1cfa549c88585cb9b01f13b05b05ab7.1920x1080.jpg",
+    "tbsStudy": {
+      "group": "英雄与军团",
+      "order": 7,
+      "edition": "三代 · 攻城与飞行",
+      "rule": "城内城外各挑一支部队。下次轮到它们行动时，哪些兵要先过城门，哪些可以直接选墙后的目标？"
+    },
+    "video": {
+      "id": "BV1X84y1J7ip",
+      "url": "https://www.bilibili.com/video/BV1X84y1J7ip/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "真真2333",
+      "title": "城门还隔在中间，哪一队能先打到墙内？",
+      "format": "光辉岁月 · 黑魔剑攻城战 · 实机",
+      "segment": {
+        "start": 5024,
+        "end": 5054,
+        "cue": "画面左边的巨兽靠近金色飞行兵，右侧守军还在墙内。留意六角格亮起的位置，再看这支金色部队下一次出现在哪一边。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 5024,
+            "end": 5034,
+            "label": "看城外的移动格和两边兵数"
+          },
+          {
+            "start": 5034,
+            "end": 5044,
+            "label": "巨兽接近左方，城内部队重新站位"
+          },
+          {
+            "start": 5044,
+            "end": 5054,
+            "label": "金色飞行兵越墙，英雄打开魔法书"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-heroes-of-might-and-magic-5",
+    "title": "英雄无敌5",
+    "titleEn": "Heroes of Might and Magic V",
+    "year": 2006,
+    "releaseDate": "2006-05-16",
+    "yearNote": "按育碧官网列出的《英雄无敌5》本篇发行日收录。Steam 页面显示的是后来的上架时间。 实机选用《东方部落》3.1 版。",
+    "yearSourceUrl": "https://www.ubisoft.com/en-us/games/heroes-of-might-and-magic-v",
+    "genres": [
+      "策略",
+      "回合制策略 TBS"
+    ],
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "回合策略",
+      "英雄与军团",
+      "魔法门之英雄无敌5",
+      "魔法门之英雄无敌 V",
+      "英雄无敌五",
+      "英雄无敌 5",
+      "英五",
+      "Heroes of Might & Magic V",
+      "Heroes of Might and Magic 5",
+      "Heroes V",
+      "HoMM5",
+      "H5",
+      "奇幻",
+      "主动性",
+      "行动条",
+      "ATB",
+      "等待"
+    ],
+    "mechanics": [
+      "英雄领军探索",
+      "按主动性排队",
+      "等待半个行动周期",
+      "施法改变先后手"
+    ],
+    "sourceLabel": "育碧 ·《英雄无敌5》英文手册第 27–29 页",
+    "sourceUrl": "https://www.mogelpower.de/manuals/HOMM5_Englisch_Manual.pdf",
+    "url": "https://store.steampowered.com/app/15170/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "大地图上带兵探路、收资源、经营城镇，进战场后，英雄、部队和战争机器一起排进屏幕下方的行动条。主动性高的部队更快轮到下一次行动，同一队甚至会在队列里出现两次。",
+    "lesson": "敌军就快贴到射手脸上，英雄现在能出手。直接攻击能打掉几个敌人，减速却可能把它排到射手后面，让全队多射一轮。看两个头像能不能换位，就知道这次施法值不值。",
+    "criticNote": {
+      "label": "Hooked Gamers · Sergio Brinkhuis 评《英雄无敌5》",
+      "url": "https://www.hookedgamers.com/pc/heroes_of_might__magic_v/review/article-72-2.html",
+      "text": "Brinkhuis 注意到，带有减速效果的攻击会把对手的头像向后推。玩家能亲眼看见下一步由谁接手。他还特别提到，站在队伍后方的骑士也能亲自冲上去砍敌人。"
+    },
+    "designNote": {
+      "title": "为什么减速有时比直接造成伤害更划算？",
+      "sections": [
+        {
+          "heading": "看头像之间隔了几个人",
+          "text": "在下方找同一队的两次行动，再数其间敌人能出手几次。主动性管的是多久轮到它。即使一次挪不了几格，只要更快再动，也能先抢到路口。",
+          "sources": [
+            {
+              "label": "育碧 ·《英雄无敌5》英文手册第 27–29 页",
+              "url": "https://www.mogelpower.de/manuals/HOMM5_Englisch_Manual.pdf"
+            },
+            {
+              "label": "HeroesWorld · 主动性与行动周期",
+              "url": "https://heroesworld.net/topic/1184/manuals-atb-scale/"
+            }
+          ]
+        },
+        {
+          "heading": "把英雄的一次行动花在队友身上",
+          "text": "轮到英雄时，可以直接攻击，也能施法。若咒语让敌方近战排到己方射手之后，下一箭就有机会削弱冲上来的整队人。若前后顺序没变，同一招的眼前收益就小得多。",
+          "sources": [
+            {
+              "label": "育碧 ·《英雄无敌5》英文手册第 27–29 页",
+              "url": "https://www.mogelpower.de/manuals/HOMM5_Englisch_Manual.pdf"
+            },
+            {
+              "label": "Hooked Gamers · Sergio Brinkhuis 评《英雄无敌5》",
+              "url": "https://www.hookedgamers.com/pc/heroes_of_might__magic_v/review/article-72-2.html"
+            }
+          ]
+        },
+        {
+          "heading": "等一等，换对方先走",
+          "text": "普通等待把下次行动推迟约半个周期，防御则能提高防御力。眼下差一格打不到时，可以先等对方走进来。若对方等来的却是第二轮齐射，原地防御可能更合算。",
+          "sources": [
+            {
+              "label": "育碧 ·《英雄无敌5》英文手册第 27–29 页",
+              "url": "https://www.mogelpower.de/manuals/HOMM5_Englisch_Manual.pdf"
+            },
+            {
+              "label": "HeroesWorld · 等待在行动条上的位置",
+              "url": "https://heroesworld.net/topic/1184/manuals-atb-scale/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让玩家在确认技能前，看懂施法后谁先行动。",
+      "impact": "同一个头像可能排进队列两次。只让图标一闪就跳到新位置，玩家会误以为刚才那队被跳过了，也难说清为什么这次减速救下射手。",
+      "test": "固定一场守桥战。第一版只显示主动性增减，第二版在按住法术时预演头像换位。松手确认前，请玩家指出射手和追兵谁先动，再看实际选择。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "插队救援",
+        "days": 1,
+        "keep": "用一次施法改变两队行动的先后顺序。",
+        "change": "一名救护员和两只机械犬争抢地上的电池。每次轮到调度员，只能让一只机械犬后退两个行动位，或给救护员一面盾。",
+        "build": "画五格跑道和六个未来头像，单位每次自动走一格。点头像预览新顺序，松手确认，护送救护员跑完三段。",
+        "playtest": "把最前面的机械犬向后挪一个行动位，看玩家能否发现这回不用再花减速。"
+      },
+      {
+        "title": "等它扑空",
+        "days": 2,
+        "keep": "等待只消耗半个行动周期。",
+        "change": "面对一只会蓄力扑击的兽，玩家只会突刺、防御和等一等。突刺命中正在蓄力的对手就能打断它。",
+        "build": "用一条七格走廊和两枚棋子。怪物靠近、蓄力、扑击循环，画出接下来四次行动，连续打断三次通关。",
+        "playtest": "只调怪物靠近后多久扑击，观察玩家会在什么距离放弃抢攻，先等半拍。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#8E301B",
+        "#EEB253",
+        "#415632",
+        "#A8DBE5"
+      ],
+      "composition": "尖塔、披风和翅膀把不同兵种的轮廓撑开。近景用火光或一道白光照亮交手点，画面下沿的头像条仍能把视线带回整场战斗。",
+      "motion": "轮到某队时先记住左下的大头像。镜头贴近冲锋、光效盖住模型时，再去看右边紧跟着的头像，就能提前想下一步该做什么。",
+      "solo": "只做两个侧面剪影和一条头像队列。攻击时让镜头轻轻推近，底栏保持不动，试试玩家能否一边看命中，一边预判下一手。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/15170/?l=schinese",
+      "sourceLabel": "图 1、2 · Steam 实机图集",
+      "sourceExtra": {
+        "label": "图 3、4 · GOG 五代合集实机图集",
+        "url": "https://www.gog.com/en/game/heroes_of_might_and_magic_5_bundle"
+      },
+      "styles": [
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15170/0000004212.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15170/0000004211.1920x1080.jpg",
+        "https://images.gog-statics.com/7fcb6ec57b1a5343eb2306d4305860d44e7bafc09f1b5dad1be0bb959d07635c.jpg",
+        "https://images.gog-statics.com/6f0655a3d956be7d35dec0870a8ada6904058d8088b5515639405c4458aaa36b.jpg"
+      ],
+      "captions": [
+        "火红天幕下，骑手沿石路靠近被岩浆围住的黑塔",
+        "草地上白翼展开，斜射的亮光与扬尘勾出前排人影",
+        "狮鹫与黑红战马在白光中交锋，底栏仍排着双方的行动头像",
+        "洞窟里的披甲骑手高高扬起前蹄，当前行动单位的头像放大在左下角"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15170/0000004212.1920x1080.jpg",
+    "tbsStudy": {
+      "group": "英雄与军团",
+      "order": 8,
+      "edition": "五代 · 主动性与行动条",
+      "rule": "先认左下角的大头像，再找紧跟在它后面的敌我两队。一次行动结束后，有谁提前了？如果能把其中一个敌人往后挪一位，你想让谁抢在它前面出手？"
+    },
+    "video": {
+      "id": "BV1nm4y157SL",
+      "url": "https://www.bilibili.com/video/BV1nm4y157SL/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "无尽の冬日",
+      "title": "射手隔着整张棋盘，谁先有机会出手？",
+      "format": "东方部落 3.1 · 地牢开荒 · 实机",
+      "segment": {
+        "start": 3217,
+        "end": 3247,
+        "cue": "先看右边第二队的数量从 10 变成多少。绿格亮起后跟住上方那队 4 个单位，再找左边弩车射出的亮线。下方的头像条会随每次行动更新。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 3217,
+            "end": 3226,
+            "label": "右侧第二队遭到远程打击"
+          },
+          {
+            "start": 3226,
+            "end": 3236,
+            "label": "绿色可走格亮起，左边弩车开火"
+          },
+          {
+            "start": 3236,
+            "end": 3247,
+            "label": "右上方近战接触，比较剩余兵数"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-kings-bounty-the-legend",
+    "title": "国王的恩赐：传奇",
+    "titleEn": "King's Bounty: The Legend",
+    "year": 2008,
+    "releaseDate": "2008-04-25",
+    "yearNote": "按发行商 1C 公告列出的俄语原版发售日收录。Steam 版后来上架，这里介绍 2008 年的《传奇》。",
+    "yearSourceUrl": "https://1c.ru/news/info.jsp?id=8344",
+    "genres": [
+      "策略",
+      "回合制策略 TBS",
+      "角色扮演"
+    ],
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "回合策略",
+      "英雄与军团",
+      "国王的恩赐",
+      "国王的恩赐传奇",
+      "国王的恩赐：骑士传奇",
+      "King’s Bounty: The Legend",
+      "Kings Bounty The Legend",
+      "KB:TL",
+      "KBTL",
+      "奇幻",
+      "战棋",
+      "领导力",
+      "愤怒之灵",
+      "即时探索",
+      "六角格"
+    ],
+    "mechanics": [
+      "骑马绕开追兵",
+      "领导力限制带兵数量",
+      "五队六角格作战",
+      "交锋积攒怒气"
+    ],
+    "sourceLabel": "GameWatcher · Bryan Brown 谈避战、领导力与六角格",
+    "sourceUrl": "https://www.gamewatcher.com/kings-bounty-the-legend/review",
+    "url": "https://store.steampowered.com/app/25900/?l=schinese",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "骑马在地图上实时探索，能停下来查看敌我强弱，也能带着追兵兜圈。撞上敌人，战斗切成六角格回合制。按领导力上限招兵，编成最多五队，安排站位，施法，再用交锋积攒的怒气召唤愤怒之灵。",
+    "lesson": "第一次过桥得躲开巡逻队，回来时你却会主动找它。中间只要多招到一批射手，或者找到能挡住路口的兵，原来危险的追逐就能变成一场有把握的战斗。熟悉的地形也能让人感觉到升级。",
+    "criticNote": {
+      "label": "RPGFan · Jerry Williams 评《国王的恩赐：传奇》",
+      "url": "https://www.rpgfan.com/review/kings-bounty-the-legend/",
+      "text": "Williams 觉得选五队兵看起来简单，真正的乐趣在于不同兵种能搭出许多组合。他尤其喜欢怒气带来的新选择，双方交手越多，可用的能力也跟着变化。"
+    },
+    "designNote": {
+      "title": "怎么让玩家主动回去找刚刚躲开的敌人？",
+      "sections": [
+        {
+          "heading": "在碰面前给一次判断机会",
+          "text": "暂停看敌我强弱，再看路边有没有足够的空地绕过去。被追上会开战，拉开距离又能甩掉追兵。于是玩家先在地图上解决了一个问题，今天到底要不要打这一仗？",
+          "sources": [
+            {
+              "label": "GameWatcher · Bryan Brown 谈避战、领导力与六角格",
+              "url": "https://www.gamewatcher.com/kings-bounty-the-legend/review"
+            },
+            {
+              "label": "Steam · 实时探索与回合战斗",
+              "url": "https://store.steampowered.com/app/25900/Kings_Bounty_The_Legend/"
+            }
+          ]
+        },
+        {
+          "heading": "五个位置要各有用处",
+          "text": "领导力提高能让同类士兵带得更多，可上场的位置仍然只有五个。留一队擅长卡路的兵，可能替后排争取多一轮射击。下次招兵先回想上一场，哪支队伍最缺人，哪支队伍始终没事做？",
+          "sources": [
+            {
+              "label": "GameWatcher · Bryan Brown 谈避战、领导力与六角格",
+              "url": "https://www.gamewatcher.com/kings-bounty-the-legend/review"
+            },
+            {
+              "label": "RPGFan · Jerry Williams 评《国王的恩赐：传奇》",
+              "url": "https://www.rpgfan.com/review/kings-bounty-the-legend/"
+            }
+          ]
+        },
+        {
+          "heading": "把交锋变成新的出手机会",
+          "text": "解锁愤怒之灵后，交手会累积怒气。现在就发动能力，可能在对方出手前清掉一队。再等一次交锋，也许够用更贵的招式，却要先承受眼前的损失。",
+          "sources": [
+            {
+              "label": "RPGFan · Jerry Williams 评《国王的恩赐：传奇》",
+              "url": "https://www.rpgfan.com/review/kings-bounty-the-legend/"
+            },
+            {
+              "label": "1C ·《传奇》的探险与战斗",
+              "url": "https://1c.ru/news/info.jsp?id=8344"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让玩家能辨认一场打不过的遭遇，也能记得以后来这里找谁。",
+      "impact": "若路窄到没有转身余地，强敌就像一道强制读档的墙。若甩掉敌人后什么也没留下，玩家又容易忘记这条支路。",
+      "test": "同一座桥放一支强敌，分别试狭窄直路和桥边多一块回旋空地的版本。记录第一次能否主动脱身，以及招完新兵后能否在没有任务箭头的情况下回来。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "绕过看门蟹",
+        "days": 2,
+        "keep": "实时选择接战时机，接触后切换成轮流走格。",
+        "change": "两只巨蟹在海滩巡逻，玩家能把它们引离巢穴，趁机捡到小螃蟹加入队伍，再回来争夺贝壳。",
+        "build": "画一条环路、两个岔口和一块七格战场。手指带队移动，碰面后停表，每回合点一格夹击或撤退。两分钟内带走三只贝壳。",
+        "playtest": "把第一只巨蟹的巡逻圈缩小，观察玩家还会不会尝试引走它，还是每次都直接开战。"
+      },
+      {
+        "title": "借力推箱",
+        "days": 1,
+        "keep": "交手积累资源，攒够就能改变局势。",
+        "change": "两队搬运工在栈桥上抢货。每次相撞积一点力气，花一点横移，攒三点才能把整排箱子推回去。",
+        "build": "画三条各五格的栈桥，敌人下一步用箭头标出。每回合点一队移动或放技能，十回合后数送上船的箱子。",
+        "playtest": "把整排推回的花费从三点改成两点，看玩家是否仍愿意花一点先救近处的箱子。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#558436",
+        "#E9C877",
+        "#1D6C9A",
+        "#BB5018"
+      ],
+      "composition": "城门、灯塔和路口都像沙盘上的标记。野外地图用亮路面衬出小小的骑手，切进战斗后，森林和岩壁退到边缘，把中间的地面让给六角格。",
+      "motion": "探索时先顺着道路看下一处地标。交锋后顺着地上的格线找站位，等火光散开，再读兵脚下红蓝两色的数字，确认哪几队真的受了伤。",
+      "solo": "用一套树、石头和泥地铺两张小图。探索图把树排成沿路的边界，战斗图让同一批树围住一块空地，比较切换时能否认出刚才走过的地段。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/25900/?l=schinese",
+      "sourceLabel": "Steam · 实机图集",
+      "styles": [
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25900/343e486c2ac4f28f84d9182f780b570cde1b4b22/ss_343e486c2ac4f28f84d9182f780b570cde1b4b22.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25900/945292f2ca3132e5d844e25519bd3c29456043b6/ss_945292f2ca3132e5d844e25519bd3c29456043b6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25900/74f5e25e8cf661ca9f966c5b3120cc962235df19/ss_74f5e25e8cf661ca9f966c5b3120cc962235df19.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25900/d35ced34de6039a07c18170e62548960141bd307/ss_d35ced34de6039a07c18170e62548960141bd307.1920x1080.jpg"
+      ],
+      "captions": [
+        "骑手停在丁字路口，前方石桥直通蓝顶城镇，下沿排着五支队伍",
+        "岸边的骑手望向几座沙岛，左侧是帆船，右侧是灯塔",
+        "林间道路铺开黄色六角格，交错的红蓝数字标着两边兵力",
+        "焦土地面上，右侧几支部队被同一团橙色火光照亮"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25900/343e486c2ac4f28f84d9182f780b570cde1b4b22/ss_343e486c2ac4f28f84d9182f780b570cde1b4b22.1920x1080.jpg",
+    "tbsStudy": {
+      "group": "英雄与军团",
+      "order": 9,
+      "edition": "传奇 · 矿坑接敌",
+      "rule": "试着在绿色箭头里挑一个能让后援绕过木料的位置。先手站进狭窄处后，会堵住哪一支友军？"
+    },
+    "video": {
+      "id": "BV1Q9ubz3E3q",
+      "url": "https://www.bilibili.com/video/BV1Q9ubz3E3q/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "清歌夜雨",
+      "title": "对面挤着这么多兵，哪一格真能站下去？",
+      "format": "圣骑士 · 矮人矿坑 · 实机",
+      "segment": {
+        "start": 2629,
+        "end": 2659,
+        "cue": "看右上角那团红色底圈，木料旁的绿色箭头圈出可落脚的位置。确认目标后，沿右边找倒下的蓝色单位，再看另一支队伍亮起时，哪些方向还可以接近。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 2629,
+            "end": 2638,
+            "label": "观察木料周围的绿色落脚点"
+          },
+          {
+            "start": 2638,
+            "end": 2646,
+            "label": "确认目标，右侧部队发生接触"
+          },
+          {
+            "start": 2646,
+            "end": 2659,
+            "label": "脚下亮圈切换，另一侧的单位接着出手"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-xcom-2",
+    "title": "幽浮2",
+    "titleEn": "XCOM 2",
+    "year": 2016,
+    "releaseDate": "2016-02-05",
+    "yearNote": "按 2K 公布的 PC 全球发售日收录，分析聚焦《幽浮2》本体的战术规则。 实机选自《天选者之战》。",
+    "yearSourceUrl": "https://ir.take2games.com/static-files/1bb67cd1-68c2-4fe7-acd4-5935d5419194#page=1",
+    "genres": [
+      "策略",
+      "回合制策略 TBS"
+    ],
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "幽浮 2",
+      "幽浮二",
+      "幽浮2",
+      "XCOM2",
+      "X-COM 2",
+      "外星人",
+      "战术小队",
+      "回合制战棋",
+      "警戒射击",
+      "侧翼包抄"
+    ],
+    "mechanics": [
+      "行动点",
+      "掩体方向",
+      "隐蔽伏击",
+      "限时目标"
+    ],
+    "sourceLabel": "Feral Interactive ·《幽浮2》战术手册",
+    "sourceUrl": "https://feralinteractive.com/en/manuals/xcom2/latest/steam/",
+    "url": "https://store.steampowered.com/app/268500/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "小队要在有限的回合里接近目标，利用掩体和射界消灭拦路的敌人。多数任务可以从隐蔽状态出发。先安排几个人警戒，再让一人打响第一枪，敌人跑向掩体的途中就可能挨到第二枪。",
+    "lesson": "看第一枪之前谁还没有行动。留下一名能移动的队员，第一枪打偏了就有人补位。全员提前警戒，火力可能更猛，却很难临时改掉射击目标。",
+    "criticNote": {
+      "label": "PC Gamer ·《幽浮2》评测",
+      "url": "https://www.pcgamer.com/xcom-2-review/",
+      "text": "PC Gamer 一边称赞隐蔽伏击的痛快，一边提到限时入侵终端和营救目标会逼着人冒险。给同一张图少两回合，原本值得绕的安全路线可能立刻变得太远。"
+    },
+    "designNote": {
+      "title": "第一枪打偏，谁还站得起来补救？",
+      "sections": [
+        {
+          "heading": "在蓝线内找一个好角度",
+          "text": "常规士兵每轮有两点行动。走到蓝线以内通常还剩一次行动，冲到黄线边缘就用光了。先看能打到谁，再看这面墙能挡住哪个方向的回击。",
+          "sources": [
+            {
+              "label": "Feral Interactive ·《幽浮2》战术手册",
+              "url": "https://feralinteractive.com/en/manuals/xcom2/latest/steam/"
+            }
+          ]
+        },
+        {
+          "heading": "让敌人自己跑进射界",
+          "text": "红眼图标标出容易暴露的位置。绕开它们，让队友在不同角度进入警戒。第一枪打破隐蔽后，敌人如果穿过队友的视线，就有机会触发警戒射击。",
+          "sources": [
+            {
+              "label": "Feral Interactive ·《幽浮2》战术手册",
+              "url": "https://feralinteractive.com/en/manuals/xcom2/latest/steam/"
+            },
+            {
+              "label": "PC Gamer ·《幽浮2》评测",
+              "url": "https://www.pcgamer.com/xcom-2-review/"
+            }
+          ]
+        },
+        {
+          "heading": "给坏运气留一手",
+          "text": "瞄准画面会列出命中率和预计伤害。再好的枪法也可能落空，任务倒计时却照常走。先想万一失手谁能补枪、谁能继续赶路，再决定由谁先打。",
+          "sources": [
+            {
+              "label": "Feral Interactive ·《幽浮2》战术手册",
+              "url": "https://feralinteractive.com/en/manuals/xcom2/latest/steam/"
+            },
+            {
+              "label": "PC Gamer ·《幽浮2》评测",
+              "url": "https://www.pcgamer.com/xcom-2-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同一堵墙对不同方向的敌人到底有没有用？",
+      "impact": "玩家看到盾牌就以为落点安全，忽略了街角另一侧的敌人。等到有人从侧面开火，已经没法用这回合的行动退回去。",
+      "test": "画一条丁字街，两名敌人分站两端。第一版只显示盾牌，第二版额外画出未被挡住的射线。让玩家在落子前指出谁还能瞄准自己。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "街角接力",
+        "days": 1,
+        "keep": "移动得越远，留给补救的行动越少。",
+        "change": "两名快递员要把一份包裹送过三道探照灯。每人两步，交接花一步，墙只能遮住一个方向。",
+        "build": "六乘六格街区、两个快递员、三盏固定转向的灯。五轮内送达，预览时画出照得到落点的灯。",
+        "playtest": "让一名试玩者先走最短路，下一次看他会不会主动停在拐角等队友。"
+      },
+      {
+        "title": "留一只网",
+        "days": 2,
+        "keep": "伏击前要分配自动触发与临时补救的机会。",
+        "change": "三名捕虫员抓两只逃跑的甲虫。提前架网会自动拦住第一只经过的虫，也可以留一人等路线揭晓再动。",
+        "build": "画两条交叉小径，三处架网点和两套逃跑路线。每轮公布甲虫起点，点一下吹哨放跑。",
+        "playtest": "统计两张网都扑向同一只虫的次数，看看玩家何时学会给第二条路留人。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#172334",
+        "#5B8B93",
+        "#D45144",
+        "#C1D79F"
+      ],
+      "styles": [
+        "写实风格",
+        "科幻写实",
+        "科幻工业"
+      ],
+      "composition": "战术俯视图里，树、汽车和矮石墙围出小块掩体。切近以后，蓝紫夜色托起头盔边缘和武器亮光，敌人的轮廓压在枪口前方。",
+      "motion": "选落点时读地上的警戒区和盾牌，举枪后视角降到肩头，命中数字移到下沿。对照两个视角，找出刚才挡在双方中间的障碍物。",
+      "solo": "先画三块有朝向的矮墙。俯视图选位置，确认时把射线尽头放大成一个小窗，保留同样的墙色和阵营色。",
+      "difficulty": "较难",
+      "source": "https://feralinteractive.com/en/manuals/xcom2/latest/steam/",
+      "sourceLabel": "图 1 · Feral 官方手册标注的战术画面",
+      "shotSources": [
+        {
+          "label": "图 2 至 4 · Steam 实机画廊",
+          "url": "https://store.steampowered.com/app/268500/"
+        }
+      ],
+      "shots": [
+        "https://feralinteractive.com/en/manuals/xcom2/latest/steam/game_screen.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268500/ss_50b987ea0074e44de58a9b4df87efb529cc8f625.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268500/ss_c42d24a1bd8a9d9d50cbda9772ca3aae5348ce0e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268500/ss_3aca7c3d18a0a99c49658fc939edd27235d17e5f.1920x1080.jpg"
+      ],
+      "captions": [
+        "手册用数字标出战斗界面，街边石块旁能看到红色侦测区",
+        "肩后视角对准蛇形敌人，底栏列出命中率和预计伤害",
+        "出发前的装备页把重型装甲和武器清单并列展示",
+        "蓝色全球地图上，行动地点和倒计时分布在不同区域"
+      ],
+      "realismNote": "街边小车和人行道给出了熟悉的尺度。敌方的长尾和发光武器一进入街道，哪一处能遮住身体就格外清楚。"
+    },
+    "image": "https://feralinteractive.com/en/manuals/xcom2/latest/steam/game_screen.jpg",
+    "tbsStudy": {
+      "order": 11,
+      "group": "战棋与战术",
+      "edition": "天选者之战 · 近战落点",
+      "rule": "暂时别看伤害数字。试着把行动前的车边掩体和攻击后的室内站位对比一下，这一击让谁多了攻击你的机会？"
+    },
+    "video": {
+      "id": "BV1MC4y1s7Ty",
+      "url": "https://www.bilibili.com/video/BV1MC4y1s7Ty/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "_Anii",
+      "title": "从车边冲进屋里，出手后要面对几个敌人？",
+      "format": "天选者之战 · 传奇铁人 · 实机",
+      "segment": {
+        "start": 550,
+        "end": 580,
+        "cue": "从白车旁边的队员开始，看光标在室内的几个目标之间移动。确认攻击后跟着镜头进屋，记住近战结束时，自己身边还有几条红色血条。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 550,
+            "end": 558,
+            "label": "观察车边掩体与室内距离"
+          },
+          {
+            "start": 558,
+            "end": 570,
+            "label": "目标预览在几名敌人之间切换"
+          },
+          {
+            "start": 570,
+            "end": 580,
+            "label": "队员冲入室内，近战落下后看站位"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-wargroove",
+    "title": "战律",
+    "titleEn": "Wargroove",
+    "year": 2019,
+    "releaseDate": "2019-02-01",
+    "yearNote": "收录 2019 年初代《战律》，兵种暴击条件以初代规则为准。",
+    "yearSourceUrl": "https://store.steampowered.com/app/607050/",
+    "genres": [
+      "策略",
+      "回合制策略 TBS"
+    ],
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "战律1",
+      "战律初代",
+      "戰律",
+      "战律一代",
+      "Wargroove 1",
+      "War Groove",
+      "像素战棋",
+      "回合制战棋",
+      "指挥官",
+      "村庄",
+      "兵种暴击"
+    ],
+    "mechanics": [
+      "占村征兵",
+      "相邻暴击",
+      "指挥官技能",
+      "据点攻防"
+    ],
+    "sourceLabel": "Chucklefish ·《战律》官网",
+    "sourceUrl": "https://wargroove.com/",
+    "url": "https://store.steampowered.com/app/607050/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "步兵占下村庄，村庄提供金币，兵营再把金币换成战力。每种部队都有自己的暴击条件。两名长矛兵并肩就能打出重击，弓箭手则要站在原地开弓。谁先走，会改变下一名友军的伤害。",
+    "lesson": "试着把同一轮的两道命令调换。先把同伴挪到位，长矛兵出手更重。反过来，先出手的长矛兵就少了加成。地图上的友军站位成了可以主动安排的暴击条件。",
+    "criticNote": {
+      "label": "PC Gamer ·《战律》评测",
+      "url": "https://www.pcgamer.com/wargroove-review/",
+      "text": "PC Gamer 提到，占领建筑带来的收入既能添兵也能补血，而最强的指挥官往往又是输赢的关键。把指挥官送上前线之前，值得算算这次救下一个兵，要把主帅暴露给几个人。"
+    },
+    "designNote": {
+      "title": "两名长矛兵，先动哪一个？",
+      "sections": [
+        {
+          "heading": "让第一步替第二步铺路",
+          "text": "先把一名长矛兵送到预定攻击位置的邻格。第二名长矛兵靠过来出手时，只要仍紧邻友方长矛兵就能暴击。哪怕第一名够不到敌人，也能为第二名创造伤害。",
+          "sources": [
+            {
+              "label": "战律 Wiki · 长矛兵",
+              "url": "https://wargroovewiki.com/Spearman"
+            }
+          ]
+        },
+        {
+          "heading": "换一个兵种，站法就变了",
+          "text": "弓箭手不移动直接攻击就能暴击，普通步兵要挨着己方指挥官。前一轮把弓手停在哪儿，下一轮让指挥官靠前几格，都会写进这次交手的结果。",
+          "sources": [
+            {
+              "label": "战律 Wiki · 弓箭手",
+              "url": "https://wargroovewiki.com/Archer"
+            },
+            {
+              "label": "战律 Wiki · 步兵",
+              "url": "https://wargroovewiki.com/Soldier"
+            }
+          ]
+        },
+        {
+          "heading": "把下一轮的兵也算上",
+          "text": "占下村庄可以获得收入，也能给附近部队提供补员机会。把一个步兵调去占村，这一轮前线少了人，后面几轮却可能多出一队增援。",
+          "sources": [
+            {
+              "label": "战律 Wiki · 村庄",
+              "url": "https://wargroovewiki.com/Village"
+            },
+            {
+              "label": "PC Gamer ·《战律》评测",
+              "url": "https://www.pcgamer.com/wargroove-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让第一次玩的人自己发现两个兵并肩的好处？",
+      "impact": "如果只在兵种说明里写条件，玩家看到一次高伤害时，很容易把它当作碰巧触发的幸运一击。",
+      "test": "给两名长矛兵和一个靶子。第一版只显示伤害，第二版在预览暴击时让提供加成的同伴也亮一下。换一张地图，看玩家能否再次主动摆出阵形。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "合拍鼓队",
+        "days": 1,
+        "keep": "先站好位置的同伴能加强下一次出手。",
+        "change": "三名鼓手轮流移动并敲鼓。身旁有同色鼓手时，鼓点能震碎两层冰。每人每轮只能动一次。",
+        "build": "画五乘五冰面、三枚鼓手和一排冰墙。三轮内开路，敲鼓时让相邻鼓面同时跳一下。",
+        "playtest": "让玩家把自己的第一轮顺序倒过来重放，问哪一下少震碎了一层冰。"
+      },
+      {
+        "title": "灯塔接班",
+        "days": 2,
+        "keep": "眼前争夺的据点会提供后续资源。",
+        "change": "每座亮起的灯塔每轮生产一格电。一名守灯人可以留守、点亮下一座，或者用电修复快熄灭的灯。",
+        "build": "一张五座灯塔相连的地图，两名守灯人，六轮来风预告。最后按亮灯总轮数计分。",
+        "playtest": "把第一阵风换到最远的灯塔，看玩家是否改变第一回合的分工。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#6E943D",
+        "#F1D18C",
+        "#BD3348",
+        "#4466AA"
+      ],
+      "styles": [
+        "像素艺术",
+        "复古艺术",
+        "卡通造型"
+      ],
+      "composition": "方格战场上，队伍用成片的红、黄和绿区分。沙地、林地和水面轮廓清楚，切入交战小窗后才放大兵种的动作细节。",
+      "motion": "先看大地图上两队隔了几格，再看交战小窗里攻击从哪一侧飞来。回到地图上，原来的相邻关系仍然容易找。",
+      "solo": "给棋子画同样大小的底座，靠帽子、枪尖和旗色分兵种。攻击时只放大碰面的两枚棋子。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/607050/",
+      "sourceLabel": "Steam ·《战律》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607050/ss_1c6b19b677aa872e6f3a7c4451076d630ca273d8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607050/ss_9f08dad8eb43f8b88ee53a0d5a7dd9f79dd845ba.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607050/ss_71e3e8395adecd013280c37e24d33197c3cb2223.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607050/ss_e457861ccc57d21b4ce6ee7a116bcfdab9b23cb9.1920x1080.jpg"
+      ],
+      "captions": [
+        "沙地湖边两军相遇，指挥官的行动菜单打开",
+        "兵营招募页列出骑兵的价格、克制关系和暴击条件",
+        "城墙内的十字路口挤着两队像素兵，右侧通道仍空着",
+        "交战窗口里红龙喷出火焰，双方地形在中线两侧分开"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607050/ss_1c6b19b677aa872e6f3a7c4451076d630ca273d8.1920x1080.jpg",
+    "tbsStudy": {
+      "order": 12,
+      "group": "战棋与战术",
+      "edition": "第八回合 · 桥头交锋",
+      "rule": "先记住开打前两个单位脚下的数字。回到地图时，看看哪边的战损更大。如果先换一队出手，对手还能还击多少？"
+    },
+    "video": {
+      "id": "BV1qb41167rz",
+      "url": "https://www.bilibili.com/video/BV1qb41167rz/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "次元游乐场",
+      "title": "打完这一仗，桥头还剩多少兵能继续打？",
+      "format": "Switch 版 · 第八回合 · 实机",
+      "segment": {
+        "start": 1598,
+        "end": 1628,
+        "cue": "先看上方两支红军依次待命，再盯下方桥左侧的蓝兵。切入横版交锋后看谁先出手，等镜头回到地图，用脚下数字核对战损。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 1598,
+            "end": 1609,
+            "label": "红军先沿上方道路往桥边靠"
+          },
+          {
+            "start": 1609,
+            "end": 1617,
+            "label": "选中下方交战的格子"
+          },
+          {
+            "start": 1617,
+            "end": 1628,
+            "label": "双方交锋，回到棋盘检查兵数"
+          }
+        ]
+      }
+    }
+  }
+]

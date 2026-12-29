@@ -113,11 +113,14 @@
     "year": 2018,
     "genres": [
       "策略",
+      "回合制策略 TBS",
       "模拟策略"
     ],
     "mechanics": [
       "敌方意图预告",
-      "位移解围"
+      "位移解围",
+      "地形击杀",
+      "保护电网"
     ],
     "designChallenge": {
       "focus": "机甲推动敌人时，要让玩家在放手前就看清，原先指向建筑的攻击最后会落在哪一格。",
@@ -126,8 +129,8 @@
     },
     "core": "敌虫先亮出攻击格，你再移动机甲。把敌虫推开一格，它的攻击便会沿新的位置落下，原本要被击中的建筑得以保全。",
     "lesson": "把下一步伤害摆到棋盘上，玩家能比较每个动作救下了什么。目标多过可用行动时，预告也不会让选择变得显然。",
-    "sourceLabel": "Subset Games · 机甲战术设计",
-    "sourceUrl": "https://www.subsetgames.com/itb.html",
+    "sourceLabel": "Subset Games · Steam 玩法说明",
+    "sourceUrl": "https://store.steampowered.com/app/590380/",
     "url": "https://store.steampowered.com/app/590380/",
     "prototypeIdeas": [
       {
@@ -137,21 +140,47 @@
         "build": "做一个五乘五棋盘、两辆可推动车、三个摊位和四轮固定落雷。",
         "playtest": "让人指出一次操作救下了哪个摊位，又把哪处风险留到了下一轮。",
         "days": 1
+      },
+      {
+        "title": "让路一格",
+        "days": 1,
+        "keep": "移动一个威胁，能同时改变两处危险。",
+        "change": "三辆送货车按箭头直行，你只能横移其中一辆，再放一个转向路锥。让它们都绕过夜市。",
+        "build": "画六乘六路口和三条固定车道，拖动车辆时预览路径，点一下同时发车。",
+        "playtest": "第一关把两辆车排在同一列，看看玩家能否在发车前说出哪辆车会先撞上摊位。"
       }
     ],
     "yearSourceUrl": "https://store.steampowered.com/app/590380/",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg?t=1755610784",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/ss_65dfc035810e3f4995de46f38884ff9664d7352e.1920x1080.jpg",
     "video": {
       "provider": "bilibili",
       "id": "BV1Rt4y1G7VD",
-      "title": "【Into the Breach】全队伍不公难度4岛完美通关（高级版内容全开启，不含秘密战队）",
+      "title": "只换一次位置，怎样让白甲虫在出手前消失？",
       "creator": "Luv_Cocoa",
       "url": "https://www.bilibili.com/video/BV1Rt4y1G7VD/",
       "segment": {
+        "start": 176,
+        "end": 206,
+        "cue": "先找右侧带红色攻击箭头的白甲虫，记住它与黑坑的相对位置。再看紫色选格，换位后原来的攻击线还在吗？最后核对敌方回合里谁还能行动。",
+        "basis": "visual",
         "method": "editor",
-        "start": 183,
-        "end": 203,
-        "cue": "找棋盘右边带红血条的白甲虫。机甲调换位置，把它挪到黑坑上方。甲虫落下，血条消失，连敌方回合都没等到。"
+        "moments": [
+          {
+            "start": 176,
+            "end": 187,
+            "label": "看白甲虫、攻击箭头和旁边的黑坑"
+          },
+          {
+            "start": 187,
+            "end": 197,
+            "label": "机甲换位，白甲虫掉进坑里"
+          },
+          {
+            "start": 197,
+            "end": 206,
+            "label": "敌方回合开始，检查剩下的威胁"
+          }
+        ]
       },
       "preview": {
         "provider": "steam",
@@ -165,7 +194,80 @@
           "cue": "敌人的攻击线和建筑、机甲的位置同时显示在小棋盘上。",
           "method": "official"
         }
-      }
+      },
+      "page": 1,
+      "format": "高级版 · 换位解围 · 实机"
+    },
+    "releaseDate": "2018-02-27",
+    "yearNote": "按原版 PC 首发日收录，实机来自开启高级版内容的对局。",
+    "tags": [
+      "TBS",
+      "回合制策略",
+      "陷陣之志",
+      "陷阵之志",
+      "Into the Breach",
+      "ITB",
+      "机甲战棋",
+      "战术解谜",
+      "回合制战棋",
+      "攻击顺序",
+      "推拉换位"
+    ],
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "criticNote": {
+      "label": "PC Gamer ·《陷阵之志》评测",
+      "url": "https://www.pcgamer.com/into-the-breach-review/",
+      "text": "PC Gamer 的作者举了一个救火车的例子。直接用电鞭会连车一起打坏，最后是先把一只虫拉近，再用石块从中间把两只虫推开。两次攻击都打空，火车和居民楼一起保住了。"
+    },
+    "designNote": {
+      "title": "还剩一台机甲，能同时救下两栋楼吗？",
+      "sections": [
+        {
+          "heading": "先数会挨打的建筑",
+          "text": "居民楼关系着整支小队的供电。先找出这一轮指向建筑的攻击，再看有没有一台机甲能同时改掉两条攻击线。只盯着敌人的剩余血量，很容易漏掉这种解法。",
+          "sources": [
+            {
+              "label": "Subset Games · Steam 玩法说明",
+              "url": "https://store.steampowered.com/app/590380/"
+            },
+            {
+              "label": "PC Gamer ·《陷阵之志》评测",
+              "url": "https://www.pcgamer.com/into-the-breach-review/"
+            }
+          ]
+        },
+        {
+          "heading": "沿新位置重画一次箭头",
+          "text": "有的敌虫会朝固定方向冲锋。把它向后拉一格，楼也许还在正前方。横着推开一格，原本的冲锋才会擦过楼角，甚至撞到同伴。",
+          "sources": [
+            {
+              "label": "PC Gamer ·《陷阵之志》评测",
+              "url": "https://www.pcgamer.com/into-the-breach-review/"
+            }
+          ]
+        },
+        {
+          "heading": "把地形算作一次出手",
+          "text": "看地面单位脚下有没有深坑，再确认它会不会飞。让一只不能飞的敌虫换到坑上，威胁会在敌方行动前消失，剩下的机甲就能去救别处。",
+          "sources": [
+            {
+              "label": "Luv_Cocoa · 换位实机",
+              "url": "https://www.bilibili.com/video/BV1Rt4y1G7VD/?t=183"
+            },
+            {
+              "label": "PC Gamer ·《陷阵之志》评测",
+              "url": "https://www.pcgamer.com/into-the-breach-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "tbsStudy": {
+      "order": 10,
+      "group": "战棋与战术",
+      "edition": "高级版 · 换位与地形",
+      "rule": "把黑坑想象成平地。照刚才的顺序走一遍，换位还能消掉这次攻击吗？"
     }
   },
   {

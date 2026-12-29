@@ -3590,7 +3590,22 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_aa383406a5f2979598b543d8f272d3ac145e357a.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_5dfcd65b611b35a9dc126335dca2d48ef8180106.1920x1080.jpg"
       ],
-      "realismNote": "同一块地格里的房屋、城墙和道路随时代改变。缩远后，还有哪些建筑形状能透露这座城发展到了哪一步？"
+      "realismNote": "同一块地格里的房屋、城墙和道路随时代改变。缩远后，还有哪些建筑形状能透露这座城发展到了哪一步？",
+      "palette": [
+        "#4B6338",
+        "#BF9C58",
+        "#376079",
+        "#A4432D"
+      ],
+      "composition": "白色六角线穿过海岸，红色国界绕着田地弯曲。山体高出地面，成排的小兵占着整格，队伍之间的空隙清晰可见。",
+      "motion": "交火时视线会跟着箭迹越过水面。停下来再看队形，射手和挨打的一方都还留在各自的格子里。",
+      "sourceLabel": "Steam ·《文明 V》实机画廊",
+      "captions": [
+        "山脉和海岸收窄了通路，几架攻城器械停在河边",
+        "两队士兵隔着小湖交火，白色箭迹划过水面",
+        "沿红色国界向东看，两座海滨城市之间铺着农田",
+        "外交画面里的华盛顿站在红帘和烛台之间"
+      ]
     },
     "ref-minecraft": {
       "styles": [
@@ -3953,6 +3968,21 @@
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/ss_7c76e0b49eba7bcead39c67a76d476b2dc590035.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/ss_49fb5028c628c95cca7ab220dc4716fa7d0db565.1920x1080.jpg",
         "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/ss_1e9fa92abeb5b180b465f8d65b111b1d3da44789.1920x1080.jpg"
+      ],
+      "palette": [
+        "#202331",
+        "#657368",
+        "#D2EAEE",
+        "#EF6045"
+      ],
+      "composition": "小棋盘悬在深色背景上，楼群紧挨着格线，预警色落在危险的格子里。雪地和深坑即使没有文字也能看出明暗差别。",
+      "motion": "推开敌人后，盯着旧落点上的预警怎样消失。下一次攻击会落在哪里，从那一小段位移就能读出来。",
+      "sourceLabel": "Steam ·《陷阵之志》实机画廊",
+      "captions": [
+        "冰河把楼群和敌虫分开，右侧几格亮起红色警报",
+        "红色斜线上依次标出数字，机甲和敌虫挤在同一排",
+        "白色雪地上，蓝色冰块、山峰和机甲把通路切成几段",
+        "自定义战队界面里，三架机甲与各自的武器并排列出"
       ]
     },
     "ref-celeste": {

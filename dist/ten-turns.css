@@ -1,0 +1,120 @@
+/* 十回合征服 */
+.mj-feature.tt-feature{background:linear-gradient(116deg,#95c957,#4f9a5c 30%,#194d47 62%,#102f39);box-shadow:inset 0 0 0 2px #244339}
+.tt-feature canvas{width:clamp(52px,24cqw,113px);flex:none}
+.tt-feature b{color:#fff8cb;text-shadow:0 3px #193439}
+.tt-feature small{color:#edffd9}
+.main:has(>.tt-game){min-height:0;padding:12px 0 24px;width:min(100% - 16px,clamp(356px,100svh - 385px,586px))}
+.tt-game{--night:#142f30;--paper:#fff8d2;--gold:#ffdb58;--mint:#90ecc3;line-height:1.28;font-variant-numeric:tabular-nums;user-select:none;-webkit-user-select:none}
+.tt-game button,.tt-game a{cursor:pointer;touch-action:manipulation;color:inherit;font-weight:800;-webkit-tap-highlight-color:transparent}
+.tt-menu,.tt-head,.tt-status,.tt-money,.tt-ap,.tt-shop button b,.tt-row,.tt-buttons{display:flex;gap:8px;align-items:center}
+.tt-menu{margin-bottom:8px;font-size:14px;color:#194b43}
+.tt-menu a{margin-right:auto;text-decoration:none}
+.tt-menu button{height:39px;padding:0 12px;border:1px solid #bfcbbc;border-radius:10px;background:#fffff8}
+.tt-shell,.tt-game dialog{background:radial-gradient(ellipse at 20% 0,#357569,transparent 62%),#153d39;color:var(--paper);border:3px solid var(--night);border-radius:20px;box-shadow:inset 0 3px #ffffff23,0 4px var(--night),0 16px 25px #16382e25}
+.tt-shell{padding:0 10px 12px}
+.tt-head{padding:9px 6px 5px;white-space:nowrap}
+.tt-head h1{color:var(--paper);font:1000 clamp(24px,7vw,34px)/1.2 system-ui,sans-serif;letter-spacing:-.055em;transform:skewX(-7deg);text-shadow:0 3px var(--night);margin:0 auto 0 0}
+.tt-head i{color:var(--gold);font-style:normal}
+.tt-head .tt-mode{color:#dcffe2;background:#ffffff0e;border-radius:8px;border:1px solid #c6ffed7d;font-size:13px;padding:6px 9px}
+.tt-count{font-size:16px}
+.tt-status{background:#0c2b28c4;margin:3px 0 10px;border-radius:10px;padding:6px 10px;box-shadow:0 1px #88ae9a66;font-size:15px;font-weight:750;white-space:nowrap}
+.tt-money{margin-right:auto;gap:6px;color:var(--gold)}
+.tt-money b{font-size:20px}
+.tt-money small{color:var(--mint);font-size:13px}
+.tt-money i,.tt-shop i{width:18px;height:18px;border:2px solid #fff090;border-radius:50%;background:#ffb615;box-shadow:0 2px #b8701b,inset 1px 2px #d78213}
+.tt-side{color:#96ebff}
+.tt-ap{gap:7px;padding-inline:3px}
+.tt-ap i{width:13px;height:13px;border:1px solid #668781;transform:rotate(45deg);border-radius:3px}
+.tt-ap i.on{border:2px solid #d8ffff;background:#36ceff;box-shadow:inset -3px -3px #008fcc,0 0 6px #4deaff8f}
+.tt-red .tt-side{color:#ffbb95}
+.tt-red .tt-ap i.on{background:#ff725b;border-color:#ffceb3;box-shadow:inset -3px -3px #b53129}
+.tt-field{position:relative;overflow:hidden;border-radius:12px;box-shadow:0 0 0 2px #e1bc6b,0 0 0 4px var(--night)}
+.tt-field canvas{display:block;aspect-ratio:1;width:100%}
+.tt-grid{position:absolute;inset:0;display:grid;grid-template:repeat(7,1fr)/repeat(7,1fr)}
+.tt-grid button{padding:0;border:0;border-radius:7px;background:transparent}
+.tt-grid button:focus-visible{outline:3px solid white;outline-offset:-4px}
+.tt-grid button:active,.tt-grid .tt-target:hover{background:#fff4}
+.tt-tip{font-size:14px;font-weight:720;text-align:center;min-height:42px;display:grid;place-items:center;padding:6px 0 3px}
+.tt-shop{display:grid;gap:7px;grid-template-columns:repeat(3,1fr)}
+.tt-shop button,.tt-game .tt-end,.tt-buttons button{border:2px solid var(--night);background:linear-gradient(#ffe97e,#ffc342);color:#452a1a;border-radius:11px;box-shadow:inset 0 2px #fff5ad,0 3px #ab671f,0 5px #102a2b}
+.tt-shop button{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;justify-items:center;min-width:0;padding:1px 4px 5px;background:linear-gradient(#fffade,#f3dfa5);box-shadow:inset 0 2px white,0 3px #af8948,0 5px #102a2b}
+.tt-shop canvas{width:min(100%,59px)}
+.tt-shop button b{grid-area:1/2;gap:4px;font-size:18px}
+.tt-shop i{width:14px;height:14px;outline:1px solid #9b631a}
+.tt-shop span{grid-column:1/3;font-size:15px;white-space:nowrap}
+.tt-shop small{font-size:12px;color:#705335}
+.tt-shop button.tt-poor{background:linear-gradient(#d2e4cf,#96b3aa);box-shadow:inset 0 2px #e1f3ec,0 3px #538076,0 5px #102a2b;color:#27443f}
+.tt-poor small{color:#375847}
+.tt-shop [aria-pressed=true]{box-shadow:inset 0 0 0 3px #fff4c0,0 3px #c66e1a,0 5px #102a2b;background:#ffd34e}
+.tt-row{margin-top:11px}
+.tt-undo{width:32%;border-radius:10px;border:1px solid #abd7be91;font-size:15px;min-height:43px;background:#ffffff0c}
+.tt-game button:disabled{opacity:.58;cursor:default}
+.tt-end,.tt-buttons button{flex:1;min-height:44px;font-size:17px}
+.tt-game .tt-end.tt-glow{box-shadow:inset 0 0 0 2px white,0 3px #995119,0 0 14px #ffdd4c78}
+.tt-buttons button:active,.tt-shop button:active,.tt-end:active{transform:translateY(3px);box-shadow:0 2px var(--night)}
+.tt-game dialog{padding:20px;width:min(94vw,430px);max-height:91svh}
+.tt-game dialog::backdrop{background:#0b282bc9}
+.tt-game dialog h2{color:var(--gold);margin:0 0 12px;font-size:24px}
+.tt-game dialog p{font-size:14px;line-height:1.57;margin:0 0 9px}
+.tt-game dialog b{color:var(--mint)}
+.tt-buttons{margin:16px 0 5px}
+.tt-buttons button{font-size:15px}
+.tt-buttons button+button{background:#f7ffe7;box-shadow:0 3px #75af9d}
+@media(max-width:650px),(max-height:890px){
+  .topbar:has(+.main>.tt-game),.main:has(>.tt-game)+.footer{display:none}
+  .main:has(>.tt-game){width:min(100% - 12px,clamp(294px,100svh - 293px,530px));padding:6px 0 12px}
+  .tt-menu{gap:5px;font-size:13px;margin-bottom:6px}
+  .tt-menu button{height:36px;padding:0 9px}
+  .tt-head{padding:7px 4px 4px}
+  .tt-count{font-size:15px}
+  .tt-status{font-size:14px;padding-block:5px}
+  .tt-tip{font-size:13px;min-height:38px}
+}
+@media(max-width:359px),(max-height:700px){
+  .main:has(>.tt-game){width:min(100% - 10px,clamp(275px,100svh - 246px,480px));padding:4px 0 8px}
+  .tt-shell{border-radius:15px;padding:0 7px 9px}
+  .tt-menu{font-size:12px;margin-bottom:4px;gap:4px}
+  .tt-menu button{height:32px;padding:0 7px}
+  .tt-head{padding:4px;gap:5px}
+  .tt-head h1{font-size:22px}
+  .tt-head .tt-mode,.tt-money small{font-size:12px}
+  .tt-head .tt-mode{padding:4px 6px}
+  .tt-count{font-size:13px}
+  .tt-money b{font-size:17px}
+  .tt-status{padding:4px 6px;margin:1px 0 7px;font-size:13px}
+  .tt-ap i{width:11px;height:11px}
+  .tt-tip{min-height:33px;font-size:12px}
+  .tt-shop{gap:4px}
+  .tt-shop button{padding:1px 2px 3px}
+  .tt-shop canvas{width:min(100%,45px)}
+  .tt-shop span{font-size:14px}
+  .tt-shop button b{font-size:16px}
+  .tt-row{margin-top:8px}
+  .tt-undo,.tt-end{min-height:37px;font-size:15px}
+  .tt-game dialog{padding:13px}
+  .tt-game dialog p{font-size:13px;line-height:1.45;margin-bottom:6px}
+}
+@media(orientation:landscape) and (min-width:550px) and (max-height:610px){
+  .main:has(>.tt-game){width:min(100% - 12px,calc(100svh + 195px));padding:4px 0 7px}
+  .tt-shell{display:grid;grid-template-columns:minmax(0,1fr) 231px;gap:6px 12px;padding:8px;align-items:center}
+  .tt-field{grid-row:1/6;grid-column:1}
+  .tt-head{padding:0}
+  .tt-head h1{font-size:18px}
+  .tt-count,.tt-head .tt-mode{font-size:12px}
+  .tt-status{margin:0;padding:4px 5px;font-size:12px;gap:4px}
+  .tt-money{gap:4px}
+  .tt-money small{font-size:11px}
+  .tt-ap{gap:5px}
+  .tt-tip{font-size:12px;min-height:34px;padding:0}
+  .tt-shop{grid-template-columns:1fr;gap:7px}
+  .tt-shop button{grid-template-columns:1fr 1.7fr 1fr;padding:0}
+  .tt-shop button b{grid-column:3}
+  .tt-shop span{grid-column:auto}
+  .tt-row{margin-top:2px}
+  .tt-undo{font-size:13px}
+}
+@media(orientation:landscape) and (max-height:359px){
+  .tt-shell{row-gap:3px}
+  .tt-shop canvas{width:35px}
+  .tt-tip{font-size:11px;min-height:28px}
+}
