@@ -116,6 +116,8 @@ def main():
         key = (v.get("id"), v.get("page", 1), v["segment"]["start"])
         assert key not in videos, g["id"]
         videos.add(key)
+    ideas = Counter(idea["title"] for g in entries for idea in g["prototypeIdeas"])
+    assert all(count == 1 for count in ideas.values()), [title for title, n in ideas.items() if n > 1]
     assert sorted(g["pickStudy"]["order"] for g in entries) == list(range(1, len(entries) + 1))
     print(f"{len(entries)} games / {len(groups)} groups / {len(videos)} clips / {len(frames)} images")
 
