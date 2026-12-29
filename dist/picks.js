@@ -1,0 +1,95 @@
+"use strict";
+
+const picksTag = "口碑精选";
+const pickQuestions = new Map(Object.entries({
+  "节奏与听觉": "把画面里最亮的部分遮住，试试用弯道、盒盖或弹幕的轮廓预测下一拍。哪种提示最容易跟上？",
+  "运动与技巧": "先猜车轮或球的落点，再回看它离地时的方向。你是从姿势、蓄力条，还是碰撞后的停顿读出力度的？",
+  "调查与推理": "同一个推断，分别用填词、翻译和出示证物来回答。哪种方式最能让你说清证据在哪？",
+  "恐怖与心理": "记住走廊里的一件东西、门外的声响或旁白的一句话。它下一次出现时，是什么让你不敢再照原样做？",
+  "工厂与编程": "沿着一份原料追到下一个工位。要是那里缺货，你会先挪传送带、检查运输船，还是改一拍指令？",
+  "城市与聚落": "先看一名居民、一座暖炉或一块地的邻居。为了让这里多运转一轮，你会先绕开哪一个瓶颈？"
+}));
+const pickOrders = new Map([
+  ["", "按玩法分组"], ["likes", "好评数最多"], ["ratio", "好评率最高"], ["new", "最近发行"]
+]);
+
+function pickFilters(params, genre) {
+  if (genre !== picksTag) return {};
+  const group = params.get("group"), sort = params.get("sort");
+  return {
+    group: pickQuestions.has(group) ? group : "",
+    sort: pickOrders.has(sort) ? sort : "",
+    likes: ["10000", "50000", "100000"].includes(params.get("likes")) ? params.get("likes") : ""
+  };
+}
+
+function pickOrder(sort, a, b) {
+  const x = a.reception, y = b.reception;
+  if (!x || !y) return Number(!!y) - Number(!!x);
+  const byLikes = y.positive - x.positive;
+  const byRatio = y.positive / y.count - x.positive / x.count;
+  if (sort === "ratio") return byRatio || byLikes;
+  if (sort === "likes") return byLikes || byRatio;
+  if (sort === "new") return (b.releaseDate || String(b.year)).localeCompare(a.releaseDate || String(a.year)) || byLikes;
+  return a.pickStudy.order - b.pickStudy.order;
+}
+
+function pickReception(game) {
+  const { label, positive, count, scope, source, date } = game.reception;
+  const row = element("div", "pick-reception");
+  const format = n => n.toLocaleString("zh-CN");
+  const rate = (positive * 100 / count).toFixed(1) + "%";
+  row.append(element("strong", "", rate + " 好评"), element("span", "", format(positive) + " / " + format(count) + " 条"));
+  const url = safeUrl(source);
+  if (url) {
+    const link = watchLink(url, "Steam · " + label, "查看《" + game.title + "》的 Steam 玩家评价");
+    link.title = date + " · " + scope + " · Steam 购买者";
+    row.append(link);
+  }
+  row.append(element("small", "", date.replaceAll("-",".") + " · " + scope + " · Steam 购买者"));
+  return row;
+}
+
+function pickNavigation(nav, filters) {
+  const pool = filteredLibrary({ ...filters, group: "" });
+  const counts = new Map();
+  for (const game of pool) {
+    const group = game.pickStudy?.group;
+    counts.set(group, (counts.get(group) || 0) + 1);
+  }
+  const groups = element("div", "race-groups pick-groups");
+  for (const group of ["", ...pickQuestions.keys()]) {
+    const n = group ? counts.get(group) || 0 : pool.length;
+    if (group && !n && group !== filters.group) continue;
+    const chip = element("a", "", (group || "全部") + " · " + n);
+    chip.href = libraryUrl({ ...filters, group });
+    if (group === filters.group) chip.setAttribute("aria-current", "page");
+    groups.append(chip);
+  }
+  const options = element("div", "pick-options");
+  function menu(key, label, pairs) {
+    const wrap = element("label");
+    const select = element("select");
+    for (const [value, title] of pairs) select.append(new Option(title, value));
+    select.value = filters[key] || "";
+    select.id = "pick-" + key;
+    select.addEventListener("change", () => {
+      const hash = libraryUrl({ ...libraryFilters(), [key]: select.value });
+      if (hash !== location.hash) history.pushState(null, "", hash);
+      refreshLibraryResults();
+      document.getElementById(select.id)?.focus({ preventScroll: true });
+    });
+    wrap.append(element("span", "", label), select);
+    options.append(wrap);
+  }
+  menu("sort", "排序", pickOrders);
+  menu("likes", "好评条数", [["","不限"],["10000","1 万以上"],["50000","5 万以上"],["100000","10 万以上"]]);
+  const gallery = element("a","race-launch", filters.view ? "返回口碑精选" : "查看专题画廊");
+  gallery.href = libraryUrl({ ...filters, view: filters.view ? "" : "art" });
+  const home = element("a","race-album","回到游戏库");
+  home.href = "#library";
+  options.append(gallery,home);
+  nav.setAttribute("aria-label","口碑精选分组与排序");
+  nav.replaceChildren(options, groups);
+  if (filters.group) nav.append(element("p","stealth-pair",pickQuestions.get(filters.group)));
+}

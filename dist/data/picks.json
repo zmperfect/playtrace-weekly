@@ -1,0 +1,1149 @@
+[
+  {
+    "id": "ref-a-dance-of-fire-and-ice",
+    "title": "冰与火之舞",
+    "titleEn": "A Dance of Fire and Ice",
+    "year": 2019,
+    "releaseDate": "2019-01-24",
+    "yearNote": "按 Steam 版发售日收录。",
+    "yearSourceUrl": "https://store.steampowered.com/app/977950/",
+    "genres": [
+      "节奏",
+      "休闲",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "ADOFAI",
+      "冰火之舞",
+      "音游",
+      "单键",
+      "角度",
+      "预读",
+      "校准",
+      "谱面编辑"
+    ],
+    "mechanics": [
+      "绕点换轴",
+      "弧长定拍",
+      "短句练习"
+    ],
+    "sourceLabel": "Steam ·《冰与火之舞》",
+    "sourceUrl": "https://store.steampowered.com/app/977950/",
+    "url": "https://store.steampowered.com/app/977950/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "红蓝双星里总有一颗停在格子上，另一颗绕它转。转到下一格时敲一下，落下的那颗就成了新的圆心。直路让手指打出等间隔，弯路让同一根手指忽快忽慢。",
+    "lesson": "看见前方有个直角，先猜下一拍该提前还是等一等。沿着旋转方向描一遍就会发现，外形相同的直角，有时只要转四分之一圈，有时却得转四分之三圈。于是读懂一小段路，手指就能提前排出那串快慢。",
+    "criticNote": {
+      "label": "Entertainium ·《冰与火之舞》评测",
+      "url": "https://entertainium.co/2022/02/13/a-dance-of-fire-and-ice/",
+      "text": "Entertainium 的作者提到，光听拍子有时仍会敲偏一点，第六个世界的一次镜头旋转尤其容易让他失去节奏。把画面转个角度，就能测试玩家记住的是旋律、路形，还是屏幕上的方向。"
+    },
+    "designNote": {
+      "title": "一个直角，怎么会有两种敲法？",
+      "sections": [
+        {
+          "heading": "把直线当尺子",
+          "text": "先选一段恒速直路。前后两格隔着圆心，星球转半圈就到下一格。连续几次换轴，手指自然会敲出一个稳定的间隔。记住这个间隔，后面的弯才有快慢可比。",
+          "sources": [
+            {
+              "label": "Steam ·《冰与火之舞》",
+              "url": "https://store.steampowered.com/app/977950/"
+            },
+            {
+              "label": "Entertainium ·《冰与火之舞》评测",
+              "url": "https://entertainium.co/2022/02/13/a-dance-of-fire-and-ice/"
+            }
+          ]
+        },
+        {
+          "heading": "顺着转向看弯道",
+          "text": "保持转速，想象星球从左边一格出发，下一格在上方。顺时针只用走过四分之一圈，逆时针却得经过下方和右方。动手前可以沿弧线画一下，预测哪一段会连敲。",
+          "sources": [
+            {
+              "label": "Steam ·《冰与火之舞》",
+              "url": "https://store.steampowered.com/app/977950/"
+            }
+          ]
+        },
+        {
+          "heading": "把最容易断的地方单独拿出来",
+          "text": "一个世界先用几段短路示范会遇到的形状，随后才让它们接成一首完整的曲子。观察每次失败究竟发生在形状内部，还是刚从上一个图形切过来时。后者需要练两段的接缝。",
+          "sources": [
+            {
+              "label": "Entertainium ·《冰与火之舞》评测",
+              "url": "https://entertainium.co/2022/02/13/a-dance-of-fire-and-ice/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "错的是按键时机，还是设备延迟？",
+      "impact": "如果轻敲总是偏早一点，玩家可能会努力改变已经正确的节奏。画面的拖尾会让真实落点更难分辨。",
+      "test": "先用十六个等间隔落点记录每次早晚，再加一道直角。如果整段都偏向一侧，先做延时校准。只有弯道集中出错时，再调整转向提示。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "灯塔换班",
+        "days": 1,
+        "keep": "用可见弧线提前读出时间间隔。",
+        "change": "灯塔按固定速度扫海面，光束照到小舟时点亮船灯。每点亮第三艘船，光束就反向，漏掉的小舟会在下一圈重来。",
+        "build": "画一个圆、一条射线、六个船点。用两种扇形标出判定范围，先做三十秒。",
+        "playtest": "在同一条航线上切换有无方向箭头，统计反向后第一艘船的点亮率。"
+      },
+      {
+        "title": "缝补匠的袖口",
+        "days": 2,
+        "keep": "短句练熟后，再把它们拼成一段。",
+        "change": "布条自动从针下穿过，点一下落一针。补丁的针眼有疏有密，失手时剪下出错的接缝单练，缝好再接回去。",
+        "build": "画三块各有四个针眼的布。记录相邻针眼距离，失败时只重放接缝前后各两针。",
+        "playtest": "让两个人分别练单块布和跨块接缝。回到整条袖口，观察哪种练习让接缝更少漏针。"
+      }
+    ],
+    "pickStudy": {
+      "group": "节奏与听觉",
+      "order": 1,
+      "edition": "用弯道读出下一拍",
+      "rule": "等速时找到两个直角。顺着旋转方向各画一段弧，哪一处应该比直路敲得更快？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.3,
+      "count": 80797,
+      "positive": 76170,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/977950/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#321C62",
+        "#FAFAFA",
+        "#38B5EC",
+        "#F53C42"
+      ],
+      "styles": [
+        "几何抽象",
+        "极简艺术",
+        "霓虹光效"
+      ],
+      "composition": "先看红蓝两个圆，再沿着浅色格子读路。紫色夜空里，粗链条、齿轮和王座能换掉整关的气氛，双星与下一格之间的那一点距离始终可以单独读出来。",
+      "motion": "用手指追随落下的球，看它何时停住并成为新的圆心。尾迹只需说清转向，下一格的边缘更值得保持锐利。",
+      "solo": "画两个圆和一块亮底方砖，先做直行、内弯、外弯三个小段。把背景压暗，等弯道看得懂了再加装饰。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/977950/",
+      "sourceLabel": "Steam ·《冰与火之舞》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977950/ss_5789377fe01b0f2daf0091b7fb3c3ec41f733c6e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977950/ss_703110d680fa21cff6278a9e64713f37ea5078b1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977950/ss_2d3ba4cae82f2f245d1f5901fa391b3b6126a157.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977950/ss_046d24aa7f7b9e1c1adab0255f94d8cad16ed992.1920x1080.jpg"
+      ],
+      "captions": [
+        "紫色星空下，红蓝双星落在白色轨道上，粗链条垂在一旁。",
+        "几块电视屏幕围住折线轨道，先找出双星要经过的拐角。",
+        "黑色齿轮之间架起红色斜阶，轨道边缘仍然清楚。",
+        "深紫色王座旁，轨道绕成一个六边形的环。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/977950/ss_5789377fe01b0f2daf0091b7fb3c3ec41f733c6e.1920x1080.jpg",
+    "video": {
+      "id": "BV16P4y1E7Ni",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV16P4y1E7Ni/",
+      "provider": "bilibili",
+      "creator": "Dangan2020",
+      "title": "直道上按得很稳，拐一级台阶时还该等半圈吗？",
+      "format": "世界 1 · 单键折线 · 实机",
+      "segment": {
+        "start": 98,
+        "end": 128,
+        "cue": "先在直路上跟着双球轮流落格。看到前面低了一格，别盯着判定字，先猜哪一次要早按。下一段改成上台阶，比较同样两个弯的先后。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 98,
+            "end": 103,
+            "label": "直线走格，找双球交接的时刻"
+          },
+          {
+            "start": 103,
+            "end": 117,
+            "label": "向下折一格，观察紧挨的两个转角"
+          },
+          {
+            "start": 117,
+            "end": 128,
+            "label": "沿台阶往上，再回到水平直路"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-melatonin",
+    "title": "褪黑素",
+    "titleEn": "Melatonin",
+    "year": 2022,
+    "releaseDate": "2022-12-15",
+    "yearNote": "按 Steam 版发售日收录。商店名为 Melatonin，《褪黑素》是常见中译名。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1585220/",
+    "genres": [
+      "节奏",
+      "休闲",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "Melatonin",
+      "节奏梦境",
+      "梦境节奏",
+      "音游",
+      "节奏天国",
+      "动画提示",
+      "手绘",
+      "节拍器"
+    ],
+    "mechanics": [
+      "看动作打拍",
+      "辅助提示开关",
+      "多关混搭"
+    ],
+    "sourceLabel": "Steam ·《褪黑素》",
+    "sourceUrl": "https://store.steampowered.com/app/1585220/",
+    "url": "https://store.steampowered.com/app/1585220/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "一场梦就是一个节奏小游戏。接住飞来的汉堡、给花浇水，每件事都用自己的动作提示你该在何时按键。练习时有节拍器和提示圈，进入计分关便可以试着只靠场景里的声音和动作完成它。",
+    "lesson": "拿接食物这一关做试验。第一次看食物离嘴还有多远，第二次把视线移向食物飞出来的地方。起手越清楚，玩家越能提前预备，正式得分时就有余力欣赏那个把食物接住的笑点。",
+    "criticNote": {
+      "label": "Nintendo Life ·《褪黑素》评测",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/melatonin",
+      "text": "Nintendo Life 的评测者觉得，有些动作缺少足够突出的声音提示。把节拍器和可视提示重新打开，顺手了很多，成功按中的乐趣也还在。给初学者留个开关，难关就值得多试几遍。"
+    },
+    "designNote": {
+      "title": "拿掉节拍提示圈，玩家还能跟上动作吗？",
+      "sections": [
+        {
+          "heading": "画出准备动作",
+          "text": "把一件事拆成准备、飞行、接住三步。食物还没碰到角色，飞行轨迹已经给出了落点和大致时间。在这个例子里，角色张嘴那一下负责兑现玩家的预期。",
+          "sources": [
+            {
+              "label": "Steam ·《褪黑素》",
+              "url": "https://store.steampowered.com/app/1585220/"
+            },
+            {
+              "label": "Nintendo World Report · 关卡与辅助选项",
+              "url": "https://nintendoworldreport.com/review/62472/melatonin-switch-review"
+            }
+          ]
+        },
+        {
+          "heading": "答错也要给出方向",
+          "text": "练习阶段可以放心试，落到计分阶段还有偏早、准确、偏晚的反馈。观察一次失误，看看下一次尝试时，玩家是可以有意识地等一下，还是只能换个速度碰碰运气。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《褪黑素》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/melatonin"
+            },
+            {
+              "label": "Nintendo World Report · 关卡与辅助选项",
+              "url": "https://nintendoworldreport.com/review/62472/melatonin-switch-review"
+            }
+          ]
+        },
+        {
+          "heading": "同一晚，换几次任务",
+          "text": "前四段各用一个梦教动作，再把熟悉的动作拼到同一关。回看第一次切换，留意角色、道具、声音中谁最先告诉你，刚才那种按法已经用完了。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《褪黑素》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/melatonin"
+            },
+            {
+              "label": "Nintendo World Report · 关卡与辅助选项",
+              "url": "https://nintendoworldreport.com/review/62472/melatonin-switch-review"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "拿掉辅助界面之后，玩家靠哪一帧预判？",
+      "impact": "场景动画太丰富时，真正提示时机的动作会被背景盖住。即使每帧都好看，连续失误后玩家还是会盯回提示圈。",
+      "test": "做同样的八次接物，先开提示圈，再关掉，最后只放前摇。让试玩者指出自己看的是哪处动作，记录关掉提示后有几次按键整体推迟。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "云朵熨衣铺",
+        "days": 1,
+        "keep": "让道具的准备动作承担节拍提示。",
+        "change": "云朵鼓起后吐出一件皱衣服。领口滑到熨斗下时按一下，蒸汽会把衣服吹成一朵干净的云。叠得越齐，天空越满。",
+        "build": "用一条横向传送带、两种衣服和三帧鼓胀动画做十二件订单。可切换落点标线。",
+        "playtest": "试玩第二轮关掉标线。如果大家在看云朵鼓起的动作，试着再改变一次传送带速度，测测能否跟上。"
+      },
+      {
+        "title": "深夜换乘站",
+        "days": 2,
+        "keep": "在熟悉几件事之后再快速切换。",
+        "change": "雨伞滴完水点一下收伞，车门亮灯时按住替人挡门。末班车进站时，两种事件挨着出现，留给乘客的时间越来越短。",
+        "build": "先各做四次单项提示，再做一段十六拍的交替练习。用伞尖水滴和门灯区分两类操作。",
+        "playtest": "比较混合关前后，第一次按住是否容易变成一次点按。在车门亮灯前多给一个准备动作，再试一次。"
+      }
+    ],
+    "pickStudy": {
+      "group": "节奏与听觉",
+      "order": 2,
+      "edition": "看场景动作接拍",
+      "rule": "暂时遮住判定字样，只看道具的起手动作猜按键时机。再听一次，哪一个声音最先告诉你该做准备？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 94.3,
+      "count": 7647,
+      "positive": 7209,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/1585220/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#F6CADC",
+        "#9C82BE",
+        "#5E4B81",
+        "#FBEBB3"
+      ],
+      "styles": [
+        "手绘插画",
+        "卡通造型"
+      ],
+      "composition": "粉色天空、卧室和抓娃娃机沿用相近的紫色轮廓线。每场梦只需换掉角色面前的主道具，餐盒、手机和飞碟各有不同的运动方向。",
+      "motion": "把视线从主角移到道具出现的位置，数一下从出现到接触角色，中间有几次能让手指提前准备的动作。",
+      "solo": "用深紫线条勾一个坐姿角色，画两种同色系道具。只让道具抛起、下落和落错位置时的表情动起来。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/1585220/",
+      "sourceLabel": "Steam ·《褪黑素》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1585220/ss_3d3dfb1e10ab6c6ae11e7f1002b89f3353344ca7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1585220/ss_e2b8065eb4f6ad6517f4a2358684fb7a0a61da1c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1585220/ss_f24cf6fe64fc644e0cccc9c0b1b5f1a900199d56.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1585220/ss_264c0320b771ea4d002f765dec9b60f9367368a6.1920x1080.jpg"
+      ],
+      "captions": [
+        "椅子悬在粉色天空里，打开的餐盒和食物朝角色飞来。",
+        "彩色手机在空中排成一串跳台，屏幕变成落脚点。",
+        "卧室变成射击场，角色举枪瞄准投影里的飞碟。",
+        "抓娃娃机的爪子悬在上方，先看它与下方玩偶的距离。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1585220/ss_3d3dfb1e10ab6c6ae11e7f1002b89f3353344ca7.1920x1080.jpg",
+    "video": {
+      "id": "BV1ev4y197n8",
+      "page": 3,
+      "url": "https://www.bilibili.com/video/BV1ev4y197n8/?p=3",
+      "provider": "bilibili",
+      "creator": "mfgujhgh",
+      "title": "云把人和餐盒挡住了，怎么还知道何时张嘴？",
+      "format": "第一晚 · 食物梦境计分关 · 实机",
+      "segment": {
+        "start": 46,
+        "end": 76,
+        "cue": "云团从两者之间飘过，右边偶尔还能看见飞盒一角。留意左侧的计量条，它会在遮挡中继续上升。等云散了，比较盒盖弹起和食物到嘴的先后。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 46,
+            "end": 57,
+            "label": "遮住角色时看左侧计量条"
+          },
+          {
+            "start": 57,
+            "end": 66,
+            "label": "云层退开，找到右边拍翅膀的餐盒"
+          },
+          {
+            "start": 66,
+            "end": 76,
+            "label": "盒盖连续开合，观察抛出和接住的间隔"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-just-shapes-and-beats",
+    "title": "形状节奏",
+    "titleEn": "Just Shapes & Beats",
+    "year": 2018,
+    "releaseDate": "2018-05-31",
+    "yearNote": "按 Steam 版发售日收录。商店名为 Just Shapes & Beats，中文也常叫《形状与节拍》。",
+    "yearSourceUrl": "https://store.steampowered.com/app/531510/",
+    "genres": [
+      "节奏",
+      "动作",
+      "社交协作",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "JSAB",
+      "形状与节拍",
+      "几何节奏",
+      "音游",
+      "弹幕",
+      "闪避",
+      "救援",
+      "双人合作",
+      "多人派对"
+    ],
+    "mechanics": [
+      "轮廓预警",
+      "冲刺穿越",
+      "碰触救援"
+    ],
+    "sourceLabel": "Steam ·《形状节奏》",
+    "sourceUrl": "https://store.steampowered.com/app/531510/",
+    "url": "https://store.steampowered.com/app/531510/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "操纵一个小图形在音乐驱动的弹幕里活到终点。粉色轮廓会变成有伤害的实心障碍，可以提早走出危险区，也能在最后关头冲过去。多人时还要追上快飘出屏幕的队友，把他救回来。",
+    "lesson": "留意一堵粉墙横过屏幕的瞬间。离墙近的人可以迎着它冲，离得远的人还有时间往侧面绕。同一次重拍留下了两种选择，音乐负责约定危险何时发生，玩家自己决定要去哪里。",
+    "criticNote": {
+      "label": "Nintendo Life ·《形状节奏》评测",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/just_shapes_and_beats",
+      "text": "Nintendo Life 的评测者喜欢合作过难关时的成就感，也提到画面繁忙时，小屏幕上很容易看丢自己的图形。救人需要先找到自己和同伴，形状辨识度直接影响合作能否成立。"
+    },
+    "designNote": {
+      "title": "只给移动和冲刺，怎样让玩家愿意迎着危险走？",
+      "sections": [
+        {
+          "heading": "先看轮廓圈住了哪块地",
+          "text": "有的攻击先勾出一条线，有的先留下整块阴影。在轮廓出现时暂停，指着屏幕挑一块安全区。再往下看它变实的那一下，刚才的判断是否成立？",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《形状节奏》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/just_shapes_and_beats"
+            }
+          ]
+        },
+        {
+          "heading": "迎面冲比顺着跑更快脱身",
+          "text": "冲刺会给很短的无敌时间。面对移动障碍时，同向逃跑可能仍然留在伤害范围里，迎面穿过反而更快脱离。动画结束时的落点决定了这一步值不值。",
+          "sources": [
+            {
+              "label": "Steam ·《形状节奏》",
+              "url": "https://store.steampowered.com/app/531510/"
+            },
+            {
+              "label": "Nintendo Life ·《形状节奏》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/just_shapes_and_beats"
+            }
+          ]
+        },
+        {
+          "heading": "倒下的队友还在移动",
+          "text": "合作时，碰到尚未飘出画面的同伴就能把他救回。原本只用躲好的玩家，多了一条带时限的路线。先在安全区等半拍，还是马上穿过下一道墙，取决于同伴离边缘还有多远。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《形状节奏》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/just_shapes_and_beats"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "一眼能分清预告、伤害和可救的队友吗？",
+      "impact": "整屏都有东西在动时，若预告和实弹只差一点明暗，玩家会对尚未生效的危险提前交掉冲刺。队友的救援标记也可能被挡住。",
+      "test": "做一段有两道交叉墙的八拍循环。第二版在预警区加条纹、给队友套一个带缺口的外圈。缩到手机宽度，统计提前冲刺次数和成功救援次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "潮汐邮差",
+        "days": 1,
+        "keep": "预警给出方向，短暂冲刺允许逆流而上。",
+        "change": "潮水从一边漫过来，信件会被冲向海面。点屏幕让邮差冲到指定位置，一趟最多能带回两封信，进了灯塔才算送到。",
+        "build": "用一块矩形海滩和三种水线。浪来之前先画泡沫，角色按固定距离冲出，落点短暂亮起。",
+        "playtest": "第一局先放灯塔附近的信，再把一封放到迎浪方向。看看玩家多久会主动向浪头冲。"
+      },
+      {
+        "title": "拖着尾巴的星",
+        "days": 2,
+        "keep": "救人会改变下一次躲避的路线。",
+        "change": "每救回一颗漂走的小星星，身后就多一截跟随的尾巴。主角能穿墙，尾巴只能沿着留下的空隙跟过来。碰到出口时保住几颗就得几分。",
+        "build": "记录最近两秒的移动轨迹，让跟随点依次延迟。每十秒在不同边缘生成一颗星，做三轮即可。",
+        "playtest": "比较救一颗和救四颗时的路线。如果人越多反而只敢停在角落，缩短跟随间隔再试。"
+      }
+    ],
+    "pickStudy": {
+      "group": "节奏与听觉",
+      "order": 3,
+      "edition": "跟着重拍穿过弹幕",
+      "rule": "在一片轮廓刚出现时停一下，先选一个落点，再看玩家是绕开、等它走过，还是迎面冲过去。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.6,
+      "count": 24497,
+      "positive": 23912,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/531510/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#171322",
+        "#FF2E87",
+        "#79EFF8",
+        "#FF9EC4"
+      ],
+      "styles": [
+        "几何抽象",
+        "极简艺术",
+        "霓虹光效"
+      ],
+      "composition": "明亮的粉色大片占住黑底，冷色小图形和暗色空隙负责指路。看花瓣形的攻击，视线先被花心吸走，真正要找的是花瓣之间越来越窄的缝。",
+      "motion": "先记下半透明轮廓围住的地方，再看它何时实心、如何散开。哪怕只是几排直条，错开变实的时机就能让玩家连续换位置。",
+      "solo": "先用圆、矩形、扇形画三种威胁。每种都做出轮廓、实心、消散三个阶段，最后再给玩家加一条短尾迹。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/531510/",
+      "sourceLabel": "Steam ·《形状节奏》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/531510/ss_fbdbce675b47c8e48b5f44468159f57e2e3f04ba.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/531510/ss_39376fa4ef5f3b243341801b87877257c31f3d60.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/531510/ss_ac4192fa5c8c7b82cce66e1e7b93614fc381fba0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/531510/ss_62624d475f271770ccf1a4ab5a40ffe5404f0fec.1920x1080.jpg"
+      ],
+      "captions": [
+        "方块从画面中心向外放射，斜线间留出几条暗色通路。",
+        "尖齿朝场内伸出，底边排着高低起伏的声波。",
+        "粉色长条排成竖墙，条与条之间只剩几道窄缝。",
+        "一圈花瓣状弧线封住去路，沿弧线外缘找出口。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/531510/ss_fbdbce675b47c8e48b5f44468159f57e2e3f04ba.1920x1080.jpg",
+    "video": {
+      "id": "BV1Dg4y1b7Sp",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Dg4y1b7Sp/",
+      "provider": "bilibili",
+      "creator": "决心_Determination",
+      "title": "场上这么多粉色尖刺，为什么青色小方块一直靠左？",
+      "format": "首领战 · 贴边走位 · 实机",
+      "segment": {
+        "start": 42,
+        "end": 72,
+        "cue": "从左上角找到很小的青色方块。粉色手臂转动时先看它离屏幕左边还有多远。竖线和弧形攻击接着扑来，看看方块什么时候沿边线转移到下方。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 42,
+            "end": 49,
+            "label": "沿左上角找青色方块，跟着散点移动"
+          },
+          {
+            "start": 49,
+            "end": 61,
+            "label": "竖线切开画面，尖刺手臂伸向两边"
+          },
+          {
+            "start": 61,
+            "end": 72,
+            "label": "弧线扫过后，方块退到左下角"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-descenders",
+    "title": "速降王者",
+    "titleEn": "Descenders",
+    "year": 2019,
+    "releaseDate": "2019-05-07",
+    "yearNote": "按 Steam 版正式发售日收录，商店名为 Descenders。",
+    "yearSourceUrl": "https://store.steampowered.com/app/681280/",
+    "genres": [
+      "体育",
+      "竞速",
+      "动作",
+      "口碑精选"
+    ],
+    "tags": [
+      "山地车",
+      "自行车",
+      "下坡",
+      "极限运动",
+      "腾空",
+      "落地",
+      "随机赛道",
+      "Roguelite",
+      "山地速降"
+    ],
+    "mechanics": [
+      "压坡蓄速",
+      "空中调姿",
+      "路线与额外目标"
+    ],
+    "sourceLabel": "Steam ·《速降王者》",
+    "sourceUrl": "https://store.steampowered.com/app/681280/",
+    "url": "https://store.steampowered.com/app/681280/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "骑山地车冲下随机生成的坡道。入坡前压车、坡顶释放，可以换来更高的腾空和更多特技空间。也可以主动压低飞行轨迹，尽快回到地面去接下一个弯。生涯模式里摔车会消耗生命，选哪条路也得算进去。",
+    "lesson": "先看跳台后面有没有紧接着一个弯。飞得久能多做动作，也会把转向的准备时间吃掉。能主动选择少飞一点，才让每个坡顶都有一件值得玩家自己决定的事。",
+    "criticNote": {
+      "label": "Thumbsticks ·《速降王者》评测",
+      "url": "https://www.thumbsticks.com/descenders-review/",
+      "text": "Thumbsticks 的评测者发现，为了保住最后一条命，有时自己宁愿贴着刹车慢慢下坡。即使一个特技很诱人，失误的代价也可能让人选择绕道。做极限运动原型时，值得单独试一版更宽松的惩罚。"
+    },
+    "designNote": {
+      "title": "同一座跳台，什么时候值得少飞一点？",
+      "sections": [
+        {
+          "heading": "起跳之前已经在选落点",
+          "text": "顺着起伏压车、在坡顶释放，有助于把速度变成腾空高度。反过来收住腾空，能更快贴回地面。观察骑手靠近坡沿的姿态，试着先猜他想高飞还是尽快落地。",
+          "sources": [
+            {
+              "label": "Red Bull · 速降操控与路线技巧",
+              "url": "https://www.redbull.com/gb-en/descenders-tips-guide"
+            }
+          ]
+        },
+        {
+          "heading": "把下一弯画进这次跳跃",
+          "text": "把画面停在离地的一刻，沿着车头方向看远处路面。落地要兼顾车身朝向和剩下的转弯距离。腾空时多转一点，可能落在弯道出口的另一侧。",
+          "sources": [
+            {
+              "label": "Steam ·《速降王者》",
+              "url": "https://store.steampowered.com/app/681280/"
+            },
+            {
+              "label": "Red Bull · 速降操控与路线技巧",
+              "url": "https://www.redbull.com/gb-en/descenders-tips-guide"
+            }
+          ]
+        },
+        {
+          "heading": "把损失算进路线",
+          "text": "生涯模式会让你在坡度、弯道和特技机会各不相同的路段之间挑选。完成额外目标有机会补回生命，在跳台边绕行则能减少一次冒险。试着用只剩一次机会的心情重选一遍。",
+          "sources": [
+            {
+              "label": "Thumbsticks ·《速降王者》评测",
+              "url": "https://www.thumbsticks.com/descenders-review/"
+            },
+            {
+              "label": "Red Bull · 速降操控与路线技巧",
+              "url": "https://www.redbull.com/gb-en/descenders-tips-guide"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "摔车时能知道该改起跳、姿态还是落点吗？",
+      "impact": "越过坡顶时若镜头一起猛抬，接坡的角度就会消失。等到落地才看到弯道，玩家很难判断是哪一步让自己冲出了路。",
+      "test": "搭一个坡顶后接左弯的固定路段。让一版镜头跟着车头俯仰，另一版将视线对准前方地面。每次起跳都让玩家先指落点，比较能否更早收车入弯。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雨后送奶",
+        "days": 1,
+        "keep": "飞得太远会失去接下来转弯的空间。",
+        "change": "小车自动下坡，按住压低车身，松手弹起。下方有泥坑和牛奶站，越过坑才能保住车速，飞过站却会少送一瓶。",
+        "build": "画一条侧视坡道，给车一个前进速度和竖直速度。用三段固定坡面组合六次跳跃，落点留下浅色轮印。",
+        "playtest": "把第二座站放在长跳的落点之前，观察玩家下一次会提前放手，还是缩短蓄力。"
+      },
+      {
+        "title": "护林员抄近路",
+        "days": 2,
+        "keep": "把额外奖励放到需要主动冒险的路上。",
+        "change": "每个岔道都能安全绕行，穿过林间窄门却可以攒一枚救援章。两枚章能补一次摔倒，终点前可选择提前交章直接拿分。",
+        "build": "用俯视的三条并行小路，点按切换路线。设计五个岔口和两次能看见下一段路的短暂停顿。",
+        "playtest": "比较开局有一次和三次摔倒机会时，玩家第一次选窄门的时机。没人冒险时，先减轻损失再调分数。"
+      }
+    ],
+    "pickStudy": {
+      "group": "运动与技巧",
+      "order": 4,
+      "edition": "控制腾空与接弯",
+      "rule": "找一次离地，暂停在坡顶。预测前轮会落在哪，然后看骑手还剩多少距离可以调整下一次转向。"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 95.3,
+      "count": 20659,
+      "positive": 19682,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/681280/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#BB8954",
+        "#566A3A",
+        "#2C3939",
+        "#93C9DB"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实",
+        "风格化 3D"
+      ],
+      "composition": "荒漠里的风车给远处的距离作参照，贴近车手的仙人掌或树干则会很快掠过。树林里给轮圈点上亮色，车身斜向飞出时也能看清轮子朝哪儿。",
+      "motion": "注意近处树干横移的速度，以及远处山脊在画面里移动了多少。看两者的速度差，能在平坦路上感到快，也能在起跳时读出高度。",
+      "solo": "用三层有高差的色块画远山、路面和树干。只给两只车轮描亮边，先测试转弯和落地时车身是否看得清。",
+      "difficulty": "较难",
+      "source": "https://store.steampowered.com/app/681280/",
+      "sourceLabel": "Steam ·《速降王者》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/681280/ss_b7e963fce1b77981b97a0b8d7e4c06ea99a034b6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/681280/ss_196726f31de9f543c63360e004d43a14d3cb7cc2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/681280/ss_deb153fca70d3ed5b0d1293227fb91ee088907d9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/681280/ss_6f2f45ca082b16038f584eb435d67dc48c1e9ca0.1920x1080.jpg"
+      ],
+      "captions": [
+        "荒漠赛道两旁立着仙人掌，远处风车为下坡方向提供参照。",
+        "车手在林间侧身腾空，斜着的车架和竖直树干形成对照。",
+        "树荫压暗了林间小路，荧光轮圈勾出自行车的姿态。",
+        "山路绕出弯道，车手把身体和车一起向弯内压低。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/681280/ss_b7e963fce1b77981b97a0b8d7e4c06ea99a034b6.1920x1080.jpg",
+    "video": {
+      "id": "BV1h64y1o7yN",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1h64y1o7yN/",
+      "provider": "bilibili",
+      "creator": "一摞氙气罐",
+      "title": "空中甩得越横，落地前要留多少时间回正？",
+      "format": "林间跳台 · 多视角回放 · 实机",
+      "segment": {
+        "start": 7,
+        "end": 37,
+        "cue": "同一段林间地形换几个角度看。先从上方记住跳台、岩石和土路的方向。换到车后方，比较后轮甩向哪边、前轮何时重新对正土路。片段为游戏内骑行动作回放。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 7,
+            "end": 19,
+            "label": "从上方看木跳台和落点的错位"
+          },
+          {
+            "start": 19,
+            "end": 29,
+            "label": "切到骑手身后，看山地车从岩石旁飞过"
+          },
+          {
+            "start": 29,
+            "end": 37,
+            "label": "换角度看空中侧摆，对照车轮和土路方向"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-lethal-league-blaze",
+    "title": "致命联盟：烈焰",
+    "titleEn": "Lethal League Blaze",
+    "year": 2018,
+    "releaseDate": "2018-10-24",
+    "yearNote": "按 Steam 版发售日收录，主机版本于次年推出。",
+    "yearSourceUrl": "https://store.steampowered.com/app/553310/",
+    "genres": [
+      "体育",
+      "格斗",
+      "动作",
+      "社交协作",
+      "短平快",
+      "口碑精选"
+    ],
+    "tags": [
+      "致命联盟烈焰",
+      "LLB",
+      "棒球格斗",
+      "反弹球",
+      "碰撞反馈",
+      "命中停顿",
+      "打击感",
+      "抛球",
+      "触击",
+      "对战"
+    ],
+    "mechanics": [
+      "回击加速",
+      "击球停顿",
+      "触击变速"
+    ],
+    "sourceLabel": "Steam ·《致命联盟：烈焰》",
+    "sourceUrl": "https://store.steampowered.com/app/553310/",
+    "url": "https://store.steampowered.com/app/553310/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "封闭场地里只有一颗球，挥棒把它弹向对手。球碰到墙会反射，连续回击会越飞越快。一次轻轻向上的触击却能短暂放慢球速，给自己争取重新瞄准的位置。",
+    "lesson": "最值得看的是球还黏在球棒上的那一瞬间。回合越激烈，球在空中飞过的时间越短，击中时的停顿却越明显。下一次出手的判断逐渐从追着球跑，变成盯着对手何时将它打出来。",
+    "criticNote": {
+      "label": "Nintendo Insider ·《致命联盟：烈焰》评测",
+      "url": "https://www.nintendo-insider.com/lethal-league-blaze-review/",
+      "text": "Nintendo Insider 特别提到，默认的血量规则允许选手挨几次慢球。对打因此能多来几轮，更多人有机会看到小球加速到几乎追不上的时刻。"
+    },
+    "designNote": {
+      "title": "球快到看不清了，为什么还有机会回击？",
+      "sections": [
+        {
+          "heading": "谁都能改变下一球",
+          "text": "场地的墙壁、地面和天花板都会把球送回来。直接朝对手打只是其中一条路线，先打墙面能让球从背后折回。认出第一面反弹墙，就能猜到大致该往哪里站。",
+          "sources": [
+            {
+              "label": "Steam ·《致命联盟：烈焰》",
+              "url": "https://store.steampowered.com/app/553310/"
+            },
+            {
+              "label": "Boiling Steam · 触击、球速与出球提示",
+              "url": "https://boilingsteam.com/lethal-league-blaze/index.html"
+            }
+          ]
+        },
+        {
+          "heading": "快球要给下一手留时间",
+          "text": "看普通连续回击，球在被打中的瞬间会停住，画面下方的指示条走完才飞走。把高速球和开局的慢球并排看，比较两次碰棒到离棒之间的停顿。进攻者在蓄势，防守者也在读时间。",
+          "sources": [
+            {
+              "label": "Boiling Steam · 触击、球速与出球提示",
+              "url": "https://boilingsteam.com/lethal-league-blaze/index.html"
+            },
+            {
+              "label": "Team Reptile · 开发团队资料",
+              "url": "https://team-reptile.com/press/sheet.php?p=Lethal_League_Blaze"
+            }
+          ]
+        },
+        {
+          "heading": "偶尔少打一下",
+          "text": "向上触击可以让球暂时缓下来，再次挥棒时恢复威胁。抓球后抛出又是另一种处理。若对手已经习惯每次都跟着加速，主动改掉这一次节奏就足以骗出空挥。",
+          "sources": [
+            {
+              "label": "Steam ·《致命联盟：烈焰》",
+              "url": "https://store.steampowered.com/app/553310/"
+            },
+            {
+              "label": "Nintendo Insider ·《致命联盟：烈焰》评测",
+              "url": "https://www.nintendo-insider.com/lethal-league-blaze-review/"
+            },
+            {
+              "label": "Boiling Steam · 触击、球速与出球提示",
+              "url": "https://boilingsteam.com/lethal-league-blaze/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "球跨过大半个屏幕时，回击还算得准吗？",
+      "impact": "只检查小球每帧结束时的位置，高速球就可能从球棒一侧跳到另一侧。另一种麻烦是停顿期间玩家已经按下回击，恢复运动时却接不到输入。",
+      "test": "画出上一帧到这一帧的飞行线段，检测它与球棒范围是否相交。用同一条高速回球分别跑 30 帧和 60 帧，再加一个短暂的按键缓存，核对哪些挥棒被漏掉。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雷雨收发室",
+        "days": 1,
+        "keep": "每次回传都更快，用停顿给下一手腾出判断时间。",
+        "change": "两座灯塔隔海传递电荷，点一下接住，松手送回。电荷越强飞得越快，但灯塔顶端会多亮一格才放电，错过时机就烧掉一盏灯。",
+        "build": "单屏横向往返，另一端自动接。做四档速度和一圈蓄光指示，允许切换固定停顿与递增停顿。",
+        "playtest": "让玩家分别玩两版，记录第几次回传开始只能乱点，以及哪一版更容易解释自己为什么失败。"
+      },
+      {
+        "title": "把球藏进鼓里",
+        "days": 2,
+        "keep": "用突然放慢的一手打破来回的惯性。",
+        "change": "小球在两面鼓之间反弹。点一下立即回弹，长按能让球在鼓面多停半拍，每四次只能用一次。对面的鼓手会按照你上一拍的速度准备回击。",
+        "build": "两个圆鼓、一条球路，一个只记住上次间隔的对手。画出对手抬槌和落槌的两帧姿势。",
+        "playtest": "把长按次数从不限改成每四次一次，看玩家是否会特意等对手提前抬槌再出手。"
+      }
+    ],
+    "pickStudy": {
+      "group": "运动与技巧",
+      "order": 5,
+      "edition": "在回击停顿里读球",
+      "rule": "盯住球碰到棒子和再次飞出的两个时刻。回击多轮之后，飞行和停顿分别变长了还是变短了？"
+    },
+    "reception": {
+      "label": "好评如潮",
+      "percent": 97.3,
+      "count": 4798,
+      "positive": 4668,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/553310/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#492D68",
+        "#FFBD2D",
+        "#FC5C69",
+        "#161320"
+      ],
+      "styles": [
+        "漫画风格",
+        "潮流平面",
+        "风格化 3D"
+      ],
+      "composition": "封闭的横向场地把四面墙都变成反弹参照。大轮廓角色、亮色球和厚重的背景形块各占一个层次，多人挤在白色房间里也能按剪影分辨姿势。",
+      "motion": "注意球离棒前后的姿态差。击中时留住挥棒的造型，再让球在极短时间里拉开距离，画面就有了一次明显的收放。",
+      "solo": "先用两种轮廓做出准备、挥棒、命中三个姿势。只在碰球时加一帧星形冲击，把长尾迹留给飞出去的球。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/553310/",
+      "sourceLabel": "Steam ·《致命联盟：烈焰》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553310/ss_5205636892c47da607fc973e6700724d319ffc95.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553310/ss_c3397116e42ec9dae1dbc5506247b035363e4e46.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553310/ss_72a07c5c10048eb8c2700646a62a4f52640f9aa1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553310/ss_413f5c78e04f47d63c121637c591b9ac82b441cb.1920x1080.jpg"
+      ],
+      "captions": [
+        "紫色工厂平台上方，角色跳起在空中回击。",
+        "四名选手同时进入白色房间，动作轮廓挤在同一片亮底上。",
+        "铁链围着的球场里，两边的角色隔空对峙。",
+        "球网把场地分成两半，角色跃到网前迎球。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553310/ss_5205636892c47da607fc973e6700724d319ffc95.1920x1080.jpg",
+    "video": {
+      "id": "BV1Kt4118779",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Kt4118779/",
+      "provider": "bilibili",
+      "creator": "paledust",
+      "title": "为什么一颗球能让两名角色都追着墙角跑？",
+      "format": "地铁站 · AI 对练 · 实机",
+      "segment": {
+        "start": 30,
+        "end": 60,
+        "cue": "发球后先追着小球看，观察挥棒的弧线和球撞墙后的回程。红色特写出现前后，看角色和球各自停在哪里。重新开打时，再观察球从哪边弹回。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 30,
+            "end": 37,
+            "label": "开球后两人交错，找球的颜色和方向"
+          },
+          {
+            "start": 37,
+            "end": 48,
+            "label": "跃到右侧回击，跟着球转向另一头"
+          },
+          {
+            "start": 48,
+            "end": 60,
+            "label": "命中特写打断节奏，两人回到场中继续抢球"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-golf-with-your-friends",
+    "title": "友尽高尔夫",
+    "titleEn": "Golf With Your Friends",
+    "year": 2020,
+    "releaseDate": "2020-05-19",
+    "yearNote": "按 Steam 正式版发售日收录。下文的同时击球指线上模式，本地同屏采用轮流操作。",
+    "yearSourceUrl": "https://store.steampowered.com/app/431240/",
+    "genres": [
+      "体育",
+      "休闲",
+      "社交协作",
+      "口碑精选"
+    ],
+    "tags": [
+      "和朋友打高尔夫",
+      "与你的朋友打高尔夫",
+      "GWYF",
+      "迷你高尔夫",
+      "派对游戏",
+      "物理弹射",
+      "多人联机",
+      "球体碰撞",
+      "创意工坊"
+    ],
+    "mechanics": [
+      "瞄准与控力",
+      "同时开球",
+      "自选碰撞规则"
+    ],
+    "sourceLabel": "Steam ·《友尽高尔夫》",
+    "sourceUrl": "https://store.steampowered.com/app/431240/",
+    "url": "https://store.steampowered.com/app/431240/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "换好角度、定下力度，一杆把小球送过斜坡、弯道和机关，争取用最少的杆数进洞。线上最多十二人可以同时出杆。一条刚看起来很稳的近道，可能马上就有三颗别人的球替你试一遍。",
+    "lesson": "第一杆稍微等一等，就能看到有人用力过猛飞出球道，也有人借侧墙绕过障碍。别人的失误是最直观的力度提示。再打开球与球的碰撞，同一批试路的人又会成为你必须考虑的新障碍。",
+    "criticNote": {
+      "label": "Nintendo Life ·《友尽高尔夫》评测",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/golf_with_your_friends",
+      "text": "Nintendo Life 的评测提到，所有人一起开球省掉了等待，越是容易飞出界的洞，看见朋友们的球四处乱飞就越好笑。把所有人的球一起改成蛋形或方块，集体犯难本身也能变成乐趣。"
+    },
+    "designNote": {
+      "title": "把等待下一杆的时间，变成观察别人的机会",
+      "sections": [
+        {
+          "heading": "先约定要停在哪里",
+          "text": "沿球道找一块可以稳稳停下的平地。第一杆可以直冲洞口，也可以只把球放到能正对下一条窄道的位置。看一记失误，分清是瞄偏了，还是方向正确却没能停住。",
+          "sources": [
+            {
+              "label": "Steam ·《友尽高尔夫》",
+              "url": "https://store.steampowered.com/app/431240/"
+            },
+            {
+              "label": "Nintendo Life ·《友尽高尔夫》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/golf_with_your_friends"
+            }
+          ]
+        },
+        {
+          "heading": "同一洞，多个人同时试路",
+          "text": "线上玩家可以同时出杆，本地同屏则轮流操作。在线上先等朋友打一杆，观察球碰墙后的反弹距离，再决定是否改走近道。开启球体碰撞后，连出手先后都会影响结果。",
+          "sources": [
+            {
+              "label": "Nintendo Life ·《友尽高尔夫》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/golf_with_your_friends"
+            },
+            {
+              "label": "Team17 · 线上与本地玩法说明",
+              "url": "https://www.team17.com/news/gwyf-available-now"
+            }
+          ]
+        },
+        {
+          "heading": "换个终点，重新认识球道",
+          "text": "把洞换成曲棍球门，门前会有左右移动的守门员。门大了，穿过去的时机却更重要。再试把目标换成篮筐，最后几米就得看球什么时候跳起来。",
+          "sources": [
+            {
+              "label": "Steam ·《友尽高尔夫》",
+              "url": "https://store.steampowered.com/app/431240/"
+            },
+            {
+              "label": "Nintendo Life ·《友尽高尔夫》评测",
+              "url": "https://www.nintendolife.com/reviews/switch-eshop/golf_with_your_friends"
+            },
+            {
+              "label": "Team17 · 线上与本地玩法说明",
+              "url": "https://www.team17.com/news/gwyf-available-now"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同一条坡道反复试杆，玩家能不能靠上次的结果改进？",
+      "impact": "如果接缝把球意外弹起，或碰撞来自画面以外，玩家就很难判断下一杆该多用多少力。把物理意外和玩家自己的偏差分开，才有重试的依据。",
+      "test": "做一条带斜坡、窄门和一面侧墙的短道，固定角度和力度重复打十杆。确认单球落点重合后，再加入一颗横穿的小球，碰撞处闪一下，看玩家能否说清偏转原因。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "前一杆的幽灵",
+        "days": 1,
+        "keep": "从另一颗球的路径学习力度。",
+        "change": "一人挑战三个洞。上一次出杆会在下一次瞄准时同时重演，点一下可以打开幽灵碰撞，借旧球撞开闸门。",
+        "build": "俯视画一条直路和两条弯路。逐帧记录小球位置，下一杆回放一遍，只在进入闸门区域时检查两球距离。",
+        "playtest": "第一洞让旧球刚好停在门前，观察玩家是避开它，还是想到借它开门。"
+      },
+      {
+        "title": "三人一口锅",
+        "days": 2,
+        "keep": "让多人同时试路，把互相妨碍变成共同目标。",
+        "change": "三颗丸子从不同方向滑向一口小锅，要在同一秒内入锅。玩家只发射最后一颗，可以撞慢同伴，也能把落后的那颗推进去。",
+        "build": "让前两颗沿固定路线滑行，第三颗拖动定方向和力度。用三根进度条显示抵达时间差，五局一轮。",
+        "playtest": "对比同一关开关碰撞的两版。观察玩家会不会从追求自己先到，转向主动去撞最快的丸子。"
+      }
+    ],
+    "pickStudy": {
+      "group": "运动与技巧",
+      "order": 6,
+      "edition": "同时开球，互相试路",
+      "rule": "替这一杆先选个停球点，再看小球过坡后的速度。要是能看一眼朋友的球，你会改角度还是改力度？"
+    },
+    "reception": {
+      "label": "特别好评",
+      "percent": 88.0,
+      "count": 51549,
+      "positive": 45374,
+      "scope": "全部语言",
+      "source": "https://store.steampowered.com/app/431240/",
+      "date": "2026-12-30"
+    },
+    "artBrief": {
+      "palette": [
+        "#55A965",
+        "#E8B163",
+        "#7E5641",
+        "#76C9E1"
+      ],
+      "styles": [
+        "卡通造型",
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "composition": "把球道想成桌面玩具。章鱼、森林小屋、骷髅这些大物件先标出路线的终点或转折，沿着弧面和两侧挡板再找真正留给小球的通道。",
+      "motion": "小球过坡时，盯着轨道边缘看它何时离地。跟随镜头如果能让坡顶和落点短暂同框，下一杆就更容易决定该多用一点力还是少一点。",
+      "solo": "用两段直道、一块斜坡和一个夸张的拱门搭一洞。先用纯色分出能滚动的面和会反弹的墙，再给终点加装饰。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/431240/",
+      "sourceLabel": "Steam ·《友尽高尔夫》实机画廊",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431240/ss_db651179701c4c78f89448506f6fe177585d28a7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431240/ss_91d45c28c463c2fc5d4d28f15f900e2456ccf73c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431240/ss_c97a0f2468bc28301f678ae5260fcba2ff3ac2ae.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431240/ss_eab882834b54a0a3eb89b4a658b72596f364e9e0.1920x1080.jpg"
+      ],
+      "captions": [
+        "巨型章鱼旁的弧形坡道拱起，坡顶挡住了后面的路线。",
+        "森林小屋旁球道分出上下两层，比较各层的入口位置。",
+        "工业闸门在球道前留出窄口，挡板把视线引向中间。",
+        "骷髅张开大嘴，球道直通两排牙齿之间。"
+      ]
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431240/ss_db651179701c4c78f89448506f6fe177585d28a7.1920x1080.jpg",
+    "video": {
+      "id": "BV1Vp4y1t72Z",
+      "page": 1,
+      "url": "https://www.bilibili.com/video/BV1Vp4y1t72Z/",
+      "provider": "bilibili",
+      "creator": "Coruaaa",
+      "title": "同样朝旗杆直打，为什么第二杆还得先看坡顶？",
+      "format": "森林 · 一杆进洞集锦 · 实机",
+      "segment": {
+        "start": 16,
+        "end": 46,
+        "cue": "先看俯视的球道，再盯住开球时橙色瞄准线的长度。切到下一洞，果岭前多了一个坡。想象轻一点会停在哪里，再看球怎样越过高差。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 16,
+            "end": 23,
+            "label": "从上方找旗杆和木质边界"
+          },
+          {
+            "start": 23,
+            "end": 32,
+            "label": "观察第一杆的瞄准线与球到洞口的速度"
+          },
+          {
+            "start": 32,
+            "end": 46,
+            "label": "换到上坡球道，对照蓄力和入洞结果"
+          }
+        ]
+      }
+    }
+  }
+]

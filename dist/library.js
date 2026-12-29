@@ -105,7 +105,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", tbsTag, rtsTag, defenseTag, slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", cardTag, deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = [picksTag, artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", tbsTag, rtsTag, defenseTag, slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", cardTag, deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre], ["TD", defenseTag], ["RTS", rtsTag], ["TBS", tbsTag]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, [rtsTag, tbsTag].includes(name) ? name : name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["回合制策略", tbsTag], ["回合策略", tbsTag], ["TURN-BASED STRATEGY", tbsTag], ["TURN BASED STRATEGY", tbsTag], ["即时战略", rtsTag], ["即时策略", rtsTag], ["REAL-TIME STRATEGY", rtsTag], ["REAL TIME STRATEGY", rtsTag], ["塔防", defenseTag], ["TOWER DEFENSE", defenseTag], ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
@@ -121,6 +121,7 @@ const referenceFiles = [
   { name: "award-selections", label: "奖项选游" },
   { name: "action-studies", label: "动作手感选游" },
   { name: "art-studies", label: "美术与画风" },
+  { name: "picks", label: picksTag },
   { name: "tbs-studies", label: tbsTag },
   { name: "rts-studies", label: rtsTag },
   { name: "defense-studies", label: defenseTag },
@@ -177,6 +178,7 @@ function genresOf(game) {
     ? game.genres.filter(genre => typeof genre === "string" && genre.trim()).map(genre => genre.trim())
     : tagsOf(game).filter(tag => libraryGenres.includes(tag));
   if (genres.includes(racingTag) || genres.includes(simulationTag)) genres.push(vehicleTag);
+  if (game.pickStudy) genres.push(picksTag);
   if (game.tbsStudy) genres.push(tbsTag);
   if (game.rtsStudy) genres.push(rtsTag);
   if (game.defenseStudy) genres.push(defenseTag);
@@ -272,6 +274,11 @@ function rebuildLibrary() {
       row.reference = game;
       row.referenceLabel = source.name === "award-selections" ? "奖项选游" : "历年参考";
     }
+    if (game.pickStudy) {
+      row.pickStudy = game.pickStudy;
+      row.reception = game.reception;
+      row.referenceLabel = picksTag;
+    }
     if (game.tbsStudy) row.tbsStudy = game.tbsStudy;
     if (game.rtsStudy) row.rtsStudy = game.rtsStudy;
     if (game.defenseStudy) row.defenseStudy = game.defenseStudy;
@@ -350,6 +357,7 @@ function libraryFilters() {
   const gallery = genre === artTag || params.get("view") === "art";
   const focus = genre === artTag ? "1" : params.get("focus");
   return {
+    ...pickFilters(params, genre),
     genre: genre === artTag ? "" : genreAliases.get(genre.toUpperCase()) || genre,
     view: gallery ? "art" : "",
     focus: gallery && ["1", "real"].includes(focus) ? focus : "",
@@ -366,6 +374,9 @@ function libraryFilters() {
 function libraryUrl(filters = {}) {
   const params = new URLSearchParams();
   for (const key of ["genre", "view", "focus", "style", "level", "year", "period", "q", "award", "awardStatus"]) if (filters[key]) params.set(key, filters[key]);
+  if (filters.genre === picksTag) {
+    for (const key of ["group", "sort", "likes"]) if (filters[key]) params.set(key, filters[key]);
+  }
   if (studyTopics.get(filters.genre)?.paired && filters.pair) params.set("pair", filters.pair);
   const query = params.toString();
   return query ? "#library?" + query : "#library";
@@ -850,6 +861,7 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
   }
   head.append(names, bookmark(game));
   article.append(head);
+  if (game.reception) article.append(pickReception(game));
   if (game.artBrief) article.append(artLabels(game));
   if (compact) {
     const footage = element("section", "study-footage paired-footage");
@@ -906,6 +918,8 @@ function filteredLibrary(filters) {
     const year = releaseYear(game);
     const genres = genresOf(game);
     const art = game.artBrief;
+    if (filters.group && game.pickStudy?.group !== filters.group) return false;
+    if (filters.likes && !(game.reception?.positive >= Number(filters.likes))) return false;
     if (filters.style && !art?.styles.includes(filters.style)) return false;
     if (filters.level && filters.level !== art?.difficulty) return false;
     if (filters.focus && !art?.order) return false;
@@ -926,6 +940,7 @@ function filteredLibrary(filters) {
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
       ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
       game.video?.title, game.video?.segment?.cue,
+      game.pickStudy?.group, game.pickStudy?.edition, game.pickStudy?.rule, game.reception?.label,
       game.tbsStudy?.group, game.tbsStudy?.edition, game.tbsStudy?.rule,
       game.rtsStudy?.group, game.rtsStudy?.edition, game.rtsStudy?.rule,
       game.defenseStudy?.group, game.defenseStudy?.rule, game.defenseStudy?.edition,
@@ -996,6 +1011,7 @@ const tabletopQuestions = new Map([
 ]);
 
 const studyCollections = new Map([
+  [picksTag, { field: "pickStudy", questions: pickQuestions, back: "返回口碑精选" }],
   [tbsTag, { field: "tbsStudy", questions: tbsQuestions, back: "返回回合制策略专题" }],
   [rtsTag, { field: "rtsStudy", questions: rtsQuestions, back: "返回即时战略专题" }],
   [defenseTag, { field: "defenseStudy", questions: defenseQuestions, back: "返回塔防专题" }],
@@ -1006,6 +1022,7 @@ const studyCollections = new Map([
 ]);
 
 function collectionNavigation(nav, filters, { field, questions, back }) {
+  if (filters.genre === picksTag) return pickNavigation(nav, filters);
   const groups = element("div", "race-groups");
   const pool = filteredLibrary({ ...filters, q:"" });
   for (const group of ["", ...questions.keys()]) {
@@ -1111,6 +1128,7 @@ function refreshLibraryResults() {
     document.getElementById("library-genres").hidden = true;
     results.classList.add("art-grid");
     intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
+      filters.genre === picksTag ? "每款看半分钟实机，试着找出最想自己动手做的那一刻。按好评数找多人推荐的游戏，按好评率找玩家评价最一致的作品。数据取自各卡片标注日期的 Steam 全语言购买者评测。" :
       filters.genre === tbsTag ? "12 款游戏，四组对照。点开半分钟实机，看看玩家把这一手留给了谁。也可以在《十回合征服》里，试试每回合只花 3 点行动攻下城堡。" :
       filters.genre === rtsTag ? "12 款游戏，四组对照。看半分钟实机，找出哪道命令改变了局势。再到《两分钟坦克大战》里，试试先抢矿还是直冲基地。" :
       filters.genre === defenseTag ? "16 款游戏，四组对照。先猜哪一路会漏怪，再看半分钟实机。试试《边拆边守》，亲手决定炮塔何时从障碍物转向敌人。" :
@@ -1175,7 +1193,8 @@ function refreshLibraryResults() {
   notice.hidden = !notice.childNodes.length;
   if (collection && games.length) {
     const { field } = collection;
-    games.sort((a,b) => (a[field]?.order ?? Infinity) - (b[field]?.order ?? Infinity));
+    if (filters.genre === picksTag) games.sort((a,b) => pickOrder(filters.sort, a, b));
+    else games.sort((a,b) => (a[field]?.order ?? Infinity) - (b[field]?.order ?? Infinity));
     results.replaceChildren(...games.map(game => artCard(game, field)));
     return;
   }
@@ -1212,8 +1231,8 @@ function refreshLibraryResults() {
   } else {
     const empty = element("div", "empty");
     empty.append(element("h2", "", "没有符合条件的游戏"), element("p", "", "可以换个玩法关键词，或清除筛选查看全部游戏。"));
-    const reset = element("a", "", "查看全部游戏");
-    reset.href = gallery ? libraryUrl({ view: "art" }) : "#library";
+    const reset = element("a", "", collection ? "查看专题全部游戏" : "查看全部游戏");
+    reset.href = collection ? libraryUrl({ genre: filters.genre, view: filters.view }) : gallery ? libraryUrl({ view: "art" }) : "#library";
     empty.append(reset);
     results.replaceChildren(empty);
   }

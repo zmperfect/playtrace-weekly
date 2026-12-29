@@ -47,7 +47,11 @@
 
 ## 十二月选读
 
-[回合制策略 TBS](https://zmperfect.github.io/playtrace-weekly/#library?genre=回合制策略+TBS) 新收录 10 款，补充《文明 V》和《陷阵之志》，游戏库共 284 款。按文明与发展、内政与战争、英雄与军团、战棋与战术分成四组，每组三款。每款都有半分钟实机、三个回看点、设计难点和两个原型点子。B 站视频从选段起点播放，半分钟后会继续播放原片。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=回合制策略+TBS&view=art) 共 48 张图。新增条目在 `dist/data/tbs-studies.json`，两款旧作沿用原有条目和收藏编号。
+[口碑精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=口碑精选) 按玩法分组，也可按好评数、好评率、发行日排序。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=口碑精选&view=art) 可以继续叠加画风、年份和个人美术小样难度。每款有四张截图、半分钟实机、三个回看点、测评、制作难点和两个小原型。选段取自原作者发布的 B 站视频，点击从选定时间播放，30 秒后原片继续播放。
+
+评价为收录时的静态快照，按 [Steam 评测接口](https://partner.steamgames.com/doc/webapi/IUserReviewsService) 的全语言 Steam 购买者汇总口径记录。好评率按好评条数除以总评测数计算，显示一位小数，排序使用原始比值。商店页的语言过滤、后续新增评测可能使数字不同。数据见 `dist/data/picks.json`。运行 `python tools/check_picks.py` 检查重复条目、口碑数字、来源、图片及回看时间点。
+
+[回合制策略 TBS](https://zmperfect.github.io/playtrace-weekly/#library?genre=回合制策略+TBS) 新收录 10 款，补充《文明 V》和《陷阵之志》，当期游戏库共 284 款。按文明与发展、内政与战争、英雄与军团、战棋与战术分成四组，每组三款。每款都有半分钟实机、三个回看点、设计难点和两个原型点子。B 站视频从选段起点播放，半分钟后会继续播放原片。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=回合制策略+TBS&view=art) 共 48 张图。新增条目在 `dist/data/tbs-studies.json`，两款旧作沿用原有条目和收藏编号。
 
 [试玩《十回合征服》](https://zmperfect.github.io/playtrace-weekly/#ten-turns) 每回合花 3 点行动，十回合内攻破红城。点蓝军再点亮格就能移动或进攻。第一回合可以让盾兵占左矿、骑兵上桥，再在矿边招弓手。结束回合前可以撤销。运行 `node tools/check_ten_turns.js` 可验证行动、经济、兵种克制、两种难度下的通关路线和超时结算。
 

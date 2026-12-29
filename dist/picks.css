@@ -1,0 +1,21 @@
+.pick-options{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;width:100%}
+.pick-options label{display:flex;align-items:center;gap:9px;color:#4a5343;font-size:13px;font-weight:650}
+.pick-options select{font-size:14px;font-weight:600;line-height:1.4;color:var(--ink);min-height:40px;padding:7px 9px;background:#fffefa;border:1px solid #bbc6ab;border-radius:6px}
+.pick-options .race-launch{margin-left:auto}
+.pick-groups{margin-top:6px}
+.pick-reception{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;margin:10px 0 3px;color:#475343;font:600 13px/1.4 var(--sans);font-variant-numeric:tabular-nums}
+.pick-reception strong{color:#17593e;background:#dbf1df;border-radius:4px;padding:4px 7px}
+.pick-reception .watch-original{font-size:12px;color:#335338}
+.pick-reception small{color:#6b6f63;font-size:11px;font-weight:500;width:100%}
+.weekly-readings .weekly-picks{background:#223f35;color:#fbfcf4;border-color:var(--lime)}
+.weekly-picks .review-label,.weekly-picks h2 a{color:var(--lime)}
+.weekly-picks .race-launch{margin-top:10px;font-size:13px;padding:8px 12px;background:var(--lime);color:#243023}
+.weekly-picks .race-launch:hover{background:#edffac}
+@media(max-width:720px){
+  .pick-options{gap:10px 14px}
+  .pick-options label{flex-direction:column;align-items:flex-start;gap:4px;flex:1;min-width:115px}
+  .pick-options select{width:100%;font-size:13px;padding:6px}
+  .pick-options .race-launch{margin-left:0}
+  .pick-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+  .pick-groups a{justify-content:center;min-height:36px;padding:7px 4px}
+}

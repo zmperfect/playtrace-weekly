@@ -228,7 +228,7 @@ def add_chapter(video):
 def steam_references():
     references = {}
     for path in sorted(ARCHIVE.parent.glob("*.json")):
-        if not (path.stem.startswith("reference-") or path.stem in ("award-selections", "action-studies", "fps-studies", "art-studies", "racing-studies", "simulation-studies", "stealth-studies", "tabletop-studies", "auto-studies", "card-studies", "defense-studies", "rts-studies", "tbs-studies")):
+        if not (path.stem.startswith("reference-") or path.stem in ("award-selections", "action-studies", "fps-studies", "art-studies", "racing-studies", "simulation-studies", "stealth-studies", "tabletop-studies", "auto-studies", "card-studies", "defense-studies", "rts-studies", "tbs-studies", "picks")):
             continue
         try:
             games = json.loads(path.read_text(encoding="utf-8-sig"))

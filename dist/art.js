@@ -66,7 +66,7 @@ function refreshArtFilters(filters, results, intro, options) {
   list.hidden = !gallery;
   const scope = filters.focus === "real" ? real : filters.focus ? featured : all;
   for (const link of [featured, real, all]) {
-    if (gallery && link === scope) link.setAttribute("aria-current", "page");
+    if (gallery && link === scope && !(link === all && (filters.genre || filters.q || filters.style || filters.level))) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   }
   const style = document.getElementById("art-style");
@@ -305,7 +305,7 @@ function artCard(game, collection) {
   const article = element("article", "library-card art-card");
   const brief = game.artBrief;
   const race = game.raceStudy;
-  const study = game[collection] || game.autoStudy || game.tabletopStudy || game.cardStudy || game.stealthStudy || game.defenseStudy || game.rtsStudy || game.tbsStudy;
+  const study = game[collection] || game.autoStudy || game.tabletopStudy || game.cardStudy || game.stealthStudy || game.defenseStudy || game.rtsStudy || game.tbsStudy || game.pickStudy;
   const video = study?.video || race?.video || game.video;
   const header = element("div", "library-card-head");
   const names = element("div");
@@ -313,8 +313,8 @@ function artCard(game, collection) {
   title.append(openButton(game, "", game.title));
   names.append(title);
   const year = releaseYear(game);
-  const genres = genresOf(game).filter(g => ![artTag, tabletopTag, autoTag, cardTag, defenseTag, rtsTag, tbsTag].includes(g)).slice(0,3);
-  const groupedStudy = game.autoStudy || game.tabletopStudy || game.cardStudy || game.defenseStudy || game.rtsStudy || game.tbsStudy;
+  const genres = genresOf(game).filter(g => ![artTag, tabletopTag, autoTag, cardTag, defenseTag, rtsTag, tbsTag, picksTag].includes(g)).slice(0,3);
+  const groupedStudy = game.autoStudy || game.tabletopStudy || game.cardStudy || game.defenseStudy || game.rtsStudy || game.tbsStudy || game.pickStudy;
   names.append(element("p", "art-year", [year, race?.group || study?.group, race?.edition || study?.edition, groupedStudy && game.releaseStatus, ...genres].filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
@@ -334,6 +334,7 @@ function artCard(game, collection) {
     if (cue) watch.append(element("p", "watch-cue", cue));
   }
   article.append(header);
+  if (game.reception) article.append(pickReception(game));
   if (brief) article.append(artLabels(game));
   if (brief?.palette) {
     const colors = artPalette(brief.palette);

@@ -167,6 +167,7 @@ function genreGuide() {
   studies.append(element("h2", "", "想研究手感时"), studyLinks);
   const designs = element("section", "guide-studies");
   const list = element("ul", "guide-entries");
+  list.append(row([picksTag, "按口碑找没玩过的类型", "试试从两款美术风格相近、操作却完全不同的游戏中，各找一条能在一天内做出来的规则。"]));
   for (const [name, topic] of designTopics) list.append(row([name, topic.cue, topic.intro]));
   designs.append(element("h2", "", "选两款，拆开一个玩法"), list);
   guide.append(head, terms, designs, groups, overlap, studies);

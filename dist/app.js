@@ -683,6 +683,7 @@ function openDetail(game, opener, target = "") {
   const yearNote = yearEvidence(game);
   if (yearNote) wrap.append(yearNote);
   wrap.append(genreLinks(game));
+  if (game.reception) wrap.append(pickReception(game));
   const actions = element("div", "dialog-actions");
   actions.append(gameLink(game, "primary"), bookmark(game, true));
   wrap.append(actions);
@@ -785,6 +786,7 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
+  const picks = issue.pickStudy || (issue === issues[0] && issues.find(entry => entry.pickStudy)?.pickStudy);
   const tbs = issue.tbsStudy || (issue === issues[0] && issues.find(entry => entry.tbsStudy)?.tbsStudy);
   const rts = issue.rtsStudy || (issue === issues[0] && issues.find(entry => entry.rtsStudy)?.rtsStudy);
   const defense = issue.defenseStudy || (issue === issues[0] && issues.find(entry => entry.defenseStudy)?.defenseStudy);
@@ -795,6 +797,7 @@ function weekly() {
   const simulation = issue.simulation || (issue === issues[0] && issues.find(entry => entry.simulation)?.simulation);
   const racingSelection = issue.racingSelection || (issue === issues[0] && issues.find(entry => entry.racingSelection)?.racingSelection);
   for (const [note, label, className, gameName, gameRoute] of [
+    [picks, "口碑精选", "weekly-picks"],
     [tbs, "回合制策略专题", "weekly-tabletop", "十回合征服", "#ten-turns"],
     [rts, "即时战略专题", "weekly-tabletop", "两分钟坦克大战", "#tank-rush"],
     [defense, "塔防专题", "weekly-tabletop", "边拆边守", "#break-guard"],
@@ -841,7 +844,7 @@ function weekly() {
       }
       section.append(links);
     }
-    if (note === stealth) {
+    if (note === stealth || note === picks) {
       const album = element("a","race-launch","查看专题画廊");
       album.href = libraryUrl({genre:note.genre, view:"art"});
       section.append(album);
