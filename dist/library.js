@@ -159,6 +159,13 @@ const awardCategories = new Map([
   ["Game Beyond Entertainment", "超越娱乐游戏奖"], ["Social Impact Award", "社会影响力奖"],
   ["New Intellectual Property", "最佳原创 IP"], ["Narrative", "叙事奖"],
   ["Multiplayer", "多人游戏奖"], ["Original Property", "原创作品奖"],
+  ["Best Game Direction", "最佳游戏指导"], ["Best Family", "最佳家庭游戏"], ["Family", "家庭游戏奖"],
+  ["Best Family Game", "最佳家庭游戏"], ["Best Role Playing Game", "最佳角色扮演游戏"],
+  ["Best Action / Adventure", "最佳动作冒险游戏"], ["Technical Excellence", "卓越技术"],
+  ["Audio Achievement", "音效成就"], ["Best Audio", "最佳音效"], ["Best Score/Music", "最佳配乐与音乐"],
+  ["Innovation in Game Design", "游戏设计创新奖"], ["Best Sim/Strategy Game", "最佳模拟或策略游戏"],
+  ["Games for Change", "游戏改变世界奖"], ["Best Performance", "最佳表演"],
+  ["Story", "故事奖"], ["Best Writing", "最佳编剧"],
   ["Audience Award", "观众奖"], ["Best Narrative", "最佳叙事"]
 ]);
 let libraryRows = [];
