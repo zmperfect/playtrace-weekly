@@ -1,5 +1,6 @@
 "use strict";
 
+const autoTag = "自走棋与自动战斗";
 const tabletopTag = "棋牌与桌游";
 const diceGroup = "掷骰与地图经营";
 const stealthTag = "潜行与敌人 AI";
@@ -100,7 +101,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
@@ -116,6 +117,7 @@ const referenceFiles = [
   { name: "award-selections", label: "奖项选游" },
   { name: "action-studies", label: "动作手感选游" },
   { name: "art-studies", label: "美术与画风" },
+  { name: "auto-studies", label: autoTag },
   { name: "tabletop-studies", label: tabletopTag },
   { name: "stealth-studies", label: stealthTag },
   { name: "simulation-studies", label: simulationTag },
@@ -259,6 +261,7 @@ function rebuildLibrary() {
       row.reference = game;
       row.referenceLabel = source.name === "award-selections" ? "奖项选游" : "历年参考";
     }
+    if (game.autoStudy) row.autoStudy = game.autoStudy;
     if (game.tabletopStudy) row.tabletopStudy = game.tabletopStudy;
     if (game.stealthStudy) row.stealthStudy = game.stealthStudy;
     if (game.raceStudy) row.raceStudy = game.raceStudy;
@@ -901,6 +904,7 @@ function filteredLibrary(filters) {
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
       ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
       game.video?.title, game.video?.segment?.cue,
+      game.autoStudy?.group, game.autoStudy?.rule, game.autoStudy?.edition,
       game.tabletopStudy?.group, game.tabletopStudy?.rule, game.tabletopStudy?.edition,
       game.stealthStudy?.group, game.stealthStudy?.rule, game.stealthStudy?.previous?.segment?.cue,
       game.raceStudy?.group, game.raceStudy?.video?.segment?.cue, game.raceStudy?.video?.title,
@@ -923,6 +927,12 @@ const stealthQuestions = new Map([
   ["接敌与反击", "《食蛇者》里等前路露出空当，《崛起》里等对手准备出招。两种等待各看哪个动作？"]
 ]);
 
+const autoQuestions = new Map([
+  ["棋盘与羁绊", "对照《刀塔自走棋》《多多自走棋》《刀塔霸业》。同样花一笔钱，补一个羁绊、追第三张相同的棋子、多上一个人，哪种最能改变下一战？"],
+  ["招募与转型", "《云顶之弈》和《金铲铲之战》可以把棋子留在备战席，《酒馆战棋》还要为打出手牌腾出位置。看那张不得不卖的牌，猜一猜玩家放弃了什么。"],
+  ["站位与连锁", "把位置换一格会发生什么？《超级自动宠物》改变触发次序，《背包乱斗》改变道具联动，《钢铁指挥官》让第一轮火力打向另一群兵。"]
+]);
+
 const tabletopQuestions = new Map([
   ["听牌与和牌", "先看《雀魂》横放的牌，再看《麻雀一番街》结算时逐行亮起的役种。换到《欢乐麻将》，胡了一次，为什么还要接着看牌桌？"],
   ["争夺出牌权", "《欢乐斗地主》用一手大牌争取下一次先出，《UNO》用一张变色牌改变下一家能出的颜色。要赢下这一轮，哪张牌应该留到最后？"],
@@ -933,7 +943,8 @@ const tabletopQuestions = new Map([
 
 function collectionNavigation(nav, filters, field) {
   const tabletop = filters.genre === tabletopTag;
-  const questions = tabletop ? tabletopQuestions : stealthQuestions;
+  const auto = filters.genre === autoTag;
+  const questions = auto ? autoQuestions : tabletop ? tabletopQuestions : stealthQuestions;
   const groups = element("div", "race-groups");
   const pool = filteredLibrary({ ...filters, q:"" });
   for (const group of ["", ...questions.keys()]) {
@@ -943,9 +954,10 @@ function collectionNavigation(nav, filters, field) {
     if (filters.q === group) a.setAttribute("aria-current","page");
     groups.append(a);
   }
-  const gallery = element("a", "race-launch", filters.view ? (tabletop ? "返回棋牌专题" : "返回潜行专题") : "查看专题画廊");
+  const gallery = element("a", "race-launch", filters.view ? (auto ? "返回自走棋专题" : tabletop ? "返回棋牌专题" : "返回潜行专题") : "查看专题画廊");
   gallery.href = libraryUrl({...filters, view:filters.view ? "" : "art", style:"", level:"", focus:""});
   nav.replaceChildren();
+  if (auto && !filters.view) nav.append(autoArenaFeature());
   if (tabletop && !filters.view) {
     const games = element("div", "tabletop-games");
     if (!filters.q || filters.q === "听牌与和牌" || filters.q === "牌型与倍率") games.append(mahjongRushFeature());
@@ -953,7 +965,7 @@ function collectionNavigation(nav, filters, field) {
     if (games.childElementCount) nav.append(games);
   }
   nav.append(gallery);
-  if (!tabletop) {
+  if (filters.genre === stealthTag) {
     const rising = element("a", "race-album", "崛起 · 试玩弹反 A/B");
     rising.href = libraryUrl({genre:feelTag, q:"合金装备崛起"});
     nav.append(rising);
@@ -998,7 +1010,7 @@ function refreshLibraryResults() {
   const genreTitle = selection ? filters.genre || filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const galleryHeading = filters.focus === "real" ? "写实的八种风景" : artTag;
   const vehicles = vehicleTopics.includes(filters.genre);
-  const collection = filters.genre === tabletopTag ? "tabletopStudy" : filters.genre === stealthTag ? "stealthStudy" : "";
+  const collection = filters.genre === autoTag ? "autoStudy" : filters.genre === tabletopTag ? "tabletopStudy" : filters.genre === stealthTag ? "stealthStudy" : "";
   const heading = vehicles || collection ? filters.genre : gallery ? galleryHeading : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   const intro = document.getElementById("library-intro");
@@ -1034,6 +1046,7 @@ function refreshLibraryResults() {
     document.getElementById("library-genres").hidden = true;
     results.classList.add("art-grid");
     intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
+      filters.genre === autoTag ? "9 款游戏，三组对照。先猜谁会吃到第一击，再用半分钟看答案。点游戏名可读玩法、测评和原型点子。" :
       filters.genre === tabletopTag && filters.q === diceGroup ? "掷骰与地图经营 · 6 款游戏。沿街买地、抢星星、赶火车，看看同一个点数落到不同的棋盘上，下一步会怎么选。" :
       filters.genre === tabletopTag ? "15 款游戏，五组对照。从留哪张牌到买哪块地，先猜一步，再看半分钟实机。展开游戏卡片，读测评、制作难点和原型点子。" :
       "从《合金装备》初代到《食蛇者》重制版，每两款看一个问题。先看玩家露出了什么线索，再看守卫往哪走。最后用《崛起》对照正面交锋。";

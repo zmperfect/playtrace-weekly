@@ -1,0 +1,1666 @@
+[
+  {
+    "id": "ref-dota-auto-chess",
+    "title": "刀塔自走棋",
+    "titleEn": "Dota Auto Chess",
+    "year": 2019,
+    "releaseDate": "2019-01-04",
+    "yearNote": "按中国大陆报道的 2019 年 1 月 4 日上线日期收录。这是 PC 端《Dota 2》游廊中由巨鸟多多制作的原版自定义地图。",
+    "yearSourceUrl": "https://www.jiemian.com/article/2798154.html",
+    "genres": [
+      "策略",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "刀塔2",
+      "Dota 2",
+      "游廊",
+      "巨鸟多多",
+      "自走棋",
+      "自动战斗",
+      "公共卡池",
+      "信使",
+      "羁绊",
+      "多人对战",
+      "Dota2自走棋",
+      "Dota 2 自走棋"
+    ],
+    "mechanics": [
+      "共享棋池",
+      "同名合星",
+      "存钱吃息",
+      "种族与职业搭配",
+      "信使布阵"
+    ],
+    "sourceLabel": "GameRes 游资网 · 巨鸟多多工作室访谈",
+    "sourceUrl": "https://www.gameres.com/835298.html",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1613886175",
+    "action": "查看创意工坊地图",
+    "awards": [],
+    "core": "八个人各守一块棋盘，却从同一个池子里买棋子。准备时用信使把棋子摆上场，凑齐三个相同的一星棋子通常能合成二星，凑不同的同族或同职业棋子又能给队伍加成。开战后棋子自己打，守不住就掉血。手上的钱够再刷几次商店，也够买经验多上一个人，你会选哪边？",
+    "lesson": "看着信使把棋子放下时，先猜哪一枚最先挨打。等下一轮把它往边上挪一格，观察敌人有没有多绕两步。只要玩家能看出第一击为什么换了目标，下一次倒计时就有事可做了。",
+    "criticNote": {
+      "label": "GameRes 游资网 · 采访巨鸟多多工作室",
+      "url": "https://www.gameres.com/835298.html",
+      "text": "GameRes 采访时提到，玩家把这张地图和麻将放在一起讲，既要看有限的牌够不够凑成一组，又要决定整手牌往哪个方向走。主创阿佳也谈到麻将的启发。耐人寻味的是，每等一轮，全队都得替这次等待打上一仗。"
+    },
+    "designNote": {
+      "title": "别人买走的第三张，怎么让你改变主意？",
+      "sections": [
+        {
+          "heading": "差一张的时候，先数别人手里的牌",
+          "text": "手里已有两枚相同的棋子，每刷新一次都觉得下一张该来。现在切到对手的棋盘，发现他也在攒同一枚。制作人在访谈里谈到，棋池过大会削弱争夺感，过小又很难合星。理想的情况是你看完别人家的阵容，回头愿意给另一套组合留个位置。",
+          "sources": [
+            {
+              "label": "DOTA2 刀塔 · 巨鸟多多谈公共卡池的大小",
+              "url": "https://www.sohu.com/a/290176575_535037"
+            }
+          ]
+        },
+        {
+          "heading": "同一笔钱，买下一次机会还是多上一名棋子",
+          "text": "按 2019 年春的规则，结算时每存满十金能多收一金利息，最多五金。若手里正好二十金，刷新后没补上缺的那张，还可能少拿一档利息。若买经验恰好能升级，备战席上的另一枚棋子就能上场。把这两种花法放在一起，才看得出多等一回合要冒多大的险。",
+          "sources": [
+            {
+              "label": "chelloo · 游廊版经验、利息与升星图解",
+              "url": "https://chelloo.hatenablog.com/entry/2019/04/29/201713"
+            }
+          ]
+        },
+        {
+          "heading": "输了一轮，先认出最后剩下的敌人",
+          "text": "自动交战结束时，守方要为幸存的敌人付出生命值。看一轮败局，试着分清是对面前排一直挡路，还是后排始终没人碰。下一个准备阶段先只换两枚棋子的位置，等再遇见同一家时，看看那名幸存者还能不能撑到最后。",
+          "sources": [
+            {
+              "label": "界面新闻 · 游廊原版的棋盘与防守结算",
+              "url": "https://www.jiemian.com/article/2798154.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让人察觉某枚棋子被别人拿走了，同时保留下一次刷新的悬念？",
+      "impact": "完全看不到对手手里的棋子，连刷不中很容易被归咎于运气。若直接列出每一枚的精确剩余数，玩家又可能只盯着余量表挑最宽松的路线。",
+      "test": "给两轮测试排好相同的商店顺序，双方开局都拿同一对棋子。第一轮只能切到对手的棋盘查看，第二轮在商店里加上持有者头像。记录玩家在第几次刷新后停手，能否说出为何决定换一组。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "换一格守城",
+        "days": 1,
+        "keep": "战前摆下的棋子会改变敌人的第一步。",
+        "change": "每轮只能换一次位置。守卫能拦住经过的敌人，弓手自动射击离自己最近的那个。五轮后，漏过去的人越少越好。",
+        "build": "画出三列四行的棋盘，放一名守卫和两名弓手。固定五波来敌，开打前点两格换位，开打后用虚线标出弓手的目标。",
+        "playtest": "让同一波敌人从左路出现两次。第二次把守卫换到左路，观察弓手能否在另一路失守前清空左路。"
+      },
+      {
+        "title": "第四把椅子",
+        "days": 2,
+        "keep": "花钱追一个强单位，或者买一个能让全队受益的位置。",
+        "change": "守住五波来客。三名迎宾员各能接待两人，两张同色训练券能让一人多接待三人。花四金添一把椅子可招第四人，四色同时在场全员各多接待一人。",
+        "build": "做四个座位、三色起始员工和一名固定的第四色候补。每波发两金，商店每张训练券一金，亮出下波客流，结算时用排队小点演示谁没接到人。",
+        "playtest": "把第二波客流从六改成九，后续保持一致。看原本存钱买椅子的玩家会不会提前花钱培训救急。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#406B42",
+        "#B79966",
+        "#383B40",
+        "#E2C557"
+      ],
+      "composition": "方格棋盘嵌在草地和树林之间，深色界面围住下沿。远看先辨两边的血条，再顺格线认出前后排。选中信使时，底部技能栏还承担着搬动棋子的操作提示。",
+      "motion": "从信使摆下最后一枚棋子看到前排迈出第一步。注意队伍相撞后，哪些格子空了出来，后排有没有得到新的攻击目标。",
+      "solo": "用八行八列的浅深方格、两排剪影和头顶血条。只给一个信使加落点轮廓，开战后撤掉轮廓，看能否凭第一次移动认出起始站位。",
+      "difficulty": "适中",
+      "source": "https://chelloo.hatenablog.com/entry/2019/04/29/201713",
+      "styles": [
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://cdn-ak.f.st-hatena.com/images/fotolife/c/chelloo/20190429/20190429185026.jpg",
+        "https://cdn-ak.f.st-hatena.com/images/fotolife/c/chelloo/20190429/20190429190105.jpg",
+        "https://cdn-ak.f.st-hatena.com/images/fotolife/c/chelloo/20190429/20190429184420.jpg",
+        "https://cdn-ak.f.st-hatena.com/images/fotolife/c/chelloo/20190429/20190429184620.jpg"
+      ],
+      "captions": [
+        "方格前线与下沿备战席",
+        "横贯战场的招募栏",
+        "棋子脚下的格位与信使面板",
+        "终局阵容和名次对照"
+      ]
+    },
+    "image": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/chelloo/20190429/20190429185026.jpg",
+    "autoStudy": {
+      "group": "棋盘与羁绊",
+      "order": 1,
+      "edition": "Dota 2 游廊",
+      "rule": "先暂停看左半边。把最外侧的棋子挪到另一端，第一只敌人会改变目标吗？留意站得远的棋子花了多少时间赶路。"
+    },
+    "video": {
+      "id": "BV14b41167q8",
+      "url": "https://www.bilibili.com/video/BV14b41167q8/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "蛞蝓豆腐",
+      "title": "阵容缩在一侧，开打后谁先被围住？",
+      "format": "游廊原版 · 实机",
+      "segment": {
+        "start": 455,
+        "end": 485,
+        "cue": "看倒计时最后几秒，信使和棋子分在两处。敌方落地后，几条血条很快在左边叠起来。等旋风散开，观察还有谁站在原地，谁在追最后的目标。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 455,
+            "end": 462,
+            "label": "辨认信使和阵形"
+          },
+          {
+            "start": 462,
+            "end": 473,
+            "label": "左侧短兵相接"
+          },
+          {
+            "start": 473,
+            "end": 485,
+            "label": "少人时重新寻敌"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-auto-chess",
+    "title": "多多自走棋",
+    "titleEn": "Auto Chess",
+    "year": 2019,
+    "releaseDate": "2019-06-01",
+    "yearNote": "巨鸟多多与龙渊的独立版，按国内安卓正式版 2019 年 6 月 1 日上线记。国服于 2020 年 8 月 7 日转由龙渊独立运营，Steam 版于 2022 年 12 月 7 日推出。",
+    "yearSourceUrl": "https://www.gameres.com/847113.html",
+    "genres": [
+      "策略",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "龙渊",
+      "巨鸟多多",
+      "Drodo",
+      "Auto Chess: Origin",
+      "自走棋",
+      "共享棋池",
+      "种族",
+      "职业",
+      "羁绊",
+      "利息",
+      "升星",
+      "人口",
+      "手游"
+    ],
+    "mechanics": [
+      "共享棋池选子",
+      "同名合成升星",
+      "种族与职业羁绊",
+      "金币利息与升级扩编"
+    ],
+    "sourceLabel": "GameRes · 国服转由龙渊独立运营",
+    "sourceUrl": "https://www.gameres.com/872330.html",
+    "url": "https://store.steampowered.com/app/1530300/Auto_Chess/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "八位棋手从同一个棋池挑棋子，每轮在限时准备阶段买棋、合成、调站位，再让阵容自动交战。攒三枚相同的一星棋子，通常能合出一枚二星。换成同种族或同职业的不同棋子，又可能凑出队伍需要的羁绊。手里这笔钱，还能拿去升级扩充上场人数，或留下来赚利息。",
+    "lesson": "盯住候补席的那一对棋子。只差一枚就能升星，看起来值得再刷一次。可一旦看见别人场上和候补席也摆着同一枚，剩下那枚就更难找了。共享棋池让你在交手之前，光看对方买了什么，就可能改掉自己的计划。",
+    "criticNote": {
+      "label": "GuruGamer · Saanvi Araav 手游测试版试玩",
+      "url": "https://gurugamer.com/reviews/auto-chess-mobile-preview-attention-it-is-quite-long-3830",
+      "text": "Saanvi Araav 试玩早期手游版时觉得，新手教程讲得很绕，实际操作却很直接。倒计时结束后敌人现身，棋子自己打起来。更难掌握的是，什么时候该继续买棋，什么时候该把同一笔钱换成能多上一人的经验。"
+    },
+    "designNote": {
+      "title": "再刷一次，还是把金币留下？",
+      "sections": [
+        {
+          "heading": "一枚重样的棋子，有两套不同的算法",
+          "text": "场上已经有一名战士，再上一名同名战士，通常不会让战士羁绊多算一种。换成另一名战士，却可能刚好跨过羁绊门槛。与此同时，那枚同名棋子留在候补席又能等三合一。观察商店出现重复棋时，玩家先看场上的羁绊，还是先看板凳上有没有空位。",
+          "sources": [
+            {
+              "label": "Android Authority · Suzana Dalul 的手游实战指南",
+              "url": "https://www.androidauthority.com/auto-chess-beginners-guide-996654/"
+            }
+          ]
+        },
+        {
+          "heading": "花掉最后一块，会不会多付一块？",
+          "text": "以早期手游的计息规则为例，若结算时留着二十枚金币，能拿两枚利息。结算前花一枚买棋，余额降到十九，利息就只剩一枚。先假设其他收入都相同，这一手实质上少留了两枚钱。要是这枚棋恰好凑成二星，能少掉多少血才值得？",
+          "sources": [
+            {
+              "label": "Android Authority · Suzana Dalul 的手游实战指南",
+              "url": "https://www.androidauthority.com/auto-chess-beginners-guide-996654/"
+            },
+            {
+              "label": "GameRes · 安卓与 iOS 上线记录",
+              "url": "https://www.gameres.com/847113.html"
+            }
+          ]
+        },
+        {
+          "heading": "同桌的人也在找同一枚棋子",
+          "text": "所有人都从共享棋池拿棋。若对手已经拿了多枚你想要的棋子，继续刷新可能连利息也赔进去。先看别人的棋盘，再找一枚能保住现有两条羁绊的替代棋。对手下一次抛售或转型时，再重新判断这条路要不要走。",
+          "sources": [
+            {
+              "label": "龙渊 · 独立版与共享棋池",
+              "url": "https://store.steampowered.com/app/1530300/Auto_Chess/"
+            },
+            {
+              "label": "Android Authority · Suzana Dalul 的手游实战指南",
+              "url": "https://www.androidauthority.com/auto-chess-beginners-guide-996654/"
+            },
+            {
+              "label": "GameRes · 国服转由龙渊独立运营",
+              "url": "https://www.gameres.com/872330.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎么让新手一眼分清买下这一枚会升星、会激活羁绊，还是两样都暂时不会发生？",
+      "impact": "如果商店只给同名棋发光，玩家容易把能凑对子误认为能立刻变强。再挤掉关键的候补位置或跌破计息门槛，下一轮就更难换方向。",
+      "test": "固定一个只剩一格的候补席，让商店同时出现能凑一对、能立即合成、能补羁绊的三枚棋。先让玩家预判购买结果，再分别展示合成与上场预览。看他第二次能否准确指出哪一种提升要换人上场才生效。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "最后一只扳手",
+        "days": 1,
+        "keep": "大家从同一批货里挑，别人先拿走的东西会改变你的打算。",
+        "change": "两家修车铺轮流进货。相同工具三件能升级，三种工具各一件也能接整车订单。每回合都能看到对手刚拿走了哪件。",
+        "build": "用十二张工具牌、不放回的牌堆、三个货架位和四格仓库。电脑优先拿成套工具，六轮后按完成订单计分。",
+        "playtest": "两次使用相同牌序，只在第二次公开对方仓库。记录玩家是否会更早放弃追第三件，转去凑一套。"
+      },
+      {
+        "title": "十块钱的摊位",
+        "days": 2,
+        "keep": "跨过计息门槛的一次小额支出，可能改变下一轮的选择。",
+        "change": "街市只开五晚，开市前每留满十块，次日多得一块。临时摊位只卖一晚，花一块能多接一位顾客，卖不出去就浪费了。",
+        "build": "用一条排队人数预报、两个摊位和一行收支表。每天在租摊、存钱之间点选，收摊后分别显示收入和利息。",
+        "playtest": "把开局余额从二十换成二十一，保留同一队顾客。观察玩家是否只在其中一局租摊，能否解释那一块钱的区别。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "difficulty": "适中",
+      "palette": [
+        "#3B6460",
+        "#A5BB75",
+        "#E7AF4C",
+        "#7258AB"
+      ],
+      "composition": "棋盘里的角色靠夸张比例和武器轮廓辨认，商店横排把候选压缩成头像与价格，候补格单独排在下沿。尝试在这三个位置找出同一枚棋子，看看什么特征最先被认出来。",
+      "motion": "从商店买入一枚重复棋，追踪候补格的高亮、合成后空出来的位置和新星级出现的瞬间。打开下一轮商店之前，玩家能否找到刚得到的那一枚？",
+      "solo": "只做三种工具剪影，购物卡、场上小人和候补席都保留相同轮廓。用星点标记合成等级，用分组图标表示羁绊，缩到横屏手机宽度再试。",
+      "source": "https://www.9game.cn/news/4115626.html",
+      "shots": [
+        "https://image.9game.cn/2020/2/5/137858186.jpg",
+        "https://www.androidauthority.com/wp-content/uploads/2019/06/unit-selection-auto-chess.jpg",
+        "https://img-cdn.2game.vn/pictures/xemgame/2019/06/29/auto-chess-2.jpg",
+        "https://www.androidauthority.com/wp-content/uploads/2019/06/level-3-unit.jpg"
+      ],
+      "captions": [
+        "黑白棋盘上的接敌路线",
+        "招募栏与棋子的价格",
+        "战斗时的队形变化",
+        "单个棋子的职业和技能"
+      ],
+      "sourceLabel": "图源 1",
+      "shotSources": [
+        {
+          "url": "https://www.androidauthority.com/auto-chess-beginners-guide-996654/",
+          "label": "图源 2"
+        },
+        {
+          "url": "https://www.xemgame.com/ly-giai-nguyen-vi-sao-auto-chess-cuc-ki-cuon-hut-du-khong-khac-gi-game-tuong-post293981.html",
+          "label": "图源 3"
+        }
+      ]
+    },
+    "autoStudy": {
+      "group": "棋盘与羁绊",
+      "order": 2,
+      "edition": "独立版",
+      "rule": "满员并不等于准备完了。把同一排的两枚棋子拉开，能不能让对手第一轮技能少打中一个？"
+    },
+    "video": {
+      "id": "BV1x14y1h7yc",
+      "url": "https://www.bilibili.com/video/BV1x14y1h7yc/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "风尘罗刹",
+      "title": "已经五人上场，还要挪哪一格？",
+      "format": "五人口对局 · 实机",
+      "segment": {
+        "start": 262,
+        "end": 292,
+        "cue": "先盯住 5/5 和右侧被选亮的方格。倒计时结束前，同一批棋子在左右重新排开。打起来后看谁走向中央，谁留在边上，再对照左边的伤害条。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 262,
+            "end": 271,
+            "label": "满员后继续换位"
+          },
+          {
+            "start": 271,
+            "end": 278,
+            "label": "比较左右间距"
+          },
+          {
+            "start": 278,
+            "end": 292,
+            "label": "开打看输出差异"
+          }
+        ]
+      }
+    },
+    "image": "https://image.9game.cn/2020/2/5/137858186.jpg"
+  },
+  {
+    "id": "ref-dota-underlords",
+    "title": "刀塔霸业",
+    "titleEn": "Dota Underlords",
+    "year": 2020,
+    "releaseDate": "2020-02-25",
+    "yearNote": "Valve 的独立游戏。Steam 于 2019 年 6 月 20 日开放抢先体验，2020 年 2 月 25 日随第一赛季正式推出。这里按标准模式分析。",
+    "yearSourceUrl": "https://store.steampowered.com/news/posts/?appids=1046930&enddate=1582941556",
+    "genres": [
+      "策略",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "Dota",
+      "DOTA2",
+      "Valve",
+      "霸主",
+      "贾尔",
+      "自走棋",
+      "联盟",
+      "装备转移",
+      "标准模式",
+      "快速淘汰"
+    ],
+    "mechanics": [
+      "招募与升星",
+      "联盟加成",
+      "棋盘布阵",
+      "中途选择霸主",
+      "装备转移"
+    ],
+    "sourceLabel": "Valve · 刀塔霸业玩法与平台",
+    "sourceUrl": "https://store.steampowered.com/app/1046930/Dota_Underlords/",
+    "url": "https://store.steampowered.com/app/1046930/Dota_Underlords/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "先用金币在商店招募英雄，把不同英雄凑成联盟，摆好前后排，再看他们自动交战。标准模式到了第十回合，才轮到你给这支队伍选一位能亲自上场的霸主。刚才输，是前排太早倒下，还是后排没人保护？前几场战斗给出的答案，会改变你选谁、让他站哪儿。",
+    "lesson": "想看清一件装备值多少，可以先别刷新商店。把防御装从活到最后的人身上取下，交给上轮还没放出技能就倒下的英雄。下场先盯他的第一次施法。比起只看输赢，这一刻更容易判断刚才换装有没有用。",
+    "criticNote": {
+      "label": "Pocket Gamer · Dave Aubrey 的抢先体验版评测",
+      "url": "https://www.pocketgamer.com/dota-underlords/review/",
+      "text": "Dave Aubrey 试玩抢先体验版时起初觉得，摆完棋只能等，很难感到自己影响了战斗。等他开始有意识地用站位和联盟互补，乐趣才出现。偏偏商店给的五个选项常常没有想要的那一个，连续刷新又很费钱。"
+    },
+    "designNote": {
+      "title": "先打一阵，再决定队伍需要哪位霸主",
+      "sections": [
+        {
+          "heading": "把一次重要选择推迟到玩家看得懂时",
+          "text": "Valve 曾把霸主选择从开局挪到标准模式第十回合，快速淘汰则在第二回合选。玩家已经看过几次交锋，可以带着一个具体问题做决定。比如明明后排火力够，前排却总在第一轮技能前倒下，这时能吸收伤害的霸主就有了明确的用处。",
+          "sources": [
+            {
+              "label": "Valve · 霸主选择时机与贾尔的战斗风格",
+              "url": "https://store.steampowered.com/news/posts/?appids=1046930&enddate=1578361897"
+            },
+            {
+              "label": "Valve · 结束抢先体验，第一赛季开放",
+              "url": "https://store.steampowered.com/news/posts/?appids=1046930&enddate=1582941556"
+            }
+          ]
+        },
+        {
+          "heading": "同一个霸主，站在谁旁边也有区别",
+          "text": "以贾尔刚登场的规则为例，偏治疗的战斗风格能把一部分承伤转成治疗，分给相邻友军。放在前排正中能照顾两边，挪到边上则可能让治疗集中到更少的人身上。回看时先数身边有几名队友，再看谁靠这口治疗多撑了一次出手。",
+          "sources": [
+            {
+              "label": "Valve · 霸主选择时机与贾尔的战斗风格",
+              "url": "https://store.steampowered.com/news/posts/?appids=1046930&enddate=1578361897"
+            }
+          ]
+        },
+        {
+          "heading": "等不到关键英雄，先试一件不花钱的事",
+          "text": "招募关系到能不能凑齐主力联盟，装备在不同英雄之间拖动却不必重买。下一轮如果商店没给想要的英雄，先把输出装交给现在能安全持续攻击的人。观察第一个倒下的是谁，等新英雄来了再考虑换回去。",
+          "sources": [
+            {
+              "label": "Pocket Gamer · Dave Aubrey 的抢先体验版评测",
+              "url": "https://www.pocketgamer.com/dota-underlords/review/"
+            },
+            {
+              "label": "Twinfinite · 装备的穿戴与转移",
+              "url": "https://twinfinite.net/guides/dota-underlords-how-to-get-items/"
+            },
+            {
+              "label": "ONE Esports · 主力联盟与辅助联盟",
+              "url": "https://www.oneesports.gg/dota-underlords/the-ultimate-guide-to-getting-good-at-dota-underlords/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家看出自己改过的一格站位究竟救了谁？",
+      "impact": "伤害数字一起跳，刚刚分到的治疗很容易淹没在特效里。玩家连胜两局也可能以为是商店运气好，下次没有理由再试新的站位。",
+      "test": "固定双方阵容与出手次序，只把治疗者从边角移到中间。第一版直接给胜负，第二版在首名队友濒死时回放两秒，标出他吃到的治疗。请试玩者在第三局摆阵，记录他能否指出要保住的队友和原因。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "半场换队长",
+        "days": 2,
+        "keep": "先看到队伍的缺口，再选能补位的领队。",
+        "change": "三人守桥打两波。第一波结束才选队长，守卫能替最前方的队友挡一次，鼓手让最后方的队友提前出手一次。",
+        "build": "画三条横排和两种敌人，第一波结束保留伤亡顺序，第二波允许换一次站位。用相同的攻击时间表重播。",
+        "playtest": "准备一关快攻、一关重甲。看玩家会不会根据第一波的第一次减员换队长，并愿意重排主力。"
+      },
+      {
+        "title": "把伞借给谁",
+        "days": 1,
+        "keep": "转交一件装备，改变核心角色能否完成动作。",
+        "change": "三名快递员走不同长度的路，一把伞能挡两次雨。每场雨前可以把伞传给相邻的人，走完路线就得分。",
+        "build": "只做三条进度条、固定的五次天气和一个伞标。点相邻头像就交伞，淋湿的人退一格，终点亮出送达时间。",
+        "playtest": "把一条路线缩短一格，重播同一场雨。看玩家能否发现已经赶得及的人可以提前把伞交出去。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "palette": [
+        "#233346",
+        "#688F88",
+        "#D5A759",
+        "#C85C48"
+      ],
+      "composition": "斜俯视的方格场地把两军分在上下两边，候补区贴着己方边线。深色棋盘衬出血条与联盟图标，先认每个单位占哪一格，再看装备挂在谁身上。",
+      "motion": "开战后盯着一名前排，看他离开起始格、接敌、第一次施法时还有多少血。身边聚了人，技能亮起来，是否仍能分清这条血条属于谁？",
+      "solo": "画四行方格，用不同肩宽的小棋子区分远近战，血条固定在头顶。先只给一次治疗加连线，测试交战时能否找到受益者。",
+      "source": "https://noisypixel.net/dota-underlords-review-ios-android-pc/",
+      "shots": [
+        "https://noisypixel.net/wp-content/uploads/2019/08/Dota-Underlords-4-1024x576.png",
+        "https://noisypixel.net/wp-content/uploads/2019/08/Dota-Underlords-1-1024x576.png",
+        "https://media.pocketgamer.com/FCKEditorFiles/Dota_Underlords_android_ios_015(1).jpg",
+        "https://media.pocketgamer.com/FCKEditorFiles/Dota_Underlords_android_ios_013(1).jpg"
+      ],
+      "captions": [
+        "场上棋子与下方候补席",
+        "打开商店比较费用和联盟",
+        "密集阵形接敌",
+        "战斗后段的范围效果"
+      ],
+      "sourceLabel": "图源 1",
+      "shotSources": [
+        {
+          "url": "https://www.pocketgamer.com/dota-underlords/review/",
+          "label": "图源 2"
+        }
+      ]
+    },
+    "autoStudy": {
+      "group": "棋盘与羁绊",
+      "order": 3,
+      "edition": "联盟与霸主",
+      "rule": "关掉全场阵容表，试着从棋盘上指出对手的火力会集中在哪一格。下一轮你想补联盟，还是只换个站位？"
+    },
+    "video": {
+      "id": "BV1GH4y1h7hc",
+      "url": "https://www.bilibili.com/video/BV1GH4y1h7hc/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "这么长的名字你还在念",
+      "title": "阵容表关掉后，为什么战场向右上方偏移？",
+      "format": "对局实录 · 实机",
+      "segment": {
+        "start": 252,
+        "end": 282,
+        "cue": "先看总览表里一行行的头像，回到棋盘就找站得最靠右的棋子。开战后沿着亮起的弹道往回看，哪些单位没走到人堆里也能持续出手？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 252,
+            "end": 259,
+            "label": "从总览回到棋盘"
+          },
+          {
+            "start": 259,
+            "end": 268,
+            "label": "第一次交锋"
+          },
+          {
+            "start": 268,
+            "end": 282,
+            "label": "沿弹道找输出位"
+          }
+        ]
+      }
+    },
+    "image": "https://noisypixel.net/wp-content/uploads/2019/08/Dota-Underlords-4-1024x576.png"
+  },
+  {
+    "id": "ref-teamfight-tactics",
+    "title": "云顶之弈",
+    "titleEn": "Teamfight Tactics",
+    "year": 2019,
+    "releaseDate": "2019-06-26",
+    "yearNote": "按 2019 年 6 月 26 日北美《英雄联盟》PC 客户端开放公测的日期收录。各地区上线有先后，英雄与强化效果会随赛季变化。",
+    "yearSourceUrl": "https://comicbook.com/gaming/news/league-of-legends-teamfight-tactics-mode-live-in-north-america/",
+    "genres": [
+      "策略",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "TFT",
+      "英雄联盟",
+      "云顶",
+      "自走棋",
+      "自动战斗",
+      "强化符文",
+      "海克斯强化",
+      "装备合成",
+      "转型",
+      "备战席",
+      "多人对战"
+    ],
+    "mechanics": [
+      "共享招募池",
+      "备战席候补",
+      "装备分配",
+      "强化选择",
+      "羁绊转型"
+    ],
+    "sourceLabel": "Riot Games · 云顶之弈的设计原则",
+    "sourceUrl": "https://teamfighttactics.leagueoflegends.com/en-us/news/dev/dev-design-pillars-of-tft/",
+    "url": "https://teamfighttactics.leagueoflegends.com/en-us/",
+    "action": "查看游戏官网",
+    "awards": [],
+    "core": "在商店招募英雄，把同名英雄合星，调整六角格上的站位，再看队伍自动交战。能同时上场的棋子有限，偏偏新刷出来的强力英雄和当前阵容不搭。你可以先让它坐上备战席，一边用旧阵容保住血量，一边等装备、强化或另一名搭档到位，再一起换上场。",
+    "lesson": "盯着备战席里迟迟没上场的那张牌。它刚买下时，玩家只是花点钱留个选择。等席位塞满、商店又刷出能让现有主力升星的牌，留下它就得放弃别的东西。给计划留一格空间，再让这一格渐渐变贵，玩家就会亲自决定什么时候转型。",
+    "criticNote": {
+      "label": "Sullla · 第六赛季复盘",
+      "url": "https://sullla.com/LoL/TFTsetsix.html",
+      "text": "Sullla 喜欢第六赛季把第一次强化放在与玩家交手之前。他举的例子里，每回合免费刷新一次商店，和让前两排英雄打得更痛，会让同一手开局走向不同的阵容。越早做出这个选择，后面越有机会发现它改变了什么。"
+    },
+    "designNote": {
+      "title": "备战席里最后一个位置，应该留给谁？",
+      "sections": [
+        {
+          "heading": "暂时用不到的英雄，为什么现在就买",
+          "text": "拳头把随来牌调整阵容、观察别人正在收集什么，都列为值得练习的判断。举个例子，场上已有两名能互相加成的前排，商店里却来了一名适合当前装备的后排。买下他先不上场，下一轮若能凑齐搭档就一起换，若别人也在抢，则可以及时卖掉。",
+          "sources": [
+            {
+              "label": "Riot Games · 读牌、观察与临场应变",
+              "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/dev/dev-design-pillars-of-tft/"
+            },
+            {
+              "label": "Riot Games · 共享英雄池和自动交战",
+              "url": "https://teamfighttactics.leagueoflegends.com/en-gb/news/game-updates/what-is-teamfight-tactics/"
+            }
+          ]
+        },
+        {
+          "heading": "把强化放在还有机会改主意的时候",
+          "text": "用第六赛季的强化做对照。每轮多一次免费刷新，能让玩家多看看商店再决定追哪一张。前两排攻击力提高，则会让人重新考虑谁应该站得靠前。把这两个选项挪到队伍已经齐全的最后一战，刷新就很难再换来一次完整转型。",
+          "sources": [
+            {
+              "label": "Sullla · 第六赛季强化的出现时机与效果",
+              "url": "https://sullla.com/LoL/TFTsetsix.html"
+            }
+          ]
+        },
+        {
+          "heading": "拿下一个英雄，也可能只为他身上的装备",
+          "text": "早期共同选秀把英雄和物品绑在一起，玩家操控小小英雄去碰想拿的那一位。试着先遮住装备选人，再露出装备重新选一次。原先被忽略的英雄可能带着合成关键装备所缺的散件，突然成了你最想抢的人。",
+          "sources": [
+            {
+              "label": "Riot Games · 共同选秀为什么给英雄携带物品",
+              "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/dev/dev-design-pillars-of-tft/"
+            },
+            {
+              "label": "Fami通 · 2019 年测试服选秀体验",
+              "url": "https://www.famitsu.com/news/201906/24178517.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家有时间准备转型，又不至于把每种阵容的候选人都囤起来？",
+      "impact": "候补位太多，遇见好牌全买下来就行。太少则很难同时保留旧队伍和新搭档，玩家刚想试一条不同的路就被迫放弃。",
+      "test": "固定八轮商店，第五轮出现新主力，第七轮才来搭档。分别给两个和四个候补位。记录几个人愿意提前买下主力，有多少人能解释之后卖掉的那张牌会让自己错过什么。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "等候席只坐一人",
+        "days": 1,
+        "keep": "新的搭档还没来，得先决定要不要为他腾位置。",
+        "change": "两人上场，一人候补，每轮从两张新面孔里免费招一人。相同颜色加三分，不同颜色可同时应付两种天气。下一轮的天气提前公开。",
+        "build": "画红蓝黄各三张带基础分的卡，做八轮固定来牌。天气对应的颜色每种额外加五分，允许点按交换位置，逐轮累计总分。",
+        "playtest": "让一张低分蓝牌赶在连续两场蓝色天气前出现。看玩家愿不愿意先让它坐一轮，还是直接换上分高的同色搭档。"
+      },
+      {
+        "title": "装备搭车走",
+        "days": 2,
+        "keep": "选中一名角色也等于拿走他携带的装备。",
+        "change": "三名旅行者各带一件工具。每站只能接一人上车，也可以只留下工具让他离开。车上两个座位，工具只能传给另一名乘客一次。",
+        "build": "六站旅程各显示三组人和物。让路况分别奖励角色职业和所持工具。点一下招募，点两下拆出工具，出发前预览本段收益。",
+        "playtest": "两局只对调第一站两件工具的位置。观察玩家是否改变首选，还能否说清自己为了哪一段路放弃了高分乘客。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#417354",
+        "#344875",
+        "#B68645",
+        "#89D5D7"
+      ],
+      "composition": "棋盘中央留给交战，备战席贴着下缘，商店在更下方排成一行。沿着一张牌从头像、候补模型到场上单位的路径看，头像的主色和角色剪影能不能接得上。",
+      "motion": "看最后一次调位后，哪几个单位先离开起始格。等技能特效盖住棋盘时，试着只跟随一条血条，确认刚换上的人撑到了第几次攻击。",
+      "solo": "做一条三张牌的商店、一排候补和七个六角格。让同一角色在头像和场上共用轮廓，交换单位时只点亮受影响的两个格子。",
+      "difficulty": "适中",
+      "source": "https://sullla.com/LoL/TFTsetsix.html",
+      "styles": [
+        "风格化 3D",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://www.sullla.com/LoL/TFTset6-3.jpg",
+        "https://www.sullla.com/LoL/TFTset6-4.jpg",
+        "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/5ab82d1ffa1ece205df8c63be3fd8f3268b3d3f5-1920x1121.jpg",
+        "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9499c01dadf3783cbbb09cfd4eddd5b51d21669d-1920x1200.jpg"
+      ],
+      "captions": [
+        "端游棋盘、候补和下方商店",
+        "三选一的强化界面",
+        "两边棋子在中线接触",
+        "围成一圈的共同选秀"
+      ],
+      "sourceLabel": "图源 1",
+      "shotSources": [
+        {
+          "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/dev/dev-design-pillars-of-tft/",
+          "label": "图源 2"
+        }
+      ]
+    },
+    "image": "https://www.sullla.com/LoL/TFTset6-3.jpg",
+    "autoStudy": {
+      "group": "招募与转型",
+      "order": 4,
+      "edition": "端游",
+      "rule": "场上还有一个空位。假如你能立刻补上一人，会把谁放进火力中心？再看看商店中剩下的牌，哪张值得留下？"
+    },
+    "video": {
+      "id": "BV1Fb1Qz5E6B",
+      "url": "https://www.bilibili.com/video/BV1Fb1Qz5E6B/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "氷釰杺",
+      "title": "传送门亮起后，哪一排先动？",
+      "format": "端游对局 · 实机",
+      "segment": {
+        "start": 389,
+        "end": 419,
+        "cue": "先记住四个棋子的横向间隔。传送门出现后看上方第一处交火，留意谁留在后面持续攻击。再看对方只剩少数单位时，原来分散的火力怎样汇合。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 389,
+            "end": 398,
+            "label": "记住开局横排"
+          },
+          {
+            "start": 398,
+            "end": 408,
+            "label": "前排向中间靠拢"
+          },
+          {
+            "start": 408,
+            "end": 419,
+            "label": "追踪最后的火力"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-fight-for-the-golden-spatula",
+    "title": "金铲铲之战",
+    "titleEn": "Fight for the Golden Spatula",
+    "year": 2021,
+    "releaseDate": "2021-08-26",
+    "yearNote": "国服于 2021 年 8 月 26 日在 iOS、安卓开服。这是《云顶之弈》授权的独立手游，攻略和界面示例标注各自版本。",
+    "yearSourceUrl": "https://www.taptap.cn/moment/179546758186009687",
+    "genres": [
+      "策略",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "金铲铲",
+      "FFGS",
+      "云顶之弈授权",
+      "手游",
+      "自走棋",
+      "自动战斗",
+      "阵容推荐",
+      "备战席",
+      "装备合成",
+      "双人模式",
+      "多人对战"
+    ],
+    "mechanics": [
+      "推荐阵容标记",
+      "商店刷新",
+      "装备分配",
+      "触屏换位",
+      "羁绊转型"
+    ],
+    "sourceLabel": "电玩巴士 · 金铲铲之战上线介绍与触屏交互",
+    "sourceUrl": "https://www.tgbus.com/news/166011",
+    "url": "https://jcc.qq.com/",
+    "action": "查看国服官网",
+    "awards": [],
+    "core": "在手机上刷新商店，把买来的弈子先放进备战席，拖上场凑羁绊，分好装备，再看八名玩家的队伍两两自动交战。选一套推荐阵容后，商店能替你标出想找的牌。真正为难的是，推荐的牌终于亮了，手边却有另一条马上能成形的路线，最后一格该留给谁？",
+    "lesson": "把注意力放在玩家第一次跳过推荐牌的时候。也许是前排倒得太快，必须先补一个能扛的人，也许是捡来的装备更适合另一名主力。好用的提示能把「我在找谁」交给界面记住，让玩家有时间问「我现在还需要他吗」。",
+    "criticNote": {
+      "label": "18183 ·《金铲铲之战》手游评测",
+      "url": "https://news.18183.com/yxpc/sypc/202303/4480677.html",
+      "text": "18183 的评测特别提到了两处省心的设计。采用热门阵容后，刷新时所需弈子会带着提示图标。对局里还可以直接查装备的合成路径和成品效果。玩家刚要花掉金币或散件时，就能看见做决定所需的信息。"
+    },
+    "designNote": {
+      "title": "手机上的推荐标记，怎样帮人学会自己换阵？",
+      "sections": [
+        {
+          "heading": "先认出要买的牌，再决定要不要买",
+          "text": "以 2023 年评测里的界面为例，采用一套推荐阵容，商店会给所需弈子加图标。试着在备战席将满时停一下。如果推荐牌离上场还差一名搭档，旁边那张却能让现在的前排立刻升星，玩家很有理由先拿没有标记的那张。",
+          "sources": [
+            {
+              "label": "18183 · 局内推荐和商店提示",
+              "url": "https://news.18183.com/yxpc/sypc/202303/4480677.html"
+            }
+          ]
+        },
+        {
+          "heading": "查一件装备时，别让玩家忘了原来的站位",
+          "text": "首发版把商店放到画面上方，装备和羁绊信息收在左边，支持长按查看属性和拖动合成。观察一次连续操作，先看角色在哪格，再去查散件组合，最后把装备交给目标。中途面板挡了谁，手指松开时还能否一下找回那枚棋子？",
+          "sources": [
+            {
+              "label": "电玩巴士 · 2021 年首发版的移动端操作",
+              "url": "https://www.tgbus.com/news/166011"
+            }
+          ]
+        },
+        {
+          "heading": "多买一张和多上一个人，是两件事",
+          "text": "《游戏日报》在一篇升级攻略里提到，金币也可以用来提高上场人数。看备战席上那个等了几轮的搭档，若只差一级就能让他入队，继续刷商店也许只会把席位挤得更满。给玩家看清升级后能立刻补上的那项羁绊，比只告诉他还差几点经验更有用。",
+          "sources": [
+            {
+              "label": "游戏日报 · 2022 年升级人口与保留利息的取舍",
+              "url": "https://game.xiaomi.com/viewpoint/1359077112_1661745507517_9"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "推荐图标怎样帮新手少漏买一张牌，同时让他看得见更好的临时选择？",
+      "impact": "一枚醒目的图标容易让人把推荐当成必买。若提示藏在阵容详情里，准备时间快用尽时，新手又很难来回翻查。",
+      "test": "用两次相同的商店刷新做对照。第一次只标阵容所需，第二次另用轮廓提示哪张能立刻合星。记录漏掉目标牌的次数，再问玩家为什么会先买计划外的那张。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "别急着点亮牌",
+        "days": 1,
+        "keep": "提示替你记住长期目标，临场情况随时可能变。",
+        "change": "每轮亮出三名队员，星号标着长期任务需要的颜色。相同颜色攒够三张奖励十分，眼前的救援如果缺人却会立刻扣六分。每轮只能带走一张。",
+        "build": "六轮固定牌序，两个任务进度条，一行当前救援所需颜色。点击选牌后直接结算，连同错过的奖励一起显示。",
+        "playtest": "在第三轮让推荐色和救援色冲突。让玩家打两次，第二次把星号换成具体的任务进度，看看哪次更能说清为什么放弃推荐。"
+      },
+      {
+        "title": "换装只剩八秒",
+        "days": 2,
+        "keep": "查看散件效果后，赶在交战前把合成物交给正确的人。",
+        "change": "每波只发三件散件，任选两件合成一件成品。队伍只有盾手和射手，敌人会提前画出第一击的落点，八秒后自动结算。",
+        "build": "画三种散件和三种两两组合，点击两件预览成品，再点一个队员确认。五轮分别改变目标和伤害，结算只演示受击和反击。",
+        "playtest": "同一组散件试两种界面，一版配方铺满屏幕，一版只在队员旁展开。比较把装备给错人的次数和提交时还剩几秒。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#233C53",
+        "#66BFB7",
+        "#DDB258",
+        "#7C609D"
+      ],
+      "composition": "横屏棋盘周围要同时容纳血量、羁绊和商店。以早期手游界面为例，商店展开时大头像最显眼，收起后注意力回到棋子和头顶血条。对照端游，留心拇指最容易遮住的那一角。",
+      "motion": "观察买入后的一次拖放。棋子离开候补位、目标格亮起、羁绊数变化，这三个信号里，哪个最先让你确认换人成功？",
+      "solo": "用宽屏棋盘、四张可折叠的商店卡和两个候补位做触屏小样。把落点轮廓略微画出指腹范围，松手后只让新激活的羁绊闪一次。",
+      "difficulty": "适中",
+      "source": "https://game.xiaomi.com/viewpoint/1359077112_1661497671628_9",
+      "styles": [
+        "风格化 3D",
+        "卡通造型",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://pic.kts.g.mi.com/d19d1d60b583358ab496ef52c5343bb42663435329845100123.jpg",
+        "https://pic.kts.g.mi.com/8bb172c96179a7863127f4755bae14ef3269544476028284942.png",
+        "https://pic.kts.g.mi.com/ca3e55007e57ff8cd0c791f611e910985140078243951945607.png",
+        "https://pic.kts.g.mi.com/fdb1a6375e701895cf28e871f444ee546433335348603331377.png"
+      ],
+      "captions": [
+        "战场与底部商店同时显示",
+        "展开候选棋子看价格",
+        "备战席与两侧信息栏",
+        "双方朝中部接敌"
+      ],
+      "sourceLabel": "图源 1",
+      "shotSources": [
+        {
+          "url": "https://game.xiaomi.com/viewpoint/1359077112_1661745507517_9",
+          "label": "图源 2"
+        }
+      ]
+    },
+    "image": "https://pic.kts.g.mi.com/d19d1d60b583358ab496ef52c5343bb42663435329845100123.jpg",
+    "autoStudy": {
+      "group": "招募与转型",
+      "order": 5,
+      "edition": "手机横屏",
+      "rule": "把手指放在底部商店，再试着同时看上方交战和右边血量。移植到小屏幕时，最需要一直露出的信息是哪一项？"
+    },
+    "video": {
+      "id": "BV11eeJ6nE5T",
+      "url": "https://www.bilibili.com/video/BV11eeJ6nE5T/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "金铲铲孙策直播回放",
+      "title": "阵形挤在一起，后排还打得到人吗？",
+      "format": "手游录播 · 实机",
+      "segment": {
+        "start": 530,
+        "end": 560,
+        "cue": "绿色棋盘上先认出最下方的几名棋子。过场后，近战在蓝色棋盘中间挤成一团。别追特效，看看右下角的远程单位站了多久，右侧何时换成伤害条。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 530,
+            "end": 538,
+            "label": "认清前后排"
+          },
+          {
+            "start": 538,
+            "end": 549,
+            "label": "切场后看谁扛伤"
+          },
+          {
+            "start": 549,
+            "end": 560,
+            "label": "观察远程输出与统计"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-hearthstone-battlegrounds",
+    "title": "炉石传说·酒馆战棋",
+    "titleEn": "Hearthstone Battlegrounds",
+    "year": 2019,
+    "releaseDate": "2019-11-12",
+    "yearNote": "《炉石传说》内的独立玩法。按暴雪公布的北美时间记，2019 年 11 月 5 日开放抢先体验，11 月 12 日开启公开测试。这里看八人各自为战的单排模式。",
+    "yearSourceUrl": "https://hearthstone.blizzard.com/en-us/news/23156373/hearthstone-battlegrounds",
+    "genres": [
+      "策略",
+      "卡牌",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "炉石传说",
+      "酒馆战棋",
+      "Hearthstone",
+      "Battlegrounds",
+      "自走棋",
+      "招募",
+      "随从",
+      "三连",
+      "圣盾",
+      "亡语",
+      "冻结酒馆",
+      "炉石酒馆战棋",
+      "炉石传说酒馆战棋"
+    ],
+    "mechanics": [
+      "招募与冻结",
+      "酒馆升星",
+      "三连发现",
+      "从左到右轮流出手"
+    ],
+    "sourceLabel": "暴雪娱乐 · 酒馆战棋玩法与公开测试公告",
+    "sourceUrl": "https://hearthstone.blizzard.com/en-us/news/23156373/hearthstone-battlegrounds",
+    "url": "https://hs.blizzard.cn/",
+    "action": "查看炉石传说官网",
+    "awards": [],
+    "core": "八名玩家各选一位英雄。招募阶段花金币买随从、刷新货架或升级酒馆，开战前把随从拖成一排。轮到己方时，随从通常按从左到右的顺序攻击，目标却由规则抽取，优先打有嘲讽的敌人。你能安排谁先出手，也能用嘲讽保护关键随从。战斗结束，活下来的玩家回到酒馆继续调整。",
+    "lesson": "假设对面只有一个带圣盾的嘲讽随从。让小随从站在最左边，先用一点伤害打掉能挡一次伤害的圣盾，大随从再上就有机会打出全额伤害。把两者换个位置，整队的攻击力没变，第一下却可能白费。看实机时，先猜这轮谁负责破盾。",
+    "criticNote": {
+      "label": "Blizzard Watch · Matt Low 的首场体验",
+      "url": "https://blizzardwatch.com/2019/11/12/blizzcon-first-impressions-hearthstones-battlegrounds/",
+      "text": "Matt Low 在展会试玩时，把两只吵吵机器人摆在恐狼前锋两侧，用嘲讽替它挡住来袭，让相邻随从多吃一会儿攻击加成。它自己轮到出手时仍可能阵亡。后来这支从野兽起步的队伍逐渐转向了机械。"
+    },
+    "designNote": {
+      "title": "一排随从，怎么排出先后手和保护关系？",
+      "sections": [
+        {
+          "heading": "左边决定谁先动，嘲讽决定谁先挨打",
+          "text": "把提供加成的随从往右移，通常能推迟它主动撞上对手的时机，却挡不住敌人随机选中它。再放一个嘲讽随从，敌人的普通攻击目标也跟着改变。前者改出手顺序，后者改敌方目标，两步可以分别试。",
+          "sources": [
+            {
+              "label": "暴雪娱乐 · 酒馆战棋玩法与公开测试公告",
+              "url": "https://hearthstone.blizzard.com/en-us/news/23156373/hearthstone-battlegrounds"
+            },
+            {
+              "label": "Blizzard Watch · Matt Low 的首场体验",
+              "url": "https://blizzardwatch.com/2019/11/12/blizzcon-first-impressions-hearthstones-battlegrounds/"
+            },
+            {
+              "label": "Blizzard Watch · 招募与攻击顺序",
+              "url": "https://blizzardwatch.com/2022/09/08/how-to-win-hearthstone-battlegrounds/"
+            }
+          ]
+        },
+        {
+          "heading": "只剩一枚金币时，留住下一回合的选择",
+          "text": "常规金币不会自动带到下回合。手里只剩一枚，刷新后恰好遇见想要的随从，付不起招募费也可以先免费冻结。代价是下轮要继续看这一排旧货。留意商店里第二、第三个位置，它们也在影响你要不要冻结。",
+          "sources": [
+            {
+              "label": "PC Gamer · 招募回合的金币用法",
+              "url": "https://www.pcgamer.com/how-to-play-hearthstones-battlegrounds-mode/"
+            },
+            {
+              "label": "暴雪娱乐 · 酒馆战棋玩法与公开测试公告",
+              "url": "https://hearthstone.blizzard.com/en-us/news/23156373/hearthstone-battlegrounds"
+            }
+          ]
+        },
+        {
+          "heading": "第三张到手，什么时候把金色随从打出去？",
+          "text": "三张相同的普通随从会合成一张金色随从，打出后可获得发现奖励，通常能从高一星的随从里挑选。酒馆还没满级且金币有限时，先升酒馆再打出，有机会拿到更高一档的选择。代价是这轮可能少买一名能立刻上场的随从。",
+          "sources": [
+            {
+              "label": "暴雪娱乐 · 酒馆战棋玩法与公开测试公告",
+              "url": "https://hearthstone.blizzard.com/en-us/news/23156373/hearthstone-battlegrounds"
+            },
+            {
+              "label": "Blizzard Watch · 招募与攻击顺序",
+              "url": "https://blizzardwatch.com/2022/09/08/how-to-win-hearthstone-battlegrounds/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家分清站位决定的出手次序和随机性决定的受击目标？",
+      "impact": "如果只看到牌乱撞，玩家很难理解为什么刚换到最右边的核心随从仍会先死。把每次随机选择都画成确定箭头，又容易让人误以为可以点名攻击。",
+      "test": "固定三对三阵容，让同一个随从先后站在最左、最右，再给队友加嘲讽。每次开战前，先问己方谁先动，再问敌人会打谁。分别记录预测准确率和玩家能否指出哪些目标只能猜。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "破壳接力",
+        "days": 1,
+        "keep": "用便宜的一击拆掉防护，给重击让路。",
+        "change": "三个投手依次向同一排罐头掷球。空罐一碰就碎，套着纸壳的罐头先挡一次。每人只有一球，溢出的伤害会打到下一罐。",
+        "build": "用三张不同力度的数字牌和四个罐头。点两张牌交换顺序，再点发射，回放每球破壳和击碎的数量。",
+        "playtest": "先让带壳罐排第一，再放到中间。看玩家会不会主动调整轻球的位置，能否在发射前预测剩下几罐。"
+      },
+      {
+        "title": "留一盘早餐",
+        "days": 1,
+        "keep": "本轮预算花不完，仍可保留下一轮的机会。",
+        "change": "每天早晨只能拿两份食材，剩下的可以整盘冷藏一次，代价是次日不进新货。三天内要给两位客人各凑出一份指定早餐。",
+        "build": "画四个食材位、两张订单和三张固定进货单。点食材就拿走，日末二选一，冷藏或清台。",
+        "playtest": "第二次打开相同菜单时，提前亮出明日到货的一件食材。看玩家会不会因此放弃冷藏，并说出自己在等什么。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "手绘插画",
+        "卡通造型"
+      ],
+      "difficulty": "适中",
+      "palette": [
+        "#513226",
+        "#B77844",
+        "#F1C45E",
+        "#52B6D7"
+      ],
+      "composition": "木桌中线把酒馆的货架和己方随从分成上下两排，椭圆轮廓统一了不同插画的大小。看清攻击与生命两个角标，再找包在肖像外的圣盾光圈。",
+      "motion": "看一名随从从队列里向前撞出、弹回，再观察圣盾碎裂和相邻随从补位的先后。下一位冲出去前，能不能看清上一击改变了什么？",
+      "solo": "用六张椭圆色卡、两排数字和一圈半透明金边试做。每次只让出手的牌前冲，受击牌轻颤，破盾时收掉金边。",
+      "source": "https://us.millenium.gg/guide/8220.html",
+      "shots": [
+        "https://static1-us.millenium.gg/articles/0/82/20/@/87390-1194153-nouveau-mode-6-full-1-article_m-1.png",
+        "https://d1lss44hh2trtw.cloudfront.net/assets/article/2019/11/05/hearthstone-battlegrounds-screenshot-4-png-jpgcopy_feature.jpg",
+        "https://cdn.mos.cms.futurecdn.net/rgyArQokshQdZSC4mWYJc6.jpg",
+        "https://static.icy-veins.com/images/hearthstone/battlegrounds/battle-large.jpg"
+      ],
+      "captions": [
+        "招募阶段的货架和场上随从",
+        "开打前两排随从及圣盾",
+        "随从相撞和伤害数字",
+        "残阵里的攻击次序"
+      ],
+      "sourceLabel": "图源 1",
+      "shotSources": [
+        {
+          "url": "https://www.shacknews.com/article/114803/how-to-play-hearthstone-battlegrounds",
+          "label": "图源 2"
+        },
+        {
+          "url": "https://www.pcgamer.com/how-to-play-hearthstones-battlegrounds-mode/",
+          "label": "图源 3"
+        },
+        {
+          "url": "https://www.icy-veins.com/hearthstone/hearthstone-battlegrounds-mechanics-guide",
+          "label": "图源 4"
+        }
+      ]
+    },
+    "autoStudy": {
+      "group": "招募与转型",
+      "order": 6,
+      "edition": "酒馆模式",
+      "rule": "先看己方最左侧的随从。若把它和右边那位互换，哪次攻击可能会先消耗掉对手的圣盾？"
+    },
+    "video": {
+      "id": "BV16V41167Nm",
+      "url": "https://www.bilibili.com/video/BV16V41167Nm/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "萌萌哒条码",
+      "title": "圣盾挡掉第一击之后，谁还在输出？",
+      "format": "机械圣盾阵容 · 实机",
+      "segment": {
+        "start": 185,
+        "end": 215,
+        "cue": "先认下排随从身上的金色光圈。酒馆切成战场时，跟住左端的第一次碰撞，看看哪边跳出零伤害。再看光圈消失后，原来的出手顺序还剩几位。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 185,
+            "end": 195,
+            "label": "招募结束前看圣盾"
+          },
+          {
+            "start": 195,
+            "end": 202,
+            "label": "双方就位"
+          },
+          {
+            "start": 202,
+            "end": 215,
+            "label": "破盾后再碰撞"
+          }
+        ]
+      }
+    },
+    "image": "https://static1-us.millenium.gg/articles/0/82/20/@/87390-1194153-nouveau-mode-6-full-1-article_m-1.png"
+  },
+  {
+    "id": "ref-super-auto-pets",
+    "title": "超级自动宠物",
+    "titleEn": "Super Auto Pets",
+    "year": 2021,
+    "releaseDate": "2021-09-24",
+    "yearNote": "按 Steam 版上线日收录，重点看竞技场里的五只宠物怎样排队。",
+    "yearSourceUrl": "https://store.steampowered.com/app/1714040/Super_Auto_Pets/",
+    "genres": [
+      "策略",
+      "休闲",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "小动物自走棋",
+      "动物自走棋",
+      "超级自走宠物",
+      "宠物自走棋",
+      "SAP",
+      "异步对战",
+      "召唤流",
+      "标准包",
+      "乌龟包"
+    ],
+    "mechanics": [
+      "五格列队",
+      "冻结商店",
+      "同种合并",
+      "倒下时召唤"
+    ],
+    "sourceLabel": "Level Winner · 队列与召唤空位",
+    "sourceUrl": "https://www.levelwinner.com/super-auto-pets-beginners-guide-tips-tricks-strategies/",
+    "url": "https://store.steampowered.com/app/1714040/Super_Auto_Pets/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "竞技场里，每轮用金币买宠物和食物，把最多五只宠物排成一列。开战后双方队首自动交手，倒下的宠物让出位置，有些还会叫来援军。打完再回商店，补强、合并或换个顺序，争取在爱心耗尽前赢下十场。买到一只会召唤两只公羊的绵羊，先别急着把它放在最前面。",
+    "lesson": "满编时，排第一的绵羊倒下只腾出一格。把它往后挪一位，让前面不带召唤的队友先倒下，就可能多出一只公羊。只换一个位置，连金币都没花，玩家却能亲眼数出两套阵容相差几次出手机会。",
+    "criticNote": {
+      "label": "Wccftech · Chris Wray 试玩",
+      "url": "https://wccftech.com/super-auto-pets-preview-super-auto-fun/",
+      "text": "Chris Wray 试玩时连刷六次商店也没找到想要的三种宠物。后来他宁可把看中的货冻住，等下一轮再买。凑不出理想队伍时，留一件以后能用的东西，也能让这一轮有收获。"
+    },
+    "designNote": {
+      "title": "绵羊明明会召唤两只公羊，另一只去哪了？",
+      "sections": [
+        {
+          "heading": "先数空格，再读技能",
+          "text": "让队伍满员，假设没有其他技能提前减员。第一只绵羊倒下时，身后四只队友都还在，场上只容得下一只公羊。如果前面加一只不召唤的队友，等它们依次退场，两个空位才刚好够用。五格上限同时管着买入和出战。",
+          "sources": [
+            {
+              "label": "Level Winner · 队列与召唤空位",
+              "url": "https://www.levelwinner.com/super-auto-pets-beginners-guide-tips-tricks-strategies/"
+            }
+          ]
+        },
+        {
+          "heading": "冻结一件商品，留下下一轮的选择",
+          "text": "遇到一只想要的宠物却没钱买，可以先冻结它。刷新时这只宠物会保留，也就少了一个出现新品的格子。如果你只差一只就能升级，锁住它很划算。还在找关键搭档时，把每个看起来不错的选项都锁住，可能会越刷越难找。",
+          "sources": [
+            {
+              "label": "Wccftech · Chris Wray 试玩",
+              "url": "https://wccftech.com/super-auto-pets-preview-super-auto-fun/"
+            },
+            {
+              "label": "Level Winner · 队列与召唤空位",
+              "url": "https://www.levelwinner.com/super-auto-pets-beginners-guide-tips-tricks-strategies/"
+            }
+          ]
+        },
+        {
+          "heading": "同种合并还会腾出一个位置",
+          "text": "手里有两只相同宠物，分开放就能各自参加战斗，合并能增强其中一只并腾出一格。再把绵羊放回队首想一遍。你愿不愿意为开战后才出现的援军，少带一只现成的队友？竞技场没有选购倒计时，正好让玩家把这些先后关系想明白。",
+          "sources": [
+            {
+              "label": "Steam · 竞技场与宠物包",
+              "url": "https://store.steampowered.com/app/1714040/Super_Auto_Pets/"
+            },
+            {
+              "label": "Level Winner · 队列与召唤空位",
+              "url": "https://www.levelwinner.com/super-auto-pets-beginners-guide-tips-tricks-strategies/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "场上放不下第二只召唤物时，怎样让玩家看懂漏掉它的原因？",
+      "impact": "只播出成功的那一次，玩家容易误以为技能本来就只召唤一只。每次结算都弹说明，又会打断队首连续交手的节奏。",
+      "test": "同样五个队员各跑两次。第一版只显示实际加入的援军，第二版在拥挤时让多出的援军轮廓碰一下槽位边缘再消失。下一轮不给提示，观察玩家会不会主动调整队列，让两只都能出现。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "候补席只有三格",
+        "days": 1,
+        "keep": "退场次序决定援军能不能进场。",
+        "change": "三名选手轮流上台，每人挡一次进攻就离开。队长退场会叫来两名候补，队伍依然最多三人。挡住五次进攻就过关。",
+        "build": "画三个座位、一条进攻计数和三张可互换的牌。点两张换位，点开战让队列每半秒前进一步。",
+        "playtest": "先把队长放第一位让玩家看一次失败，再给一次换位机会。看他能否说出为什么会多挡一次。"
+      },
+      {
+        "title": "留给明天的货架",
+        "days": 1,
+        "keep": "冻结想要的货，会减少刷新出来的新选择。",
+        "change": "每天陈列三件颜色货，玩家只能拿走一件，另可保留一件到明天。五天内凑出一套三色和一对同色就交货。",
+        "build": "预排五行三列货物，被保留的货盖住次日同一列。点货物拿走，再点另一件保留，也可直接结束当天。",
+        "playtest": "固定同一批货，第二次把次日即将被盖住的颜色提前露出。观察玩家是否愿意放弃保留，去争唯一缺的颜色。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#A6D76A",
+        "#F9DB74",
+        "#DB5556",
+        "#77BCE5"
+      ],
+      "composition": "把宠物当成一排轮廓分明的小图标。两条队列相向排列，攻击和生命数字紧跟各自的动物，商店则把待选商品放在现役队员下面。",
+      "motion": "看队首交手后哪个位置先空出来，援军从哪里补回去。留意宠物图标重新排齐的那一刻，能不能一眼认出下一次出手的是谁。",
+      "solo": "先画五个圆形头像，每个头像下方只留两枚数字。倒下就让头像缩小，留出一瞬空格再补入候补，测试不靠技能文字能否数清场上人数。",
+      "difficulty": "友好",
+      "source": "https://store.steampowered.com/app/1714040/Super_Auto_Pets/",
+      "styles": [
+        "卡通造型",
+        "潮流平面"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1714040/ss_969a7c123bc1a3756a9b9df7ea27ec8c17ca5410.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1714040/ss_c5b5bd23160f7e865099a3f0736fe464ee62fdcf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1714040/ss_98f9aa0d569f87f03690a4b212b8348d9af95542.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1714040/ss_42e71bc4e2033e261e6fd67801c4deaddcab525d.1920x1080.jpg"
+      ],
+      "captions": [
+        "商店里的宠物与食物",
+        "空位与待选宠物",
+        "雪地上的队伍和属性",
+        "草地上的刷新选项"
+      ]
+    },
+    "autoStudy": {
+      "group": "站位与连锁",
+      "order": 7,
+      "edition": "单排队列",
+      "rule": "第一次看只数队列里还有几个空位。再看一次，盯住最前面那只倒下后谁补位。整套连锁会被哪个站位卡住？"
+    },
+    "video": {
+      "id": "BV1mV4y1w7KM",
+      "url": "https://www.bilibili.com/video/BV1mV4y1w7KM/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "Xp_111",
+      "title": "一条队伍排成什么顺序，才能多打几次？",
+      "format": "标准包 · 实机",
+      "segment": {
+        "start": 273,
+        "end": 303,
+        "cue": "看商店里选中的动物和属性变化。两队分列左右时，左队最右侧才是队首。盯着中线，数一数队首退出后，下一只补上又撞了几次。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 273,
+            "end": 283,
+            "label": "花完金币看属性"
+          },
+          {
+            "start": 283,
+            "end": 290,
+            "label": "认清两边队首"
+          },
+          {
+            "start": 290,
+            "end": 303,
+            "label": "碰撞与递补"
+          }
+        ]
+      }
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1714040/ss_969a7c123bc1a3756a9b9df7ea27ec8c17ca5410.1920x1080.jpg"
+  },
+  {
+    "id": "ref-backpack-battles",
+    "title": "背包乱斗：福西法的宝藏",
+    "titleEn": "Backpack Battles",
+    "year": 2025,
+    "releaseDate": "2025-06-13",
+    "yearNote": "2024 年 3 月 8 日开启抢先体验，2025 年 6 月 13 日在 Steam 推出 1.0 正式版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2427700/Backpack_Battles/",
+    "genres": [
+      "策略",
+      "解谜",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "背包乱斗",
+      "福西法的宝藏",
+      "背包管理",
+      "异步对战",
+      "物品合成",
+      "背包自走棋",
+      "星标",
+      "冒险家",
+      "平底锅"
+    ],
+    "mechanics": [
+      "旋转摆放",
+      "星标加成",
+      "装备合成",
+      "共享耐力"
+    ],
+    "sourceLabel": "Steam · 背包布局与装备合成",
+    "sourceUrl": "https://store.steampowered.com/app/2427700/Backpack_Battles/",
+    "url": "https://store.steampowered.com/app/2427700/Backpack_Battles/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在商店买武器、食物和不同形状的包，旋转物品塞进有限的格子。平底锅旁的星标需要食物，磨刀石则要对准武器。摆好后，系统让你和另一名玩家先前搭出的背包自动交手。看清哪件装备没起效，再回商店决定买新货，还是先把旧货挪一格。",
+    "lesson": "一根香蕉放在角落能恢复耐力，挪到平底锅的有效星位上还能帮锅增伤。让玩家亲手移动同一件物品，比在商店写上「推荐搭配」更容易让他记住这对组合。下一次买到新装备，最先想到的可能是背包里那块空地。",
+    "criticNote": {
+      "label": "PC Gamer · Christopher Livingston 试玩",
+      "url": "https://www.pcgamer.com/games/action/steams-latest-breakout-indie-hit-is-a-fantasy-autobattler-about-how-many-magic-items-you-can-fit-in-your-backpack/",
+      "text": "Christopher Livingston 在抢先体验版里从一口伤害不高的平底锅起步。发现周围的食物能增强锅的威力后，他开始往包里塞香蕉、韭葱和辣椒。一个位置加成，就让他重新看待整排商品。"
+    },
+    "designNote": {
+      "title": "同样一包东西，为什么挪一格就打得过了？",
+      "sections": [
+        {
+          "heading": "星标告诉你位置，还要看它在找谁",
+          "text": "把平底锅和磨刀石放在旁边，分别转一圈，观察星标指向。平底锅关心食物，磨刀石关心武器。即使两个格子挨在一起，位置不对或种类不对也拿不到效果。试着让锅本身吃到磨刀石的加成，周围再围上食物。",
+          "sources": [
+            {
+              "label": "Backpack Battles Database · 星标与背包范围",
+              "url": "https://backpackbattles.wiki/guides/stars-bags-and-item-placement"
+            },
+            {
+              "label": "PC Gamer · Christopher Livingston 试玩",
+              "url": "https://www.pcgamer.com/games/action/steams-latest-breakout-indie-hit-is-a-fantasy-autobattler-about-how-many-magic-items-you-can-fit-in-your-backpack/"
+            }
+          ]
+        },
+        {
+          "heading": "能放下第二把剑，未必挥得动",
+          "text": "木剑挥砍要花耐力，匕首出手不消耗耐力。两把木剑都在抢同一条耐力槽时，注意武器明明已经冷却完毕，却迟迟没有出手的时刻。空位足够时，再塞一件恢复耐力的食物，也许比买第三把剑更有效。",
+          "sources": [
+            {
+              "label": "Backpack Battles Database · 冷却与耐力",
+              "url": "https://backpackbattles.wiki/guides/cooldowns-buff-ticks-and-fatigue"
+            }
+          ]
+        },
+        {
+          "heading": "让新职业改变整理背包的习惯",
+          "text": "1.0 加入的冒险家有一套初始装备，能随机拿到其他职业的物品。平常可以先认准一套配方，等商店刷齐。拿到意料之外的装备后，得重新检查它占几格、星标能对准谁、值不值得拆开原来的组合。",
+          "sources": [
+            {
+              "label": "GamingOnLinux · 1.0 版与冒险家",
+              "url": "https://www.gamingonlinux.com/2025/06/challenging-inventory-management-auto-battler-backpack-battles-1-0-is-out-now/"
+            },
+            {
+              "label": "Steam · 背包布局与装备合成",
+              "url": "https://store.steampowered.com/app/2427700/Backpack_Battles/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "物品盖在包上、星标又能跨包生效，怎样让玩家看懂这一次旋转到底改变了什么？",
+      "impact": "所有星标同时亮起来，玩家很难分清效果来自哪个物品。只在放下后刷新面板，又得反复拿起才能比较两种朝向。",
+      "test": "固定一口锅、两件食物和一块磨刀石。第一版拖动时只显示范围，第二版额外标出即将获得和失去的有效连接。放下前请玩家预报能触发几次加成，记录猜对次数和重新摆放次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "旋转早餐铺",
+        "days": 1,
+        "keep": "同一件物品换个朝向，就能让不同邻居获益。",
+        "change": "一只两格烤盘只有长边能烤熟食材，背面接上风扇才会加速。十秒内尽可能多地烤熟面包。",
+        "build": "四乘四桌面放一只烤盘、一台风扇和五片面包。点一下转向，拖动换位置，开火后按接触边计算熟度。",
+        "playtest": "给两次相同摆盘机会，记录第二次有没有人主动少摆一片面包，给风扇留出能加速的位置。"
+      },
+      {
+        "title": "一块电池三台炮",
+        "days": 2,
+        "keep": "空间够用时，几件装备仍可能争同一份资源。",
+        "change": "三台炮共用一块缓慢回电的电池。重炮每次花三格电，轻炮花一格。电池只能给相邻的炮供电，接得太多可能拖住重炮。",
+        "build": "在九宫格里拖动电池和三台炮，播放十五秒固定敌群。每发炮弹扣电，缺电的炮闪一下空电图标。",
+        "playtest": "让玩家在第二次挑战前看一次缺电记录。观察他会不会故意断开一台轻炮，让重炮赶上最后一只厚甲敌人。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#493143",
+        "#A26743",
+        "#F0C677",
+        "#7BC8AE"
+      ],
+      "composition": "深色格子托住亮色物品，弯刀、盾牌、食物都有容易辨认的外轮廓。把背包缩小看，先认形状和占地，拿起一件物品再看星标落点。",
+      "motion": "先看物品转向时星标如何移动，再找战斗里反复亮起的同一件装备。盯住耐力条见底后的几次触发，比较哪些图标仍在行动。",
+      "solo": "先做四种有明显轮廓的物品，统一暗色描边。拖动时只画当前物品的作用格，匹配成功再亮起相邻物品的边缘。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/2427700/Backpack_Battles/",
+      "styles": [
+        "手绘插画",
+        "卡通造型"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2427700/ss_7a87f1e4882e52b2cd5b8a5f888546ab2481f223.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2427700/ss_287104af9c4fda6cd7169a67d6177c71ef60ad4a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2427700/ss_1776f04ab3f807fce6fd337ab1743325d08580b3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2427700/ss_bc70f0d943e1b3f0af758a23aa3272a9faf26e9c.1920x1080.jpg"
+      ],
+      "captions": [
+        "不规则物品和商店货架",
+        "网格里的摆放位置",
+        "对战中亮起的道具",
+        "打开记录查看伤害明细"
+      ]
+    },
+    "autoStudy": {
+      "group": "站位与连锁",
+      "order": 8,
+      "edition": "背包布局",
+      "rule": "先找一件占地最大的装备。如果把它转九十度，能腾出几格？把新增一件物品的收益和失去的相邻加成放在一起比。"
+    },
+    "video": {
+      "id": "BV1cGMgzeE5P",
+      "url": "https://www.bilibili.com/video/BV1cGMgzeE5P/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "老头环的小迷弟",
+      "title": "背包没动，谁在不停打伤害？",
+      "format": "冒险家实战 · 实机",
+      "segment": {
+        "start": 161,
+        "end": 191,
+        "cue": "商店里先看左上角几件物品互相怎么贴着。开战后人站在原地，真正变化的是物品上闪过的亮光和下方血条。最后看玩家点开的战斗记录。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 161,
+            "end": 171,
+            "label": "看布局和物品说明"
+          },
+          {
+            "start": 171,
+            "end": 182,
+            "label": "物品按节奏亮起"
+          },
+          {
+            "start": 182,
+            "end": 191,
+            "label": "对照血条与战报"
+          }
+        ]
+      }
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2427700/ss_7a87f1e4882e52b2cd5b8a5f888546ab2481f223.1920x1080.jpg"
+  },
+  {
+    "id": "ref-mechabellum",
+    "title": "钢铁指挥官",
+    "titleEn": "Mechabellum",
+    "year": 2024,
+    "releaseDate": "2024-09-26",
+    "yearNote": "Steam 版于 2023 年 5 月 11 日进入抢先体验，2024 年 9 月 26 日正式发售。",
+    "yearSourceUrl": "https://store.steampowered.com/app/669330/Mechabellum/",
+    "genres": [
+      "策略",
+      "自走棋与自动战斗"
+    ],
+    "tags": [
+      "机甲自走棋",
+      "钢铁指挥官",
+      "兵种克制",
+      "战前部署",
+      "爬虫",
+      "弧光",
+      "长弓",
+      "钢球",
+      "火力掩护"
+    ],
+    "mechanics": [
+      "逐轮增兵",
+      "阵地延续",
+      "科技改装",
+      "幸存兵力结算"
+    ],
+    "sourceLabel": "Steam · 部署、兵种与科技",
+    "sourceUrl": "https://store.steampowered.com/app/669330/Mechabellum/",
+    "url": "https://store.steampowered.com/app/669330/Mechabellum/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "在一对一战场上，每轮用补给招兵、布阵或研发科技。双方准备完成才揭开本轮的新部署，随后部队自行推进和射击。获胜方剩下的兵力会削减对方生命。下一轮原有部队通常还从原阵位出发，你得一边修补刚才的弱点，一边猜对方会加什么。",
+    "lesson": "看一队便宜的爬虫值不值，先数它让敌方主炮打偏了几轮。就算它们一个敌人也没消灭，只要替坦克争取到第一轮齐射，后面的交战就可能完全改写。把战报停在第一发炮弹命中的地方，比只看击杀榜更容易理解这次布阵。",
+    "criticNote": {
+      "label": "PC Gamer · John Teasdale 实战复盘",
+      "url": "https://www.pcgamer.com/i-cant-stop-playing-this-autobattling-strategy-masterpiece/",
+      "text": "John Teasdale 记录了一次险胜。他的步兵本来替坦克挡狙击，却被燃烧火箭清掉。下一轮他在前面加上便宜的爬虫，让火箭追着快速突进的小目标落到敌军自己脚边。步兵活下来，才又能替坦克挡枪。"
+    },
+    "designNote": {
+      "title": "把一队便宜兵放到最前面，能换来几秒钟？",
+      "sections": [
+        {
+          "heading": "先找第一发炮弹落在哪",
+          "text": "钢球的单体激光能很快处理铁锤坦克，前面多一群爬虫，激光却要花时间逐个清理。对手补上能清群的弧光，你又有理由部署长弓优先拆掉它。看完第一轮别急着数总伤害，先找出哪一发炮弹没有打到原本最怕它的单位。",
+          "sources": [
+            {
+              "label": "PC Gamer · John Teasdale 实战复盘",
+              "url": "https://www.pcgamer.com/i-cant-stop-playing-this-autobattling-strategy-masterpiece/"
+            }
+          ]
+        },
+        {
+          "heading": "旧阵位留下了下一轮的线索",
+          "text": "原有阵位通常会保留，本轮刚下的新兵要等开战才揭晓。假如上一轮左翼被小兵淹没，你很可能补一台清群机甲。对手也看到了同一场败仗，因此有机会提前准备重装单位。只看输赢能解释上轮，想好对手会怎样补救才能决定这轮。",
+          "sources": [
+            {
+              "label": "PC Gamer · Jake Tucker 谈逐轮应对",
+              "url": "https://www.pcgamer.com/games/strategy/mechabellum-is-a-conversation-you-should-be-having/"
+            },
+            {
+              "label": "PC Gamer · John Teasdale 实战复盘",
+              "url": "https://www.pcgamer.com/i-cant-stop-playing-this-autobattling-strategy-masterpiece/"
+            }
+          ]
+        },
+        {
+          "heading": "险胜和大胜，差在最后留下谁",
+          "text": "胜方存活单位会影响这轮对对手造成的伤害。把两场胜局都暂停在最后一秒，一场只剩零散小兵，另一场还保住了昂贵的主力。再倒回去找主力差点被击穿的那一刻，看看补一层掩护会不会让一场小胜提前结束整局。",
+          "sources": [
+            {
+              "label": "GamingOnLinux · 正式版回合结算",
+              "url": "https://www.gamingonlinux.com/2024/09/my-favourite-auto-battler-mechabellum-is-out-now/"
+            },
+            {
+              "label": "PC Gamer · John Teasdale 实战复盘",
+              "url": "https://www.pcgamer.com/i-cant-stop-playing-this-autobattling-strategy-masterpiece/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同屏几十个单位都在开火，玩家怎么知道上一轮新买的小队起了什么作用？",
+      "impact": "廉价小兵阵亡很快，击杀榜上又可能挂零。玩家如果看不到敌方火力被谁吸引，就容易把掩护的功劳全算到最后活着的重炮身上。",
+      "test": "用同样的开局录两场，只改变一队小兵的出发位置。第一遍按正常速度看，第二遍给敌方第一轮齐射加短暂目标线。请试玩者指出谁替坦克挡了第一发、坦克多开了几炮，再让他选下一轮放哪一侧。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "替大炮抢两秒",
+        "days": 1,
+        "keep": "廉价单位靠抢先接敌给主力留出时间。",
+        "change": "敌方炮台始终锁最近目标，己方重炮需要两秒蓄力。一队纸甲兵只有一次挡弹机会，玩家只能决定它从哪一格出发。",
+        "build": "用一条十二格直路和三种色块。开战前点选纸甲兵起点，开战后画出锁定线和重炮进度条，五秒自动重播。",
+        "playtest": "让纸甲兵分别早到、晚到和刚好赶到。看玩家能否解释为什么跑得最快的那次反而没保住炮。"
+      },
+      {
+        "title": "左翼还会来吗",
+        "days": 2,
+        "keep": "上轮阵地保留，下一轮需要猜对手会补什么。",
+        "change": "左右两条路，电脑会优先增援上轮输掉的一侧。玩家每轮只增派一队，在群攻车和重甲车之间二选一，先拆掉一座基地获胜。",
+        "build": "做两条直线和两类兵，显示上一轮阵位。电脑按固定规则选边，开打时再翻开它选的兵种，四轮后比基地剩余耐久。",
+        "playtest": "先让电脑总补弱侧，再让它偶尔加强优势路。比较玩家第几轮开始提前防守，以及能否复述判断依据。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#42505C",
+        "#A6AA9B",
+        "#DD9050",
+        "#55BCE0"
+      ],
+      "composition": "高视角把战场铺成一张阵地图。小型单位靠密集的队形形成一片，重型机甲则凭轮廓和体积跳出来。远处的弹道把进攻起点和落点连在一起。",
+      "motion": "先盯第一排小兵冲出去的速度，再沿着远程火线找到被锁定的目标。把镜头拉远，看整条阵线从哪一处出现缺口。",
+      "solo": "俯视画面先用小三角表示成群单位，用宽矩形表示重装单位。把子弹画成短亮线，只给首次命中留一圈余光，检查能否跟上敌方第一次换目标。",
+      "difficulty": "适中",
+      "source": "https://store.steampowered.com/app/669330/Mechabellum/",
+      "styles": [
+        "科幻工业",
+        "微缩景观"
+      ],
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/669330/ss_721250e9fdc48aaae6952de228c25a927e876547.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/669330/ss_1811f0fe7a245caddc2846f023e2b329967d81e9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/669330/ss_2c7be9cfcd3f8bbf36900b099e74869768c9083b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/669330/ss_c1284d9bed4d9a66eac44e1d42735ba5935a7867.1920x1080.jpg"
+      ],
+      "captions": [
+        "护盾内外的装甲部队",
+        "横跨战场的多条弹道",
+        "高空视角下的激光落点",
+        "回合间的强化选项"
+      ]
+    },
+    "autoStudy": {
+      "group": "站位与连锁",
+      "order": 9,
+      "edition": "大规模布阵",
+      "rule": "别急着数剩下几台机甲。看第一轮远程齐射落在谁身上，如果目标只是便宜的小队，谁能多打一轮？"
+    },
+    "video": {
+      "id": "BV1KoCDBbETh",
+      "url": "https://www.bilibili.com/video/BV1KoCDBbETh/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "乐邦爱凯瑞",
+      "title": "左右各放一队，第一轮齐射落在哪里？",
+      "format": "沙地实战 · 实机",
+      "segment": {
+        "start": 138,
+        "end": 168,
+        "cue": "从中央停机坪向两侧找成排的小单位。开战后沿白色弹道反向找发射位置，比较左右两路谁先接上火，再看上方蓝色护盾附近还剩多少目标。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 138,
+            "end": 147,
+            "label": "辨认两翼部署"
+          },
+          {
+            "start": 147,
+            "end": 155,
+            "label": "看两路推进"
+          },
+          {
+            "start": 155,
+            "end": 168,
+            "label": "追踪齐射落点"
+          }
+        ]
+      }
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/669330/ss_721250e9fdc48aaae6952de228c25a927e876547.1920x1080.jpg"
+  }
+]
