@@ -78,6 +78,12 @@
   .art-lightbox>div{gap:5px}
   .art-lightbox strong{width:100%}
 }
+.weekly-readings .weekly-tabletop{border-color:#19715f;background:#e3eee6}
+.weekly-tabletop .race-launch{margin:12px 10px 0 0;font-size:13px;padding:8px 12px}
+.weekly-tabletop .race-launch:last-child{color:#fff6c6;background:#125844}
+.weekly-tabletop .race-launch:hover{background:#3b5647}
+.racing-nav .mj-feature{margin-bottom:6px}
+.art-card .tabletop-rule{background:#e9f3ed;border-color:#19715f;color:#195442}
 .weekly-readings .weekly-stealth{border-color:#c2ef5d;background:#24352d;color:#f6ffe8}
 .weekly-stealth .review-label,.weekly-stealth h2 a{color:var(--lime)}
 .weekly-stealth .race-launch{margin-top:12px;font-size:13px;padding:7px 11px;border:1px solid #719459}

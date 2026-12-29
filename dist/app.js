@@ -785,10 +785,12 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
+  const tabletop = issue.tabletop || (issue === issues[0] && issues.find(entry => entry.tabletop)?.tabletop);
   const stealth = issue.stealth || (issue === issues[0] && issues.find(entry => entry.stealth)?.stealth);
   const simulation = issue.simulation || (issue === issues[0] && issues.find(entry => entry.simulation)?.simulation);
   const racingSelection = issue.racingSelection || (issue === issues[0] && issues.find(entry => entry.racingSelection)?.racingSelection);
   for (const [note, label, className] of [
+    [tabletop, "棋牌专题", "weekly-tabletop"],
     [stealth, "潜行专题", "weekly-stealth"],
     [simulation, "载具手感", "weekly-simulation"],
     [racingSelection, "驾驶专题", "weekly-racing"],
@@ -806,10 +808,15 @@ function weekly() {
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));
-    if (note === stealth) {
+    if (note === tabletop || note === stealth) {
       const album = element("a","race-launch","查看专题画廊");
-      album.href = libraryUrl({genre:stealthTag, view:"art"});
+      album.href = libraryUrl({genre:note.genre, view:"art"});
       section.append(album);
+    }
+    if (note === tabletop) {
+      const play = element("a", "race-launch", "试玩《麻将爆分》");
+      play.href = "#mahjong-rush";
+      section.append(play);
     }
     if (note === simulation) section.append(vehicleHubLink());
     if (note === racingSelection) section.append(racingLabLink());
@@ -876,7 +883,7 @@ function inCsComparison() {
 }
 
 function updateNavigation() {
-  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
+  const activeId = inLibrary() || simulationRoute() || ["#genres", "#popcorn", "#racing-lab", "#mud-jump", "#mahjong-rush"].includes(location.hash) || inCsComparison() ? "library-nav" : inNotebook() ? "notes-nav" : "weekly-nav";
   for (const link of document.querySelectorAll(".nav-item")) {
     if (link.id === activeId) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -891,6 +898,7 @@ function render() {
   if (location.hash !== "#racing-lab") window.stopRacingLab?.();
   const lab = simulationRoute();
   if (!lab || main.firstElementChild?.dataset.sim !== lab) window.stopSimLab?.();
+  if (location.hash !== "#mahjong-rush") window.stopMahjongRush?.();
   if (location.hash === "#mud-jump") {
     stopVideo();
     if (main.firstElementChild?.id !== "mud-jump") main.replaceChildren(mudJumpGame());
@@ -898,6 +906,12 @@ function render() {
     return;
   }
   window.stopMudJump?.();
+  if (location.hash === "#mahjong-rush") {
+    stopVideo();
+    if (main.firstElementChild?.id !== "mahjong-rush") main.replaceChildren(mahjongRush());
+    document.title = "麻将爆分 · 游感周刊";
+    return;
+  }
   if (lab) {
     stopVideo();
     if (main.firstElementChild?.dataset.sim !== lab) main.replaceChildren(simulationLab(lab));

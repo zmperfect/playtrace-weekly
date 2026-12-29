@@ -47,6 +47,10 @@
 
 ## 十二月选读
 
+[棋牌与桌游](https://zmperfect.github.io/playtrace-weekly/#library?genre=棋牌与桌游) 按听牌与和牌、争夺出牌权、出牌与反制、牌型与倍率对照 9 款游戏。每款配一个 30 秒观察区间、三个回看点、制作难点和两个原型点子。B 站到点后仍可继续播放。《雀魂》用牌谱回放，《欢乐麻将全集》用红中血流集锦，《青天井》标有抢先体验。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=棋牌与桌游&view=art) 收有 36 张截图。新增条目放在 `dist/data/tabletop-studies.json`，《雀魂》和《小丑牌》保留在原来的历年参考条目里。
+
+[试玩《麻将爆分》](https://zmperfect.github.io/playtrace-weekly/#mahjong-rush) 用 12 张牌玩 90 秒。点三张同花色连号得 100 分，点三张相同的牌得 180 分。每次只补刚用掉的三个位置。5 秒内再成组，连击倍率加一，最高 8 倍。连续三组同花色，第三组再乘 3。第一张点下才计时，可以随时暂停或看提示。最高分和音效偏好保存在本机浏览器。开发时用 `node tools/check_mahjong_rush.js` 验证组合、补牌与计分。
+
 [潜行与敌人 AI](https://zmperfect.github.io/playtrace-weekly/#library?genre=潜行与敌人%20AI) 收录 8 款《合金装备》。按视野与伪装、声响与调查、路径与撤离、接敌与反击两两对照，每款都有 30 秒实机、三个回看点和两个原型点子。B 站播放器从选段起点播放，到点后仍可继续看。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=潜行与敌人%20AI&view=art) 可按画风交叉筛选。[《崛起》的动作手感](https://zmperfect.github.io/playtrace-weekly/#library?genre=动作手感&q=合金装备崛起) 使用周刊的弹反 A/B 试玩，对比两种接触反馈。新增条目放在 `dist/data/stealth-studies.json`，原有三款沿用历年参考条目，原选段保存在 `stealthStudy.previous`。
 
 从[模拟驾驶](https://zmperfect.github.io/playtrace-weekly/#library?genre=模拟驾驶)点进[《泥潭弹射赛车》](https://zmperfect.github.io/playtrace-weekly/#mud-jump)，在 90 秒内挑战距离、撞箱和完美连击。单指按住赛道或油门，指针进绿区时松开。电脑可以长按空格键。途中按住加速，进入下个泥潭会自动蓄力。每连续 3 次完美弹射，第三次就会有氮气加速。倒计时从第一次按下开始，切走页面会暂停，最高分和音效偏好仅存于本机浏览器。

@@ -305,7 +305,7 @@ function artCard(game) {
   const article = element("article", "library-card art-card");
   const brief = game.artBrief;
   const race = game.raceStudy;
-  const stealth = game.stealthStudy;
+  const study = game.tabletopStudy || game.stealthStudy;
   const video = race?.video || game.video;
   const header = element("div", "library-card-head");
   const names = element("div");
@@ -314,7 +314,7 @@ function artCard(game) {
   names.append(title);
   const year = releaseYear(game);
   const genres = genresOf(game).filter(g => g !== artTag).slice(0,3);
-  names.append(element("p", "art-year", [year, race?.group || stealth?.group, race?.edition, ...genres].filter(Boolean).join(" · ")));
+  names.append(element("p", "art-year", [year, race?.group || study?.group, race?.edition || study?.edition, game.tabletopStudy && game.releaseStatus, ...genres.filter(g => g !== tabletopTag)].filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
   article.append(artPictures(game, media));
@@ -351,19 +351,19 @@ function artCard(game) {
     if (url) source.append(watchLink(url, "截图出处", "查看《" + game.title + "》截图出处"));
     article.append(source);
   }
-  if (stealth) {
+  if (study) {
     article.append(element("h4", "study-title", video.title), watch,
-      element("p","stealth-rule",stealth.rule));
+      element("p", game.tabletopStudy ? "stealth-rule tabletop-rule" : "stealth-rule", study.rule));
     if (game.feelStudy) {
       const trial = element("a","guide-back","进入动作手感 · 试玩弹反 A/B");
       trial.href = libraryUrl({genre:feelTag,q:game.title});
       article.append(trial);
     }
-    const previous = stealth.previous;
+    const previous = study.previous;
     if (previous) {
       const url = new URL(previous.url);
       url.searchParams.set("t",previous.segment.start);
-      const label = "延伸实机 · " + stealth.previousLabel;
+      const label = "延伸实机 · " + study.previousLabel;
       article.append(watchLink(url.href, label, game.title + " · " + label));
     }
     const more = element("details", "combat-more");

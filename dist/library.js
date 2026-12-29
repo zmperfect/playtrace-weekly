@@ -1,5 +1,6 @@
 "use strict";
 
+const tabletopTag = "棋牌与桌游";
 const stealthTag = "潜行与敌人 AI";
 const feelTag = "动作手感";
 const animeActionTag = "二次元动作";
@@ -98,7 +99,7 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = [artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", slgGenre, mobaGenre, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
@@ -114,6 +115,7 @@ const referenceFiles = [
   { name: "award-selections", label: "奖项选游" },
   { name: "action-studies", label: "动作手感选游" },
   { name: "art-studies", label: "美术与画风" },
+  { name: "tabletop-studies", label: tabletopTag },
   { name: "stealth-studies", label: stealthTag },
   { name: "simulation-studies", label: simulationTag },
   { name: "racing-studies", label: racingTag },
@@ -256,6 +258,7 @@ function rebuildLibrary() {
       row.reference = game;
       row.referenceLabel = source.name === "award-selections" ? "奖项选游" : "历年参考";
     }
+    if (game.tabletopStudy) row.tabletopStudy = game.tabletopStudy;
     if (game.stealthStudy) row.stealthStudy = game.stealthStudy;
     if (game.raceStudy) row.raceStudy = game.raceStudy;
     byId.set(game.id, row);
@@ -897,6 +900,7 @@ function filteredLibrary(filters) {
       reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
       ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
       game.video?.title, game.video?.segment?.cue,
+      game.tabletopStudy?.group, game.tabletopStudy?.rule, game.tabletopStudy?.edition,
       game.stealthStudy?.group, game.stealthStudy?.rule, game.stealthStudy?.previous?.segment?.cue,
       game.raceStudy?.group, game.raceStudy?.video?.segment?.cue, game.raceStudy?.video?.title,
       game.designChallenge?.focus, game.designChallenge?.impact, game.designChallenge?.test,
@@ -918,25 +922,40 @@ const stealthQuestions = new Map([
   ["接敌与反击", "《食蛇者》里等前路露出空当，《崛起》里等对手准备出招。两种等待各看哪个动作？"]
 ]);
 
-function stealthNavigation(nav, filters) {
-  const groups = element("div", "race-groups stealth-groups");
+const tabletopQuestions = new Map([
+  ["听牌与和牌", "先看《雀魂》横放的牌，再看《麻雀一番街》结算时逐行亮起的役种。换到《欢乐麻将》，胡了一次，为什么还要接着看牌桌？"],
+  ["争夺出牌权", "《欢乐斗地主》用一手大牌争取下一次先出，《UNO》用一张变色牌改变下一家能出的颜色。要赢下这一轮，哪张牌应该留到最后？"],
+  ["出牌与反制", "《三国杀》里看谁接下这一张牌，《炉石传说》里看一张牌带动多少个随从。把每一步单独亮给玩家看，哪些步骤可以快进？"],
+  ["牌型与倍率", "《青天井》里多留一对北风，《小丑牌》里再找一组三条。下次想拿高分，应该先改变手牌、结算顺序，还是下一轮的构筑？"]
+]);
+
+function collectionNavigation(nav, filters, field) {
+  const tabletop = filters.genre === tabletopTag;
+  const questions = tabletop ? tabletopQuestions : stealthQuestions;
+  const groups = element("div", "race-groups");
   const pool = filteredLibrary({ ...filters, q:"" });
-  for (const group of ["", ...stealthQuestions.keys()]) {
-    const count = pool.filter(g => !group || g.stealthStudy?.group === group).length;
+  for (const group of ["", ...questions.keys()]) {
+    const count = pool.filter(g => !group || g[field]?.group === group).length;
     const a = element("a", "", (group || "全部") + " · " + count);
     a.href = libraryUrl({ ...filters, q:group });
     if (filters.q === group) a.setAttribute("aria-current","page");
     groups.append(a);
   }
-  const gallery = element("a", "race-launch", filters.view ? "返回潜行专题" : "查看专题画廊");
+  const gallery = element("a", "race-launch", filters.view ? (tabletop ? "返回棋牌专题" : "返回潜行专题") : "查看专题画廊");
   gallery.href = libraryUrl({...filters, view:filters.view ? "" : "art", style:"", level:"", focus:""});
-  const rising = element("a", "race-album", "崛起 · 试玩弹反 A/B");
-  rising.href = libraryUrl({genre:feelTag, q:"合金装备崛起"});
+  nav.replaceChildren();
+  if (tabletop && !filters.view) nav.append(mahjongRushFeature());
+  nav.append(gallery);
+  if (!tabletop) {
+    const rising = element("a", "race-album", "崛起 · 试玩弹反 A/B");
+    rising.href = libraryUrl({genre:feelTag, q:"合金装备崛起"});
+    nav.append(rising);
+  }
   const home = element("a", "race-album", "回到游戏库");
   home.href = "#library";
-  nav.replaceChildren(gallery,rising,home,groups);
-  nav.setAttribute("aria-label",stealthTag + "分组与对照");
-  if (stealthQuestions.has(filters.q)) nav.append(element("p","stealth-pair",stealthQuestions.get(filters.q)));
+  nav.append(home,groups);
+  nav.setAttribute("aria-label", filters.genre + "分组与对照");
+  if (questions.has(filters.q)) nav.append(element("p","stealth-pair", questions.get(filters.q)));
 }
 
 function libraryYearOptions(select, filters) {
@@ -972,8 +991,8 @@ function refreshLibraryResults() {
   const genreTitle = selection ? filters.genre || filters.q : genreLabels.get(filters.genre) || (studyView ? filters.genre : filters.genre ? filters.genre + "游戏" : "");
   const galleryHeading = filters.focus === "real" ? "写实的八种风景" : artTag;
   const vehicles = vehicleTopics.includes(filters.genre);
-  const stealth = filters.genre === stealthTag;
-  const heading = vehicles || stealth ? filters.genre : gallery ? galleryHeading : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
+  const collection = filters.genre === tabletopTag ? "tabletopStudy" : filters.genre === stealthTag ? "stealthStudy" : "";
+  const heading = vehicles || collection ? filters.genre : gallery ? galleryHeading : filters.award ? [genreTitle, "奖项选游"].filter(Boolean).join(" · ") : genreTitle || "游戏库";
   document.getElementById("library-heading").textContent = heading;
   const intro = document.getElementById("library-intro");
   intro.textContent = topic?.intro || genreIntros.get(filters.genre) || "从周刊选游和历年作品中，找一个值得借鉴的玩法。";
@@ -999,17 +1018,18 @@ function refreshLibraryResults() {
   document.getElementById("library-cs-compare").hidden = gallery || filters.genre !== fpsTag;
   document.getElementById("library-popcorn").hidden = gallery || filters.genre !== quickGenre;
   const options = document.getElementById("library-options");
-  const view = gallery ? "art" : stealth ? "stealth" : vehicles ? "vehicles" : selection ? "selection" : studyView ? "study" : "library";
+  const view = gallery ? "art" : collection ? collection : vehicles ? "vehicles" : selection ? "selection" : studyView ? "study" : "library";
   refreshArtFilters(filters, results, intro, options);
-  document.getElementById("art-tools").hidden = (vehicles || stealth) && !gallery;
+  document.getElementById("art-tools").hidden = (vehicles || collection) && !gallery;
   const raceNav = document.getElementById("racing-nav");
-  raceNav.hidden = !vehicles && !stealth;
-  if (stealth) {
+  raceNav.hidden = !vehicles && !collection;
+  if (collection) {
     document.getElementById("library-genres").hidden = true;
     results.classList.add("art-grid");
     intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
+      filters.genre === tabletopTag ? "九款游戏，四种出牌难题。先猜这一手该怎么打，再看三十秒实机。展开卡片，看测评、制作难点和原型点子。" :
       "从《合金装备》初代到《食蛇者》重制版，每两款看一个问题。先看玩家露出了什么线索，再看守卫往哪走。最后用《崛起》对照正面交锋。";
-    stealthNavigation(raceNav, filters);
+    collectionNavigation(raceNav, filters, collection);
   }
   if (vehicles) {
     document.getElementById("library-genres").hidden = true;
@@ -1024,7 +1044,7 @@ function refreshLibraryResults() {
   }
   if (options.dataset.view !== view) {
     options.dataset.view = view;
-    options.open = view === "library" || Boolean((!vehicles && !stealth && !selection && filters.q) || filters.year || filters.period || filters.award);
+    options.open = view === "library" || Boolean((!vehicles && !collection && !selection && filters.q) || filters.year || filters.period || filters.award);
   }
   results.classList.toggle("study-results", studyView && !topic.paired);
   results.classList.toggle("paired-results", selection || Boolean(topic?.paired));
@@ -1048,8 +1068,8 @@ function refreshLibraryResults() {
   }
   document.getElementById("library-count").textContent = `${games.length} 款游戏`;
   const clearLink = document.getElementById("library-clear");
-  clearLink.href = vehicles || stealth ? libraryUrl({ genre: filters.genre, view: filters.view }) : gallery ? libraryUrl({ view: "art", focus: filters.focus }) : "#library";
-  clearLink.hidden = !Object.entries(filters).some(([key,value]) => !["view","focus"].includes(key) && !((vehicles || stealth) && key === "genre") && value);
+  clearLink.href = vehicles || collection ? libraryUrl({ genre: filters.genre, view: filters.view }) : gallery ? libraryUrl({ view: "art", focus: filters.focus }) : "#library";
+  clearLink.hidden = !Object.entries(filters).some(([key,value]) => !["view","focus"].includes(key) && !((vehicles || collection) && key === "genre") && value);
   const notice = document.getElementById("library-status");
   notice.replaceChildren();
   const failed = referenceFiles.filter(file => file.state === "failed");
@@ -1063,8 +1083,8 @@ function refreshLibraryResults() {
     notice.append(document.createTextNode(" 周刊选游暂时无法载入。 "), button("outline-btn", "重新加载周刊", load));
   }
   notice.hidden = !notice.childNodes.length;
-  if (stealth && games.length) {
-    games.sort((a,b) => (a.stealthStudy?.order ?? Infinity) - (b.stealthStudy?.order ?? Infinity));
+  if (collection && games.length) {
+    games.sort((a,b) => (a[collection]?.order ?? Infinity) - (b[collection]?.order ?? Infinity));
     results.replaceChildren(...games.map(game => artCard(game)));
     return;
   }

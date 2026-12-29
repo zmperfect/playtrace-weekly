@@ -1,0 +1,1279 @@
+[
+  {
+    "id": "ref-riichi-city",
+    "title": "麻雀一番街",
+    "titleEn": "Riichi City",
+    "year": 2022,
+    "releaseDate": "2022-01-19",
+    "yearNote": "日本于 2022 年 1 月 19 日上线，Steam 版同年 9 月推出。",
+    "yearSourceUrl": "https://mj-news.net/game-app/20220119174885",
+    "genres": [
+      "棋牌",
+      "策略",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "麻将一番街",
+      "日麻",
+      "立直麻将",
+      "立直麻雀",
+      "一局战",
+      "宝牌指示牌",
+      "和牌",
+      "二次元",
+      "RiichiCity"
+    ],
+    "mechanics": [
+      "每巡摸切",
+      "役与宝牌",
+      "一局战",
+      "局内信息提示"
+    ],
+    "sourceLabel": "近代麻雀 · 一局战与赛事玩法",
+    "sourceUrl": "https://kinmaweb.jp/game/mahjong-ichibangai",
+    "url": "https://store.steampowered.com/app/1954420/",
+    "action": "查看 Steam 商店",
+    "awards": [],
+    "core": "一局战把立直麻将的较量压进一手牌。每巡摸一张、打出一张，通常要凑出四组牌和一对将，还得满足至少一种算分条件，叫作「役」。碰下别人打出的牌也许能快一巡，保留门前状态则有机会立直。能不能赶在别人之前和牌，和这手牌值多少分，要一起考虑。",
+    "lesson": "同样是帮玩家少漏看一张牌，《雀魂》在你选牌时高亮桌上的同种牌，《麻雀一番街》早期版本在开局就把宝牌提示放大。一个等你发问，一个主动提醒。把提示挪到玩家第一次需要它的瞬间，能不能省掉下一次翻查？",
+    "criticNote": {
+      "label": "麻雀グッズ研究所 · たkる 试玩记录",
+      "url": "https://mahjong-item.jp/itibangai/",
+      "text": "たkる 试玩时觉得桌面和《雀魂》颇为相似，尤其喜欢开局给宝牌的特写。牌刚发到手，人很容易忙着找对子，这一下让他少漏看了影响整局得分的信息。"
+    },
+    "designNote": {
+      "title": "一局只有一次开场，应该让玩家先看哪里？",
+      "sections": [
+        {
+          "heading": "开局先想清楚哪张牌会加分",
+          "text": "按常见的四人立直麻将规则，数牌指示牌翻出四筒，五筒才是宝牌。手里有两张五筒，和牌时能多两番，但宝牌本身不能充当役。假如手里还有一对红中，看到第三张就碰，能给自己留出一条有役的快路。先问有没有和牌资格，再比较多拿几分值不值。",
+          "sources": [
+            {
+              "label": "世界立直麻将锦标赛 · 和牌条件与宝牌指示",
+              "url": "https://www.worldriichi.org/s/WRC_Rules_2022_20220708_site.pdf"
+            },
+            {
+              "label": "麻雀グッズ研究所 · たkる 试玩记录",
+              "url": "https://mahjong-item.jp/itibangai/"
+            }
+          ]
+        },
+        {
+          "heading": "把一场缩到一局，什么决定会提前？",
+          "text": "一局战里，输了这一手就没有下一局追回分差的机会。看实机里九万凑成刻子后，先暂停，看看剩下的条子还缺哪一张。早点听牌能增加等到它的机会，代价是可能得放弃做更大牌的打算。",
+          "sources": [
+            {
+              "label": "近代麻雀 · 一局战与赛事玩法",
+              "url": "https://kinmaweb.jp/game/mahjong-ichibangai"
+            }
+          ]
+        },
+        {
+          "heading": "把特写留给低频事件",
+          "text": "t-yoko 在首发试玩里觉得，手伸出来、切牌、轮到下一人这一串动作有些慢。开局特写一局看一次，普通摸切却要重复几十次。做小样时先计一圈四个人的总等待，再决定哪一个动作值得多停一拍。《近代麻雀》提到，满贯以上的和牌有专门的演出，恰好可以把省出的时间留给偶尔才发生的高潮。",
+          "sources": [
+            {
+              "label": "t-yoko · 首发版的打牌节奏",
+              "url": "https://top3776.hatenablog.com/entry/2022/01/20/010634"
+            },
+            {
+              "label": "近代麻雀 · 一局战与赛事玩法",
+              "url": "https://kinmaweb.jp/game/mahjong-ichibangai"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让人记住本局的加分牌，又不让每一次摸切都等动画播完？",
+      "impact": "展示太短，玩家会把指示牌误记成真正加分的牌。每次摸到近似牌又放大一遍，整桌都像在等同一个提示。",
+      "test": "用相同的十巡牌谱，第一版开场只放大一次指示牌，第二版紧接着让对应的加分牌短暂亮起。第三巡让试玩者指出会加分的牌，核对答案，再记录整局多等了多久。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "下一张才发光",
+        "days": 1,
+        "keep": "看见一张提示牌，就要推断哪一张更值钱。",
+        "change": "桌上只有一到九的数牌。开局亮出一个数，收齐它的下一个数就能翻倍，九之后回到一。六次摸牌内还得凑成一组连续数。",
+        "build": "准备九种数字、五个手牌位和六张固定来牌。点一张就弃掉，补一张，结束时把顺子和加成分开点亮。",
+        "playtest": "让玩家分别遇到四和九两种提示。观察第一次出现九时，他会刻意保留一，还是把九留到最后。"
+      },
+      {
+        "title": "只响一次的末班车",
+        "days": 1,
+        "keep": "为了尽早凑成一组，可以放弃更高分的机会。",
+        "change": "三张同色票就能上车，三张连号票得双分。每次有乘客亮票，玩家可换一次或等下一位，车门在第六人后关上。",
+        "build": "固定两张起始票和六位乘客。点换票时让一张旧票滑给对方，达标后可立即上车，也能继续等。",
+        "playtest": "两轮用相同队列，第二轮才展示剩余人数。比较第一次愿意上车的位置，看人数提示能不能让人提前作出取舍。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#173B42",
+        "#407E79",
+        "#F0E7D6",
+        "#D79242"
+      ],
+      "composition": "四家弃牌围着中央计分区排开，自己的牌横铺在底边。白色牌面负责读数字与花色，头像、表情和分数留在桌面外围。",
+      "motion": "比较短暂出现的宝牌特写和每巡反复出现的出牌动作。特写收起后，眼睛能否马上回到手牌里相应的位置？",
+      "solo": "用四列弃牌、一个计分框和简化的数字牌搭出桌面。只让一张提示牌放大再归位，缩到手机宽度检查手牌有没有被盖住。",
+      "difficulty": "适中",
+      "source": "https://mahjong-item.jp/itibangai/",
+      "shots": [
+        "https://mahjong-item.jp/wp-content/uploads/2021/12/mahjong-ichibangai3189.jpg",
+        "https://mahjong-item.jp/wp-content/uploads/2021/12/mahjong-ichibangai3190.jpg",
+        "https://mahjong-item.jp/wp-content/uploads/2021/12/mahjong-ichibangai3193.jpg",
+        "https://mahjong-item.jp/wp-content/uploads/2021/12/mahjong-ichibangai3191.jpg"
+      ],
+      "styles": [
+        "二次元渲染",
+        "东方美学"
+      ],
+      "captions": [
+        "四人桌的手牌与弃牌区",
+        "对局中的表情选择",
+        "五万与开局宝牌提示",
+        "一万六千点的结算画面"
+      ]
+    },
+    "image": "https://mahjong-item.jp/wp-content/uploads/2021/12/mahjong-ichibangai3189.jpg",
+    "video": {
+      "id": "BV1ZK421y7TF",
+      "url": "https://www.bilibili.com/video/BV1ZK421y7TF/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "定澜夜明珠",
+      "title": "凑齐三张九万，为什么还没和牌？",
+      "format": "一局战 · 实机",
+      "segment": {
+        "start": 80,
+        "end": 110,
+        "cue": "先看第三张九万并进手牌，再看玩家打掉了哪张。等别家打出需要的牌，画面才切入特写。结算时找出「荣和」旁边单列的那张牌，再看役种怎样合成 11 番、36,000 点。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 80,
+            "end": 89,
+            "label": "九万成组后继续"
+          },
+          {
+            "start": 89,
+            "end": 98,
+            "label": "从牌桌切入特写"
+          },
+          {
+            "start": 98,
+            "end": 110,
+            "label": "逐项数番看总分"
+          }
+        ]
+      }
+    },
+    "tabletopStudy": {
+      "group": "听牌与和牌",
+      "edition": "一局战",
+      "rule": "摸打时视线只需在手牌和弃牌之间来回。和牌后才让角色占据整屏，等桌面重新出现，再数清刚才那一手值多少。",
+      "order": 2
+    }
+  },
+  {
+    "id": "ref-huanle-mahjong",
+    "title": "欢乐麻将全集",
+    "titleEn": "Huanle Mahjong",
+    "year": 2014,
+    "yearNote": "按腾讯《欢乐麻将》手游 2014 年上线收录。选段看的是后来加入的「红中血流」模式。",
+    "yearSourceUrl": "https://m.4399.cn/news-id-343468.html",
+    "genres": [
+      "棋牌",
+      "策略",
+      "休闲",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "欢乐麻将",
+      "腾讯欢乐麻将全集",
+      "微信麻将",
+      "QQ麻将",
+      "麻将",
+      "麻将手游",
+      "四川麻将",
+      "川麻",
+      "定缺",
+      "换三张",
+      "红中血流",
+      "血流成河",
+      "血战到底",
+      "胡牌",
+      "自摸",
+      "癞子",
+      "赖子"
+    ],
+    "mechanics": [
+      "换三张与定缺",
+      "红中代牌",
+      "首次胡牌后继续参与"
+    ],
+    "core": "同样是四个人摸牌、打牌，换一个房间，第一次胡牌的意义就变了。「血战到底」里胡过的人先退场，另外几家继续。「红中血流」里，红中能替别的牌凑牌型，自己胡过一次还能接着胡。",
+    "lesson": "听牌提示列出的那几张牌，到了血流模式会被反复用到。假如桌上还剩很多牌，能等好几种牌的一手可能接连兑现。快摸完时，留给它发挥的机会就少了。看见「自摸」以后，再看看下一张是谁摸的。",
+    "sourceLabel": "游戏日报 · 血战到底与血流成河的区别",
+    "sourceUrl": "https://game.xiaomi.com/viewpoint/1359077112_1630290856210_9",
+    "url": "https://apps.apple.com/cn/app/%E6%AC%A2%E4%B9%90%E9%BA%BB%E5%B0%86/id689180123",
+    "action": "查看 App Store",
+    "criticNote": {
+      "label": "新浪游戏 · 早期手机版上手评测",
+      "url": "https://games.sina.cn/mg/ev/2014-02-17/detail-ianfzhni9592159.d.html?from=wap",
+      "text": "新浪游戏的评测提到，点一下先选中，再点一下才打出。轮到自己可以碰、杠或胡时，界面会给提示。小屏幕上先把要动的牌抬出来给人确认，能为最后一次改主意留点时间。"
+    },
+    "designNote": {
+      "title": "已经自摸了，为什么还要看下一张？",
+      "sections": [
+        {
+          "heading": "换出去三张，定下来一门",
+          "text": "红中血流开局可以挑三张牌交换，随后要选一门花色作为这一局必须清掉的牌。比如决定缺万，原本能和手中四万、六万连成顺子的五万就不再值得等。第一次整理牌面便能使同一张牌从好牌变成负担。",
+          "sources": [
+            {
+              "label": "游戏日报 · 红中血流的换牌与定缺",
+              "url": "https://game.xiaomi.com/viewpoint/1359077112_1632979387413_9"
+            }
+          ]
+        },
+        {
+          "heading": "听牌的宽度会在后半局反复兑现",
+          "text": "如果只差一组顺子，手里留四筒、五筒，三筒和六筒都能补齐。改成四筒、六筒就只等五筒了。红中可以补缺，让更多组合成立。不过能等的种类多，和牌墙里真的还有几张，是两个不同的问题。先看提示，再去桌面找已经露出的牌。",
+          "sources": [
+            {
+              "label": "游戏日报 · 红中作万能牌时的等待选择",
+              "url": "https://game.xiaomi.com/viewpoint/1359077112_1633666550360_9"
+            }
+          ]
+        },
+        {
+          "heading": "把一次庆祝拆成两个节拍",
+          "text": "第一次自摸，先让人看清是哪张牌补齐了手牌。等下一次「胡」的选项出现，玩家就知道这手牌还在发挥作用。对照另一种局面，连续几次小胡的收益也可能被一次高番自摸追过。次数、单次价值和本局总分要分开呈现。",
+          "sources": [
+            {
+              "label": "游戏日报 · 多次小胡与一次高番自摸的实战对照",
+              "url": "https://game.xiaomi.com/viewpoint/1359077112_1633679619823_9"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "同一个「胡」字，既可能代表自己打完了，也可能代表这局里的一次得分。怎样让第一次玩血流的人知道自己还在场上？",
+      "impact": "庆祝铺满整屏，玩家容易以为整局已经结束。只有一行小数字跳动，又很难发现刚才自己已经胡过。",
+      "test": "用同一段出牌顺序做两版。第一版每次都弹出结算面板，第二版只在胡牌落点盖章，保留剩余张数和下一家标记。第一次胡完就问谁还在打、自己还能不能再胡，再看有没有人错过下一次提示。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一盏灯能亮几次",
+        "days": 1,
+        "keep": "同一组等待条件可以连续得分。",
+        "change": "你有一盏窗灯，选两种来客都能点亮的普通灯，或只认一种来客、每次亮起得三分的花灯。",
+        "build": "一轮经过十二名纸片客人，开局先亮出三人供预判。选灯后每有一人经过，匹配就点亮窗户，再让队列前进一步。",
+        "playtest": "用完全相同的队列分别玩首次亮灯即结束和全部经过才结束两种规则。看玩家何时愿意从稳妥的普通灯换成花灯。"
+      },
+      {
+        "title": "缺一色花圃",
+        "days": 1,
+        "keep": "先交换一组牌，再决定这一局放弃哪一类。",
+        "change": "花圃只有两种颜料可用。九朵花里先送出三朵，换回三朵后再封存一种颜色，尽量把余下的花按连续花期排成三朵一束。",
+        "build": "用三色、五个花期的卡片，预设四组来花。先点三张交换，再点封存色，最后拖成花束结算。",
+        "playtest": "第一版先封存再换花，第二版先换再封存。观察玩家得到意外的三张牌时，会不会看一眼新牌再改主意。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#176B53",
+        "#379A86",
+        "#FCF6DA",
+        "#D45434"
+      ],
+      "composition": "亮色牌面把牌桌分成几圈，底边最大的一排是手牌，桌心的小牌供四家一起读。听牌提示浮在手牌附近，来回比较时不用越过整张桌子。",
+      "motion": "看出牌的手离开后，哪一张留在桌面。自摸提示过去，再看「胡」按钮从哪里出现。两次提示之间，留意桌面还有哪些信息始终没动。",
+      "solo": "用一深一浅两张桌布做对照。自己的牌画大一些，已经打出的牌缩小一半。把胡牌标记贴在对应牌旁，让它淡出时仍能看见上一张是谁出的。",
+      "difficulty": "适中",
+      "source": "https://game.xiaomi.com/viewpoint/1359077112_1633679619823_9",
+      "sourceLabel": "图 1–3 · 红中血流",
+      "shotSources": [
+        {
+          "label": "图 4 · 结算",
+          "url": "https://game.xiaomi.com/viewpoint/1359077112_1632979387413_9"
+        }
+      ],
+      "shots": [
+        "https://pic.kts.g.mi.com/2b24f88aa1be7cb908d9bc5f1e032a087290745250933634258.jpg",
+        "https://pic.kts.g.mi.com/8259de181cc83fc81dadd9c8a04ce1ca3652425967253379132.jpg",
+        "https://pic.kts.g.mi.com/f46fd71e24b1a9eb1e6fdcb966c685407864656998185205188.jpg",
+        "https://pic.kts.g.mi.com/f5979c6e4ba9e3af28a798a08ca25fcc6830778447638350927.jpg"
+      ],
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "captions": [
+        "绿桌上的听牌提示",
+        "尾盘的手牌与弃牌",
+        "手伸向桌面出牌",
+        "蓝桌上的结算画面"
+      ]
+    },
+    "awards": [],
+    "image": "https://pic.kts.g.mi.com/2b24f88aa1be7cb908d9bc5f1e032a087290745250933634258.jpg",
+    "video": {
+      "id": "BV1hw411c7DJ",
+      "url": "https://www.bilibili.com/video/BV1hw411c7DJ/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "TWF丶深情",
+      "title": "一张牌，为什么有几个人一起胡？",
+      "format": "红中血流 · 集锦 · 实机",
+      "segment": {
+        "start": 12,
+        "end": 42,
+        "cue": "这段是红中血流的多局集锦。前半看「一炮多响」后桌面如何继续摸打。切到下一手，注意听牌提示里的候选牌，再看自摸时右边的牌和桌心的变化。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 12,
+            "end": 22,
+            "label": "一炮多响后继续"
+          },
+          {
+            "start": 22,
+            "end": 30,
+            "label": "换局看听牌提示"
+          },
+          {
+            "start": 30,
+            "end": 42,
+            "label": "等到自摸再结算"
+          }
+        ]
+      }
+    },
+    "tabletopStudy": {
+      "group": "听牌与和牌",
+      "edition": "红中血流",
+      "rule": "胡牌以后先别急着看分数。牌桌是否还留在原地，剩牌数是否还在变，能告诉你刚才只是阶段奖励还是整局结束。",
+      "order": 3
+    }
+  },
+  {
+    "id": "ref-huanle-doudizhu",
+    "title": "欢乐斗地主",
+    "titleEn": "Huanle Dou Dizhu",
+    "year": 2008,
+    "yearNote": "按 2008 年 4 月腾讯《欢乐斗地主》首发收录。腾讯移动游戏平台版于 2013 年上线。这里主要看三人经典玩法。",
+    "yearSourceUrl": "https://www.3dmgame.com/games/huanledoudizhu/news/",
+    "genres": [
+      "棋牌",
+      "卡牌",
+      "策略",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "腾讯欢乐斗地主",
+      "QQ游戏",
+      "斗地主",
+      "扑克牌",
+      "跑牌",
+      "牌权",
+      "农民配合",
+      "经典场",
+      "明牌",
+      "炸弹",
+      "火箭",
+      "春天",
+      "欢乐扑克",
+      "斗地主手游"
+    ],
+    "mechanics": [
+      "两人合力对抗一人",
+      "按相同牌型接牌",
+      "控场后换牌型"
+    ],
+    "core": "三人分成两边。地主拿三张底牌并先出，另两位农民有一人先出完就能一起赢。通常得用张数相同、牌型相同且更大的牌接，炸弹和双王能打破这条限制。两家都不要，最后出牌的人就能自己定下一手出什么。",
+    "lesson": "两名农民看不见彼此的手牌，搭档剩几张却能看见。搭档只剩一张时，你赢下一手的价值可能就在于接着领出一张小牌。把这张小牌混在顺子里一起打掉，自己走得快，搭档却可能再没机会接手。",
+    "sourceLabel": "新浪电竞 · 发牌、牌型大小与判胜规则",
+    "sourceUrl": "https://games.sina.com.cn/news/2015-11-25/esports-ifxkwuwx0346777.shtml",
+    "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E6%AC%A2%E4%B9%90%E6%96%97%E5%9C%B0%E4%B8%BB/id446324234",
+    "action": "查看 App Store",
+    "criticNote": {
+      "label": "360 游戏 · QQ 欢乐斗地主评测",
+      "url": "https://u.360.cn/qqhlddz/article/1445/",
+      "text": "评测特别提到桌上会留下刚打出的牌，手里压不过上家时也会收到提醒。两处细节合起来很有用，余光就能看出这一圈轮到谁接、自己还有没有选择。"
+    },
+    "designNote": {
+      "title": "最后一张小牌，要留给谁？",
+      "sections": [
+        {
+          "heading": "大牌能换来一次改规则的机会",
+          "text": "假设地主只剩一张，轮到你领出一对小牌，地主就算捏着大王也接不上。把这个局面往前倒一手，如果刚才随手把对子拆开去压单张，夺到先手也无法再用这个办法封住他。先想拿回出牌权后要出什么，再决定值不值得压。",
+          "sources": [
+            {
+              "label": "新浪电竞 · 牌型比较",
+              "url": "https://games.sina.com.cn/news/2015-11-25/esports-ifxkwuwx0346777.shtml"
+            }
+          ]
+        },
+        {
+          "heading": "同样是报单，谁只剩一张？",
+          "text": "把只剩一张的人换成自己的搭档，桌面上最希望出现的牌型立刻倒了过来。还得看先后顺序，搭档是紧接着你出，还是得等地主先决定接不接？给三个人都显示剩牌数，再用一个亮圈标出下家，就能让这种合作发生。",
+          "sources": [
+            {
+              "label": "游戏日报 · 两名农民如何交换出牌权",
+              "url": "https://game.xiaomi.com/viewpoint/1359077112_1673254098914_100"
+            }
+          ]
+        },
+        {
+          "heading": "把大动作留给打破常规的那手",
+          "text": "出一对时只需让两张牌并排落稳。炸弹出场时可以把四张牌聚到桌心，让刚才没人接得住的牌退到一边。重看一局，把角色表情遮住，检查是否仍然能从桌面判断刚才是谁抢走了出牌权。",
+          "sources": [
+            {
+              "label": "4399 · 官方手机版与特殊牌型表现",
+              "url": "https://m.4399.cn/news-id-310360.html"
+            },
+            {
+              "label": "4399 · 2013 年移动平台版本上线",
+              "url": "https://m.4399.cn/news-id-310058.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "让玩家看得懂连续两次「不出」以后，谁能自由决定下一手的牌型。",
+      "impact": "清掉桌面太早，轮到自己的人还以为必须接对子。旧牌留得太久，又会把新一轮打出的单张当成一次非法跟牌。",
+      "test": "摆一手对子，让两名对手依次跳过。分别试直接清桌、对子缩回赢家座位再亮起领出提示。下一步让玩家从单张和对子中挑出所有能打的牌，看他能否两种都选。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "把最后一棒交出去",
+        "days": 1,
+        "keep": "一人先出完，两人都赢。",
+        "change": "每题只打残局，手里只有一对和一张单牌。搭档与对手交换座位，双方手牌保持不变。",
+        "build": "画三张座椅，用六组预设牌局。玩家点选先出单张或对子，另外两人按预设顺序回应，打完立刻翻开三家的牌。",
+        "playtest": "试完第一局换座位重来。观察玩家是否会先看下一家是谁，再决定让哪张牌领头。"
+      },
+      {
+        "title": "烟花只响一次",
+        "days": 1,
+        "keep": "把一次改换出牌权的机会做得特别显眼。",
+        "change": "每人只有一张烟花牌，能压过任意普通组合。抢到这一手之后必须自己继续出，没留好后手就白费了。",
+        "build": "三人各发六张数字牌，只做单张、对子和烟花。对手能跟就跟，玩家可随时重开同一副牌。",
+        "playtest": "让试玩者先随便玩，再重打同一局。记下他第二次放烟花时手里还剩什么，能否说出接下来打算出的组合。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#1F537D",
+        "#5DAEAB",
+        "#FFF6DA",
+        "#F4A039"
+      ],
+      "composition": "两名对手分居画面两侧，自己的手牌在最下方摊开。白牌上的大号点数露出一角就能读，桌面中间留给正在比较的两手牌。",
+      "motion": "先盯手里抬起的那几张，再看牌落到桌心后剩牌数何时改变。轮到另一家时，视线应该跟着出牌方向移过去。",
+      "solo": "先画三个座位和一排露出左上角的纸片。用上抬表示待出，用落桌表示确认。把数字缩到手机宽度，检查最挤的时候还能否认出顺子。",
+      "difficulty": "友好",
+      "source": "https://game.xiaomi.com/viewpoint/1359077112_1673254098914_100",
+      "sourceLabel": "图 1–3 · 农民配合",
+      "shotSources": [
+        {
+          "label": "图 4 · 地主控牌",
+          "url": "https://game.xiaomi.com/viewpoint/1359077112_1646278527605_13"
+        }
+      ],
+      "shots": [
+        "https://pic.kts.g.mi.com/d1bd2659069545f782991479066d03ee607353354197026995.jpg",
+        "https://pic.kts.g.mi.com/31f474b4b87c93bd2d8fc65bb1696f855434814285937169295.jpg",
+        "https://pic.kts.g.mi.com/b8594aeb7cc0b662af3d169b782f19166833947416390210981.jpg",
+        "https://pic.kts.g.mi.com/cda813898462359cc14af6e2d80b24ef7785835181307568454.jpg"
+      ],
+      "styles": [
+        "卡通造型",
+        "手绘插画"
+      ],
+      "captions": [
+        "三家座位与手牌",
+        "看两侧的剩牌数",
+        "桌心的牌与下方的手牌",
+        "从手里寻找下一组"
+      ]
+    },
+    "awards": [],
+    "image": "https://pic.kts.g.mi.com/d1bd2659069545f782991479066d03ee607353354197026995.jpg",
+    "video": {
+      "id": "BV1nW4y1679M",
+      "url": "https://www.bilibili.com/video/BV1nW4y1679M/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "光之轨迹__",
+      "title": "为什么两家都不要，地主还要接着炸？",
+      "format": "地主视角 · 实机",
+      "segment": {
+        "start": 44,
+        "end": 74,
+        "cue": "三张 K 和三张 Q 一起离手。两家都不要，地主接连打出四张 5 和四张 9。此时只剩双王和三张 2，要先出哪一组，才不容易把出牌权交出去？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 44,
+            "end": 55,
+            "label": "三张 K 连三张 Q"
+          },
+          {
+            "start": 55,
+            "end": 64,
+            "label": "两家放过再炸"
+          },
+          {
+            "start": 64,
+            "end": 74,
+            "label": "四张 9 之后怎么走"
+          }
+        ]
+      }
+    },
+    "tabletopStudy": {
+      "group": "争夺出牌权",
+      "edition": "三人局",
+      "rule": "把最后五张拆成双王和三张 2，想想对方如果还有炸弹，先出哪一手才有机会夺回出牌权。再看实机里地主做了什么选择。",
+      "order": 4
+    }
+  },
+  {
+    "id": "ref-uno-ubisoft",
+    "title": "UNO",
+    "titleEn": "UNO (Ubisoft)",
+    "year": 2016,
+    "releaseDate": "2016-08-16",
+    "yearNote": "育碧电子游戏版于 2016 年 8 月 16 日发行，同年 12 月登陆 Steam。此处记录电子游戏版的发行年。",
+    "yearSourceUrl": "https://www.ubisoft.com/en-us/games/uno",
+    "genres": [
+      "棋牌",
+      "卡牌",
+      "休闲",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "优诺",
+      "乌诺",
+      "UNO牌",
+      "优诺牌",
+      "育碧",
+      "派对桌游",
+      "变色牌",
+      "反转牌",
+      "跳过",
+      "房规",
+      "换手"
+    ],
+    "mechanics": [
+      "同色或同号接牌",
+      "反转方向",
+      "报最后一张牌",
+      "可选换手规则"
+    ],
+    "sourceLabel": "育碧 · 经典模式与可选房规",
+    "sourceUrl": "https://news.ubisoft.com/en-us/article/24Ki6Wct851vIEWkqoKwzy/uno-is-now-compatible-with-playlink-for-ps4",
+    "url": "https://www.ubisoft.com/en-us/games/uno",
+    "action": "查看官网",
+    "awards": [],
+    "core": "四人经典局里，每人起手七张。轮到你时，接一张与桌面牌同色、同数或同符号的牌，也可以用万能牌换色。打到只剩一张时记得喊 UNO，先把手牌打光就赢下这一轮。",
+    "lesson": "下家只剩一张，你能出红色数字牌，也能出红色反转牌。两种走法都能让你少一张，第二种却把出手机会送给另一个人。玩家盯着别人的手牌数，就有理由把看起来很强的反转留到最后。",
+    "criticNote": {
+      "label": "GameSpew · David Brooks 的主机版评测",
+      "url": "https://www.gamespew.com/2016/08/uno-review/",
+      "text": "David Brooks 特别留意了两处小细节。对手昵称旁直接写着剩余张数，光标划过的牌则从手里探出来一点。人多牌多的时候，玩家还能同时判断谁快赢了、自己将要出哪张。"
+    },
+    "designNote": {
+      "title": "大家都看着倒数第二张牌，最后一张才有悬念",
+      "sections": [
+        {
+          "heading": "明明是加四，怎么多了六张？",
+          "text": "打出万能加四之前，下方已经没有黄色牌。受罚的一方可以提出质疑，猜刚才那人手里其实还有黄色。质疑失败要比原来多摸两张。先数左边玩家的两张手牌，再看它们一下摊成八张，风险就能用眼睛量出来。",
+          "sources": [
+            {
+              "label": "UNO 规则 · 质疑万能加四",
+              "url": "https://www.uno-cardgame.com/game-rules"
+            }
+          ]
+        },
+        {
+          "heading": "把快赢了这件事告诉所有人",
+          "text": "电子版需要在剩下最后一张牌时及时报 UNO，忘记了可能被其他人抓住，罚摸两张。这个动作顺便向全桌发出提醒。下一位即使只能出普通牌，也会开始考虑该保留什么颜色。",
+          "sources": [
+            {
+              "label": "GameSpew · David Brooks 的主机版评测",
+              "url": "https://www.gamespew.com/2016/08/uno-review/"
+            },
+            {
+              "label": "Outcyders · 跳过、反转与喊 UNO",
+              "url": "https://www.outcyders.net/review/uno-ps4-xbox-one-pc-review--wild-draw-more"
+            }
+          ]
+        },
+        {
+          "heading": "看看箭头指向哪一边",
+          "text": "四人桌上，跳过让下下家行动，反转则让刚才的上家重新行动。如果那两个人分别剩一张和五张，手里同样能出的两张功能牌，危险程度就完全不同。把出牌箭头盖住重看一次，试试还需多久才能想清楚。",
+          "sources": [
+            {
+              "label": "Outcyders · 跳过、反转与喊 UNO",
+              "url": "https://www.outcyders.net/review/uno-ps4-xbox-one-pc-review--wild-draw-more"
+            }
+          ]
+        },
+        {
+          "heading": "只改两种数字，让快赢的人也冒险",
+          "text": "开房可以选用「7–0」规则。打出 7 能跟另一家换手，打出 0 则全桌按当前方向传手牌。原本想尽快甩掉的七张牌，可能有一张能帮你直接换到只剩一张的好位置。观察这种对局时，先确认房规是否启用。",
+          "sources": [
+            {
+              "label": "育碧 · 经典模式与可选房规",
+              "url": "https://news.ubisoft.com/en-us/article/24Ki6Wct851vIEWkqoKwzy/uno-is-now-compatible-with-playlink-for-ps4"
+            },
+            {
+              "label": "WorthPlaying · 计分与换手玩法",
+              "url": "https://worthplaying.com/article/2016/9/14/reviews/100686-ps4-review-uno/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "反转、跳过、罚摸接在一起时，怎样让全桌一眼看清轮到谁？",
+      "impact": "箭头已经反转，座位高亮却还在原来的下家。哪怕只有半拍不同步，也可能让玩家误以为自己该出牌。",
+      "test": "准备相同的四人残局，依次打出反转和跳过。A 版只改方向箭头，B 版让光点沿箭头从出牌者移到接牌者。每次落牌后暂停，请试玩者立刻点出下一家。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "别把球传给他",
+        "days": 1,
+        "keep": "读出快赢的人，再改变轮次。",
+        "change": "四个座位轮流接球，每接一次就少一格。有人只剩一格时，玩家要用反传或越位球阻止他先清空。",
+        "build": "画四个圆点、一颗球和两个按钮，提前写好八次传球的方向。普通传球自动进行，留给玩家两次干预机会。",
+        "playtest": "开局只显示座位和剩余格数，第二轮加上下一跳的虚线。观察哪一轮更早有人主动把反传留给最后。"
+      },
+      {
+        "title": "全桌换盘",
+        "days": 2,
+        "keep": "有人即将清空手牌时，一条规则让所有人的位置重排。",
+        "change": "桌上四个盘子有不同数量的点心。每轮吃掉一个，唯一一张旋转券能让全部盘子顺时针移动一格。谁先吃完谁赢。",
+        "build": "固定三组开局，电脑玩家每次只吃一个。在轮到自己时点盘子或旋转券，动画结束再交给下一家。",
+        "playtest": "第一局用旋转箭头，第二局按住券先预览盘子归属。比较玩家能否在出手前说清楚，谁将拿到只剩一块的盘子。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#15499D",
+        "#DB2932",
+        "#FFC229",
+        "#3D9A4C"
+      ],
+      "composition": "红黄蓝绿先把可选范围划出来，数字和符号再给出另一条接牌路线。中间那一张和手里向上探出的牌很容易来回比对。",
+      "motion": "先盯中央牌堆，再看下一个亮起来的座位。反转时，方向和接牌人一起变化，闭掉声音也能判断刚才那张牌做了什么。",
+      "solo": "每个座位只保留头像圈、剩余数字和一根方向箭头。颜色之外再给牌角加不同图形，试试把屏幕调成灰度后还能不能玩。",
+      "difficulty": "友好",
+      "source": "https://www.outcyders.net/review/uno-ps4-xbox-one-pc-review--wild-draw-more",
+      "shots": [
+        "https://www.outcyders.net/images/screenshots/3444/Uno-7large.jpg",
+        "https://www.outcyders.net/images/screenshots/3444/Uno-11large.jpg",
+        "https://www.gamespew.com/wp-content/uploads/2016/08/Uno-1.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/470220/9e1c032e71d5d770a3191e9a0385cb01a741b0e7/ss_9e1c032e71d5d770a3191e9a0385cb01a741b0e7.1920x1080.jpg"
+      ],
+      "styles": [
+        "潮流平面",
+        "卡通造型"
+      ],
+      "captions": [
+        "经典牌桌与中央蓝牌",
+        "万能牌的四色选择",
+        "手牌里的两张 9",
+        "以蓝色 2 接牌"
+      ],
+      "sourceLabel": "图 1–2 · 主机版",
+      "shotSources": [
+        {
+          "label": "图 3 · GameSpew",
+          "url": "https://www.gamespew.com/2016/08/uno-review/"
+        },
+        {
+          "label": "图 4 · Steam",
+          "url": "https://store.steampowered.com/app/470220/UNO/"
+        }
+      ]
+    },
+    "image": "https://www.outcyders.net/images/screenshots/3444/Uno-7large.jpg",
+    "video": {
+      "id": "BV1464y1v76x",
+      "url": "https://www.bilibili.com/video/BV1464y1v76x/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "黑猫大少爷",
+      "title": "牌面是黄色，为什么对手一下从两张变八张？",
+      "format": "四人对局 · 实机",
+      "segment": {
+        "start": 121,
+        "end": 151,
+        "cue": "看下方的红 5、蓝 2、蓝 9 和一张万能加四。出掉万能牌、选蓝色后，左侧座位弹出红叉，手牌从 2 增到 8。再看桌面转回蓝色，谁接得上？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 121,
+            "end": 128,
+            "label": "黄牌压到手里"
+          },
+          {
+            "start": 128,
+            "end": 138,
+            "label": "加四并改成蓝色"
+          },
+          {
+            "start": 138,
+            "end": 151,
+            "label": "质疑失败多摸两张"
+          }
+        ]
+      }
+    },
+    "tabletopStudy": {
+      "group": "争夺出牌权",
+      "edition": "育碧电子版",
+      "rule": "出万能加四以前先暂停，看对方有没有理由质疑。等红叉出现后，再数数他现在得多打多少张才能赢。",
+      "order": 5
+    }
+  },
+  {
+    "id": "ref-sanguosha-mobile",
+    "title": "三国杀移动版",
+    "titleEn": "San Guo Sha Mobile",
+    "year": 2011,
+    "yearNote": "按游卡大事记中 2011 年《三国杀移动版》上线收录。这里看移动版的八人身份场。",
+    "yearSourceUrl": "https://yokagames.com/about-us/",
+    "genres": [
+      "棋牌",
+      "卡牌",
+      "策略",
+      "社交协作",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "三国杀",
+      "手杀",
+      "手机三国杀",
+      "军争",
+      "八人军争",
+      "军八",
+      "身份场",
+      "隐藏身份",
+      "主公",
+      "忠臣",
+      "反贼",
+      "内奸",
+      "武将技能",
+      "花鬘",
+      "花蔓",
+      "嬉战",
+      "三國殺",
+      "Sanguosha"
+    ],
+    "mechanics": [
+      "阵营目标不同",
+      "从出牌对象猜身份",
+      "武将技能改变用牌时机"
+    ],
+    "core": "八人身份场里，主公开局就亮明身份，另外七个人的任务各不相同。忠臣要帮主公清掉反贼和内奸，反贼要击败主公，内奸则要设法留到与主公单挑并获胜。手里的牌既能改变场上局面，也会暴露你在帮谁。",
+    "lesson": "一名玩家刚替主公解了围。先别急着认他是忠臣，内奸也需要主公活到最后。真正有用的问题是，刚才他还可以救谁，为什么愿意消耗一张手牌去保这个人？把一次行动的目标和代价都做得清楚，旁观者就有理由继续看。",
+    "sourceLabel": "游卡 · 三国杀移动版身份场",
+    "sourceUrl": "https://www.sanguosha.cn/pc/mode-info-1.html",
+    "url": "https://www.sanguosha.cn/pc/",
+    "action": "查看手游官网",
+    "criticNote": {
+      "label": "小米游戏中心 · 无名w天赐的玩法评测",
+      "url": "https://game.xiaomi.com/viewpoint/1408750038_1678296993474_149",
+      "text": "无名w天赐举过一个很直观的配合，黄盖用体力换手牌，华佗帮他把体力补回来。谁愿意替谁出这笔代价，既会影响接下来有多少牌能打，也会给其他人留下推测阵营的线索。"
+    },
+    "designNote": {
+      "title": "一张牌打出去，谁在替谁说话？",
+      "sections": [
+        {
+          "heading": "最先动手的人，也最早留下证据",
+          "text": "主公行动之后，下一位手里可能已有很好的进攻牌，桌上却还没多少人暴露立场。对主公出手能让反贼认出同伴，也可能马上招来忠臣的反击。即使选择等一轮，其他人也会猜他是在忍耐，还是单纯没有合适的牌。",
+          "sources": [
+            {
+              "label": "九游 · 身份与回合顺序",
+              "url": "https://www.9game.cn/sgs/313703.html"
+            },
+            {
+              "label": "三国杀小桔子 · 军争八人场的二号位",
+              "url": "https://game.xiaomi.com/viewpoint/1195705742_1688285085207_100"
+            }
+          ]
+        },
+        {
+          "heading": "看一次出手，再看谁愿意接着帮",
+          "text": "配图的军争复盘里，黄忠出「杀」后，蔡文姬发动「悲歌」。接下来邓艾先对蔡文姬出手，稍后又把目标转向黄忠。试着给第一次行动写一个理由，再看换目标后的动作能否支持这个猜测。回到视频那一局，看看是谁先拿出一张「闪」。",
+          "sources": [
+            {
+              "label": "柒巷 · 军争单局复盘与截图",
+              "url": "https://game.xiaomi.com/viewpoint/900100068_1518261879496_13"
+            }
+          ]
+        },
+        {
+          "heading": "把别人的回合也变成选择题",
+          "text": "以花鬘的「嬉战」为例，其他人回合开始时，她可以付出体力保留防护，或弃一张牌，让「芳踪」在这一回合失效。弃红桃相当于自己用「无中生有」补牌，弃方块则能向当前角色打出不受距离限制的「火杀」。光看她舍掉的花色，就能读出她准备自保还是给眼前的人施压。",
+          "sources": [
+            {
+              "label": "游卡 · 花鬘的芳踪与嬉战",
+              "url": "https://www.sanguosha.cn/pc/hero-detail-424.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "一张牌触发好几人的技能时，怎样让旁观者看清最初谁对谁出牌，后来又是谁付出代价插手？",
+      "impact": "多张武将头像同时亮起，玩家只记得最后谁掉了血，漏掉了那个真正消耗手牌救人的角色，后面的身份推理就会失去依据。",
+      "test": "固定一轮三步结算，先有人出手，再有人介入，最后目标掉血。两版分别同时播放特效、按顺序连出两条短线并留下最近一次用牌记录。让旁观者复述出手人、介入人和目标，再说哪一步改变了身份判断。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "谁在修灯塔",
+        "days": 1,
+        "keep": "几个人在同一时刻都愿意帮忙，想要的结局却不同。",
+        "change": "海岛上三名船员轮流修灯。守塔人想让灯一直亮，走私客要让灯熄灭，赶夜船的旅客只要求最后一晚有光。你只能分给一人备用电池。",
+        "build": "画三张座位卡、三格电量和三晚行动记录。预设六组添电或取电的次序，第二晚让玩家选择把电池交给谁，第三晚再揭示任务。",
+        "playtest": "在两名船员同样补电的第一晚让玩家先猜一次，再放出第二晚。看他能否指出哪个动作让自己改变了选择。"
+      },
+      {
+        "title": "把伞借给谁",
+        "days": 2,
+        "keep": "在别人的回合花掉自己的资源，整桌人都能看到你帮了谁。",
+        "change": "四人走过雨街，手里只有一把伞。借给前面的人能帮他保住包裹，但下一阵雨落到自己头上就没人挡了。",
+        "build": "单屏放四个旅人和一排天气卡。玩家只管一个旅人，其余三人按预设关系借伞。共走五步，结束后揭晓谁的任务要求谁把包裹送到。",
+        "playtest": "第一版只显示包裹完好，第二版把伞从出借者移到接收者。看玩家能否指出借伞的人，下一回合是否愿意回报他。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#34271F",
+        "#654631",
+        "#D3A757",
+        "#E9DFBF"
+      ],
+      "composition": "武将插画围住桌面，自己的手牌占据底边。人物之间保留一块空场，一张牌移动到中央时，视线自然从出牌者转向接下来要响应的人。",
+      "motion": "留意武将框变化、牌落到桌心和体力改变的先后次序。只看最后的伤害数字，很容易漏掉中途介入的那个人。",
+      "solo": "先用四个剪影代替复杂立绘。给当前行动者描边，给目标画一道短线，等目标响应完才收起桌心的牌。缩小屏幕再检查能不能复述出牌顺序。",
+      "difficulty": "适中",
+      "source": "https://game.xiaomi.com/viewpoint/900100068_1518261879496_13",
+      "shots": [
+        "https://video.kts.g.mi.com/ktv_900100068_eFYweE1Ncmc3c3FZOUpJU0dwblhOdz09_1518261837495.png",
+        "https://video.kts.g.mi.com/ktv_900100068_VHpPem9sa1BWRW9GT3RYaVhTeEx6QT09_1518261837719.png",
+        "https://video.kts.g.mi.com/ktv_900100068_WlNnaWlpZW9tMllTbjV1OWhRa25zdz09_1518261838456.png",
+        "https://video.kts.g.mi.com/ktv_900100068_U21kSVVMMUgwak14bDBTUEFMcjZNZz09_1518261839368.png"
+      ],
+      "styles": [
+        "手绘插画",
+        "东方美学"
+      ],
+      "captions": [
+        "起手观察 · 下方五张手牌",
+        "桌心出牌与两侧武将",
+        "上方武将的绿框与红框",
+        "两张牌并列在桌心"
+      ]
+    },
+    "awards": [],
+    "image": "https://video.kts.g.mi.com/ktv_900100068_eFYweE1Ncmc3c3FZOUpJU0dwblhOdz09_1518261837495.png",
+    "video": {
+      "id": "BV1Q54y177Pf",
+      "url": "https://www.bilibili.com/video/BV1Q54y177Pf/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "便如此复行罢",
+      "title": "一张「杀」落桌之后，谁还可以插手？",
+      "format": "八人军争 · 实机",
+      "segment": {
+        "start": 83,
+        "end": 113,
+        "cue": "先看桌心的「杀」，跟着上方亮框找出回应的「闪」。特写和记录窗过去后，画面跳出拼点，两张牌同时翻开。看清这两个人各亮出了什么点数。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 83,
+            "end": 92,
+            "label": "出杀看目标"
+          },
+          {
+            "start": 92,
+            "end": 103,
+            "label": "对方出闪与技能回应"
+          },
+          {
+            "start": 103,
+            "end": 113,
+            "label": "拼点再看输赢"
+          }
+        ]
+      }
+    },
+    "tabletopStudy": {
+      "group": "出牌与反制",
+      "edition": "八人身份场",
+      "rule": "一张「闪」同时告诉全桌两件事，这次攻击被躲过了，而这个人也刚交出了一次防御。下一家会把目标转向谁？",
+      "order": 6
+    }
+  },
+  {
+    "id": "ref-hearthstone",
+    "title": "炉石传说",
+    "titleEn": "Hearthstone",
+    "year": 2014,
+    "releaseDate": "2014-03-11",
+    "yearNote": "2014 年 3 月 11 日结束公测，正式上线。这里观察传统英雄对战。",
+    "yearSourceUrl": "https://hearthstone.blizzard.com/en-gb/news/13154923/welcome-to-the-hearthstone-launch-11-03-2014",
+    "genres": [
+      "卡牌",
+      "策略",
+      "棋牌",
+      "棋牌与桌游"
+    ],
+    "tags": [
+      "炉石",
+      "炉石战记",
+      "爐石戰記",
+      "魔兽英雄传",
+      "集换式卡牌",
+      "CCG",
+      "TCG",
+      "法力水晶",
+      "费用曲线",
+      "随从交换",
+      "解场",
+      "斩杀",
+      "战吼"
+    ],
+    "mechanics": [
+      "法力水晶逐回合增加",
+      "铺场与解场",
+      "随从交换",
+      "计算本回合伤害"
+    ],
+    "sourceLabel": "Icy Veins · 水晶、攻击与胜利条件",
+    "sourceUrl": "https://www.icy-veins.com/hearthstone/introduction-to-hearthstone",
+    "url": "https://hearthstone.blizzard.com/",
+    "action": "查看官网",
+    "awards": [],
+    "core": "传统对战里，双方轮流抽牌，用法力水晶召唤随从、施放法术或使用英雄技能。通常每回合多一颗水晶，上限十颗。场上能行动的随从可以去撞对手的随从，也能直接攻击敌方英雄。把对方英雄的生命值降到零就赢。",
+    "lesson": "试想对方英雄还剩四点生命，场上有一个三攻随从。你手里的三点伤害是打脸还是解场？如果你还有一个能行动的一攻随从，答案突然就变了。每次能出新牌，先把桌上已有的伤害数一遍，玩家会自己发现机会。",
+    "criticNote": {
+      "label": "PC Gamer · Will Bindloss 评《炉石传说》",
+      "url": "https://www.pcgamer.com/hearthstone-review/",
+      "text": "Will Bindloss 认为，逐回合多给一颗水晶让新人容易理解，想把每回合的费用用好却需要练习。他也称赞从普通抽牌到传说随从登场的细节。可以对比两者分别让你的目光停留了多久。"
+    },
+    "designNote": {
+      "title": "五颗水晶，打一张牌还是分两次出手？",
+      "sections": [
+        {
+          "heading": "费用条会提前告诉你下一回合能做什么",
+          "text": "假设手里有一张五费随从、一张三费随从和一张两费伤害法术。只剩五颗水晶，选第一张就得把眼前的威胁留给下回合。把费用拆开用，有机会一边清走对方随从，一边让自己场上多一个。观察出牌前后，数一数还剩几种选择。",
+          "sources": [
+            {
+              "label": "Icy Veins · 水晶、攻击与胜利条件",
+              "url": "https://www.icy-veins.com/hearthstone/introduction-to-hearthstone"
+            }
+          ]
+        },
+        {
+          "heading": "一次登场，影响两个回合",
+          "text": "Icy Veins 举过一个例子。后手借硬币提前打出军情七处特工，连击伤害先处理掉对方的飞刀杂耍者。下一回合留下的特工又能换走另一个随从。第一次伤害有特效，第二次机会则藏在特工还站在场上这件事里。",
+          "sources": [
+            {
+              "label": "Icy Veins · 谁能先在场上站稳",
+              "url": "https://www.icy-veins.com/hearthstone/what-is-tempo-in-hearthstone"
+            }
+          ]
+        },
+        {
+          "heading": "让玩家看清一张牌怎样变成场上的一个单位",
+          "text": "拖出手牌前，先看哪些牌被绿框圈住。松手后确认随从落在哪一侧，水晶还剩几颗，接着看哪些牌的绿框消失。把整套动作连起来，玩家不用打开一张新面板就能规划第二手。",
+          "sources": [
+            {
+              "label": "PC Gamer · Will Bindloss 评《炉石传说》",
+              "url": "https://www.pcgamer.com/hearthstone-review/"
+            },
+            {
+              "label": "Icy Veins · 水晶、攻击与胜利条件",
+              "url": "https://www.icy-veins.com/hearthstone/introduction-to-hearthstone"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "连续出牌时，能不能让人分清法力已扣、随从已落地、效果正在结算这三件事？",
+      "impact": "伤害数字还没落下，第二张牌就按旧目标飞出去，玩家很难判断是自己的选择有误，还是前一张牌没有生效。",
+      "test": "设计一手正好五费的两张牌，第一张清掉一个目标，第二张可以另选目标。一版等效果播完才接下一次输入，另一版先更新水晶和可选目标，再播完余下动画。记录误拖、重复点按和玩家解释的出错原因。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "刚好五格电",
+        "days": 1,
+        "keep": "有限的资源既可消除眼前威胁，也能留下持续出力的单位。",
+        "change": "修一条传送带。电击清走一个障碍，安放机器人则从下轮起每轮清一格。共三轮，每轮五格电。",
+        "build": "用一条五格轨道和三种耗电按钮，预设障碍队列。轮末推进一格，堵到出口就失败，保住三轮就过关。",
+        "playtest": "把同一组障碍的出场顺序倒过来，记录玩家第一轮会不会改选机器人，能否说出它要工作几次才划算。"
+      },
+      {
+        "title": "还差一下",
+        "days": 1,
+        "keep": "每次出手前都能从桌面算出能否恰好收尾。",
+        "change": "给一面最后还差几下就敲完的鼓。三名鼓手可以直接敲鼓，也能把本次力气借给下一人。只许出手三次，超过目标也算失败。",
+        "build": "画三个鼓手、一个目标数字和三道固定题。手指从鼓手拖向鼓或另一人，松手后更新剩余力气和目标。",
+        "playtest": "第一版每步显示预计余量，第二版只显示已有数字。看玩家是否更愿意提前规划第三下，或一直拖到出现正好为零的预览。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#80532D",
+        "#CC9B5C",
+        "#5AB6EB",
+        "#81D65B"
+      ],
+      "composition": "中央两排随从承担攻防，英雄和手牌夹在上下两边。蓝色水晶固定在右下，绿色描边则跟着当前能用的牌走。",
+      "motion": "从手牌的绿框看起。拖动时顺着指向线移到目标，命中后找生命数字的变化。再看回手里，还有哪一张能出？",
+      "solo": "只画一张桌面、两排圆形棋子和五颗电量灯。给选中、可选目标和命中各一种不同的形状变化，让人能凭动作分出这三步。",
+      "difficulty": "适中",
+      "source": "https://www.pcgamer.com/hearthstone-review/",
+      "shots": [
+        "https://cdn.mos.cms.futurecdn.net/t3Q5KLUV7xNWR2dn4cFLhk.jpg",
+        "https://cdn.mos.cms.futurecdn.net/xbccgYq9hZ3dvzwStHFo8i.jpg",
+        "https://cdn.mos.cms.futurecdn.net/YZbVH8fWheu7qw7CZLgb6A.jpg",
+        "https://cdn.mos.cms.futurecdn.net/VCQ4fFvAUhuQo4cHn7uFS5.jpg"
+      ],
+      "styles": [
+        "手绘插画",
+        "卡通造型",
+        "风格化 3D"
+      ],
+      "captions": [
+        "手牌边缘的绿色提示",
+        "冰面棋盘上的随从攻击",
+        "对照双方铺场数量",
+        "指向目标与命中特效"
+      ]
+    },
+    "image": "https://cdn.mos.cms.futurecdn.net/t3Q5KLUV7xNWR2dn4cFLhk.jpg",
+    "video": {
+      "id": "BV1tL4y1w7YD",
+      "url": "https://www.bilibili.com/video/BV1tL4y1w7YD/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "stef_afk",
+      "title": "为什么随从刚站好，对方英雄就开始掉血？",
+      "format": "机械法 · 实机",
+      "segment": {
+        "start": 134,
+        "end": 164,
+        "cue": "先数下方场上的机械。新的机械进场时，火花飞向上方英雄，右下角还能看到零费手牌。看最后一张落地后，下方有多少随从？对面的血量还剩多少？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 134,
+            "end": 142,
+            "label": "从手牌铺到场上"
+          },
+          {
+            "start": 142,
+            "end": 151,
+            "label": "随从登场接连触发"
+          },
+          {
+            "start": 151,
+            "end": 164,
+            "label": "零费补满最后一格"
+          }
+        ]
+      }
+    },
+    "tabletopStudy": {
+      "group": "出牌与反制",
+      "edition": "机械法",
+      "rule": "数一数每次召唤之后，有几次伤害飞出去。能触发效果的随从先登场，后续每一张便宜的机械就多一层用处。",
+      "order": 7
+    }
+  },
+  {
+    "id": "ref-aotenjo",
+    "title": "青天井",
+    "titleEn": "Aotenjo: Infinite Hands",
+    "year": 2025,
+    "releaseStatus": "抢先体验",
+    "yearSourceUrl": "https://store.steampowered.com/app/3066570/?l=schinese",
+    "yearNote": "2025 年 1 月开启抢先体验。选段使用早期版本，界面、遗物与分值会随更新变化。",
+    "url": "https://store.steampowered.com/app/3066570/?l=schinese",
+    "action": "查看 Steam 商店",
+    "genres": [
+      "棋牌",
+      "卡牌",
+      "牌组构筑",
+      "Roguelike",
+      "棋牌与桌游"
+    ],
+    "awards": [],
+    "tags": [
+      "麻将肉鸽",
+      "麻将",
+      "青天井麻将",
+      "倍率",
+      "单人闯关",
+      "牌面强化",
+      "Aotenjo"
+    ],
+    "mechanics": [
+      "组牌与弃牌",
+      "遗物联动",
+      "役种叠加",
+      "限次出牌"
+    ],
+    "core": "在有限的出牌机会里攒到目标分。常见的一次出牌只要一组顺子或刻子再加一对，局内还能弃牌、改变牌面、拿遗物。先把能成的组合送上去，还是留住那一对等更高的番种？",
+    "lesson": "把麻将的一大手拆小，留下了一个很具体的犹豫。用掉眼前的对子，这次能得分，下一手却可能只剩一排凑好的顺子。需要重复用到的那一小组，反而成了最舍不得花的东西。",
+    "sourceLabel": "XO Cat · Steam 玩法与抢先体验说明",
+    "sourceUrl": "https://store.steampowered.com/app/3066570/?l=schinese",
+    "criticNote": {
+      "label": "TapTap · 阿肉有点肉的试玩笔记",
+      "url": "https://www.taptap.cn/moment/692154339581494179",
+      "text": "作者提到，初看手里很难成形的牌，在役种和遗物配合下也有打出高分的机会。可以先只挑出能出的组合，再看哪件遗物改变了这次取舍。"
+    },
+    "designNote": {
+      "title": "把一副大牌拆开，怎样让每一次出牌都值得想？",
+      "sections": [
+        {
+          "heading": "先找到能打的五张",
+          "text": "先用三张同花色连号，或者三张相同的牌，配上一对。这里识别牌形就有一次回报。比起一直等到凑齐整副牌，玩家更早有机会拿刚学会的规则去试下一手。",
+          "sources": [
+            {
+              "label": "TapTap · 出牌组合与弃牌",
+              "url": "https://www.taptap.cn/moment/692154339581494179"
+            }
+          ]
+        },
+        {
+          "heading": "一对北风为什么值得留？",
+          "text": "实机里有两张底色不同的北风。鼠标先移过几张牌，然后把这对北风和几张筒子一起选起。牌离开手里后，分数还在上方继续结算。重看时，先试着从剩下的牌里再找一对，看看这手消耗了什么。",
+          "sources": [
+            {
+              "label": "B 站 · 谜之声的抢先体验实况",
+              "url": "https://www.bilibili.com/video/BV1UUw2eCEHE/?t=904"
+            }
+          ]
+        },
+        {
+          "heading": "只借一个决定给九十秒小游戏",
+          "text": "《麻将爆分》里一次只找三张。连着出两组同花色以后，如果第三组找不到，要不要立刻改打别的花色保住倍率？这个问题用一副小牌和一条倒计时就能试出来。",
+          "sources": []
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "能打出去和值得打出去是两回事。玩家既要认出一组一对，还要在结算时看懂哪块分数来自哪张牌。",
+      "impact": "如果只能看见总分跳了一次，下一手很难知道是继续留同花色、再找一对，还是换遗物。",
+      "test": "给同一手牌配两套效果。先只亮总分，再让牌和对应的得分数字同步亮起。换掉一张强化牌，看看试玩者能否提前猜出得分会变高还是变低。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "借来的对子",
+        "keep": "对子既能兑现当前分数，又可能卡住下一手。",
+        "change": "每次出完牌可以把一对留给下一轮，但这一轮只得一半分。",
+        "build": "给十张牌、三次出牌和一个暂存格。玩家选三连号加一对，决定要不要暂存对子，再从固定队列补牌。",
+        "playtest": "观察第二轮前，试玩者会不会看着补牌队列改主意。",
+        "days": 1
+      },
+      {
+        "title": "彩釉工坊",
+        "keep": "同一组牌因为额外效果变得更有价值。",
+        "change": "每轮可把一块瓷片改成相邻颜色，凑出连续纹样后送进窑。连续烧同色才有奖励。",
+        "build": "做两排瓷片、三种颜色和两枚换色印章。按顺序点三块，出窑时一块一块点亮计分。",
+        "playtest": "第二局把两枚印章减为一枚，观察玩家是留到最后，还是立刻拿来续同色。",
+        "days": 2
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "东方美学",
+        "手绘插画"
+      ],
+      "difficulty": "适中",
+      "palette": [
+        "#225D5B",
+        "#9FCCC5",
+        "#FAEBC2",
+        "#AD4330"
+      ],
+      "source": "https://store.steampowered.com/app/3066570/?l=schinese",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3066570/ss_17ae5c4722731962b02b3b81a804bc0485715b44.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3066570/ss_41c2b963202910e2b17f44afb1e1c090d34ec3dd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3066570/ss_9f95fa29ae9a8d831f47ea632a97fd344709d435.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3066570/ss_205d11515330d2b32040b05148b59d17a9e0580c.1920x1080.jpg"
+      ],
+      "captions": [
+        "成组的牌与剩余手牌",
+        "不同底色的牌面",
+        "选牌与预览分数",
+        "商店里的补强选项"
+      ],
+      "composition": "山峦压低了对比度，米白牌面在前景排成一条亮带。深浅两排把手牌和刚打出的组合分开，强化牌则有不同的底色。",
+      "motion": "先看选中的牌向上浮起，再看上排计分。等分数落定，视线回到下排刚补进来的牌。",
+      "solo": "只画一张淡色山景、两条牌槽和三种底色。把每个加分数字放回出分的牌上方，试试不用特效能否看清收益。"
+    },
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3066570/ss_17ae5c4722731962b02b3b81a804bc0485715b44.1920x1080.jpg",
+    "video": {
+      "id": "BV1UUw2eCEHE",
+      "url": "https://www.bilibili.com/video/BV1UUw2eCEHE/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "谜之声",
+      "title": "一对北风，怎么把这一手送过目标线？",
+      "format": "抢先体验版 · 实机",
+      "segment": {
+        "start": 904,
+        "end": 934,
+        "cue": "盯住下方一白一金两张「北」。玩家先换掉几张牌，再让一对北风和几张筒子一起升起。上方的数值接连跳动，左上角分数从 54,835 越过 78,750。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 904,
+            "end": 913,
+            "label": "换牌保留一对北风"
+          },
+          {
+            "start": 913,
+            "end": 921,
+            "label": "挑出五张准备出牌"
+          },
+          {
+            "start": 921,
+            "end": 934,
+            "label": "上排联动越过目标"
+          }
+        ]
+      }
+    },
+    "tabletopStudy": {
+      "group": "牌型与倍率",
+      "edition": "单人麻将",
+      "rule": "先别看总分，找出能打的一组和一对。把这对北风花掉后，下面还凑得出第二对吗？",
+      "order": 8
+    }
+  }
+]
