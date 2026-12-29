@@ -2051,7 +2051,8 @@
     "titleEn": "Forza Horizon 6",
     "year": 2026,
     "genres": [
-      "竞速"
+      "竞速",
+      "赛车手感"
     ],
     "mechanics": [
       "自由驾驶发现",
@@ -2092,7 +2093,44 @@
         "method": "editor"
       }
     },
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/c53fe3362cc3267a5d34aca3e796b90963e0e23f/header_alt_assets_6.jpg?t=1795104806"
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/c53fe3362cc3267a5d34aca3e796b90963e0e23f/header_alt_assets_6.jpg?t=1795104806",
+    "raceStudy": {
+      "group": "公路跑山",
+      "order": 2,
+      "video": {
+        "id": "BV1ohLN6nEyA",
+        "url": "https://www.bilibili.com/video/BV1ohLN6nEyA/",
+        "page": 1,
+        "provider": "bilibili",
+        "creator": "Dackkkkk",
+        "title": "连续山弯，上一趟横滑是怎么接到下一趟的？",
+        "format": "实机",
+        "segment": {
+          "start": 47,
+          "end": 77,
+          "cue": "看浅绿车的车尾怎么来回换边。入弯前还在加速，横过来时表速掉到六十左右，出弯重新过百。下一次红色路线提示亮起时，留意车身和道路夹角。",
+          "basis": "visual",
+          "method": "editor",
+          "moments": [
+            {
+              "start": 47,
+              "end": 53,
+              "label": "贴边起漂"
+            },
+            {
+              "start": 53,
+              "end": 63,
+              "label": "降速横滑"
+            },
+            {
+              "start": 63,
+              "end": 77,
+              "label": "反向接弯"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "id": "ref-mewgenics",
@@ -10408,7 +10446,8 @@
       "竞速",
       "射击",
       "短平快",
-      "短平快手游"
+      "短平快手游",
+      "赛车手感"
     ],
     "tags": [
       "iOS",
@@ -10500,6 +10539,10 @@
       "shots": [
         "https://playcode365.com/media/delivery-survival/ko-1.jpg"
       ]
+    },
+    "raceStudy": {
+      "group": "另类竞速",
+      "order": 15
     }
   },
   {
@@ -10514,7 +10557,8 @@
       "竞速",
       "休闲",
       "短平快",
-      "短平快手游"
+      "短平快手游",
+      "赛车手感"
     ],
     "tags": [
       "iPhone",
@@ -10607,6 +10651,10 @@
         "https://dastardlyknight.com/img/games/nightrally-mountain.jpg",
         "https://dastardlyknight.com/img/games/nightrally-forest.jpg"
       ]
+    },
+    "raceStudy": {
+      "group": "另类竞速",
+      "order": 16
     }
   },
   {

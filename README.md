@@ -49,6 +49,10 @@
 
 画廊中的横图可点缩略图切换，竖图并排展示。点开大图后，可点击按钮、按左右方向键或在手机上左右滑动。每张卡片附截图出处。Steam 图片按需加载预览，放大时才请求大图。《Admin》和《Riba》使用本刊实录帧，《Seam》目前只有一张已核实的作者截图。后续 Steam 周刊条目会保留原有接口返回的最多四张商店截图，标注「商店自动选图」，手选图集优先。
 
+[赛车手感](https://zmperfect.github.io/playtrace-weekly/#library?genre=赛车手感) 把 12 款新选和原有 4 款按驾驶方式放在一起。[赛车画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=赛车手感&view=art) 支持叠加画风和难度。14 段实机均有半分钟观察范围和三个回看点，B 站到点后仍可继续播放。《Hotshot Rider》和《Dastardly Night Rally》只有截图观察。新条目在 `dist/data/racing-studies.json`，原条目的专题信息在各自的 `raceStudy`，原入选视频保留。
+
+[速度感 A/B 试驾](https://zmperfect.github.io/playtrace-weekly/#racing-lab) 是页面自带的原创海岸公路。两台镜头共用车辆状态，A 固定水平视野 64°，B 可独立开关动态视野和震动。自动模式每 24 秒重复相同的路线和速度曲线。手动模式自动沿路转向，用方向键或屏幕按钮加减速、调整横向位置，驶上路肩会减速。这是镜头对照练习，参数没有取自任何收录游戏。
+
 [美术与画风 · 美术精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=美术与画风) 收录 18 款作品。点主图放大，点色块查看近似色值，播放 30 秒实机，对照配色、构图与操作提示。每段有三个可跳转的观察点。
 
 [写实的八种风景](https://zmperfect.github.io/playtrace-weekly/#library?view=art&focus=real) 收录 8 款，每款选了 3 张带图名的 Steam 商店截图，含场景和剧情镜头。实机从 B 站原视频指定位置起播，标出的半分钟结束后原视频可能继续播放。周刊首页沿用最近一次画风选题，往期保留各自的专题。

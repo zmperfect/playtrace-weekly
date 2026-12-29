@@ -1,0 +1,2025 @@
+[
+  {
+    "id": "ref-forza-horizon-5",
+    "title": "极限竞速：地平线 5",
+    "titleEn": "Forza Horizon 5",
+    "year": 2021,
+    "releaseDate": "2021-11-09",
+    "yearNote": "2021 年 11 月 9 日在 Xbox 和 PC 正式发售。本作的开放世界设在墨西哥。",
+    "yearSourceUrl": "https://news.xbox.com/en-us/2021/11/09/forza-horizon-5-available-now/",
+    "url": "https://store.steampowered.com/app/1551360/",
+    "action": "查看 Steam 商店",
+    "genres": [
+      "竞速",
+      "赛车手感"
+    ],
+    "tags": [
+      "地平线5",
+      "极限竞速地平线5",
+      "FH5",
+      "墨西哥",
+      "跑山",
+      "抓地力",
+      "转向不足",
+      "油门控制",
+      "赛车手感"
+    ],
+    "mechanics": [
+      "弯前减速",
+      "回正时逐渐给油",
+      "换车适应路况"
+    ],
+    "core": "在墨西哥的公路、泥地和越野赛之间挑车参赛。试跑一段连续山弯，入弯先减速，看车头能否贴向内侧。等出口露出来，边把方向打回正边补油，给下个弯留出空间。",
+    "lesson": "同一个弯，早半秒松油，出弯反倒可能更快。换辆车或碰上雨天，熟悉的路又能拿来试一次，看看原来的刹车点还管不管用。",
+    "sourceLabel": "Xbox Wire · 墨西哥的火山、草原与季节变化",
+    "sourceUrl": "https://news.xbox.com/en-us/2021/07/26/exploring-the-biomes-and-seasons-of-forza-horizon-5/?noamp=mobile",
+    "criticNote": {
+      "label": "PC Gamer · Phil Savage 谈雨季比赛与车辆限制",
+      "url": "https://www.pcgamer.com/forza-horizon-5-review/",
+      "text": "Phil Savage 记得自己在倾盆大雨中开 B 级经典肌肉车参赛。他喜欢季节赛事给车型和等级设限，这让他第一次有动力把车库里一辆原本闲置的低级别赛车调到合适的等级。"
+    },
+    "designNote": {
+      "title": "方向已经打过去了，车为什么还在往外走？",
+      "sections": [
+        {
+          "heading": "把车头和行进方向分开看",
+          "text": "盯住内侧路肩。车头已经朝弯心偏过去，路肩却还在远离，可能是入弯速度超过了前轮能应付的范围。下一趟只改松油时机，比一味加大转向更容易看出原因。",
+          "sources": [
+            {
+              "label": "Forza 支持 · 方向盘回正力、转向不足与调校",
+              "url": "https://support.forza.net/hc/en-us/articles/4409761195923-FH5-Wheel-Setup-and-Tuning"
+            },
+            {
+              "label": "PC Gamer · Phil Savage 谈雨季比赛与车辆限制",
+              "url": "https://www.pcgamer.com/forza-horizon-5-review/"
+            }
+          ]
+        },
+        {
+          "heading": "让同一个弯当试车场",
+          "text": "挑一段有固定路牌的山路，记下从哪块牌开始刹车。先跑到能稳定出弯，再换车重跑。比较路牌、车头转向和重新给油的先后，留意哪一步最先要改。",
+          "sources": [
+            {
+              "label": "Xbox Wire · 墨西哥的火山、草原与季节变化",
+              "url": "https://news.xbox.com/en-us/2021/07/26/exploring-the-biomes-and-seasons-of-forza-horizon-5/?noamp=mobile"
+            },
+            {
+              "label": "PC Gamer · Phil Savage 谈雨季比赛与车辆限制",
+              "url": "https://www.pcgamer.com/forza-horizon-5-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让人分清前轮推向弯外和转向输入延迟？",
+      "impact": "两者都像按了方向却没转过去。车身完全没有反馈时，玩家容易继续压住方向，等速度降下来又矫正过头。",
+      "test": "在同一段发卡弯里固定转向响应。一版只看车身，另一版加前轮朝向和擦胎声。记录第一次冲出路面后，玩家先提早减速还是更早打方向。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "松油下山",
+        "days": 1,
+        "keep": "进弯前少一点速度，出弯后能早点加速。",
+        "change": "小车自动朝弯道转向，玩家只有油门一键。速度越高，能转出的弧线越宽。",
+        "build": "俯视画三个半径渐小的弯和六根路桩。按住加速，松手减速，冲出路面会陷入砂地。计时跑到山脚。",
+        "playtest": "第二趟隐藏速度表，看玩家能不能把某根路桩当作松油信号。"
+      },
+      {
+        "title": "晴雨接力",
+        "days": 2,
+        "keep": "路况改变后要重新估计抓地力。",
+        "change": "同一段八字赛道跑两圈，第二圈只有半条路下雨，湿地的最大转向幅度变小。",
+        "build": "方向键转弯、空格刹车。用两块反光路面和不同长度的轮迹提示湿地，终点显示两圈各自的碰边次数。",
+        "playtest": "交换积水位置，观察玩家是跟着水面反光调整刹车，还是机械重复上一圈。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#80B9D9",
+        "#BCA275",
+        "#747240",
+        "#414244"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "difficulty": "友好",
+      "composition": "明亮天空和浅褐山坡之间，深灰路面弯成一条带。白色边线到了远处几乎贴在一起，最先露出下一个弯的方向。",
+      "motion": "在驾驶舱里，把方向盘上沿和远处的公路放在一起看。近处树干飞快后退，远处两条边线开始分开的地方，能帮你判断何时回正。",
+      "solo": "用弯曲色带画路，两侧重复放白桩。让近桩明显放大、远山缓慢横移，先试出速度变化，再加车辆细节。",
+      "source": "https://news.xbox.com/en-us/2021/11/09/forza-horizon-5-available-now/",
+      "shots": [
+        "https://xboxwire.thesourcemediaassets.com/sites/2/2021/11/ForzaHorizon5_Launch_Review-10_16x9_WM.jpg",
+        "https://xboxwire.thesourcemediaassets.com/sites/2/2021/11/ForzaHorizon5_Launch_Review-09_16x9_WM.jpg",
+        "https://xboxwire.thesourcemediaassets.com/sites/2/2021/11/ForzaHorizon5_Launch_Review-08_16x9_WM.jpg",
+        "https://xboxwire.thesourcemediaassets.com/sites/2/2021/11/ForzaHorizon5_Launch_Review-07_16x9_WM.jpg"
+      ],
+      "captions": [
+        "灯塔下的车队",
+        "沙尘逼近",
+        "夜场灯阵",
+        "小镇街道"
+      ]
+    },
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2022,
+        "category": "British Game",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2022"
+      }
+    ],
+    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2021/11/ForzaHorizon5_Launch_Review-10_16x9_WM.jpg",
+    "raceStudy": {
+      "group": "公路跑山",
+      "order": 1
+    },
+    "video": {
+      "id": "BV1hY411C77D",
+      "url": "https://www.bilibili.com/video/BV1hY411C77D/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "半颗心的猫",
+      "title": "在驾驶舱里，下一道弯什么时候才看得清？",
+      "format": "实机",
+      "segment": {
+        "start": 592,
+        "end": 622,
+        "cue": "隔着挡风玻璃看山路。车速从 120 多升到 160 左右，前方起伏把下一个弯藏住了。看车手什么时候开始转动方向盘，速度回落后又怎样把手放回原位。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 592,
+            "end": 602,
+            "label": "树间提速"
+          },
+          {
+            "start": 602,
+            "end": 611,
+            "label": "降速入弯"
+          },
+          {
+            "start": 611,
+            "end": 622,
+            "label": "回正再转"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-need-for-speed-most-wanted-2005",
+    "title": "极品飞车 9：最高通缉",
+    "titleEn": "Need for Speed: Most Wanted (2005)",
+    "year": 2005,
+    "releaseDate": "2005-11-15",
+    "yearNote": "按 2005 年 11 月 15 日首发的 PS2 和 Xbox 版收录。这里讲的是洛克波特黑名单篇，与 2012 年同名作品分开。",
+    "yearSourceUrl": "https://www.gamepressure.com/games/need-for-speed-most-wanted-2005/zf708",
+    "url": "https://www.gamepressure.com/games/need-for-speed-most-wanted-2005/zf708",
+    "action": "查看 2005 年版资料",
+    "genres": [
+      "竞速",
+      "赛车手感"
+    ],
+    "tags": [
+      "极品飞车9",
+      "NFS9",
+      "NFSMW",
+      "NFS MW",
+      "最高通缉2005",
+      "洛克波特",
+      "黑名单",
+      "追击破坏装置",
+      "慢动作",
+      "赛车手感"
+    ],
+    "mechanics": [
+      "比赛与里程碑解锁挑战",
+      "撞倒设施阻断追车",
+      "脱离视线等候冷却"
+    ],
+    "core": "在洛克波特赢比赛、达成里程碑、积攒悬赏，逐个挑战黑名单车手。被围住时可以开短暂慢动作找路障缺口，也可以撞倒路边设施拦下追车。普通追逐中，甩开视线后还要藏到冷却结束。",
+    "lesson": "有时候你希望后面的车贴得再近一点。冲过支柱那一刻，背后落下的重物刚好截住追兵，之前让你紧张的车距反而成了优势。",
+    "sourceLabel": "Gamepressure · 2005 年版赛事与追逐规则",
+    "sourceUrl": "https://www.gamepressure.com/needforspeedmostwanted/the-basics-racespursuits/zc1fe",
+    "criticNote": {
+      "label": "WorthPlaying · Bill Lange 评原版车辆热度与追逐",
+      "url": "https://www.worthplaying.com/article/2005/12/13/reviews/29631-xbox-review-need-for-speed-most-wanted/",
+      "text": "Bill Lange 喜欢热度跟着具体的车走。常用车越惹眼，被发现后追得越凶。他因此愿意多养几辆各有长处的车，换车也成了规划下一场比赛的一部分。"
+    },
+    "designNote": {
+      "title": "高速逃脱，为什么有时值得故意慢一下？",
+      "sections": [
+        {
+          "heading": "花一点慢动作，看清一条缝",
+          "text": "路障迎面过来，先看哪一段是空隙、哪一段铺了钉带。慢动作把决定压在哪一侧的时间拉长，恢复速度时，车头还得朝准缺口。",
+          "sources": [
+            {
+              "label": "GameFAQs 玩家 serados · 慢动作与可破坏路障",
+              "url": "https://gamefaqs.gamespot.com/pc/927142-need-for-speed-most-wanted-2005/reviews/96307"
+            },
+            {
+              "label": "Gamepressure · 2005 年版赛事与追逐规则",
+              "url": "https://www.gamepressure.com/needforspeedmostwanted/the-basics-racespursuits/zc1fe"
+            }
+          ]
+        },
+        {
+          "heading": "让身后的追车决定转弯时机",
+          "text": "普通追逐要甩开视线再等冷却。终局另有专门的逃离路线，可以单看冲破封锁这一段。观察支柱、追车与自己三者之间的距离，猜猜障碍倒下时会拦住谁。",
+          "sources": [
+            {
+              "label": "Gamepressure · 2005 年版赛事与追逐规则",
+              "url": "https://www.gamepressure.com/needforspeedmostwanted/the-basics-racespursuits/zc1fe"
+            },
+            {
+              "label": "Gamepressure · 原版最后一场追逐图解，含结局剧透",
+              "url": "https://www.gamepressure.com/needforspeedmostwanted/the-end/z81fa"
+            },
+            {
+              "label": "WorthPlaying · Bill Lange 评原版车辆热度与追逐",
+              "url": "https://www.worthplaying.com/article/2005/12/13/reviews/29631-xbox-review-need-for-speed-most-wanted/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "大块障碍倒在车后，怎样让玩家知道刚才那次绕路有没有用？",
+      "impact": "只看前方会漏掉追车被拦下的一刻。强行切到身后，又可能让人错过前方的转弯。",
+      "test": "固定车速和弯道，在倒塌后分别给半秒后视小窗、只减追车计数。比较玩家能否说清拦住几辆车，以及接下来有没有撞墙。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "吊桥最后一秒",
+        "days": 1,
+        "keep": "身后的距离决定机关能否奏效。",
+        "change": "船过桥后可以拉起吊桥，只拦最靠近的追船。太早拉会撞到自己的船尾，太晚则两船都过桥。",
+        "build": "一条河、三座桥、两艘船。按住加速，松开滑行，空格升桥。三次机会中成功挡住一次就过关。",
+        "playtest": "取消按键倒计时，看玩家会不会主动减速，让追船靠近后再冲过桥。"
+      },
+      {
+        "title": "半秒穿门",
+        "days": 2,
+        "keep": "把一小段时间留给观察和修正。",
+        "change": "三道滑门各留一道移动的缝。全程共享一秒慢放时间，用在哪一扇门由玩家决定。",
+        "build": "小车匀速前进，左右键改变方向，按住空格减慢世界。门前画一小段车头延长线，擦碰一次算失误。",
+        "playtest": "记录第二次试玩时玩家把慢放留给哪扇门，以及松开慢放后还需修正几次。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#DCC492",
+        "#957D56",
+        "#373737",
+        "#5185A9"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "复古艺术"
+      ],
+      "difficulty": "友好",
+      "composition": "黄褐色街景和偏白的天空压成一片暖色，深色警车横在路口。浅色车身上的蓝纹从暖色里跳出来，方便找到自己。",
+      "motion": "触发追击破坏时，镜头会短暂离开车尾。记住切走前车头指向的那条线，看看切回来后还要多久才能重新判断自己在哪条车道。",
+      "solo": "用暖色渐层铺街道，深灰矩形排出路障。只给玩家车顶加一道冷蓝纹，碰撞后靠短暂倾斜和碎片交代方向。",
+      "source": "https://www.gamestar.de/galerien/need_for_speed_most_wanted%2C52018.html",
+      "shots": [
+        "https://images.cgames.de/images/gamestar/287/need-for-speed-most-wanted-speed-2005-10-26-12-27-46-071132930184439_1075733.jpg",
+        "https://images.cgames.de/images/gamestar/287/need-for-speed-most-wanted-speed-2005-10-12-17-07-20-191132930199707_1075748.jpg",
+        "https://images.cgames.de/images/gamestar/287/need-for-speed-most-wanted-speed-2005-10-13-17-44-53-41130755183501_1075675.jpg",
+        "https://images.cgames.de/images/gamestar/287/need-for-speed-most-wanted-speed-2005-10-31-15-52-35-501132930193580_1075742.jpg"
+      ],
+      "captions": [
+        "路口急转",
+        "车道追逐",
+        "隧道出口",
+        "弯前警示"
+      ]
+    },
+    "awards": [],
+    "image": "https://images.cgames.de/images/gamestar/287/need-for-speed-most-wanted-speed-2005-10-26-12-27-46-071132930184439_1075733.jpg",
+    "raceStudy": {
+      "group": "街头追逐",
+      "order": 3
+    },
+    "video": {
+      "id": "BV1NMTL6BEQa",
+      "url": "https://www.bilibili.com/video/BV1NMTL6BEQa/?p=16",
+      "page": 16,
+      "provider": "bilibili",
+      "creator": "陌恒sama",
+      "title": "追兵贴在身后时，为什么还要朝路边的设施冲？",
+      "format": "第 16 集 · 实机",
+      "segment": {
+        "start": 4830,
+        "end": 4860,
+        "cue": "从棚下起步，钻过路边支架。第一次坍塌时镜头切到身后，切回来，车已经在往前冲。再看第二次撞击前，车头提前多久离开了直行路线。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 4830,
+            "end": 4839,
+            "label": "冲出棚下"
+          },
+          {
+            "start": 4839,
+            "end": 4851,
+            "label": "撞倒支架"
+          },
+          {
+            "start": 4851,
+            "end": 4860,
+            "label": "瞄准下一处"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-need-for-speed-hot-pursuit-2010",
+    "title": "极品飞车 14：热力追踪",
+    "titleEn": "Need for Speed: Hot Pursuit (2010)",
+    "year": 2010,
+    "releaseDate": "2010-11-16",
+    "yearNote": "Criterion 原版于 2010 年 11 月 16 日在北美首发。本条图集和商店对应 2020 年 11 月 6 日推出的 PC、PS4 和 Xbox One 复刻版。",
+    "yearSourceUrl": "https://news.ea.com/press-releases/press-releases-details/2010/EA-Turns-up-the-Heat-with-Need-for-Speed-Hot-Pursuit/default.aspx",
+    "url": "https://store.steampowered.com/app/1328660/",
+    "action": "查看 Steam 复刻版",
+    "genres": [
+      "竞速",
+      "赛车手感"
+    ],
+    "tags": [
+      "极品飞车14",
+      "热力追踪重制版",
+      "热力追踪复刻版",
+      "NFS14",
+      "NFSHP",
+      "NFSHPR",
+      "Hot Pursuit Remastered",
+      "高速漂移",
+      "氮气",
+      "EMP",
+      "干扰器",
+      "赛车手感"
+    ],
+    "mechanics": [
+      "漂移与擦车积累氮气",
+      "锁定与干扰",
+      "警车封路截停"
+    ],
+    "core": "在蜿蜒的公路上轮换车手和警察两种身份。车手能靠漂移和擦身而过积攒氮气，出弯后加速拉开距离。追逐中还要看警车有没有开始锁定，决定何时用干扰器。换到警车一侧，就轮到你预判路线、部署路障。",
+    "lesson": "入弯时的一次甩尾，能替下一段直路攒出一脚加速。弯外还有路障时，提前把车身摆正、给自己留一条缝，往往比把漂移拖满更划算。",
+    "sourceLabel": "EA · 复刻版发售、警匪生涯与跨平台竞速",
+    "sourceUrl": "https://news.ea.com/press-releases/press-releases-details/2020/Reignite-the-Thrilling-Chase-and-Rush-of-the-Escape-in-Need-for-Speed-Hot-Pursuit-Remastered-Available-Now/",
+    "criticNote": {
+      "label": "Push Square · Stephen Tailby 评复刻版的转向与漂移",
+      "url": "https://www.pushsquare.com/reviews/ps4/need_for_speed_hot_pursuit_remastered",
+      "text": "Stephen Tailby 觉得车身有分量，入弯时要果断。宽阔的长弯给漂移留了余地，速度越快，越能体会到为什么要在真正靠近弯心前就决定走哪条线。"
+    },
+    "designNote": {
+      "title": "一条长弯，为什么能让人连做两次决定？",
+      "sections": [
+        {
+          "heading": "先看漂移什么时候该结束",
+          "text": "车手漂移能补充氮气。观察弯道出口逐渐露出来时，车尾是否还在向外滑。提前收住侧滑，能让车头更早对准直道，把刚攒下的氮气用在加速上。",
+          "sources": [
+            {
+              "label": "EA 官方手册 · 第 8 页氮气与第 11 页车手装备",
+              "url": "https://eaassets-a.akamaihd.net/eahelp/manuals/nfs-hp-remastered-pc-en.pdf#page=8"
+            },
+            {
+              "label": "Push Square · Stephen Tailby 评复刻版的转向与漂移",
+              "url": "https://www.pushsquare.com/reviews/ps4/need_for_speed_hot_pursuit_remastered"
+            }
+          ]
+        },
+        {
+          "heading": "再看出口有谁等着",
+          "text": "警车能架路障，车手能在遭到电磁脉冲锁定时开干扰器。试着把注意力放在路障的空隙上，再听锁定提示。双手还在修正方向时，另一项判断已经开始了。",
+          "sources": [
+            {
+              "label": "EA · 复刻版发售、警匪生涯与跨平台竞速",
+              "url": "https://news.ea.com/press-releases/press-releases-details/2020/Reignite-the-Thrilling-Chase-and-Rush-of-the-Escape-in-Need-for-Speed-Hot-Pursuit-Remastered-Available-Now/"
+            },
+            {
+              "label": "EA 官方手册 · 第 8 页氮气与第 11 页车手装备",
+              "url": "https://eaassets-a.akamaihd.net/eahelp/manuals/nfs-hp-remastered-pc-en.pdf#page=8"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "路障出现和锁定警报同时发生时，怎样让两种信息都来得及被读懂？",
+      "impact": "两条警告都占着路中央，最重要的空隙反而被遮住。玩家看到提示按下干扰器，却可能来不及把车身摆正。",
+      "test": "同一弯道同时触发两次警告。甲版均放在中央，乙版把锁定移到屏幕边缘配合短音，分别记录避开路障和成功干扰的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "弧线蓄电",
+        "days": 1,
+        "keep": "过弯的动作给下一段直道积攒加速。",
+        "change": "电动滑板压弯时充电，松手自动释放。松早了加速短，松晚了会冲出弯外。",
+        "build": "在俯视图画一个固定大弯和一条冲刺线。长按改变航向并蓄电，松手沿当前方向冲刺，记录过线时间和碰边次数。",
+        "playtest": "只显示电量和出口，观察玩家会不会为了对准直线，主动放弃最后一点电。"
+      },
+      {
+        "title": "灯塔锁定",
+        "days": 2,
+        "keep": "在高速选线时分心处理一次锁定。",
+        "change": "小艇穿过浮标缺口，岸灯扫到时可以放一次烟。烟也挡住自己的视线，不能太早用。",
+        "build": "左右键换航道，空格放烟。排三组浮标和两次探照灯扫射，只有一次烟幕，另一次要绕到礁石后。",
+        "playtest": "记录玩家先看灯还是先找缺口，比较有无锁定提示音时撞上浮标的次数。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#A9CAD8",
+        "#486B56",
+        "#565E64",
+        "#F1BC41"
+      ],
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "difficulty": "适中",
+      "composition": "灰色公路在山林和天空之间拉出长弧，亮色标线贴着弯外延伸。警灯的红蓝闪光与道路本身分开，能提醒你侧后方还有车。",
+      "motion": "看车尾横移时，远处的标线弯向哪边。车身仍有偏角而线条已经变直，正是要为出弯修正方向的时刻。",
+      "solo": "用两条曲线夹出公路，护栏只画间隔色块。车身和行进方向分别转动，再给后轮留两条短痕，侧滑就能读出来。",
+      "source": "https://www.cgmagonline.com/review/game/need-for-speed-hot-pursuit-remastered-review/",
+      "shots": [
+        "https://cdn.cgmagonline.com/wp-content/uploads/2020/11/need-for-speed-hot-pursuit-remastered-review-7961.jpg?quality=75&width=1454",
+        "https://cdn.cgmagonline.com/wp-content/uploads/2020/11/need-for-speed-hot-pursuit-remastered-review-3796.jpg?quality=75&width=1454",
+        "https://cdn.cgmagonline.com/wp-content/uploads/2020/11/need-for-speed-hot-pursuit-remastered-review-1101.jpg?quality=75&width=1454",
+        "https://cdn.cgmagonline.com/wp-content/uploads/2020/11/need-for-speed-hot-pursuit-remastered-review-7567.jpg?quality=75&width=1454"
+      ],
+      "captions": [
+        "沿海并行",
+        "红岩公路",
+        "峡谷追逐",
+        "直升机压近"
+      ]
+    },
+    "awards": [
+      {
+        "event": "BAFTA Games Awards",
+        "year": 2011,
+        "category": "Multiplayer",
+        "status": "winner",
+        "url": "https://www.bafta.org/awards/games/?award-year=2011"
+      }
+    ],
+    "image": "https://cdn.cgmagonline.com/wp-content/uploads/2020/11/need-for-speed-hot-pursuit-remastered-review-7961.jpg?quality=75&width=1454",
+    "raceStudy": {
+      "group": "街头追逐",
+      "order": 4
+    },
+    "video": {
+      "id": "BV16V411i7u5",
+      "url": "https://www.bilibili.com/video/BV16V411i7u5/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "Palinden",
+      "title": "上一秒还在喷氮气，下一秒怎么把车横过来？",
+      "format": "复刻版 · 实机",
+      "segment": {
+        "start": 55,
+        "end": 85,
+        "cue": "先看黑车超到蓝车前面。双排气口亮出蓝焰，树影和护栏一起加快后退。贴近岩壁那道弯时，盯住车尾滑出去的方向和车头指向的出口。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 55,
+            "end": 64,
+            "label": "追过蓝车"
+          },
+          {
+            "start": 64,
+            "end": 75,
+            "label": "喷氮提速"
+          },
+          {
+            "start": 75,
+            "end": 85,
+            "label": "滑过山弯"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-need-for-speed-heat",
+    "title": "极品飞车 21：热度",
+    "titleEn": "Need for Speed Heat",
+    "year": 2019,
+    "releaseDate": "2019-11-08",
+    "yearNote": "2019 年 11 月 8 日在 PS4、Xbox One 和 PC 正式发售。PC 首发平台为 Origin。",
+    "yearSourceUrl": "https://news.ea.com/press-releases/press-releases-details/2019/Race-Into-the-Night-in-Need-for-Speed-Heat-Available-Worldwide-Today/default.aspx",
+    "url": "https://store.steampowered.com/app/1222680/",
+    "action": "查看 Steam 商店",
+    "genres": [
+      "竞速",
+      "赛车手感"
+    ],
+    "tags": [
+      "极品飞车21",
+      "极品飞车热度",
+      "NFS21",
+      "NFS Heat",
+      "棕榈市",
+      "夜赛",
+      "油门起漂",
+      "热度倍率",
+      "赛车手感"
+    ],
+    "mechanics": [
+      "日赛赚现金改车",
+      "夜赛积累声望",
+      "松踩油门起漂",
+      "甩开追车返回安全屋"
+    ],
+    "core": "白天参加正规比赛赚现金改车，晚上跑街赛赚声望。夜里热度越高，声望倍率越高，追逐也越难。冲线后还得判断是再跑一场，还是趁车况尚好，甩开追兵回安全屋结算。",
+    "lesson": "同一个夜间路口，比赛时想贴着弯心抢位置，返程时却想留出角度拐进小巷。熟悉一座城的回报，是知道下一次什么时候该抢速度，什么时候该留退路。",
+    "sourceLabel": "EA · 白天挣车款，夜间赚声望",
+    "sourceUrl": "https://news.ea.com/press-releases/press-releases-details/2019/Race-Into-the-Night-in-Need-for-Speed-Heat-Available-Worldwide-Today/default.aspx",
+    "criticNote": {
+      "label": "PC Gamer · Rick Lane 谈夜赛和甩开追兵",
+      "url": "https://www.pcgamer.com/need-for-speed-heat-review/",
+      "text": "Rick Lane 喜欢夜赛、民用车流和追逐挤在同一段路上的紧张感。他写到自己穿过商业区的小巷和后院，一边躲避小地图上的红色三角，一边找安全的返程路线。"
+    },
+    "designNote": {
+      "title": "同一脚油门，什么时候加速，什么时候甩尾？",
+      "sections": [
+        {
+          "heading": "比较油门一直踩住和松开重踩",
+          "text": "用默认的油门起漂设置，先转向，再短暂松开油门并重新踩下，车尾就容易滑出去。挑一处缓弯对照试两次，比较出口速度。能顺着弧线直接开过去时，多滑一下反而可能掉速。",
+          "sources": [
+            {
+              "label": "GamesRadar+ · 油门起漂、热度倍率与脱逃路线",
+              "url": "https://www.gamesradar.com/need-for-speed-heat-tips/"
+            }
+          ]
+        },
+        {
+          "heading": "冲线后先给自己挑条退路",
+          "text": "夜里的下一场比赛能提高收益，也可能把更强的追兵带到身边。留意匝道、跳台与巷口和安全屋的相对位置。哪怕暂时在直路上领先，下一次转向也可能决定今晚能否保住倍率。",
+          "sources": [
+            {
+              "label": "EA · 白天挣车款，夜间赚声望",
+              "url": "https://news.ea.com/press-releases/press-releases-details/2019/Race-Into-the-Night-in-Need-for-Speed-Heat-Available-Worldwide-Today/default.aspx"
+            },
+            {
+              "label": "PC Gamer · Rick Lane 谈夜赛和甩开追兵",
+              "url": "https://www.pcgamer.com/need-for-speed-heat-review/"
+            },
+            {
+              "label": "GamesRadar+ · 油门起漂、热度倍率与脱逃路线",
+              "url": "https://www.gamesradar.com/need-for-speed-heat-tips/"
+            },
+            {
+              "label": "PlayStation Blog · 氮气和夜间追逐中的装备选择",
+              "url": "https://blog.playstation.com/2019/09/05/4-ways-need-for-speed-heat-evolves-the-street-racing-genre/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家只想轻收油再加速，怎么避免系统误判成起漂？",
+      "impact": "相同的按键在不同弯里产生意外甩尾，玩家只好用反打去救车，难以判断问题出在速度还是按键节奏。",
+      "test": "同一辆车各跑一次缓弯和急弯。对比只检测两次踩油间隔、同时要求一定转向幅度两版，让玩家预告这次是否想漂移，统计意外甩尾和想漂却没漂的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一键甩尾夜班车",
+        "days": 1,
+        "keep": "油门的按压节奏决定是否进入侧滑。",
+        "change": "夜班车自动循线，长按加速，松开后迅速重按会甩尾。只有急弯需要漂，缓弯漂移会颠掉货物。",
+        "build": "画两缓一急三个弯，给货箱三格耐久。按键间隔和弯道半径共同决定能否过弯，终点按时间和剩余货物计分。",
+        "playtest": "去掉急弯文字提示，看玩家能否凭道路曲率在进弯前决定如何松油。"
+      },
+      {
+        "title": "凌晨最后一单",
+        "days": 2,
+        "keep": "积累的收益要带回去，继续行动会让回程更难。",
+        "change": "骑车夜送花束，每多接一单就加一倍小费，街上也多一段积水。回花店才能领钱。",
+        "build": "画五个路口和一间花店。左右转向，经过顾客时按键接单，积水会让转弯半径变大。碰边两次损失额外小费。",
+        "playtest": "第二局调整花店位置，观察玩家会不会因为回程弯多而少接一单。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#112335",
+        "#275A73",
+        "#E1468F",
+        "#F5B476"
+      ],
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "霓虹光效"
+      ],
+      "difficulty": "适中",
+      "composition": "棕榈市夜色偏蓝紫，粉色霓虹和暖黄车灯在路上拖出反光。车道边缘比招牌暗，路口的空隙需要靠连续的边线辨认。",
+      "motion": "转弯时近处灯柱从侧面扫过，车尾随之偏向弯外。看车身什么时候重新与道路边线平行，就能比较两次起漂用了多少路宽。",
+      "solo": "两列暗色楼块之间画三条发光色带，倒映在路面时压低亮度。留出一条干净的边线，防止漂移时看丢出口。",
+      "source": "https://www.gamesradar.com/need-for-speed-heat-tips/",
+      "shots": [
+        "https://cdn.mos.cms.futurecdn.net/iS9gRN8hC7qQRkqcUYgubf.jpeg",
+        "https://cdn.mos.cms.futurecdn.net/UoHG6JxheN9VSCgYuSQ2xf.jpeg",
+        "https://cdn.mos.cms.futurecdn.net/hFUFJetXhQbgMyjgRosTmf.jpeg",
+        "https://cdn.mos.cms.futurecdn.net/oEpS5rQWVtWEPueRXChkrf.jpeg"
+      ],
+      "captions": [
+        "白天过弯",
+        "夜跑擦碰",
+        "霓虹街口",
+        "夜路跳台"
+      ]
+    },
+    "awards": [],
+    "image": "https://cdn.mos.cms.futurecdn.net/iS9gRN8hC7qQRkqcUYgubf.jpeg",
+    "raceStudy": {
+      "group": "街头追逐",
+      "order": 5
+    },
+    "video": {
+      "id": "BV1WJ411S7oT",
+      "url": "https://www.bilibili.com/video/BV1WJ411S7oT/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "SHUTOKO-EK9",
+      "title": "刚抢到第一，夜里的弯道该在哪里收油？",
+      "format": "实机",
+      "segment": {
+        "start": 50,
+        "end": 80,
+        "cue": "从几辆车中挤到前面，蓝焰一闪，名次从第三变到第一。盯住路边发亮的方向箭头。车尾横出去，速度明显跌下去，等车头摆直再看速度表。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 50,
+            "end": 56,
+            "label": "穿过车群"
+          },
+          {
+            "start": 56,
+            "end": 66,
+            "label": "冲到第一"
+          },
+          {
+            "start": 66,
+            "end": 80,
+            "label": "甩尾再加速"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-need-for-speed-unbound",
+    "title": "极品飞车 22：不羁",
+    "titleEn": "Need for Speed Unbound",
+    "year": 2022,
+    "releaseDate": "2022-12-02",
+    "yearNote": "按 EA 公告，标准版于 2022 年 12 月 2 日登陆 PC、PS5 和 Xbox Series X|S。",
+    "yearSourceUrl": "https://news.ea.com/press-releases/press-releases-details/2022/The-Next-Generation-Street-Racing-Fantasy-Starts-Today-in-Need-for-Speed-Unbound/default.aspx",
+    "genres": [
+      "竞速",
+      "赛车手感"
+    ],
+    "tags": [
+      "NFS Unbound",
+      "NFS22",
+      "极品飞车22",
+      "街头竞速",
+      "漂移",
+      "爆发氮气",
+      "涂鸦特效",
+      "赛车手感"
+    ],
+    "mechanics": [
+      "轻收油门或点刹起漂",
+      "漂移积攒黄色氮气",
+      "短喷结束侧滑"
+    ],
+    "core": "在湖岸城赢街头赛、赚改车钱，参加每周的资格赛。入弯后让车尾小幅滑出去，黄色氮气随之积攒。车头快要对准出口时轻点加速，借短喷收住侧滑，再把速度带上直道。",
+    "lesson": "一个弯里有两次选择。先决定要滑多远，接着决定在哪一刻结束漂移。多滑一会儿能攒喷，但也可能把速度磨光。",
+    "sourceLabel": "EA · 湖岸城街头赛、涂鸦与爆发氮气",
+    "sourceUrl": "https://www.ea.com/games/need-for-speed/need-for-speed-unbound/features",
+    "url": "https://store.steampowered.com/app/1846380/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "SlashGear 的 Talon Homer · 漂移中轻点加速",
+      "url": "https://www.slashgear.com/1130316/need-for-speed-unbound-review-a-beautiful-but-shallow-next-gen-racer/",
+      "text": "Talon Homer 试出了两种用法。长按可以持续消耗蓝色氮气，轻点则能把积攒的黄色氮气一下子用掉。他喜欢在漂移途中短喷，让车提前结束侧滑，接上出弯直道。"
+    },
+    "designNote": {
+      "title": "漂移刚攒出一次短喷，为什么还要等一下？",
+      "sections": [
+        {
+          "heading": "入弯时看车尾和速度表",
+          "text": "起漂的触发方式可以调整。先看车尾离开原来路线的瞬间，再比较浅漂和大幅甩尾的速度变化。车身斜得更久，出弯时往往也需要更多速度补偿。",
+          "sources": [
+            {
+              "label": "Traxion 的 Justin Towell · 起漂方式与侧滑损速",
+              "url": "https://traxion.gg/need-for-speed-unbound-review-one-more-time-in-4k60/"
+            }
+          ]
+        },
+        {
+          "heading": "出弯时盯着车头朝向",
+          "text": "轻点短喷能很快结束侧滑。把视线从黄色格子移到下一段直路，看看短喷前车头朝着哪里。太早按可能被推向路边，等车已经直了再按，又少了一次主动收尾的机会。",
+          "sources": [
+            {
+              "label": "SlashGear 的 Talon Homer · 漂移中轻点加速",
+              "url": "https://www.slashgear.com/1130316/need-for-speed-unbound-review-a-beautiful-but-shallow-next-gen-racer/"
+            },
+            {
+              "label": "EA · 湖岸城街头赛、涂鸦与爆发氮气",
+              "url": "https://www.ea.com/games/need-for-speed/need-for-speed-unbound/features"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "短喷改变车头运动的瞬间，怎样让玩家预判车会冲向哪里？",
+      "impact": "爆发时忽然扳正车头，或者浓烟盖住前方出口，玩家就很难分清撞墙源于时机太早，还是游戏替他改了方向。",
+      "test": "固定入弯速度和推力，一版立刻消掉侧滑，一版让侧滑在短时间内逐步收小。在按键前暂停，让玩家指出预计出弯的位置，再对照真实落点。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "一弯一喷",
+        "days": 1,
+        "keep": "用滑行攒到的能量主动结束侧滑。",
+        "change": "小车自动前进，按住让车尾向外摆，松开就沿车头方向短喷。每个弯只有一次机会。",
+        "build": "俯视画三个弧形弯和终点门，横向速度单独衰减。碰墙立即从本弯重来，记下冲过门时的速度。",
+        "playtest": "第二次挑战时，玩家会盯着出口松手，还是只等能量满格？"
+      },
+      {
+        "title": "喷漆接力",
+        "days": 2,
+        "keep": "车尾的颜色能说明还能滑多久、何时该加速。",
+        "change": "漂移留下彩线，短喷把线切断。每道弯都要在指定路段留下连续色带，冲过头会污染下一段。",
+        "build": "一条环路铺三段白色弯道，取车尾轨迹画线。按覆盖长度加分，越过终点扣分，两圈结算。",
+        "playtest": "去掉能量表后，观察玩家能否只凭色带长度完成三次收尾。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#252838",
+        "#7D8A94",
+        "#C8F042",
+        "#FF527B"
+      ],
+      "composition": "街道、路灯和车身反光都有细节。轮胎附近突然出现边缘分明的彩色笔触，车轮开始横移的位置很醒目。",
+      "motion": "车尾的彩烟顺着旧轨迹拖开，车头已经指向下一段路。对照这两个方向，就能看出车还在滑，还是已经开始往前冲。",
+      "solo": "用俯视街角和一辆色块车做小样，轮胎每隔一小段距离留一笔，短喷时把笔触拉长。把最亮的颜色留给车尾。",
+      "difficulty": "友好",
+      "source": "https://www.slashgear.com/1130316/need-for-speed-unbound-review-a-beautiful-but-shallow-next-gen-racer/",
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "潮流平面",
+        "漫画风格"
+      ],
+      "shots": [
+        "https://www.slashgear.com/img/gallery/need-for-speed-unbound-review-a-beautiful-but-shallow-next-gen-racer/driving-mechanics-1670449449.jpg",
+        "https://www.slashgear.com/img/gallery/need-for-speed-unbound-review-a-beautiful-but-shallow-next-gen-racer/graphics-and-performance-1670449449.jpg",
+        "https://www.slashgear.com/img/gallery/need-for-speed-unbound-review-a-beautiful-but-shallow-next-gen-racer/whats-new-in-unbound-1670449449.jpg"
+      ],
+      "captions": [
+        "碰撞火花",
+        "烟雾中的车身",
+        "警灯逼近"
+      ]
+    },
+    "awards": [],
+    "image": "https://www.slashgear.com/img/gallery/need-for-speed-unbound-review-a-beautiful-but-shallow-next-gen-racer/driving-mechanics-1670449449.jpg",
+    "raceStudy": {
+      "group": "街头追逐",
+      "order": 6
+    },
+    "video": {
+      "id": "BV1U14y1n7rM",
+      "url": "https://www.bilibili.com/video/BV1U14y1n7rM/?p=2",
+      "page": 2,
+      "provider": "bilibili",
+      "creator": "11的游戏世界",
+      "title": "路面已经很亮，怎样看出车还在加速？",
+      "format": "第 2 集 · 实机",
+      "segment": {
+        "start": 113,
+        "end": 143,
+        "cue": "紫色火焰从两侧喷出来，车从第八一路往前挤。看前车的距离缩得多快。冲进草地后，白色手绘线从两边弹开，车尾再次亮起，回到公路追前车。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 113,
+            "end": 122,
+            "label": "湿地开喷"
+          },
+          {
+            "start": 122,
+            "end": 132,
+            "label": "穿过检查点"
+          },
+          {
+            "start": 132,
+            "end": 143,
+            "label": "草地冲回公路"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-gran-turismo-7",
+    "title": "GT 赛车 7",
+    "titleEn": "Gran Turismo 7",
+    "year": 2022,
+    "releaseDate": "2022-03-04",
+    "yearNote": "2022 年 3 月 4 日在 PS4 和 PS5 首发。",
+    "yearSourceUrl": "https://www.playstation.com/en-us/games/gran-turismo-7/",
+    "genres": [
+      "竞速",
+      "赛车手感"
+    ],
+    "tags": [
+      "GT7",
+      "GT赛车7",
+      "跑车浪漫旅7",
+      "赛道体验",
+      "驾照考试",
+      "影子车",
+      "刹车点",
+      "计时赛",
+      "赛车手感"
+    ],
+    "mechanics": [
+      "对照路标确定刹车点",
+      "沿弯心调整路线",
+      "与自己的最佳纪录对跑"
+    ],
+    "core": "选一辆车反复跑同一段赛道。用路边标牌决定什么时候刹车，松开刹车后转向弯道内侧，出口逐渐回正并补油。跑下一次时，借半透明的影子车找出自己在哪儿赢回了时间。",
+    "lesson": "晚刹一点，车头也许能在入弯时抢先半个车身。接下来要看谁先把方向回正、踩下油门。直到后面那条直道，刚才的得失才完全显出来。",
+    "sourceLabel": "GT7 官方驾驶指南 · 如何找刹车点和转向点",
+    "sourceUrl": "https://www.gran-turismo.com/gb/gt7/apex/how_to_get_started/using_driver_assistance/01",
+    "url": "https://www.playstation.com/en-us/games/gran-turismo-7/",
+    "action": "查看 PlayStation 官网",
+    "criticNote": {
+      "label": "GamesRadar+ 的 Justin Towell · 过弯动作与影子车用时",
+      "url": "https://www.gamesradar.com/games/gran-turismo/gran-turismo-7-is-the-racing-game-that-ps5-will-be-remembered-for-and-its-been-quietly-getting-better-and-better-over-time/",
+      "text": "Justin Towell 拿驾照考试举例，压过路肩、侧滑着冲到赛道外缘，看起来很快。与自己那圈留下的影子车并排再跑一次，动作更小、更稳的一圈往往已经在出口领先。"
+    },
+    "designNote": {
+      "title": "同一个弯，为什么先进去的那辆车反倒慢了？",
+      "sections": [
+        {
+          "heading": "把刹车点和转向点分开看",
+          "text": "找一块固定的距离牌，看车从那里开始减速，过了多远车头才转向内侧。官方指南提醒，车太早贴到内侧，可能是起转太早。下一次只改一个动作，才容易找出差异。",
+          "sources": [
+            {
+              "label": "GT7 官方驾驶指南 · 如何找刹车点和转向点",
+              "url": "https://www.gran-turismo.com/gb/gt7/apex/how_to_get_started/using_driver_assistance/01"
+            }
+          ]
+        },
+        {
+          "heading": "把终点放到出弯之后",
+          "text": "驾照考试能把一次练习缩到几个弯。跟影子车比较时，除了看谁先贴到内侧路肩，还要看谁先开始沿直道加速。在出口后面再留一段距离，能看清提早补油换来的领先。",
+          "sources": [
+            {
+              "label": "GT7 在线手册 · 驾照考试项目和成绩",
+              "url": "https://www.gran-turismo.com/gb/gt7/manual/license/01"
+            },
+            {
+              "label": "GamesRadar+ 的 Justin Towell · 过弯动作与影子车用时",
+              "url": "https://www.gamesradar.com/games/gran-turismo/gran-turismo-7-is-the-racing-game-that-ps5-will-be-remembered-for-and-its-been-quietly-getting-better-and-better-over-time/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家只晚刹了一点，怎样让他在出弯后看懂自己为什么落后？",
+      "impact": "如果只显示整圈用时，一次刹车过晚和一次过早转向可能留下差不多的成绩。玩家很难决定下一圈要改哪一步。",
+      "test": "保留同一辆影子车，一组只给终点用时，另一组在入弯和出弯后各显示一次时间差。问玩家下一圈准备改什么，再看能否连续两次缩小差距。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "晚刹半格",
+        "days": 1,
+        "keep": "用过去的自己验证一个很小的操作变化。",
+        "change": "自动驾驶负责转向，玩家只决定从哪块距离牌开始刹车。入弯过快，小车就得绕更大的弧。",
+        "build": "画一个直角弯、四块距离牌和一段出口直道。逐帧记录最快一趟的位置，下一趟用半透明小车重放。",
+        "playtest": "把终点从弯心挪到直道末端，看看玩家会不会主动把刹车点提前。"
+      },
+      {
+        "title": "第二个弯见",
+        "days": 2,
+        "keep": "第一个弯的跑法会决定下一个弯的入口位置。",
+        "change": "两个相反方向的弯相连，车速恒定，玩家只用左右键选路线。碰外沿减速一秒。",
+        "build": "做俯视 S 弯，在第一弯出口和终点各计一次时。重试时保留上一条轮迹和两个分段成绩。",
+        "playtest": "观察玩家能否发现第一段慢一点，反而能更早穿过第二个出口。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#B0CEE2",
+        "#67737A",
+        "#ECECE5",
+        "#C04A42"
+      ],
+      "composition": "赛道路面是大片中性灰，白线从车头两边向远处收拢。路肩的亮色条纹和弯前的距离牌给每次试跑留下相同的参照。",
+      "motion": "临近弯道时，距离牌先划出视野，内侧路肩随即移向车头。把这两次变化对应到刹车和转向，重跑时就能逐项比较。",
+      "solo": "画一条灰色弯道，放几块等距标牌。只用半透明轮廓重放上一圈的位置，把对比重点放在两车何时并排。",
+      "difficulty": "友好",
+      "source": "https://www.gamesradar.com/games/gran-turismo/gran-turismo-7-is-the-racing-game-that-ps5-will-be-remembered-for-and-its-been-quietly-getting-better-and-better-over-time/",
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "shots": [
+        "https://cdn.mos.cms.futurecdn.net/9E3WQ4zqbuVbtxxobxHXvm.jpg",
+        "https://cdn.mos.cms.futurecdn.net/ZPxjHVH2n3wjFhRqWmTN3n.jpg",
+        "https://cdn.mos.cms.futurecdn.net/Gvj8pXqW6nyxJ3jNp8zDPm.jpg"
+      ],
+      "captions": [
+        "发车直道",
+        "雪地跟车",
+        "低角度夕照"
+      ]
+    },
+    "awards": [
+      {
+        "event": "The Game Awards",
+        "year": 2022,
+        "category": "Best Sports/Racing",
+        "status": "winner",
+        "url": "https://thegameawards.com/rewind/year-2022"
+      }
+    ],
+    "image": "https://cdn.mos.cms.futurecdn.net/9E3WQ4zqbuVbtxxobxHXvm.jpg",
+    "raceStudy": {
+      "group": "赛道与拉力",
+      "order": 7
+    },
+    "video": {
+      "id": "BV1a427BDEQc",
+      "url": "https://www.bilibili.com/video/BV1a427BDEQc/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "Passionfruit9_",
+      "title": "高速进弯，眼睛要从车头移到哪里？",
+      "format": "实机",
+      "segment": {
+        "start": 26,
+        "end": 56,
+        "cue": "看橙色引擎盖和右墙之间的空隙。红色制动提示铺开，挡位降到二挡，车头靠近红白路肩。出弯后盯住下一段直道，看看升到五挡时两侧树影退得有多快。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 26,
+            "end": 36,
+            "label": "沿墙提速"
+          },
+          {
+            "start": 36,
+            "end": 43,
+            "label": "降挡切弯"
+          },
+          {
+            "start": 43,
+            "end": 56,
+            "label": "出弯升挡"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-assetto-corsa",
+    "title": "神力科莎",
+    "titleEn": "Assetto Corsa",
+    "year": 2014,
+    "releaseDate": "2014-12-19",
+    "yearNote": "原版 Assetto Corsa 于 2014 年 12 月 19 日在 PC 正式发行。纽博格林北环收录在后续的 Dream Pack 1 中。",
+    "yearSourceUrl": "https://store.steampowered.com/app/244210/Assetto_Corsa/",
+    "genres": [
+      "竞速",
+      "赛车手感"
+    ],
+    "tags": [
+      "AC",
+      "神力科莎原版",
+      "模拟赛车",
+      "方向盘",
+      "力反馈",
+      "抓地力",
+      "侧滑修正",
+      "纽北",
+      "赛车手感"
+    ],
+    "mechanics": [
+      "选择车辆练习计时圈",
+      "判断轮胎抓地变化",
+      "反打后及时回正"
+    ],
+    "core": "固定一辆车和一条赛道练习，逐圈调整刹车、转向和给油的时机。方向盘转了多少，车就一定跟着转多少吗？入弯时对照车头与弯心，出弯时留意车尾有没有继续往外走。",
+    "lesson": "同样是偏离路线，车头转不过来和车尾转过头需要不同的修正。最有意思的是刚刚察觉偏差、用很小的动作把车稳住的那一刻。",
+    "sourceLabel": "Kunos Simulazioni · 原版车辆物理、轮胎与驾驶设备",
+    "sourceUrl": "https://assettocorsa.gg/assetto-corsa/",
+    "url": "https://store.steampowered.com/app/244210/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "GTPlanet 的 Kyle Patrick · 方向盘反馈与轻微侧滑",
+      "url": "https://www.gtplanet.net/assetto-corsa-review-fantastic-physics-niche-appeal/",
+      "text": "Kyle Patrick 用方向盘测试时，能从手上感到赛道颠簸。他发现轻微侧滑还有机会及时修正，等车尾大幅甩出再救就困难得多。值得盯住的是车尾刚开始偏移时，驾驶者做的第一次小调整。"
+    },
+    "designNote": {
+      "title": "手上已经回正，车为什么还会往旁边走？",
+      "sections": [
+        {
+          "heading": "分清方向盘、车头和行进方向",
+          "text": "驾驶舱里先看轮圈转了多少，再看远处护栏往哪边移动。若方向加得更多，车却继续往外跑，就要留意前轮还有多少余力。反过来，车头越转越快时，重点变成怎样收住旋转。",
+          "sources": [
+            {
+              "label": "Kunos Simulazioni · 原版车辆物理、轮胎与驾驶设备",
+              "url": "https://assettocorsa.gg/assetto-corsa/"
+            },
+            {
+              "label": "GTPlanet 的 Kyle Patrick · 方向盘反馈与轻微侧滑",
+              "url": "https://www.gtplanet.net/assetto-corsa-review-fantastic-physics-niche-appeal/"
+            }
+          ]
+        },
+        {
+          "heading": "看一次修正何时结束",
+          "text": "纽北的路面有起伏，弯道又常常接在一起。看车身经过路肩后的第一次反向转动，再看方向盘何时回到中间。纠偏动作维持太久，下一次摆动就可能来自驾驶者自己。",
+          "sources": [
+            {
+              "label": "Dream Pack 1 · 原版追加的纽博格林北环赛道",
+              "url": "https://store.steampowered.com/app/347990/Dream_Pack_1/"
+            },
+            {
+              "label": "GTPlanet 的 Kyle Patrick · 方向盘反馈与轻微侧滑",
+              "url": "https://www.gtplanet.net/assetto-corsa-review-fantastic-physics-niche-appeal/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家在车身完全横过来之前，察觉轮胎已经开始横滑？",
+      "impact": "若画面始终紧跟车头转，路面向侧面移动的过程会被抵消。没有方向盘反馈的玩家尤其容易等到车辆打转才做反应。",
+      "test": "固定车速和后轮侧滑量，比较紧跟车头的镜头与稍微保留原行进方向的镜头。记录第一次修正时的车身夹角，以及回正之后又摆了几次。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "把车尾接住",
+        "days": 1,
+        "keep": "第一次修正和及时松开同样重要。",
+        "change": "小车沿直线滑行，经过一段湿砖时车尾会偏向一侧。玩家只能按一次左键或右键，自己决定何时松开。",
+        "build": "用两个箭头分别画车头朝向和实际移动方向。设一个旋转速度，让它逐渐衰减。穿过窄门且没有撞边就算过关。",
+        "playtest": "第二轮藏起移动箭头，看玩家能否从地面标线的横移判断松手时机。"
+      },
+      {
+        "title": "同弯换轮",
+        "days": 2,
+        "keep": "同一条弯道能辨出两种不同的抓地变化。",
+        "change": "每局随机让前轮或后轮先滑，玩家要在一个长弯里把车留在白线之间。",
+        "build": "俯视画半圆弯。一个版本限制最大转弯速度，另一个版本让车身松键后继续转动。每次只跑十秒，结束后显示轮迹。",
+        "playtest": "连跑五趟，问玩家依据什么区分两种状态，观察第二次遇到相同状态时是否换了操作。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#272C30",
+        "#747977",
+        "#B7C4C8",
+        "#C94235"
+      ],
+      "composition": "从驾驶位看，深色仪表台把前景固定下来。车窗外，浅灰沥青、白线和护栏形成几条清楚的长线，可以拿来对照车身角度。",
+      "motion": "方向盘先动，远处弯心随后向画面中央移动。回正时如果近处白线还在横移，说明车的行进方向仍在变。",
+      "solo": "用固定的仪表台剪影和两排护栏做一个弯。把车头转动和路面横移分开表现，先让人看得出侧滑，再加振动。",
+      "difficulty": "适中",
+      "source": "https://assettocorsa.gg/assetto-corsa/",
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "shots": [
+        "https://assettocorsa.gg/wp-content/uploads/ss_cc532907a14b12117825c609b9c941768ce87e51.1920x1080-1-960x540.jpg",
+        "https://assettocorsa.gg/wp-content/uploads/2023_AC_GALLERY-AC-12-960x540.jpg",
+        "https://assettocorsa.gg/wp-content/uploads/Screenshot_ks_toyota_ae86_drift_drift_21-2-124-15-43-49-1440x603.jpg",
+        "https://assettocorsa.gg/wp-content/uploads/2023_AC_GALLERY-Assetto-Corsa-9-960x540.jpg"
+      ],
+      "captions": [
+        "方程式车阵",
+        "赛道掠影",
+        "弯心路肩",
+        "车尾扩散器"
+      ]
+    },
+    "awards": [],
+    "image": "https://assettocorsa.gg/wp-content/uploads/ss_cc532907a14b12117825c609b9c941768ce87e51.1920x1080-1-960x540.jpg",
+    "raceStudy": {
+      "group": "赛道与拉力",
+      "order": 8
+    },
+    "video": {
+      "id": "BV1aW411p78o",
+      "url": "https://www.bilibili.com/video/BV1aW411p78o/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "漩泫指挥官",
+      "title": "车还在朝弯心靠，为什么手已经在回正了？",
+      "format": "实机",
+      "segment": {
+        "start": 45,
+        "end": 75,
+        "cue": "盯住驾驶舱里的蓝手套。三挡过弯，红白路肩从一侧掠过，手慢慢退回中间。再看上坡时的连续微调，车头起伏和转向不是同一拍。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 45,
+            "end": 55,
+            "label": "三挡绕弯"
+          },
+          {
+            "start": 55,
+            "end": 64,
+            "label": "回正升挡"
+          },
+          {
+            "start": 64,
+            "end": 75,
+            "label": "贴路肩上坡"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dirt-rally-2-0",
+    "title": "尘埃拉力赛 2.0",
+    "titleEn": "DiRT Rally 2.0",
+    "year": 2019,
+    "releaseDate": "2019-02-26",
+    "yearNote": "按 PlayStation 公布的标准版发行日收录，2019 年 2 月 26 日推出。",
+    "yearSourceUrl": "https://www.playstation.com/en-us/games/dirt-rally-2-0/",
+    "genres": [
+      "竞速",
+      "赛车手感"
+    ],
+    "tags": [
+      "尘埃拉力2.0",
+      "拉力赛",
+      "领航员",
+      "路书",
+      "碎石路",
+      "盲弯",
+      "控速",
+      "赛车手感"
+    ],
+    "mechanics": [
+      "听路书预判弯道",
+      "坡顶前调整车速",
+      "在松散路面修正车身"
+    ],
+    "core": "独自跑完一段封闭山路，以用时决胜。前路被坡顶或树林遮住时，领航员已经在报下一个弯的方向和急缓。先听提示调整速度，看到弯口后再根据路面修正车头。",
+    "lesson": "手上还在处理眼前的弯，耳朵已经听到了下一个弯。最让人想重跑的一刻，常常是车刚翻过坡顶，才发现自己早一秒松油正好。",
+    "sourceLabel": "Push Square 的 Stephen Tailby · 弯道数字、坡顶提示与报路时机",
+    "sourceUrl": "https://www.pushsquare.com/news/2020/04/guide_dirt_rally_2_0_-_tips_and_tricks_for_beginners",
+    "url": "https://store.steampowered.com/app/690790/",
+    "action": "查看 Steam 商店",
+    "criticNote": {
+      "label": "PC Gamer 的 Phil Iwaniuk · 颠簸中的路书与路面细节",
+      "url": "https://www.pcgamer.com/dirt-rally-20-review/",
+      "text": "Phil Iwaniuk 描述了驾驶舱剧烈颠簸时，还得听清一连串路书的紧张感。他特别留意车灯照到车辙间的积水、车轮带起的尘土。这些细节能让人把注意力放回眼前的路面。"
+    },
+    "designNote": {
+      "title": "弯道还没出现，玩家凭什么敢提前松油？",
+      "sections": [
+        {
+          "heading": "把路书里的数字听成弯道形状",
+          "text": "领航员报的弯道等级从 1 到 6，1 很急，6 较缓。再听有没有坡顶提示。试着在弯口露出来之前，先猜方向和急缓，等道路出现再核对。",
+          "sources": [
+            {
+              "label": "Push Square 的 Stephen Tailby · 弯道数字、坡顶提示与报路时机",
+              "url": "https://www.pushsquare.com/news/2020/04/guide_dirt_rally_2_0_-_tips_and_tricks_for_beginners"
+            }
+          ]
+        },
+        {
+          "heading": "眼前的车辙决定怎样收尾",
+          "text": "路书说明前面有什么，车轮压过的地面还会影响实际走线。观察车辙、水光和路边草带的相对位置。车头已经对着出口时，若车身还在向草带靠近，就得继续修正。",
+          "sources": [
+            {
+              "label": "PlayStation · 轮胎、路面变化与拉力赛段",
+              "url": "https://www.playstation.com/en-us/games/dirt-rally-2-0/"
+            },
+            {
+              "label": "PC Gamer 的 Phil Iwaniuk · 颠簸中的路书与路面细节",
+              "url": "https://www.pcgamer.com/dirt-rally-20-review/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "领航员提前多久报下一个弯，玩家才能记住，又来得及减速？",
+      "impact": "报得太早，连续弯里容易把两条提示弄反。等玩家已经看见弯心才报，声音就失去了预告作用。",
+      "test": "在难度相同的三条短路上轮换早、中、晚三档报路。分别记录玩家在坡顶前松油的次数，以及把左右两个弯听反的次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "雾里三十秒",
+        "days": 1,
+        "keep": "先收到方向和急缓，稍后才能看见道路。",
+        "change": "车辆自动前进，玩家只能提前选左、中、右三条车道。弯道显形时已不能换道。",
+        "build": "画一条被雾遮住的竖向路，准备六组左右弯。雾前短暂显示方向和弯级，选择正确车道就保持速度。",
+        "playtest": "把预告从半秒延长到一秒半，比较漏看提示和记反方向各出现几次。"
+      },
+      {
+        "title": "记住下一弯",
+        "days": 2,
+        "keep": "当前操作与下一条路书会同时占用注意力。",
+        "change": "玩家一边用左右键过弯，一边按空格确认下一条路书。确认后提示消失，直到过完当前弯才会显示结果。",
+        "build": "用九段短路拼一局，随机插入三个挡住视野的坡顶。每条预告只出现一次，提前确认能多得一分。",
+        "playtest": "看玩家在哪个时刻愿意主动收起提示。比较急弯和缓弯里，下一道弯转错方向的次数。"
+      }
+    ],
+    "artBrief": {
+      "palette": [
+        "#C1B89B",
+        "#977458",
+        "#68704C",
+        "#363C37"
+      ],
+      "composition": "土路的浅棕色夹在暗绿树带之间，两道车辙向坡顶收窄。近处路缘清楚，远处有时只能看见林线的一道缺口。",
+      "motion": "起伏让视野里的路面时隐时现，路旁树木仍能提示速度。弯口露出来时，先前听到的方向终于有了可以对照的轮廓。",
+      "solo": "只画两排树和一条土路，用一道移动的坡顶遮住远弯。把时间花在提示出现和道路露出的先后关系上。",
+      "difficulty": "友好",
+      "source": "https://www.pcgamer.com/dirt-rally-20-review/",
+      "styles": [
+        "写实风格",
+        "自然写实"
+      ],
+      "shots": [
+        "https://cdn.mos.cms.futurecdn.net/qKYydUJdJodMoFwSLfwxj.jpg",
+        "https://cdn.mos.cms.futurecdn.net/iBELDE9RFx7xrfgggaw2m.jpg",
+        "https://cdn.mos.cms.futurecdn.net/ZDapYJ6Qvng7d7Mi2kbXn.jpg"
+      ],
+      "captions": [
+        "车内视角",
+        "冲出林道",
+        "林中尘土"
+      ]
+    },
+    "awards": [],
+    "image": "https://cdn.mos.cms.futurecdn.net/qKYydUJdJodMoFwSLfwxj.jpg",
+    "raceStudy": {
+      "group": "赛道与拉力",
+      "order": 9
+    },
+    "video": {
+      "id": "BV12W4y1t7sW",
+      "url": "https://www.bilibili.com/video/BV12W4y1t7sW/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "无状态选手",
+      "title": "看起来只是直路，车手的手为什么一直在忙？",
+      "format": "方向盘实录 · 实机",
+      "segment": {
+        "start": 58,
+        "end": 88,
+        "cue": "大画面看前方土路，左下看车尾，右下看车手的手。车从树林冲到亮处又钻回阴影，方向盘已来回修了几次。末尾那一把大转向和之前的小修正差多少？",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 58,
+            "end": 66,
+            "label": "林间冲出"
+          },
+          {
+            "start": 66,
+            "end": 78,
+            "label": "小幅修正"
+          },
+          {
+            "start": 78,
+            "end": 88,
+            "label": "降挡转向"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-asphalt-9-legends",
+    "title": "狂野飙车 9：竞速传奇",
+    "titleEn": "Asphalt 9: Legends",
+    "year": 2018,
+    "releaseDate": "2018-07-26",
+    "yearNote": "2018 年 7 月 26 日全球上线，国服 iOS 于 2019 年 8 月 8 日公测。这里看《狂野飙车 9》原版。国际版在 2024 年 7 月更新为《Asphalt Legends Unite》。",
+    "yearSourceUrl": "https://www.gameloft.com/newsroom/buckle-up-for-the-official-launch-of-asphalt-9-legends-4294",
+    "genres": [
+      "竞速",
+      "赛车手感",
+      "高速移动",
+      "短平快"
+    ],
+    "tags": [
+      "狂野飙车9",
+      "Asphalt 9",
+      "A9",
+      "Gameloft",
+      "街机赛车",
+      "手游",
+      "漂移",
+      "腾空",
+      "氮气冲击波",
+      "TouchDrive",
+      "赛车手感",
+      "B站实机"
+    ],
+    "mechanics": [
+      "漂移攒气",
+      "跳台特技",
+      "分岔选线",
+      "满槽冲刺"
+    ],
+    "core": "车会自动加速。手动转向时自己找入弯位置，开启 TouchDrive 则可以滑动选择岔路。漂移和空中特技能补氮气，少量加速可以随时用，攒满后连点两次还能触发短促的氮气冲击波。",
+    "lesson": "前面有条直道，眼下却只差一点就能攒满氮气。你愿意绕去跳台多翻一圈吗？落地时要是车头偏了，刚赚到的冲刺可能全浪费在护栏上。",
+    "sourceLabel": "App Store 编辑部 · 漂移、腾空和氮气冲击波",
+    "sourceUrl": "https://apps.apple.com/ua/story/id1500622939",
+    "url": "https://a9.aligames.com/news/detail-3995.html",
+    "action": "查看国服开服公告",
+    "image": "https://fdn.gsmarena.com/imgroot/news/18/08/asphalt-9-review/-728/gsmarena_005.jpg",
+    "criticNote": {
+      "label": "GSMArena · Prasad 的 2018 年手机版评测",
+      "url": "https://www.gsmarena.com/asphalt_9_legends_game_review_for_ios_and_android-news-32552.php",
+      "text": "Prasad 觉得这一代的速度感进步很大。他留意到模糊从画面中央向两侧变强，车身仍然清晰。但在辅助驾驶下，他也怀念亲手控制方向和车速的感觉。"
+    },
+    "designNote": {
+      "title": "一条路更短，另一条有跳台，为什么还要犹豫？",
+      "sections": [
+        {
+          "heading": "下一段路决定这次腾空值多少钱",
+          "text": "看到跳台时先看落点后面。要是紧接着长直道，空中特技补来的氮气就有地方用。若落地马上要拐，提前贴近弯心、留出调整空间也许更快。可以拿同一处分岔跑两次，比较下个路口的到达时间。",
+          "sources": [
+            {
+              "label": "App Store 编辑部 · 漂移、腾空和氮气冲击波",
+              "url": "https://apps.apple.com/ua/story/id1500622939"
+            },
+            {
+              "label": "Challenger’s Gaming Domain · 原版跳台特技与满槽冲刺",
+              "url": "https://realgamingdomain.com/2018/07/30/asphalt-9-legends-review/"
+            }
+          ]
+        },
+        {
+          "heading": "看冲刺时哪些东西还清楚",
+          "text": "盯住车尾和前方路口，再用余光看路边的护栏。边缘的拖影可以很重，只要路口轮廓还在，玩家就有机会提前选线。这种处理在只需滑动选路的辅助模式下也有用。",
+          "sources": [
+            {
+              "label": "GSMArena · Prasad 的 2018 年手机版评测",
+              "url": "https://www.gsmarena.com/asphalt_9_legends_game_review_for_ios_and_android-news-32552.php"
+            },
+            {
+              "label": "灵犀互娱 · 国服 iOS 公测公告",
+              "url": "https://a9.aligames.com/news/detail-3995.html"
+            },
+            {
+              "label": "Gameloft 在 Xbox Wire 说明国际版更名与更新",
+              "url": "https://news.xbox.com/en-us/2024/07/17/asphalt-legends-unite-new-mode/?noamp=mobile"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "冲击波最亮、车速最高的时候，怎样让人仍来得及看清下一个岔口？",
+      "impact": "如果尾焰和光带一起盖住坡道，玩家会等到路口过去才敢加速，满槽冲刺就很难和选路连起来。",
+      "test": "固定车速和三处岔路，一版让光带铺满屏幕，另一版只保留两侧光带。每次随机指定左路或右路，记录按错方向和错过路口的次数，再问哪版感觉更快。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "飞台还是近路",
+        "days": 1,
+        "keep": "稍微绕远可以换到下一段的爆发。",
+        "change": "直路永远少走两格，绕去飞台能攒一次冲刺。冲刺在直道上赚三格，冲进急弯则会撞墙停一拍。",
+        "build": "俯视画四处分岔，左右键选路，空格冲刺。让玩家提前看见下一段是直线还是弯道，跑到终点记用时。",
+        "playtest": "第二局只交换两个弯道的位置，看玩家会不会在相同岔口改选另一条路。"
+      },
+      {
+        "title": "落地接力",
+        "days": 2,
+        "keep": "空中能继续攒气，落地的方向决定收益。",
+        "change": "纸飞机越过桌沿时能左右翻转，每翻一圈多一段推力，落地后只能沿机头指向直冲。",
+        "build": "一张俯视桌面放三个跳台和三道窄门。空中按键匀速旋转，松开停转，落地自动推进。过门计分，撞墙回到上一个跳台。",
+        "playtest": "把最后一道门往左移半格，看玩家会不会少翻一圈，先把机头对准。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "写实风格",
+        "电影写实",
+        "霓虹光效"
+      ],
+      "palette": [
+        "#25374C",
+        "#91C6D5",
+        "#FC9E36",
+        "#DB4396"
+      ],
+      "composition": "镜头靠近车尾，车身占住下方中央，两侧护栏向远处汇拢。冷色路面上，亮色跳台与氮气尾焰很容易被看见。",
+      "motion": "冲刺时路边物体向两侧快速掠过，车尾和远处路口相对清晰。腾空后看车身与道路中线的夹角，能提前判断落地朝向。",
+      "solo": "只做一条直道，把路边短线向外拉长，用两种尾焰长度区分普通加速和冲刺。车身与前方路口始终画清楚。",
+      "difficulty": "友好",
+      "source": "https://www.gsmarena.com/asphalt_9_legends_game_review_for_ios_and_android-news-32552.php",
+      "shots": [
+        "https://fdn.gsmarena.com/imgroot/news/18/08/asphalt-9-review/-728/gsmarena_005.jpg",
+        "https://fdn.gsmarena.com/imgroot/news/18/08/asphalt-9-review/-728/gsmarena_006.jpg",
+        "https://fdn.gsmarena.com/imgroot/news/18/08/asphalt-9-review/-728/gsmarena_004.jpg"
+      ],
+      "captions": [
+        "城市冲刺",
+        "雪道追车",
+        "起跑倒数"
+      ]
+    },
+    "awards": [],
+    "raceStudy": {
+      "group": "漂移与喷气",
+      "order": 11
+    },
+    "video": {
+      "id": "BV1PK411s7sR",
+      "url": "https://www.bilibili.com/video/BV1PK411s7sR/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "大中华骚杰杰",
+      "title": "车在半空里，为什么还要接着开氮气？",
+      "format": "国服《狂野飙车 9》 · 实机",
+      "segment": {
+        "start": 72,
+        "end": 102,
+        "cue": "先看山路上方转动的车身，紫红喷焰把车向前推。落地后排气换色，进隧道又亮成一片。车擦到草地减速，再回到路上，注意短喷怎样衔接。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 72,
+            "end": 80,
+            "label": "空中喷气"
+          },
+          {
+            "start": 80,
+            "end": 91,
+            "label": "落地冲刺"
+          },
+          {
+            "start": 91,
+            "end": 102,
+            "label": "回到路面"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-qq-speed",
+    "title": "QQ飞车（端游）",
+    "titleEn": "QQ Speed",
+    "year": 2008,
+    "releaseDate": "2008-01-23",
+    "yearNote": "腾讯《QQ飞车》PC 端游于 2008 年 1 月 23 日公测。这里看键盘操控的个人竞速，和后来推出的《QQ飞车手游》分开。",
+    "yearSourceUrl": "https://news.17173.com/content/2008-01-23/20080123092432222_all.shtml",
+    "genres": [
+      "竞速",
+      "赛车手感",
+      "高速移动"
+    ],
+    "tags": [
+      "QQ飞车",
+      "QQ 飞车",
+      "QQ飞车端游",
+      "腾讯",
+      "PC",
+      "键盘",
+      "十一城",
+      "11城",
+      "漂移",
+      "双喷",
+      "小喷",
+      "氮气",
+      "赛车手感",
+      "B站实机"
+    ],
+    "mechanics": [
+      "漂移集气",
+      "反打回正",
+      "出弯小喷",
+      "近道切线"
+    ],
+    "core": "在个人竞速里，用方向键配合 Shift 让车尾侧滑过弯，反打方向拉回车头。漂移能积攒氮气，出弯还可衔接短暂的小喷。要跑好「十一城」，过眼前这个弯时就得想好从哪一侧进下个近道。",
+    "lesson": "两台车几乎同时出弯，一台还在横着滑，另一台已经把车头对准巷口。下一次小喷刚点出来，差距就出来了。多练一次回正，得到的好处能一直带到下个弯。",
+    "sourceLabel": "17173 · 端游漂移、双喷和回正技巧",
+    "sourceUrl": "https://news.17173.com/content/2010-09-11/20100911194802652.shtml",
+    "url": "https://speed.qq.com/",
+    "action": "查看端游官网",
+    "image": "https://img-tc.tapimg.com/market/images/6b29a53c0bfc30cc47fbc0eb48f070d9.png/_tap_screenshot.jpg",
+    "criticNote": {
+      "label": "玩家小夜 · 2014 年端游「十一城」图文跑法",
+      "url": "https://jingyan.baidu.com/article/219f4bf7d50280de452d3853.html",
+      "text": "小夜在「十一城」攻略里建议，面对第一条窄近道，可以从较远的一侧开始漂移，让车顺着原来的轨迹滑进去。入口越窄，越值得提前把位置摆好。"
+    },
+    "designNote": {
+      "title": "同样漂过一个弯，为什么有人一喷就撞墙？",
+      "sections": [
+        {
+          "heading": "先看起漂时离内墙多远",
+          "text": "把近道入口想成一道只容一辆车通过的门。先看车从哪一侧开始横滑，再看车身最宽的时候有没有进入门洞。起漂时离入口稍远，有时正好能让车尾在门外摆完。",
+          "sources": [
+            {
+              "label": "玩家小夜 · 2014 年端游「十一城」图文跑法",
+              "url": "https://jingyan.baidu.com/article/219f4bf7d50280de452d3853.html"
+            }
+          ]
+        },
+        {
+          "heading": "把回正和喷气分开看",
+          "text": "先盯车头，从朝着内墙到对着下一段路，它转了多久？第二遍只看车尾喷气。刚回正就提速，才能把更多速度用在前进上。练双喷时可以对照单喷，比较经过下一根路灯的时间。",
+          "sources": [
+            {
+              "label": "17173 · 端游漂移、双喷和回正技巧",
+              "url": "https://news.17173.com/content/2010-09-11/20100911194802652.shtml"
+            },
+            {
+              "label": "玩家小夜 · 2014 年端游「十一城」图文跑法",
+              "url": "https://jingyan.baidu.com/article/219f4bf7d50280de452d3853.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "键盘只有按下和松开，怎样让玩家知道这次漂移什么时候结束、哪一刻可以接小喷？",
+      "impact": "如果轮胎已经停滑，车头动画还朝着墙，玩家容易继续反打，结果把能直着开的路走成了蛇形。",
+      "test": "固定车速和转向幅度。第一版只留尾焰，第二版让轮迹在侧滑结束时收窄，同时给一次短促的轮胎声。记录出弯后玩家额外修正方向的次数和撞墙位置。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "滑进车库",
+        "days": 1,
+        "keep": "侧滑穿过窄口，出口方向比单纯贴墙更重要。",
+        "change": "车库门只开一秒。小车自动前进，按住让车侧滑，松开后车身逐渐回正，尾部擦门也算失败。",
+        "build": "俯视画一个直角弯、一扇门和一辆长方形车。每局只调起漂和松手时机，撞门后保留上一轮的轮迹。",
+        "playtest": "把车身加长四分之一，观察玩家会不会提早回正，还是只会往门外绕。"
+      },
+      {
+        "title": "弯后两脚油",
+        "days": 2,
+        "keep": "出弯后的两次提速可以紧接，也可以稍微分开。",
+        "change": "每过一个弯送两次短推力，下一弯前清空。推力太密会让小车冲过下一个转向点。",
+        "build": "铺长短不同的三段直路，左右键转向，空格点按喷气。用两个尾灯显示剩余次数，结算时显示各段用时。",
+        "playtest": "先跑一圈等长直道，再缩短中间一段，看玩家会不会只在短直道上放弃第二次提速。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "风格化 3D",
+        "卡通造型"
+      ],
+      "palette": [
+        "#71BCE0",
+        "#E4BE89",
+        "#67707C",
+        "#4EECFF"
+      ],
+      "composition": "追尾镜头里，宽阔路面占下半屏，外墙和路肩围出下一个弯口。近处车尾与远处的窄门在同一条视线上。",
+      "motion": "漂移时车身斜过来，车尾轨迹却继续往前。看车头与路肩何时重新平行，再看尾焰亮起，容易分清回正和加速的先后。",
+      "solo": "俯视画一辆双色小车，车头加一块亮色挡风玻璃。用两条会消退的轮迹说明侧滑方向，尾焰只在小喷时出现。",
+      "difficulty": "友好",
+      "source": "https://www.3dmgame.com/tu/3591080.html",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/6b29a53c0bfc30cc47fbc0eb48f070d9.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/8d746c110cd450bfafa6e2b6d27f84e5.png/_tap_screenshot.jpg",
+        "https://img.3dmgame.com/uploads/allimg/160908/321-160ZP93443.jpg",
+        "https://img.3dmgame.com/uploads/allimg/160908/321-160ZP93443-52.jpg"
+      ],
+      "sourceExtra": {
+        "url": "https://www.taptap.cn/app/747914",
+        "label": "图 1–2 · TapTap"
+      },
+      "sourceLabel": "图 3–4 · 3DM",
+      "captions": [
+        "都市加速",
+        "雪地漂移",
+        "街道竞速",
+        "夜赛滑行"
+      ]
+    },
+    "awards": [],
+    "raceStudy": {
+      "group": "漂移与喷气",
+      "order": 12
+    },
+    "video": {
+      "id": "BV1Q44y1E75s",
+      "url": "https://www.bilibili.com/video/BV1Q44y1E75s/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "x-easy",
+      "title": "十一城连续急弯，什么时候收漂才来得及？",
+      "format": "端游 · 实机",
+      "segment": {
+        "start": 30,
+        "end": 60,
+        "cue": "把左下按键和右下时速放在一起看。金色赛车贴着红白箭头滑过，摆正后尾焰拉长，表速冲过三百。下一个发卡弯又得迅速降速，留意车尾什么时候换边。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 30,
+            "end": 36,
+            "label": "贴内侧滑"
+          },
+          {
+            "start": 36,
+            "end": 46,
+            "label": "拉直喷气"
+          },
+          {
+            "start": 46,
+            "end": 60,
+            "label": "接发卡弯"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-mario-kart-8-deluxe",
+    "title": "马力欧卡丁车 8 豪华版",
+    "titleEn": "Mario Kart 8 Deluxe",
+    "year": 2017,
+    "releaseDate": "2017-04-28",
+    "yearNote": "本篇收录 2017 年 4 月 28 日登陆 Nintendo Switch 的《豪华版》，以新增的第三档漂移加速为观察重点。",
+    "yearSourceUrl": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-switch/",
+    "genres": [
+      "竞速",
+      "赛车手感",
+      "休闲"
+    ],
+    "tags": [
+      "马力欧卡丁车8豪华版",
+      "马里奥赛车8豪华版",
+      "马车8",
+      "MK8DX",
+      "Nintendo Switch",
+      "任天堂",
+      "计时赛",
+      "道具赛",
+      "迷你涡轮",
+      "漂移",
+      "反重力",
+      "赛车手感",
+      "B站实机"
+    ],
+    "mechanics": [
+      "漂移分档蓄力",
+      "松手加速",
+      "跳跃特技",
+      "道具攻防"
+    ],
+    "core": "加速转弯时按住 R 漂移，轮边火花从蓝色变成橙色，再到粉紫色。松开就能提速，蓄得越高，加速持续越久。多人赛还可以带着两件道具，决定何时防守、何时抢位置。计时赛则适合单独练习每个弯。",
+    "lesson": "轮边已经冒出橙色火花，弯道也快到头了。再等一下也许就能多加速一段，可车轮再往外偏一点就要压草地。一个弯里就有一次很清楚的取舍。",
+    "sourceLabel": "任天堂 · 漂移蓄力、反重力碰撞与跳跃加速",
+    "sourceUrl": "https://www.nintendo.com/jp/ichikara/aabpa/index_en.html",
+    "url": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-switch/",
+    "action": "查看任天堂商店",
+    "image": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000153/3c221afd8c7a679e7130b8384dd17b0f81ea778681d9d977eafb43d91ea7650f",
+    "criticNote": {
+      "label": "Nintendo Life · Thomas Whitehead 的 Switch 版评测",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch/mario_kart_8_deluxe",
+      "text": "Thomas Whitehead 指出，豪华版的第三档加速需要更长时间，尤其适合连续延伸的大弯。在计时赛里，可以对照同一段路的两次跑法，看看多等这一档究竟省了多少时间。"
+    },
+    "designNote": {
+      "title": "为什么漂移时要把火花画在轮胎边上？",
+      "sections": [
+        {
+          "heading": "一眼看见蓄力和路沿",
+          "text": "盯着内侧车轮，既能估计离路沿还有多远，也能判断火花到了哪一档。到橙色时先猜还能不能继续留在赛道内，再决定要不要等粉紫色。亲自试第三档时，记得先关闭智能转向辅助。",
+          "sources": [
+            {
+              "label": "任天堂 · 漂移蓄力、反重力碰撞与跳跃加速",
+              "url": "https://www.nintendo.com/jp/ichikara/aabpa/index_en.html"
+            },
+            {
+              "label": "Nintendo Life · Thomas Whitehead 的 Switch 版评测",
+              "url": "https://www.nintendolife.com/reviews/nintendo-switch/mario_kart_8_deluxe"
+            }
+          ]
+        },
+        {
+          "heading": "同一个按键，两种时机",
+          "text": "过弯看轮边火花，过坡顶则看前轮什么时候离开坡面。在坡沿按下 R 可以做特技，落地再得到一次加速。试着找找哪段路允许你把出弯的提速一路接到跳台。",
+          "sources": [
+            {
+              "label": "任天堂 · 漂移蓄力、反重力碰撞与跳跃加速",
+              "url": "https://www.nintendo.com/jp/ichikara/aabpa/index_en.html"
+            },
+            {
+              "label": "Outsider Gaming · 漂移、涡轮与跳跃操作图解",
+              "url": "https://outsidergaming.com/mario-kart-8-deluxe-complete-controls-guide/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家盯着弯心时，怎样让他用余光分清已蓄到哪一档？",
+      "impact": "如果火花只换颜色，遇到同色灯带或几辆车挤在一起，玩家很容易等到压出赛道才发现已经蓄满。",
+      "test": "让人沿同一个长弯连续跑三次，指定第二档松手。一版只变火花颜色，另一版同时增加火花长度和声音音高。记录提前或延迟松手的次数，再换成彩色背景。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "溜冰场内圈",
+        "days": 1,
+        "keep": "多等一档能滑得更远，也可能偏离最佳路线。",
+        "change": "滑冰者绕柱蓄力，松手沿切线方向滑出。下一道门只有一个缺口，速度再快也得朝对方向。",
+        "build": "俯视画一个圆、三道门和一条冰痕。按住绕圈，冰痕依次长出一到三个尖角，松开按档位滑行。二十秒内穿门计分。",
+        "playtest": "把最近的一扇门放在第二档刚亮的位置，看玩家能否为了对准门口提前松手。"
+      },
+      {
+        "title": "石阶滑板",
+        "days": 2,
+        "keep": "同一按键在长弯里蓄力，在坡沿抓起跳时机。",
+        "change": "滑板沿固定路线前进，弯道按住攒速度，坡沿点按做动作。一直按着冲过坡沿，就会错过落地加速。",
+        "build": "画一条横向滚动的小路，安排两个弯和三处坡。长按显示轮后火星，短按踩中坡沿则落地加速，按全程时间排名。",
+        "playtest": "逐渐缩短弯道和跳台的间距，看玩家何时开始少蓄一档，给第二次按键留时间。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "卡通造型",
+        "风格化 3D",
+        "霓虹光效"
+      ],
+      "palette": [
+        "#195DBB",
+        "#65DDFA",
+        "#FC9C24",
+        "#F655B3"
+      ],
+      "composition": "鲜亮的车身与宽阔路面分出前后层次。轮胎两侧留出一小块空间，让蓝、橙、粉紫三档火花在同一位置依次出现。",
+      "motion": "漂移时火花跟着轮子移动，松手后亮光朝车后拖开。视线沿着轮胎看向弯心，就能同时判断蓄力和剩余弯长。",
+      "solo": "用一条弯路和两个圆轮做小样，火花按档位多长出一根尖角。只让最高档带短尾迹，避免把路沿遮住。",
+      "difficulty": "友好",
+      "source": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-switch/",
+      "shots": [
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000153/3c221afd8c7a679e7130b8384dd17b0f81ea778681d9d977eafb43d91ea7650f",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000153/9ec93e1db18cd171de66747be8261ce59ed8687d3f2c2a40c4ffe1c517a62ec1",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000153/cae946215bc4b9c7afe24aeb14b41135b1f3a0e9b1d702bcce84db6575d72a5a",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000153/f20149c14137e26b3622c42421230bc980a0cdf7e793dce9d1baaf3a74ff64d6"
+      ],
+      "captions": [
+        "弯道倾身",
+        "赛道喷墨",
+        "起跑车阵",
+        "双人并行"
+      ]
+    },
+    "awards": [],
+    "raceStudy": {
+      "group": "漂移与喷气",
+      "order": 13
+    },
+    "video": {
+      "id": "BV1wW411m77X",
+      "url": "https://www.bilibili.com/video/BV1wW411m77X/?p=2",
+      "page": 2,
+      "provider": "bilibili",
+      "creator": "Legendoflink",
+      "title": "车轮下面的火花变色时，你会松开漂移吗？",
+      "format": "电子幻界计时赛 · 第 2 集 · 实机",
+      "segment": {
+        "start": 21,
+        "end": 51,
+        "cue": "看电子幻界的弯道。车尾先甩向外侧，轮下冒出火花，摆直后一小段冲刺。进入粉色路面再来一次，沿着灯带滑过弯，看看下一组星形灯离车有多近。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 21,
+            "end": 28,
+            "label": "弯中蓄力"
+          },
+          {
+            "start": 28,
+            "end": 36,
+            "label": "松漂前冲"
+          },
+          {
+            "start": 36,
+            "end": 51,
+            "label": "再接一弯"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-trackmania-2020",
+    "title": "赛道狂飙（2020）",
+    "titleEn": "Trackmania",
+    "year": 2020,
+    "releaseDate": "2020-07-01",
+    "yearNote": "本篇收录 Ubisoft Nadeo 于 2020 年 7 月 1 日推出的 PC 版《Trackmania》。Steam 版于 2023 年 2 月 2 日上线，游戏中的赛道会持续更新。",
+    "yearSourceUrl": "https://news.ubisoft.com/en-us/article/594bGavwNc49iz26U5OzVY/trackmania-out-now",
+    "genres": [
+      "竞速",
+      "赛车手感",
+      "短平快",
+      "高速移动"
+    ],
+    "tags": [
+      "Trackmania 2020",
+      "赛道狂飙",
+      "育碧",
+      "Nadeo",
+      "计时赛",
+      "车影",
+      "个人纪录",
+      "赛道编辑器",
+      "每日赛道",
+      "落地角度",
+      "赛车手感",
+      "B站实机"
+    ],
+    "mechanics": [
+      "短程计时",
+      "快速重开",
+      "车影对照",
+      "自制赛道"
+    ],
+    "core": "从起点出发，穿过检查点冲到终点，争取奖牌和更短的用时。失误可以很快重新出发。跟着更快的车影跑一次，看看它在哪儿提前拐弯、在哪儿把车摆直，再挑一处改自己的跑法。",
+    "lesson": "前半段还并排，落地一瞬间，对方的车影就拉开了半个车身。再跑一次，你大概已经知道该盯哪里。一趟只用几十秒，正好来得及验证刚才的猜想。",
+    "sourceLabel": "育碧 · 2020 年首发赛道与玩家创作工具",
+    "sourceUrl": "https://news.ubisoft.com/en-us/article/594bGavwNc49iz26U5OzVY/trackmania-out-now",
+    "url": "https://store.steampowered.com/app/2225070/Trackmania/",
+    "action": "查看 Steam 商店",
+    "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/TATjXU6Pj1U3IheEoUUnm/3483e1652c87344afc11c3daf5fe86ee/5e8b58345cdf9a12c868c878-6.jpg",
+    "criticNote": {
+      "label": "God is a Geek · Gary Bailey 的 2020 年 PC 版评测",
+      "url": "https://godisageek.com/reviews/trackmania-review/",
+      "text": "Gary Bailey 喜欢跟着其他玩家的车影学路线，也抱怨有时明明觉得起跳角度合适，落地却弹得失去控制。快速重开能省掉等待，能否看懂上一次为什么慢，决定了重跑时会改什么。"
+    },
+    "designNote": {
+      "title": "怎样让半个车身的差距告诉你下一把该改什么？",
+      "sections": [
+        {
+          "heading": "找两条路线第一次分开的地方",
+          "text": "别等到终点才看差距。以路边的标线或拱门为参照，记住两台车还在并排时各自离路边多远。差距如果在出弯后才明显，下一次可以只改入弯位置，看看是不是更早就损失了速度。",
+          "sources": [
+            {
+              "label": "God is a Geek · Gary Bailey 的 2020 年 PC 版评测",
+              "url": "https://godisageek.com/reviews/trackmania-review/"
+            },
+            {
+              "label": "育碧 · 2020 年首发赛道与玩家创作工具",
+              "url": "https://news.ubisoft.com/en-us/article/594bGavwNc49iz26U5OzVY/trackmania-out-now"
+            }
+          ]
+        },
+        {
+          "heading": "落地之前，先看看下一段路",
+          "text": "上坡前先找落点和下一道弯。落地时车身如果已经对着出口，通常能少修一次方向。换到冰面再试，原本来得及修正的角度，可能会一路滑到外侧护栏。",
+          "sources": [
+            {
+              "label": "Gamereactor · 柏油、草地与冰面的操控差异",
+              "url": "https://www.gamereactor.eu/trackmania-review/"
+            },
+            {
+              "label": "God is a Geek · Gary Bailey 的 2020 年 PC 版评测",
+              "url": "https://godisageek.com/reviews/trackmania-review/"
+            },
+            {
+              "label": "育碧 · Steam 发行时间与赛道更新",
+              "url": "https://store.steampowered.com/app/2225070/Trackmania/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "车影和自己几乎重合时，怎么让玩家看出差距从哪儿开始？",
+      "impact": "车影太实，会把自己的轮胎和前方路面挡住。只在终点给出用时，又很难分清究竟是入弯晚了，还是落地多打了一次方向。",
+      "test": "录一条只在第二个弯提前转向的车影。分别做全程半透明和接近时只留轮廓两版，让试玩者跑完指出从哪里开始落后，下一把观察他改了哪一段。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "十秒折返",
+        "days": 1,
+        "keep": "每次重开都能跟自己的最佳路线对照。",
+        "change": "只跑一处发卡弯。车自动前进，每局只能按住一次转向键，松手就沿当前方向直行。",
+        "build": "用两条平行跑道、一个半圆弯和一条终点线，每帧记录车的位置。第二局起画出最快一局的淡色轮廓，撞墙或过线即可重开。",
+        "playtest": "先只显示总用时，再打开车影。问玩家下次准备早按还是晚松，观察他能不能真的追上。"
+      },
+      {
+        "title": "落点之后",
+        "days": 2,
+        "keep": "起跳前选的方向，会一直影响到落地后的速度。",
+        "change": "小球自动冲上斜坡，空中不能转向。落点越靠中得分越高，但终点门每轮会向一边移动。",
+        "build": "俯视画一座坡、落地区和窄门，左右键修正起跳角度。保留上局的落点和滑行轨迹，三次机会，以最快穿门时间结算。",
+        "playtest": "把终点门从正中央移到右侧，看看玩家什么时候愿意牺牲落点分数，换一次更直的冲线。"
+      }
+    ],
+    "artBrief": {
+      "styles": [
+        "风格化 3D",
+        "几何抽象"
+      ],
+      "palette": [
+        "#8FCADB",
+        "#5FAF4E",
+        "#3B424B",
+        "#F4F6EF"
+      ],
+      "composition": "体育场里的灰色路面从大片草色中抬起，白色边线把坡道和弯道的外沿描得很清楚。远处的拱门提供了一个固定的瞄准点。",
+      "motion": "看两侧边线向车轮靠近的速度，再看跳台后哪段路面最先露出来。把车影和边线一起看，细小的横向偏差也能被发现。",
+      "solo": "只搭一个弯和一座坡，边线固定用亮色。记录小车位置和朝向，重跑时只画上局轮廓，省下对手驾驶逻辑。",
+      "difficulty": "适中",
+      "source": "https://www.ubisoft.com/en-ca/games/trackmania",
+      "shots": [
+        "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/TATjXU6Pj1U3IheEoUUnm/3483e1652c87344afc11c3daf5fe86ee/5e8b58345cdf9a12c868c878-6.jpg",
+        "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/71ZU1GjMRR94hsIygrRGTl/4f7e9d6346be9cc6f6f43ab2dd2a8a5e/5e8b58345cdf9a12c868c878-7.jpg",
+        "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4YErW8QQ8Hp4MUhASfMPUg/50958cc588cd7bde61da9323e77d7040/5e8b58345cdf9a12c868c878-8.jpg",
+        "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/382fJ0ZMVDr14wZxzjqbzx/6ec44eddee6e36e4446de5da61001bf6/5e8b58345cdf9a12c868c878-9.jpg"
+      ],
+      "captions": [
+        "场馆斜坡",
+        "贴边车队",
+        "雪地竞逐",
+        "空中飞越"
+      ]
+    },
+    "awards": [],
+    "raceStudy": {
+      "group": "赛道与拉力",
+      "order": 10
+    },
+    "video": {
+      "id": "BV1xr421h7B6",
+      "url": "https://www.bilibili.com/video/BV1xr421h7B6/",
+      "page": 1,
+      "provider": "bilibili",
+      "creator": "ZVliyuzero",
+      "title": "在倾斜赛道上，怎样提前看见下一段直线？",
+      "format": "实机",
+      "segment": {
+        "start": 8,
+        "end": 38,
+        "cue": "看车尾数字和赛道绿色边线。橙色路面向一边抬起，赛车从斜弯冲出，速度很快攀到四百附近。过了拱门，下一段坡把出口挡住，试着先找远处的绿箭头。",
+        "basis": "visual",
+        "method": "editor",
+        "moments": [
+          {
+            "start": 8,
+            "end": 16,
+            "label": "切进斜弯"
+          },
+          {
+            "start": 16,
+            "end": 25,
+            "label": "提速过拱门"
+          },
+          {
+            "start": 25,
+            "end": 38,
+            "label": "坡顶找出口"
+          }
+        ]
+      }
+    }
+  }
+]

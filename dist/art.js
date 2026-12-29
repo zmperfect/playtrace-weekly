@@ -304,6 +304,8 @@ function artPictures(game, media) {
 function artCard(game) {
   const article = element("article", "library-card art-card");
   const brief = game.artBrief;
+  const race = game.raceStudy;
+  const video = race?.video || game.video;
   const header = element("div", "library-card-head");
   const names = element("div");
   const title = element("h3");
@@ -311,13 +313,13 @@ function artCard(game) {
   names.append(title);
   const year = releaseYear(game);
   const genres = genresOf(game).filter(g => g !== artTag).slice(0,3);
-  names.append(element("p", "art-year", [year, ...genres].filter(Boolean).join(" · ")));
+  names.append(element("p", "art-year", [year, race?.group, ...genres].filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
   article.append(artPictures(game, media));
   // Some mobile entries use a screenshot strip as their video link in the list.
   // The gallery already shows these frames above, so only keep the link and cue.
-  const watch = game.gallery ? element("section", "watch") : videoSection(game, article, media);
+  const watch = game.gallery ? element("section", "watch") : videoSection({ ...game, video }, article, media);
   if (game.gallery) {
     const part = selectedSegment(game.video);
     const url = safeUrl(game.video?.url);
@@ -332,7 +334,10 @@ function artCard(game) {
   if (brief) article.append(artLabels(game));
   if (brief?.palette) {
     const colors = artPalette(brief.palette);
-    colors.append(watchLink(brief.source, "截图出处", "查看《" + game.title + "》截图出处"));
+    if (brief.sourceExtra) {
+      colors.append(watchLink(brief.sourceExtra.url, brief.sourceExtra.label, game.title + " · " + brief.sourceExtra.label));
+    }
+    colors.append(watchLink(brief.source, brief.sourceLabel || "截图出处", "查看《" + game.title + "》截图出处"));
     article.append(colors);
   } else if (brief?.source || game.storeShots) {
     const url = safeUrl(brief?.source || game.url);
@@ -342,8 +347,9 @@ function artCard(game) {
     if (url) source.append(watchLink(url, "截图出处", "查看《" + game.title + "》截图出处"));
     article.append(source);
   }
-  if (brief?.order) {
-    article.append(element("h4", "study-title", game.video.title), watch, artNotes(game));
+  if (brief?.order || race) {
+    if (race && !video) article.append(element("p", "race-stills", "截图观察 · 暂无已核实的实机片段"));
+    article.append(element("h4", "study-title", video?.title || game.gallery?.title), watch, artNotes(game));
     const more = element("details", "combat-more");
     more.append(element("summary", "", "玩法拆解、制作难点与原型点子"), referenceDigest(game), designChallenge(game, "h4"), prototypeIdeas(game, "h4"));
     article.append(more);
