@@ -47,6 +47,8 @@
 
 ## 十二月选读
 
+画廊中的横图可点缩略图切换，竖图并排展示。点开大图后，可点击按钮、按左右方向键或在手机上左右滑动。每张卡片附截图出处。Steam 图片按需加载预览，放大时才请求大图。《Admin》和《Riba》使用本刊实录帧，《Seam》目前只有一张已核实的作者截图。后续 Steam 周刊条目会保留原有接口返回的最多四张商店截图，标注「商店自动选图」，手选图集优先。
+
 [美术与画风 · 本期精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=美术与画风) 收录 10 款作品。点主图放大，点色块查看近似色值，播放 30 秒实机，对照配色、构图与操作提示。每段有三个可跳转的观察点。
 
 [全库画廊](https://zmperfect.github.io/playtrace-weekly/#library?view=art) 可组合筛选画风、玩法、个人美术小样难度、年份和奖项，例如[像素艺术 × 动作](https://zmperfect.github.io/playtrace-weekly/#library?genre=动作&view=art&style=像素艺术)。难度只估算一个人试做卡片所述视觉效果的工作量。画风和小样建议维护在 `dist/data/art-studies.json`，其中 `games` 保存精选，`archive` 按已有游戏 ID 补充标签和练习。

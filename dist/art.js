@@ -36,7 +36,7 @@ function refreshArtFilters(filters, results, intro, options) {
   if (gallery) {
     intro.textContent = filters.focus
       ? "先看构图，再播放 30 秒实机。点大图可放大，点色块可看近似色值。"
-      : "把画风和玩法放在一起找。小样难度按一个人试做卡片里的视觉效果估算。";
+      : "点缩略图切换，点大图放大。放大后可左右滑动或按方向键翻图。小样难度按一个人试做卡片里的视觉效果估算。";
   }
   featured.textContent = "本期精选" + (count ? " · " + count : "");
   all.textContent = "全库画廊 · " + libraryRows.length;
@@ -125,23 +125,56 @@ function artNotes(game, full = false) {
   return note;
 }
 
+// Steam provides both sizes of the same screenshot. Leave the full image for the lightbox.
+function artPreview(src) {
+  return src.startsWith("https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/")
+    ? src.replace(/\.1920x1080\.jpg$/, ".600x338.jpg") : src;
+}
+
 function inspectArt(game, shots, index) {
   const dialog = element("dialog", "art-lightbox");
   dialog.setAttribute("aria-label", game.title + " · 大图");
   const image = element("img");
   image.referrerPolicy = "no-referrer";
+  const status = element("p", "art-missing");
+  status.hidden = true;
+  image.addEventListener("error", () => {
+    const smaller = artPreview(shots[index]);
+    if (image.src !== smaller) {
+      image.src = smaller;
+      status.textContent = "大图暂时无法加载，已切换为预览图。";
+    } else {
+      image.hidden = true;
+      status.textContent = "这张图片暂时无法加载，请查看其他图片或截图出处。";
+    }
+    status.hidden = false;
+  });
   const bar = element("div");
   const title = element("strong");
+  title.setAttribute("aria-live", "polite");
   const prev = button("", "上一张", () => show(index - 1));
   const next = button("", "下一张", () => show(index + 1));
   const close = button("", "关闭", () => dialog.close());
   prev.hidden = next.hidden = shots.length < 2;
   function show(i) {
     index = (i + shots.length) % shots.length;
+    status.hidden = true;
+    image.hidden = false;
     image.src = shots[index];
     title.textContent = game.title + " · " + (index + 1) + " / " + shots.length;
     image.alt = title.textContent;
   }
+  let start;
+  dialog.addEventListener("touchstart", event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  dialog.addEventListener("touchend", event => {
+    if (!start || event.touches.length || shots.length < 2) return;
+    const dx = event.changedTouches[0].clientX - start.clientX;
+    const dy = event.changedTouches[0].clientY - start.clientY;
+    if (Math.abs(dx) > 44 && Math.abs(dx) > 1.6 * Math.abs(dy)) show(index + (dx < 0 ? 1 : -1));
+    start = null;
+  }, { passive: true });
   dialog.addEventListener("keydown", e => {
     if (e.key === "ArrowLeft") show(index - 1);
     if (e.key === "ArrowRight") show(index + 1);
@@ -149,7 +182,7 @@ function inspectArt(game, shots, index) {
   dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
   dialog.addEventListener("close", () => dialog.remove(), { once: true });
   bar.append(title, prev, next, close);
-  dialog.append(image, bar);
+  dialog.append(image, status, bar);
   document.body.append(dialog);
   show(index);
   dialog.showModal();
@@ -157,54 +190,74 @@ function inspectArt(game, shots, index) {
 
 function artPictures(game, media) {
   const brief = game.artBrief;
-  const shots = (brief?.shots || [brief?.cover || game.image]).map(s => safeUrl(s, true)).filter(Boolean);
+  const sources = brief?.shots || game.gallery?.shots || game.storeShots || [game.image];
+  const shots = [...new Set(sources.map(s => safeUrl(s, true)).filter(Boolean))];
   const box = element("div", "art-pictures");
+  box.append(media);
+  const missing = text => media.append(element("p", "art-missing", text));
+  if (!shots.length) {
+    missing("暂无可核实的画面，可在下方打开原作。");
+    return box;
+  }
+  const failed = new Set();
+  function enlarge(i) {
+    const available = shots.filter(url => !failed.has(url));
+    if (available.length) inspectArt(game, available, Math.max(0, available.indexOf(shots[i])));
+  }
+  const strip = element("div", "art-strip");
+  const portrait = brief?.portrait && shots.length > 1;
+  if (portrait) strip.classList.add("art-portrait");
   let current = 0;
-  const mainShot = button("art-main", "", () => inspectArt(game, shots, current));
+  const mainShot = button("art-main", "", () => enlarge(current));
   mainShot.setAttribute("aria-label", "放大查看《" + game.title + "》");
   const preview = element("img");
   preview.loading = "lazy";
-  preview.alt = game.title;
   preview.referrerPolicy = "no-referrer";
-  const strip = element("div", "art-strip");
   const show = i => {
     current = i;
-    preview.src = shots[i];
+    preview.alt = game.title + " · 图 " + (i + 1);
+    preview.src = artPreview(shots[i]);
     for (const [n, thumb] of [...strip.children].entries()) thumb.setAttribute("aria-pressed", String(n === current));
   };
-  preview.addEventListener("error", () => {
-    if (current + 1 < shots.length) show(current + 1);
-    else {
-      mainShot.hidden = strip.hidden = true;
-      media.prepend(element("p", "art-missing", "图片暂时无法加载，可在下方查看原作。"));
+  function onFailure(img, i) {
+    if (img.src !== shots[i]) {
+      img.src = shots[i];
+      return;
     }
-  });
-  if (!shots.length) {
-    media.append(element("p", "art-missing", "暂无可核实的画面，可在下方打开原作。"));
-    return;
+    failed.add(shots[i]);
+    if (strip.children[i]) strip.children[i].hidden = true;
+    if (failed.size === shots.length) {
+      mainShot.hidden = strip.hidden = true;
+      if (!media.querySelector(".art-missing")) missing("图片暂时无法加载，可在下方查看原作。");
+    } else if (!portrait && current === i) {
+      show(shots.findIndex(url => !failed.has(url)));
+    }
   }
-  mainShot.append(preview);
-  media.append(mainShot);
-  box.append(media);
+  if (!portrait) {
+    preview.addEventListener("error", () => onFailure(preview, current));
+    mainShot.append(preview);
+    media.append(mainShot);
+  }
   if (shots.length > 1) {
     for (const [n, src] of shots.entries()) {
       const thumb = button("", "", () => {
         if (media.classList.contains("media-playing")) stopVideo();
-        show(n);
+        if (portrait) enlarge(n);
+        else show(n);
       });
       thumb.setAttribute("aria-label", game.title + " · 图 " + (n + 1));
       const img = element("img");
       img.alt = "";
       img.referrerPolicy = "no-referrer";
       img.loading = "lazy";
-      img.addEventListener("error", () => { thumb.hidden = true; }, { once:true });
-      img.src = src;
+      img.addEventListener("error", () => onFailure(img, n));
+      img.src = artPreview(src);
       thumb.append(img);
       strip.append(thumb);
     }
     box.append(strip);
   }
-  show(0);
+  if (!portrait) show(0);
   return box;
 }
 
@@ -221,16 +274,33 @@ function artCard(game) {
   names.append(element("p", "art-year", [year, ...genres].filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
-  const pictures = !game.gallery && artPictures(game, media);
-  const watch = videoSection(game, article, media);
-  if (pictures) article.append(pictures);
-  else if (!game.gallery) article.append(media);
+  article.append(artPictures(game, media));
+  // Some mobile entries use a screenshot strip as their video link in the list.
+  // The gallery already shows these frames above, so only keep the link and cue.
+  const watch = game.gallery ? element("section", "watch") : videoSection(game, article, media);
+  if (game.gallery) {
+    const part = selectedSegment(game.video);
+    const url = safeUrl(game.video?.url);
+    if (part && url) {
+      watch.append(watchLink(url, "去 TapTap 看实机", "去 TapTap 看《" + game.title + "》实机"),
+        element("p", "watch-range", clockTime(part.start) + "–" + clockTime(part.end) + " · " + game.video.format));
+    }
+    const cue = part?.cue || game.gallery.cue;
+    if (cue) watch.append(element("p", "watch-cue", cue));
+  }
   article.append(header);
   if (brief) article.append(artLabels(game));
   if (brief?.palette) {
     const colors = artPalette(brief.palette);
     colors.append(watchLink(brief.source, "截图出处", "查看《" + game.title + "》截图出处"));
     article.append(colors);
+  } else if (brief?.source || game.storeShots) {
+    const url = safeUrl(brief?.source || game.url);
+    const source = element("div", "art-credit");
+    const count = (brief?.shots || game.storeShots).length;
+    source.append(element("span", "", brief?.edition || (brief?.shots ? "" : "商店自动选图 · ") + count + " 张截图"));
+    if (url) source.append(watchLink(url, "截图出处", "查看《" + game.title + "》截图出处"));
+    article.append(source);
   }
   if (brief?.order) {
     article.append(element("h4", "study-title", game.video.title), watch, artNotes(game));
@@ -239,10 +309,9 @@ function artCard(game) {
     article.append(more);
   } else {
     if (brief) article.append(artNotes(game));
-    if (game.gallery) article.append(watch);
-    else if (watch.childNodes.length) {
+    if (watch.childNodes.length) {
       const details = element("details", "combat-more");
-      details.append(element("summary", "", "看实机与观察提示"), watch);
+      details.append(element("summary", "", game.gallery && !game.video ? "画面观察提示" : "看实机与观察提示"), watch);
       details.addEventListener("toggle", () => {
         if (!details.open && article.classList.contains("video-open")) stopVideo();
       });

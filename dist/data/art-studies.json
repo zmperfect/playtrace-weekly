@@ -1580,14 +1580,28 @@
         "卡通造型"
       ],
       "difficulty": "友好",
-      "solo": "留意台词随原声节奏逐字填色。做两行双色字幕，用一层滑动遮罩提示谁该接话。"
+      "solo": "留意台词随原声节奏逐字填色。做两行双色字幕，用一层滑动遮罩提示谁该接话。",
+      "source": "https://store.steampowered.com/app/5099290/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5099290/7f14f313a6a5007a5894bb6025af5b38f08df82a/ss_7f14f313a6a5007a5894bb6025af5b38f08df82a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5099290/3e83ed15f61dd1431e6d402174a0b7083ab8cbe4/ss_3e83ed15f61dd1431e6d402174a0b7083ab8cbe4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5099290/c03cbc27231829fb2abe03a189a769168b14415b/ss_c03cbc27231829fb2abe03a189a769168b14415b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5099290/35342331258597955caf67898d2ea9f20fbdf61a/ss_35342331258597955caf67898d2ea9f20fbdf61a.1920x1080.jpg"
+      ]
     },
     "steam-3932890": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "看背包里枪械轮廓占了几格。用同一角度画六件物品，让长宽和缺口直接决定能塞在哪里。"
+      "solo": "看背包里枪械轮廓占了几格。用同一角度画六件物品，让长宽和缺口直接决定能塞在哪里。",
+      "source": "https://store.steampowered.com/app/3932890/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/f29f026332bb8a50d71ebbaf9befc8db534d3fe0/ss_f29f026332bb8a50d71ebbaf9befc8db534d3fe0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/acfacde1c2a9dfd7f892f2cbe6e03814136f639e/ss_acfacde1c2a9dfd7f892f2cbe6e03814136f639e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671/ss_1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671.1920x1080.jpg"
+      ]
     },
     "steam-3527290": {
       "styles": [
@@ -1596,21 +1610,41 @@
         "风格化 3D"
       ],
       "difficulty": "友好",
-      "solo": "岩壁颜色接近，队友伸出的手却很亮。用几块折面岩石和双色手套，试一段互相拉人的攀爬。"
+      "solo": "岩壁颜色接近，队友伸出的手却很亮。用几块折面岩石和双色手套，试一段互相拉人的攀爬。",
+      "source": "https://store.steampowered.com/app/3527290/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/bac7b90dffb456afecc4517a3e1d69362b95d15b/ss_bac7b90dffb456afecc4517a3e1d69362b95d15b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/e5ba2eae76c253832acfcf4b73bc966a7e8b8984/ss_e5ba2eae76c253832acfcf4b73bc966a7e8b8984.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/9c500124c060f162f111afa679bf5d3a32b3fb40/ss_9c500124c060f162f111afa679bf5d3a32b3fb40.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/c673fede352b201b3f897521e4e6eb6814a38c50/ss_c673fede352b201b3f897521e4e6eb6814a38c50.1920x1080.jpg"
+      ]
     },
     "steam-2807960": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "较难",
-      "solo": "留意爆炸前后窗洞还能看见什么。搭一面能切换完整和破损状态的墙，用两层烟尘遮住切换。"
+      "solo": "留意爆炸前后窗洞还能看见什么。搭一面能切换完整和破损状态的墙，用两层烟尘遮住切换。",
+      "source": "https://store.steampowered.com/app/2807960/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/539f35d16112e907d311b98ba01be7dd82806dd8/ss_539f35d16112e907d311b98ba01be7dd82806dd8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/77dfbb04be38fd599aeba306f4d989d864dba114/ss_77dfbb04be38fd599aeba306f4d989d864dba114.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/0ce4ca2fe278fa33a9b6da52386f877eefdd947d/ss_0ce4ca2fe278fa33a9b6da52386f877eefdd947d.1920x1080.jpg"
+      ]
     },
     "steam-578080": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "枪身颠动时，底部余弹数字仍稳稳停着。用一张写实枪侧图做后坐动画，最后一发只把余弹染红。"
+      "solo": "枪身颠动时，底部余弹数字仍稳稳停着。用一张写实枪侧图做后坐动画，最后一发只把余弹染红。",
+      "source": "https://store.steampowered.com/app/578080/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/1ab55ce84484630645bdb49b383ebaee5412391b/ss_1ab55ce84484630645bdb49b383ebaee5412391b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/eb19c1ce924ff4689105242257b6d377ffe2e264/ss_eb19c1ce924ff4689105242257b6d377ffe2e264.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/c16e2f2d122cae77a1cbaca19263df0f2d2214fa/ss_c16e2f2d122cae77a1cbaca19263df0f2d2214fa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/dfbecb503265d4ba705f7ffb60eff2460c936d70/ss_dfbecb503265d4ba705f7ffb60eff2460c936d70.1920x1080.jpg"
+      ]
     },
     "steam-1245620": {
       "styles": [
@@ -1618,14 +1652,28 @@
         "写实风格"
       ],
       "difficulty": "较难",
-      "solo": "骑兵转身时，长兵器会先划出一大片危险区域。只搭坡地和骑手剪影，把抬手、掉头、横扫分成三段练习。"
+      "solo": "骑兵转身时，长兵器会先划出一大片危险区域。只搭坡地和骑手剪影，把抬手、掉头、横扫分成三段练习。",
+      "source": "https://store.steampowered.com/app/1245620/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_510a02cf3045e841e180f2b77fb87545e0c8b59d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_fa6b881ef7c30522012ab2b2b83001e79baee093.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg"
+      ]
     },
     "steam-413150": {
       "styles": [
         "像素艺术"
       ],
       "difficulty": "友好",
-      "solo": "看成排幼苗怎样从褐色田垄上冒出来。画干土、湿土和三档芽叶，缩小后试着找出漏浇的一格。"
+      "solo": "看成排幼苗怎样从褐色田垄上冒出来。画干土、湿土和三档芽叶，缩小后试着找出漏浇的一格。",
+      "source": "https://store.steampowered.com/app/413150/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_4fa0866709ede3753fdf2745349b528d5e8c4054.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_9ac899fe2cda15d48b0549bba77ef8c4a090a71c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_6422d297347258086b389e3d5d9c0e0c698312e4.1920x1080.jpg"
+      ]
     },
     "steam-440": {
       "styles": [
@@ -1634,7 +1682,14 @@
         "复古艺术"
       ],
       "difficulty": "适中",
-      "solo": "遮掉队色，看肩宽和武器轮廓还能认出谁。用三种身形和两套配色做一次远距离辨认。"
+      "solo": "遮掉队色，看肩宽和武器轮廓还能认出谁。用三种身形和两套配色做一次远距离辨认。",
+      "source": "https://store.steampowered.com/app/440/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440/0000002576.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440/0000002575.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440/0000002578.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440/ss_7de978f22a7059151c31d0488dc57c5c7703c48b.1920x1080.jpg"
+      ]
     },
     "steam-361420": {
       "styles": [
@@ -1643,7 +1698,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "看供氧线如何跨过起伏的彩色地表。搭一座折面小山，隔几步插根灯柱，让亮线指回营地。"
+      "solo": "看供氧线如何跨过起伏的彩色地表。搭一座折面小山，隔几步插根灯柱，让亮线指回营地。",
+      "source": "https://store.steampowered.com/app/361420/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/6b90476030d132069862138284dc309248b0f53d/ss_6b90476030d132069862138284dc309248b0f53d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/d327995b18fade6cc4a5f824e0d627da4b617d8e/ss_d327995b18fade6cc4a5f824e0d627da4b617d8e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/ss_0e35ef544d0f7767253e90cad603adb32a026096.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/8a2ea7f582e6d65a4a1cd03f1e4a231aead94a19/ss_8a2ea7f582e6d65a4a1cd03f1e4a231aead94a19.1920x1080.jpg"
+      ]
     },
     "steam-4530370": {
       "styles": [
@@ -1651,7 +1713,14 @@
         "微缩景观"
       ],
       "difficulty": "友好",
-      "solo": "俯视球场时，阵型的空隙比球衣细节更醒目。用两色圆片和一条传球线演出边路空当。"
+      "solo": "俯视球场时，阵型的空隙比球衣细节更醒目。用两色圆片和一条传球线演出边路空当。",
+      "source": "https://store.steampowered.com/app/4530370/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/1ae7c9eb7963a1b2e07464bfe2688f249e9ba55a/ss_1ae7c9eb7963a1b2e07464bfe2688f249e9ba55a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/8d06811a44d96e3a9e496131c7a0f1d5fb7cb8d4/ss_8d06811a44d96e3a9e496131c7a0f1d5fb7cb8d4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/cdf9b7284171c68a66f187e8af0ed95f60d960cb/ss_cdf9b7284171c68a66f187e8af0ed95f60d960cb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/d50352e868e9341e15682a0c307295b4d2a71b6d/ss_d50352e868e9341e15682a0c307295b4d2a71b6d.1920x1080.jpg"
+      ]
     },
     "steam-1361210": {
       "styles": [
@@ -1659,7 +1728,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "较难",
-      "solo": "厚重管道和拱门压暗了走廊。重复一组梁柱，在出口放暖灯，试试能否看清逆光冲来的敌群。"
+      "solo": "厚重管道和拱门压暗了走廊。重复一组梁柱，在出口放暖灯，试试能否看清逆光冲来的敌群。",
+      "source": "https://store.steampowered.com/app/1361210/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/ss_e5bfe858d549cb4c488f9f755587496deca96082.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/ss_eea5f1aae5032babe3f1cdbd0c8e32272f4787c5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/ss_09770c728cb7d208eec817bbbccd2887056ac0bf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/ss_90b6ef5cdfc36d08b1b5237b628823a25087caef.1920x1080.jpg"
+      ]
     },
     "steam-367520": {
       "styles": [
@@ -1668,7 +1744,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "白色刀弧与敌人闪白先后出现。用暗蓝洞壁衬出两个剪影，挥空只画弧线，打中才让盔甲亮一下。"
+      "solo": "白色刀弧与敌人闪白先后出现。用暗蓝洞壁衬出两个剪影，挥空只画弧线，打中才让盔甲亮一下。",
+      "source": "https://store.steampowered.com/app/367520/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_a81e4231cc8d55f58b51a4a938898af46503cae5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_d5b6edd94e77ba6db31c44d8a3c09d807ab27751.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_bd76bd88bc5334ee56ae3d5f0d8dec4455e8e3b8.1920x1080.jpg"
+      ]
     },
     "steam-1304930": {
       "styles": [
@@ -1676,7 +1759,14 @@
         "剪影光影"
       ],
       "difficulty": "适中",
-      "solo": "夜视镜把杂乱房间压成几档明暗。只做一张灰阶室内图，切换绿色滤镜，测试哪些符号会露出来。"
+      "solo": "夜视镜把杂乱房间压成几档明暗。只做一张灰阶室内图，切换绿色滤镜，测试哪些符号会露出来。",
+      "source": "https://store.steampowered.com/app/1304930/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/e50793028d3c31ee9db0ecf223089730bf1cd12a/ss_e50793028d3c31ee9db0ecf223089730bf1cd12a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/d80e566919c23a612437ec6699747273ddf58a51/ss_d80e566919c23a612437ec6699747273ddf58a51.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/0afee34656f42ee49dba865b2e4a897a418454b9/ss_0afee34656f42ee49dba865b2e4a897a418454b9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/cf0143e4088325fd5afd2e77808c6002c2f4a4be/ss_cf0143e4088325fd5afd2e77808c6002c2f4a4be.1920x1080.jpg"
+      ]
     },
     "steam-1818450": {
       "styles": [
@@ -1684,7 +1774,14 @@
         "科幻工业"
       ],
       "difficulty": "适中",
-      "solo": "旧版实机里，方块造型和背包格子很合拍。画一张旧终端界面，靠图标轮廓让人认回遗失的包。"
+      "solo": "旧版实机里，方块造型和背包格子很合拍。画一张旧终端界面，靠图标轮廓让人认回遗失的包。",
+      "source": "https://store.steampowered.com/app/1818450/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1818450/27237be2687cba8b6eccaf665aa9ce3411bdaa52/ss_27237be2687cba8b6eccaf665aa9ce3411bdaa52.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1818450/e9df82db9388c7c8ff2d4cd6f237a0eaa902c269/ss_e9df82db9388c7c8ff2d4cd6f237a0eaa902c269.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1818450/5471364c6dba5ff8fc87a434f6f68c74cd5cc50e/ss_5471364c6dba5ff8fc87a434f6f68c74cd5cc50e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1818450/3ad70d9a77d106cec9aec47c64dd153ee521afc2/ss_3ad70d9a77d106cec9aec47c64dd153ee521afc2.1920x1080.jpg"
+      ]
     },
     "steam-553850": {
       "styles": [
@@ -1692,7 +1789,14 @@
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "远处的光柱在烟尘里仍然显眼。给俯视撤离点加一道竖光，试着让玩家从爆炸里找回集合方向。"
+      "solo": "远处的光柱在烟尘里仍然显眼。给俯视撤离点加一道竖光，试着让玩家从爆炸里找回集合方向。",
+      "source": "https://store.steampowered.com/app/553850/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/ss_0c79f56fc7be1bd0102f2ca1c92c8f0900daf4fb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/ss_d0ac3830833a68d19d4a97c70aef0fba20bf0761.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/ss_cb276fe9f0b09683bdbc496f82b405dbe0ffa1f1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/ss_3d075daf49e21731cd768ee2ea3adf63857f798c.1920x1080.jpg"
+      ]
     },
     "steam-552990": {
       "styles": [
@@ -1700,7 +1804,14 @@
         "微缩景观"
       ],
       "difficulty": "适中",
-      "solo": "海面浮标在远处排成一条边界。用单色海面、红色小点和船尾白浪，试着判断船身何时越线。"
+      "solo": "海面浮标在远处排成一条边界。用单色海面、红色小点和船尾白浪，试着判断船身何时越线。",
+      "source": "https://store.steampowered.com/app/552990/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/d1fa86618d020e031110ff4a326eec6c4f24a14b/ss_d1fa86618d020e031110ff4a326eec6c4f24a14b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/408fb3694f2f93dbf31953ea787d5c72bd5a0142/ss_408fb3694f2f93dbf31953ea787d5c72bd5a0142.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/69cf32a1a275c1db00b7892cc2e723308737cbfd/ss_69cf32a1a275c1db00b7892cc2e723308737cbfd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/dd539e8cf724c6f13aadc9d4cbb405746179605f/ss_dd539e8cf724c6f13aadc9d4cbb405746179605f.1920x1080.jpg"
+      ]
     },
     "steam-4019220": {
       "styles": [
@@ -1709,14 +1820,28 @@
         "复古艺术"
       ],
       "difficulty": "适中",
-      "solo": "看平铺的裁片怎样合成裙身。只画一个人台和三片带花纹的布，拖动后用弧形遮罩贴合腰线。"
+      "solo": "看平铺的裁片怎样合成裙身。只画一个人台和三片带花纹的布，拖动后用弧形遮罩贴合腰线。",
+      "source": "https://store.steampowered.com/app/4019220/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/9324e5f5fcaec804ef925bc5e79e8f3f15dfe329/ss_9324e5f5fcaec804ef925bc5e79e8f3f15dfe329.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/26b0be4bf9a1c283fa89c0cb5be5fd637daefd64/ss_26b0be4bf9a1c283fa89c0cb5be5fd637daefd64.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/5a0c735e4ad61e32550704fc22a9864c3af9b16f/ss_5a0c735e4ad61e32550704fc22a9864c3af9b16f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/fb8fad2fab70dbae67ed0056062de7dd5ec7b5d3/ss_fb8fad2fab70dbae67ed0056062de7dd5ec7b5d3.1920x1080.jpg"
+      ]
     },
     "steam-252490": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "友好",
-      "solo": "蓝色地基预览浮在草地上，边界一目了然。让半透明方块吸附到网格，遇到障碍就换色并加斜纹。"
+      "solo": "蓝色地基预览浮在草地上，边界一目了然。让半透明方块吸附到网格，遇到障碍就换色并加斜纹。",
+      "source": "https://store.steampowered.com/app/252490/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_d0fdacaeef5a28a7cee525fd73376adfe083c964.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_1c2d0d1eefee54f0c67626c74eb21699bbb0ef52.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.1920x1080.jpg"
+      ]
     },
     "steam-2767030": {
       "styles": [
@@ -1724,7 +1849,14 @@
         "风格化 3D"
       ],
       "difficulty": "较难",
-      "solo": "留意夸张的英雄轮廓和技能范围圈。用硬边阴影画一只游动剪影，让圆圈收拢时定格一拍。"
+      "solo": "留意夸张的英雄轮廓和技能范围圈。用硬边阴影画一只游动剪影，让圆圈收拢时定格一拍。",
+      "source": "https://store.steampowered.com/app/2767030/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/6c0420edcebe1ebfcf4a66bd4611e8a9100ae7f7/ss_6c0420edcebe1ebfcf4a66bd4611e8a9100ae7f7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/2e330e5bf94dc550c6d9af845a52ab5ddd86609d/ss_2e330e5bf94dc550c6d9af845a52ab5ddd86609d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/03cfa6d467966c0d7a4035f091c7d2a495bc7142/ss_03cfa6d467966c0d7a4035f091c7d2a495bc7142.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/5d74010ff9fe5c67c99e3ec4afc4ebce926fe780/ss_5d74010ff9fe5c67c99e3ec4afc4ebce926fe780.1920x1080.jpg"
+      ]
     },
     "steam-570": {
       "styles": [
@@ -1732,7 +1864,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "野怪从林中出来，队伍走向在路口交叉。画俯视树冠和两组色条，试着一眼分清谁在追谁。"
+      "solo": "野怪从林中出来，队伍走向在路口交叉。画俯视树冠和两组色条，试着一眼分清谁在追谁。",
+      "source": "https://store.steampowered.com/app/570/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_ad8eee787704745ccdecdfde3a5cd2733704898d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_c9118375a2400278590f29a3537769c986ef6e39.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_b33a65678dc71cc98df4890e22a89601ee56a918.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_7ab506679d42bfc0c0e40639887176494e0466d9.1920x1080.jpg"
+      ]
     },
     "steam-1030300": {
       "styles": [
@@ -1741,7 +1880,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "红披风在深色齿轮前拉出运动方向。用三帧斜刺和一个白色接触点，试出碰撞后反弹的角度。"
+      "solo": "红披风在深色齿轮前拉出运动方向。用三帧斜刺和一个白色接触点，试出碰撞后反弹的角度。",
+      "source": "https://store.steampowered.com/app/1030300/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/d907d0cc2b10b5ea4788b8d502cc27787d520c1d/ss_d907d0cc2b10b5ea4788b8d502cc27787d520c1d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.1920x1080.jpg"
+      ]
     },
     "steam-960090": {
       "styles": [
@@ -1750,7 +1896,14 @@
         "微缩景观"
       ],
       "difficulty": "友好",
-      "solo": "气球颜色沿弯路排成队，远看就能认出剩余层数。用三色圆点做一段弯道，每次命中换掉一层颜色。"
+      "solo": "气球颜色沿弯路排成队，远看就能认出剩余层数。用三色圆点做一段弯道，每次命中换掉一层颜色。",
+      "source": "https://store.steampowered.com/app/960090/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/ss_c8525f327db944b0c0b9cedeeeca15c5c55797a2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/ss_a20e85177d96408281e0672927f8e9137c1f423a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/ss_4134980ce3fd32fa19b0cb9bc0ecd25674a92a90.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/ss_ab05c1ce749ecc1a6e76a8efc4d4dd21f534d091.1920x1080.jpg"
+      ]
     },
     "steam-1086940": {
       "styles": [
@@ -1758,7 +1911,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "获得优势时，金骰从一颗变成两颗。用两张多面体图和短促的数字滚动表现双骰，停下后只照亮生效那颗。"
+      "solo": "获得优势时，金骰从一颗变成两颗。用两张多面体图和短促的数字滚动表现双骰，停下后只照亮生效那颗。",
+      "source": "https://store.steampowered.com/app/1086940/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_cf936d31061b58e98e0c646aee00e6030c410cda.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_6b8faba0f6831a406ce015648958da9612d14dbb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_8fc5eba770b4a1639b31666908bdd2bbc1aa2ae4.1920x1080.jpg"
+      ]
     },
     "steam-438100": {
       "styles": [
@@ -1766,7 +1926,14 @@
         "二次元渲染"
       ],
       "difficulty": "友好",
-      "solo": "不同房间画风各异，先看缩略图能否认出入口。用同一间小屋换三套灯色，做一个选房间的界面。"
+      "solo": "不同房间画风各异，先看缩略图能否认出入口。用同一间小屋换三套灯色，做一个选房间的界面。",
+      "source": "https://store.steampowered.com/app/438100/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438100/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438100/ss_869211a61f76ff08db693092b43678278c396249.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438100/ss_b0c252d8f3c07478ec4001c995f4f6c75afb16a1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438100/ss_38db30a76b354606cf8583565179e69c1054b23c.1920x1080.jpg"
+      ]
     },
     "steam-1426210": {
       "styles": [
@@ -1775,7 +1942,14 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "普通钉子在玩偶身边成了大机关。把桌面放大成一段跳台，用两块亮黄靶面标出搭档能改变的落脚处。"
+      "solo": "普通钉子在玩偶身边成了大机关。把桌面放大成一段跳台，用两块亮黄靶面标出搭档能改变的落脚处。",
+      "source": "https://store.steampowered.com/app/1426210/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_fdac523e3ea4d2f32a44449bb8c224857563bd7d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6e987a0678b013bfd0073a9ac4703e1f04ca4dea.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_d7a931229cbf1cc25975bb5860cbde5b9bbc826a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_4a62bc8fa398fc5b2094a6225dc5ecff9485f824.1920x1080.jpg"
+      ]
     },
     "steam-2868840": {
       "styles": [
@@ -1784,7 +1958,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "敌人头顶的意图图标比卡面小得多。先画三种攻击剪影，试试拖牌遮住半屏时还能否看懂敌人下一招。"
+      "solo": "敌人头顶的意图图标比卡面小得多。先画三种攻击剪影，试试拖牌遮住半屏时还能否看懂敌人下一招。",
+      "source": "https://store.steampowered.com/app/2868840/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/18e8bda7bc4cdb37b90e0e2ce546967cbec87076/ss_18e8bda7bc4cdb37b90e0e2ce546967cbec87076.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.1920x1080.jpg"
+      ]
     },
     "itch-jbodah-admin-play": {
       "styles": [
@@ -1792,7 +1973,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "旧窗口的浅蓝底上，一张黄便笺就很醒目。画一张像素办公桌，只给能翻面的纸条加一个卷角。"
+      "solo": "旧窗口的浅蓝底上，一张黄便笺就很醒目。画一张像素办公桌，只给能翻面的纸条加一个卷角。",
+      "source": "https://jbodah.itch.io/admin-play",
+      "shots": [
+        "assets/admin-9.jpg",
+        "assets/admin-2.jpg",
+        "assets/admin-12.jpg"
+      ],
+      "edition": "周刊实录"
     },
     "steam-3419430": {
       "styles": [
@@ -1800,14 +1988,27 @@
         "卡通造型"
       ],
       "difficulty": "友好",
-      "solo": "白猫的黑线爪子一落，桌面就像被敲了一下。画抬爪和落爪两帧，让左右手分别响应两组按键。"
+      "solo": "白猫的黑线爪子一落，桌面就像被敲了一下。画抬爪和落爪两帧，让左右手分别响应两组按键。",
+      "source": "https://store.steampowered.com/app/3419430/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3419430/7b3bfd0137fad5c361b2d8d786208684ee202ee6/ss_7b3bfd0137fad5c361b2d8d786208684ee202ee6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3419430/df803dc84cff2a7e8321a152818ad406dfc66b0f/ss_df803dc84cff2a7e8321a152818ad406dfc66b0f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3419430/d86783952fbe9bd29c9c1dfe5b6f44d858aa5cfb/ss_d86783952fbe9bd29c9c1dfe5b6f44d858aa5cfb.1920x1080.jpg"
+      ]
     },
     "itch-nbmachine-riba": {
       "styles": [
         "手绘插画"
       ],
       "difficulty": "适中",
-      "solo": "看紫蓝岸边的细线怎样勾出鱼竿和杂物。用四色画一屏河岸，收线后让玩家把旧物摆进空处。"
+      "solo": "看紫蓝岸边的细线怎样勾出鱼竿和杂物。用四色画一屏河岸，收线后让玩家把旧物摆进空处。",
+      "source": "https://nbmachine.itch.io/riba",
+      "shots": [
+        "assets/riba-2.jpg",
+        "assets/riba-12.jpg",
+        "assets/riba-21.jpg"
+      ],
+      "edition": "周刊实录"
     },
     "ref-portal": {
       "styles": [
@@ -1815,7 +2016,14 @@
         "极简艺术"
       ],
       "difficulty": "友好",
-      "solo": "白墙上两种颜色把入口和出口配成一对。做一间方屋，用双色椭圆和方向箭头预告穿门后的朝向。"
+      "solo": "白墙上两种颜色把入口和出口配成一对。做一间方屋，用双色椭圆和方向箭头预告穿门后的朝向。",
+      "source": "https://store.steampowered.com/app/400/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/0000002586.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/0000002583.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/0000002587.1920x1080.jpg"
+      ]
     },
     "ref-bioshock": {
       "styles": [
@@ -1824,7 +2032,14 @@
         "剪影光影"
       ],
       "difficulty": "适中",
-      "solo": "格盘里的绿箭头和警卫机绿灯前后呼应。用黄铜色弯管拼一条线，接通后让同色灯从格盘亮到场景里。"
+      "solo": "格盘里的绿箭头和警卫机绿灯前后呼应。用黄铜色弯管拼一条线，接通后让同色灯从格盘亮到场景里。",
+      "source": "https://store.steampowered.com/app/7670/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/0000002509.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/0000002511.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/0000002508.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/0000002510.1920x1080.jpg"
+      ]
     },
     "ref-metal-gear-solid-4": {
       "styles": [
@@ -1832,7 +2047,13 @@
         "科幻工业"
       ],
       "difficulty": "适中",
-      "solo": "盯着深色衣袖怎样沾上墙面的砂灰色。用两张纹理渐变替换角色外套，观察轮廓何时融进背景。"
+      "solo": "盯着深色衣袖怎样沾上墙面的砂灰色。用两张纹理渐变替换角色外套，观察轮廓何时融进背景。",
+      "source": "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/page11.html",
+      "shots": [
+        "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/img/11_03.png",
+        "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/img/11_01.png",
+        "https://metalgear.konami.net/manual/mc2/mgs4/ps5/en/img/11_02.png"
+      ]
     },
     "ref-world-of-goo": {
       "styles": [
@@ -1841,7 +2062,14 @@
         "手绘插画"
       ],
       "difficulty": "友好",
-      "solo": "黑色小球撑起的三角桥每加一节都会晃。画几个带眼睛的圆点，拖动时用粗线拉出受力方向。"
+      "solo": "黑色小球撑起的三角桥每加一节都会晃。画几个带眼睛的圆点，拖动时用粗线拉出受力方向。",
+      "source": "https://store.steampowered.com/app/22000/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22000/0000005589.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22000/0000005588.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22000/0000005583.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22000/0000005591.1920x1080.jpg"
+      ]
     },
     "ref-left-4-dead": {
       "styles": [
@@ -1849,7 +2077,14 @@
         "剪影光影"
       ],
       "difficulty": "适中",
-      "solo": "车身挡住视线后，队友轮廓依然醒目。用两盏车灯和一道穿墙描边，测试绕过障碍能否找到伤员。"
+      "solo": "车身挡住视线后，队友轮廓依然醒目。用两盏车灯和一道穿墙描边，测试绕过障碍能否找到伤员。",
+      "source": "https://store.steampowered.com/app/500/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/500/0000006030.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/500/0000006036.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/500/0000006032.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/500/0000006038.1920x1080.jpg"
+      ]
     },
     "ref-plants-vs-zombies": {
       "styles": [
@@ -1857,7 +2092,14 @@
         "手绘插画"
       ],
       "difficulty": "友好",
-      "solo": "草坪深浅相间，豌豆沿着同一行飞。铺五条交替明暗的草带，只用摇头和后坐两帧表现射击节奏。"
+      "solo": "草坪深浅相间，豌豆沿着同一行飞。铺五条交替明暗的草带，只用摇头和后坐两帧表现射击节奏。",
+      "source": "https://store.steampowered.com/app/3590/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3590/0000008156.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3590/0000008160.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3590/0000008153.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3590/0000008164.1920x1080.jpg"
+      ]
     },
     "ref-machinarium": {
       "styles": [
@@ -1866,14 +2108,28 @@
         "科幻工业"
       ],
       "difficulty": "较难",
-      "solo": "看小机器人的伸缩关节怎样嵌进锈色街景。先画一扇旧铁门，让几根错开的套管拉长到开关旁。"
+      "solo": "看小机器人的伸缩关节怎样嵌进锈色街景。先画一扇旧铁门，让几根错开的套管拉长到开关旁。",
+      "source": "https://store.steampowered.com/app/40700/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40700/f44684bc76b27d5b2b2ad4b9d5a02f50ce95da70/ss_f44684bc76b27d5b2b2ad4b9d5a02f50ce95da70.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40700/80f825bcb9c71fcfef60ab6847b545b7b4928a21/ss_80f825bcb9c71fcfef60ab6847b545b7b4928a21.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40700/b9653237bc75083e9d599b1945dd91d1b938b951/ss_b9653237bc75083e9d599b1945dd91d1b938b951.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40700/4e977c41d3e5b2b9e2e7d045c8b9768e0031d38f/ss_4e977c41d3e5b2b9e2e7d045c8b9768e0031d38f.1920x1080.jpg"
+      ]
     },
     "ref-league-of-legends": {
       "styles": [
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "龙坑石墙把拥挤战场切成两侧。搭一圈俯视石块，在缺口摆两队色条，试着看清哪一方能先入场。"
+      "solo": "龙坑石墙把拥挤战场切成两侧。搭一圈俯视石块，在缺口摆两队色条，试着看清哪一方能先入场。",
+      "source": "https://mobalytics.gg/lol/guides/absolute-beginners-guide",
+      "shots": [
+        "https://cdn.mobalytics.gg/uploads/images/lol/Ashe-skillshot-e138bb56-ceb2-42f9-8791-3f037e7492ff.jpg",
+        "https://cdn.mobalytics.gg/uploads/images/lol/Experience-range-d470323a-3099-425d-8a77-188e9d13cfb7.jpg",
+        "https://cdn.mobalytics.gg/uploads/images/lol/Nexus-and-turrets-f44f1535-e4f5-482d-9cd0-98bcbf9754de.jpg",
+        "https://cdn.mobalytics.gg/uploads/images/lol/Super-minions-a0fcd57f-3cb0-4c4b-bda6-471cfd4afc64.jpg"
+      ]
     },
     "ref-bioshock-2": {
       "styles": [
@@ -1882,7 +2138,14 @@
         "剪影光影"
       ],
       "difficulty": "适中",
-      "solo": "看暖色采集进度和冷暗走廊如何争夺注意力。用一扇暗门和一盏护送灯，试试余光能否看见来敌。"
+      "solo": "看暖色采集进度和冷暗走廊如何争夺注意力。用一扇暗门和一盏护送灯，试试余光能否看见来敌。",
+      "source": "https://store.steampowered.com/app/8850/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/ss_202cdf1a67cab25a0d2c9c28270b0d683cd91f05.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/ss_3c1a818a8b75e8d95f1160cc5105ed12964b1cf2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/ss_c5a491a8211f060b5de8988b1fe10ecf49e53f87.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/ss_b8021f110086fae1090ff64be9ebbdaffceee0bd.1920x1080.jpg"
+      ]
     },
     "ref-gujian": {
       "styles": [
@@ -1890,7 +2153,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "圆形法术盘里，彩点把选择串成顺序。借用窗棂的放射结构排六个图标，让刚选过的一项逐圈亮起。"
+      "solo": "圆形法术盘里，彩点把选择串成顺序。借用窗棂的放射结构排六个图标，让刚选过的一项逐圈亮起。",
+      "source": "https://store.steampowered.com/app/570780/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570780/ss_1c2542bc6873c6e3574e900728d3ac0098fd908b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570780/ss_d297d216a31c58b8cc0fe49d436c9df4fea20198.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570780/ss_761dff10b046977a1f397112df6efda42b3b8455.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570780/ss_4f3de8ce204436e545f6191dfd2f0ce54104a470.1920x1080.jpg"
+      ]
     },
     "ref-super-meat-boy": {
       "styles": [
@@ -1898,7 +2168,14 @@
         "剪影光影"
       ],
       "difficulty": "友好",
-      "solo": "红色痕迹把刚才失手的路线留在墙上。做一间跳跃房，用半透明脚印标出上一次蹬墙的位置。"
+      "solo": "红色痕迹把刚才失手的路线留在墙上。做一间跳跃房，用半透明脚印标出上一次蹬墙的位置。",
+      "source": "https://store.steampowered.com/app/40800/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/ss_71f114e451550394500613d8ec8082ae3eac44e5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/ss_d158c2843c714bf2294376e03d9c4d6c7cd96397.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/ss_652092068cc0d5e75fe3f199ad1bbc395806c1f2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/ss_8579adfaa58c863497e71df1b36331d37e51aeab.1920x1080.jpg"
+      ]
     },
     "ref-civilization-v": {
       "styles": [
@@ -1906,7 +2183,14 @@
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "六角地块上，城墙和成排士兵像桌面棋子。让三枚同色小旗代表一队兵，用旗子多少表现剩余兵力。"
+      "solo": "六角地块上，城墙和成排士兵像桌面棋子。让三枚同色小旗代表一队兵，用旗子多少表现剩余兵力。",
+      "source": "https://store.steampowered.com/app/8930/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_84ee7ab3b0148a260359f8d5a78a2ab9033aa695.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_e6f9ef54f06ffebc9445d8b29d8d2054fa3185d4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_aa383406a5f2979598b543d8f272d3ac145e357a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/ss_5dfcd65b611b35a9dc126335dca2d48ef8180106.1920x1080.jpg"
+      ]
     },
     "ref-minecraft": {
       "styles": [
@@ -1915,7 +2199,13 @@
         "风格化 3D"
       ],
       "difficulty": "友好",
-      "solo": "方块边长一致，换个表面就能分出地板和墙。用四张小纹理拼一间屋，检查站在门边能否估准进深。"
+      "solo": "方块边长一致，换个表面就能分出地板和墙。用四张小纹理拼一间屋，检查站在门边能否估准进深。",
+      "source": "https://www.nintendo.com/us/store/products/minecraft-switch/",
+      "shots": [
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000964/fe30a072a38e1c83abca8ad0987d40cb054da8bdb684d8b59562e07aaceb1e84",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000964/b23676caba30e73eb5097f21f8d6e7b269700a51be6c0f7d6ac42bb06b856215",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000964/f38453ba284ae7079907906edd934132cfb9551cd4de07928a025538d27c91ed"
+      ]
     },
     "ref-dark-souls": {
       "styles": [
@@ -1923,7 +2213,15 @@
         "剪影光影"
       ],
       "difficulty": "适中",
-      "solo": "篝火的橙光在灰暗庭院里定下方向。重复同一段石墙，只把一处火盆照亮，试试绕一圈还能否认路。"
+      "solo": "篝火的橙光在灰暗庭院里定下方向。重复同一段石墙，只把一处火盆照亮，试试绕一圈还能否认路。",
+      "source": "https://store.steampowered.com/app/570940/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570940/ss_3a71463e4ccaf28c5c27f6cf8d32a3a125f45404.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570940/ss_f60f54e58b13d0744853672ccd35810397e3fa26.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570940/ss_626cc310dc9ac7fb146011582c864a35e5f3e381.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.1920x1080.jpg"
+      ],
+      "edition": "重制版画面"
     },
     "ref-journey": {
       "styles": [
@@ -1932,7 +2230,14 @@
         "剪影光影"
       ],
       "difficulty": "友好",
-      "solo": "大片沙丘托住一点红衣，白色呼唤能传得很远。画三层起伏坡线，让一个光圈从坡后露出并散开。"
+      "solo": "大片沙丘托住一点红衣，白色呼唤能传得很远。画三层起伏坡线，让一个光圈从坡后露出并散开。",
+      "source": "https://store.steampowered.com/app/638230/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638230/ss_ed77e7844e32c4cb181ce585fa1a368285c66ec5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638230/ss_c7741b2d22bdd5e5765816c9ef1b1e675616ce81.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638230/ss_90dde9d4701385c7c7ffe22569ed1855b118ea4c.1920x1080.jpg"
+      ]
     },
     "ref-ftl": {
       "styles": [
@@ -1941,7 +2246,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "飞船剖面把每个舱室的状态摊开。用六个矩形房间和三种小图标，试着让火势沿开着的门蔓延。"
+      "solo": "飞船剖面把每个舱室的状态摊开。用六个矩形房间和三种小图标，试着让火势沿开着的门蔓延。",
+      "source": "https://store.steampowered.com/app/212680/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/ss_e89316b6ac777c2c30b853ea5724df146a301f3e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/ss_f582435bdb2257b0f824a552b0e5b419a8a14e14.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/ss_8f4c1516b614b100549ebceeac3d61ec1fb3ed7b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/ss_3e0b8a07f9b0e60cc818d57501e13c48f371dba8.1920x1080.jpg"
+      ]
     },
     "ref-warframe": {
       "styles": [
@@ -1949,7 +2261,14 @@
         "风格化 3D"
       ],
       "difficulty": "较难",
-      "solo": "战甲高速翻越时，发光门框先给出落点。只搭一条短廊，用三组灯带的间距变化表现冲刺加速。"
+      "solo": "战甲高速翻越时，发光门框先给出落点。只搭一条短廊，用三组灯带的间距变化表现冲刺加速。",
+      "source": "https://store.steampowered.com/app/230410/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/ss_ce00a212a29e9a6c1fc37b16dbd802b2844a901d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/ss_0a541a8bf59e212870ea8d82260ac1b3ae2d0354.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/ss_29355e0546599c72002b34b42fe952329df61c2e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/ss_e1d1bfebe225c85ea284ffecfe279c2695ddf3a5.1920x1080.jpg"
+      ]
     },
     "ref-bioshock-infinite": {
       "styles": [
@@ -1957,7 +2276,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "天轨的深色曲线从亮云里绕向楼顶。用三层纸片楼群和一段弧线，在可跳下的位置亮起落点圈。"
+      "solo": "天轨的深色曲线从亮云里绕向楼顶。用三层纸片楼群和一段弧线，在可跳下的位置亮起落点圈。",
+      "source": "https://store.steampowered.com/app/8870/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8870/ss_37f25110f8d76335ddbc29a381bc6961e209acf6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8870/ss_dc76723504ce89c1ed1f66fd468682ba76548c32.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8870/ss_fd6f5de55332f6c3cd119a01a9e017e840765c0e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8870/ss_26e2d983948edfb911db3e0d2c3679900b4ef9fa.1920x1080.jpg"
+      ]
     },
     "ref-dota-2": {
       "styles": [
@@ -1965,7 +2291,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "野怪从林中出来，队伍走向在路口交叉。画俯视树冠和两组色条，试着一眼分清谁在追谁。"
+      "solo": "野怪从林中出来，队伍走向在路口交叉。画俯视树冠和两组色条，试着一眼分清谁在追谁。",
+      "source": "https://store.steampowered.com/app/570/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_ad8eee787704745ccdecdfde3a5cd2733704898d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_c9118375a2400278590f29a3537769c986ef6e39.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_b33a65678dc71cc98df4890e22a89601ee56a918.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/ss_7ab506679d42bfc0c0e40639887176494e0466d9.1920x1080.jpg"
+      ]
     },
     "ref-papers-please": {
       "styles": [
@@ -1973,7 +2306,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "灰褐色纸面上，印章是最醒目的色块。画两份低分辨率证件，只改一处五官，试试并排摆放能否看出差异。"
+      "solo": "灰褐色纸面上，印章是最醒目的色块。画两份低分辨率证件，只改一处五官，试试并排摆放能否看出差异。",
+      "source": "https://store.steampowered.com/app/239030/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239030/ss_6c095a8ff86f9ebf8f796d23b1186c176fd21991.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239030/ss_a1d08145ac2d3e85e8db440ccfeb7f7ad3c8247a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239030/ss_958285f31774906eb4def9d98a83e7926ceb3be2.1920x1080.jpg"
+      ]
     },
     "ref-rogue-legacy": {
       "styles": [
@@ -1982,7 +2322,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "巨人后代一出门，路旁物件就成了身高尺。复用同一张像素人像和门框，让大小两种体型分别穿门。"
+      "solo": "巨人后代一出门，路旁物件就成了身高尺。复用同一张像素人像和门框，让大小两种体型分别穿门。",
+      "source": "https://store.steampowered.com/app/241600/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/ss_837c7b3ada2265a0f40d48138111a02a5ce4fb22.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/ss_c9130e321806fd0100db3fdacccf75437da00bb1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/ss_1240a41810b577a678c7ef6f831eb385e178c5e4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/ss_50f6fb74c984beebd86bf33a988c6c3ca09bed84.1920x1080.jpg"
+      ]
     },
     "ref-this-war-of-mine": {
       "styles": [
@@ -1991,7 +2338,14 @@
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "房屋剖面像被炭笔擦过，微光勾出人影。用一层斜线纹理压暗整栋楼，只给有人活动的房间开灯。"
+      "solo": "房屋剖面像被炭笔擦过，微光勾出人影。用一层斜线纹理压暗整栋楼，只给有人活动的房间开灯。",
+      "source": "https://store.steampowered.com/app/282070/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282070/ss_9a8e8724d4bc5a1ffc25b5aa52ed0400a856db6b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282070/ss_2aebf3f26978369655c9d4316e627b084fa0a69e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282070/ss_60caf1baf885322cd45c0f6a84a19b112316b04f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282070/ss_b65e44e1c5aa6ac2ea2d2b8f0eb94ff55c3cbd75.1920x1080.jpg"
+      ]
     },
     "ref-the-talos-principle": {
       "styles": [
@@ -1999,7 +2353,14 @@
         "科幻工业"
       ],
       "difficulty": "适中",
-      "solo": "红色光束横穿浅色石墙，交点比机关更抢眼。用三个石柱遮挡细线，让玩家挪动镜架找出通路。"
+      "solo": "红色光束横穿浅色石墙，交点比机关更抢眼。用三个石柱遮挡细线，让玩家挪动镜架找出通路。",
+      "source": "https://store.steampowered.com/app/257510/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257510/ss_3f16d21674b27dad893ccb27b581670b5bb8043a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257510/ss_ded5cd1a34df5b4d9015f71caf35db247b2579c4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257510/ss_8061dc63743404a7829eabdd47590421652c318d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257510/ss_b42acabe63d45a11580a2949e34f305e1bd10fc7.1920x1080.jpg"
+      ]
     },
     "ref-undertale": {
       "styles": [
@@ -2008,7 +2369,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "黑白对话框里，一颗红心就是玩家的位置。用两帧表情配三种泪滴轨迹，让对话情绪改变躲避路线。"
+      "solo": "黑白对话框里，一颗红心就是玩家的位置。用两帧表情配三种泪滴轨迹，让对话情绪改变躲避路线。",
+      "source": "https://store.steampowered.com/app/391540/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/ss_b9ec4c53a8ed37f764649c970757c0a1f4948ec1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/ss_edab41f7c9fa287b0d90ebfa3b9219fec6e1b3ed.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/ss_85d6f0db4b5d6207534120c4b51e37dfd2f8dd83.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/ss_b9018c41cea2bdfb150609bedfca99b16a5af02a.1920x1080.jpg"
+      ]
     },
     "ref-rocket-league": {
       "styles": [
@@ -2016,7 +2384,14 @@
         "霓虹光效"
       ],
       "difficulty": "适中",
-      "solo": "两端球门颜色对立，车尾亮带留下冲刺方向。俯视小场里给球加圆形投影，试着预判高球落点。"
+      "solo": "两端球门颜色对立，车尾亮带留下冲刺方向。俯视小场里给球加圆形投影，试着预判高球落点。",
+      "source": "https://www.gamepressure.com/rocketleague/",
+      "shots": [
+        "https://www.gamepressure.com/rocketleague/gfx/word/523636060.jpg",
+        "https://www.gamepressure.com/rocketleague/gfx/word/523636075.jpg",
+        "https://www.gamepressure.com/rocketleague/gfx/word/523752686.jpg",
+        "https://www.gamepressure.com/rocketleague/gfx/word/525598365.jpg"
+      ]
     },
     "ref-metal-gear-solid-v-the-phantom-pain": {
       "styles": [
@@ -2024,7 +2399,14 @@
         "科幻工业"
       ],
       "difficulty": "适中",
-      "solo": "看气球图标变成实物时，目标怎样从草地升到天际。用拴绳拉直和地面影子缩小表现物体突然离地。"
+      "solo": "看气球图标变成实物时，目标怎样从草地升到天际。用拴绳拉直和地面影子缩小表现物体突然离地。",
+      "source": "https://store.steampowered.com/app/287700/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/ss_b22fb17c9f9e458b4b241d212c6f55925a7a9460.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/ss_f83d03ec1b41455865af33b6c9d77a42b252cc16.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/ss_4c0c00d2dc3c0b154f097f12c263b7a1d4452281.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287700/ss_09c11fffa963cdeee8dba42c5a8f53a95b64dbf3.1920x1080.jpg"
+      ]
     },
     "ref-honor-of-kings": {
       "styles": [
@@ -2032,14 +2414,28 @@
         "东方美学"
       ],
       "difficulty": "适中",
-      "solo": "留意草丛边沿怎样遮住埋伏的角色。用两层叶片夹住小人，越过草边时显出亮色钩索的出手方向。"
+      "solo": "留意草丛边沿怎样遮住埋伏的角色。用两层叶片夹住小人，越过草边时显出亮色钩索的出手方向。",
+      "source": "https://www.bluestacks.com/blog/game-guides/honor-of-kings/hok-beginner-guide-en.html",
+      "shots": [
+        "https://cdn-www.bluestacks.com/bs-images/Honor-of-Kings_Beginners-Guide_EN_4.png",
+        "https://cdn-www.bluestacks.com/bs-images/Honor-of-Kings_Beginners-Guide_EN_7.png",
+        "https://cdn-www.bluestacks.com/bs-images/Honor-of-Kings_Beginners-Guide_EN_5.png"
+      ],
+      "edition": "国际服对局"
     },
     "ref-stardew-valley": {
       "styles": [
         "像素艺术"
       ],
       "difficulty": "友好",
-      "solo": "看成排幼苗怎样从褐色田垄上冒出来。画干土、湿土和三档芽叶，缩小后试着找出漏浇的一格。"
+      "solo": "看成排幼苗怎样从褐色田垄上冒出来。画干土、湿土和三档芽叶，缩小后试着找出漏浇的一格。",
+      "source": "https://store.steampowered.com/app/413150/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_4fa0866709ede3753fdf2745349b528d5e8c4054.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_9ac899fe2cda15d48b0549bba77ef8c4a090a71c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/ss_6422d297347258086b389e3d5d9c0e0c698312e4.1920x1080.jpg"
+      ]
     },
     "ref-superhot": {
       "styles": [
@@ -2048,7 +2444,14 @@
         "几何抽象"
       ],
       "difficulty": "友好",
-      "solo": "白房间里，红人和黑枪各有固定颜色。用三色几何体做一条走廊，命中时让红块沿弹道碎开。"
+      "solo": "白房间里，红人和黑枪各有固定颜色。用三色几何体做一条走廊，命中时让红块沿弹道碎开。",
+      "source": "https://store.steampowered.com/app/322500/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322500/ss_ae4a994de7b15e3cec3e56ae714cf7a44c7188cf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322500/ss_1e3ef7d9d9654c6189e6680502a0ce3068d1aef7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322500/ss_98b769b11caf672fda92891b325c9a3525bff2d7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322500/ss_82e641a68d684effec7b1c9ad5d17a70f9cb82ea.1920x1080.jpg"
+      ]
     },
     "ref-honkai-impact-3rd": {
       "styles": [
@@ -2057,7 +2460,14 @@
         "霓虹光效"
       ],
       "difficulty": "适中",
-      "solo": "角色头像外的亮圈比战斗特效更稳定。让两枚头像错时亮起并逐段收暗，试试余光能否选对换人时机。"
+      "solo": "角色头像外的亮圈比战斗特效更稳定。让两枚头像错时亮起并逐段收暗，试试余光能否选对换人时机。",
+      "source": "https://store.steampowered.com/app/1671200/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671200/ss_5a39caeb74ea1e6c963fb777fc4b2b2e10d4316f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671200/ss_642f3d0469c6e443eb646d2451dcab0cb7c47888.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671200/ss_a75681c58aed34865e4dbe5007bc9a5bb7155e00.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671200/ss_1e2b2f7eba39727a57d051edd1764fd8349d15fb.1920x1080.jpg"
+      ]
     },
     "ref-titanfall-2": {
       "styles": [
@@ -2065,7 +2475,14 @@
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "贴墙跑时镜头倾斜，远处通道仍指向出口。用一排等距墙灯和轻微侧倾，做一段可以判断速度的走廊。"
+      "solo": "贴墙跑时镜头倾斜，远处通道仍指向出口。用一排等距墙灯和轻微侧倾，做一段可以判断速度的走廊。",
+      "source": "https://store.steampowered.com/app/1237970/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/ss_f4a8464ce43962b76fa6f2156b341eee28ad6494.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/ss_18550193debe4e3461e9f5daac9eb4e399dcebab.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/ss_9ed56a85aef47554156999dfbd4091d225da2a47.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/ss_9e89b335e17df4e5049ffd30a558ddf50a8e36af.1920x1080.jpg"
+      ]
     },
     "ref-downwell": {
       "styles": [
@@ -2074,7 +2491,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "黑白井壁之间，红色把危险单独挑出来。画两格脚底火花，子弹耗尽时熄灭，试着只靠脚下判断下坠。"
+      "solo": "黑白井壁之间，红色把危险单独挑出来。画两格脚底火花，子弹耗尽时熄灭，试着只靠脚下判断下坠。",
+      "source": "https://store.steampowered.com/app/360740/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360740/ss_96fa27e853e9513de825df4264e356066a3c5145.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360740/ss_9e95c27552152d430797fa2a4c873e3ed8cab2ea.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360740/ss_eaab64c0e734e568912fa3ff435e7bd09a28f70b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360740/ss_ec8b0acf4fadae7315cfba1a85b0f04832d16576.1920x1080.jpg"
+      ]
     },
     "ref-breath-of-the-wild": {
       "styles": [
@@ -2082,7 +2506,14 @@
         "二次元渲染"
       ],
       "difficulty": "适中",
-      "solo": "山脊一层比一层淡，塔尖却始终露出。拿三张深浅不同的山形剪影叠出远景，滑行时让近山移得更快。"
+      "solo": "山脊一层比一层淡，塔尖却始终露出。拿三张深浅不同的山形剪影叠出远景，滑行时让近山移得更快。",
+      "source": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/",
+      "shots": [
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000025/37559b8fa80cf0708c8dcef23ef4fea9af26d997a7c6f981565bc50eeaa3cc0f",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000025/0375d13a121f32ff06ef96aac1919b138f3ebe13e40cc0b2de7d39237b87fb86",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000025/8f7854a3b7271d364e1e421aced946982235d22b420e1a0cec5296a62d97c225",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000025/68f832d604ad2a85fa3dda00ae5345232fe271e01df40a48bb1fb2ed291f92f4"
+      ]
     },
     "ref-gorogoa": {
       "styles": [
@@ -2090,7 +2521,14 @@
         "水彩绘本"
       ],
       "difficulty": "适中",
-      "solo": "枝条伸出画框的高度决定两幅画能否接上。画两张小卡，先对齐枝梢，再让红果跨过边框落进碗里。"
+      "solo": "枝条伸出画框的高度决定两幅画能否接上。画两张小卡，先对齐枝梢，再让红果跨过边框落进碗里。",
+      "source": "https://store.steampowered.com/app/557600/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/557600/ss_9493c2549394df3f4675078b1f6eab9f4d82d3bd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/557600/ss_a2c2926eaf4b50ef6a329f3964d2ef2ea39f54d9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/557600/ss_aa212d776cb3cd25316b3932c218c08f4843f4dd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/557600/ss_5fc6c828c5455bb30d066b7a61bbba4a16748f66.1920x1080.jpg"
+      ]
     },
     "ref-into-the-breach": {
       "styles": [
@@ -2098,14 +2536,28 @@
         "微缩景观"
       ],
       "difficulty": "友好",
-      "solo": "俯看小棋盘，箭头比机甲装饰抢眼。画四格街区和两枚棋子，推开敌人时让整条攻击预告一起平移。"
+      "solo": "俯看小棋盘，箭头比机甲装饰抢眼。画四格街区和两枚棋子，推开敌人时让整条攻击预告一起平移。",
+      "source": "https://store.steampowered.com/app/590380/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/ss_65dfc035810e3f4995de46f38884ff9664d7352e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/ss_7c76e0b49eba7bcead39c67a76d476b2dc590035.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/ss_49fb5028c628c95cca7ab220dc4716fa7d0db565.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/ss_1e9fa92abeb5b180b465f8d65b111b1d3da44789.1920x1080.jpg"
+      ]
     },
     "ref-celeste": {
       "styles": [
         "像素艺术"
       ],
       "difficulty": "友好",
-      "solo": "冲刺用完，头发换色比角落图标更容易看到。给八格高的小人留一撮亮发，落地时再把原色还给它。"
+      "solo": "冲刺用完，头发换色比角落图标更容易看到。给八格高的小人留一撮亮发，落地时再把原色还给它。",
+      "source": "https://store.steampowered.com/app/504230/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_1098b655a622720cfd549b104736a4eca8948100.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_03bfe6bd5ddac7f747c8d2aa1a4f82cfd53c6dcb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_832ef0f27c3d6efdaa4b5d1cc896dce0999bc9e8.1920x1080.jpg"
+      ]
     },
     "ref-monster-hunter-world": {
       "styles": [
@@ -2113,7 +2565,14 @@
         "风格化 3D"
       ],
       "difficulty": "较难",
-      "solo": "蓄力时留意肩膀下沉和剑尖的高度。只搭木桩与重剑，先用三张关键姿势拉开压低、抡起和砸地的差别。"
+      "solo": "蓄力时留意肩膀下沉和剑尖的高度。只搭木桩与重剑，先用三张关键姿势拉开压低、抡起和砸地的差别。",
+      "source": "https://store.steampowered.com/app/582010/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_6b4986a37c7b5c185a796085c002febcdd5357b5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_681cc5358ec55a997aee9f757ffe8b418dc79a32.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_0dfb20f6f09c196bfc317bd517dc430ed6e6a2a4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/ss_25902a9ae6977d6d10ebff20b87e8739e51c5b8b.1920x1080.jpg"
+      ]
     },
     "ref-mahjong-soul": {
       "styles": [
@@ -2121,7 +2580,14 @@
         "东方美学"
       ],
       "difficulty": "友好",
-      "solo": "立直时横放的一张牌能打破整排竖线。画一小段牌河，用旋转和细长筹码标出宣告者，先省下角色立绘。"
+      "solo": "立直时横放的一张牌能打破整排竖线。画一小段牌河，用旋转和细长筹码标出宣告者，先省下角色立绘。",
+      "source": "https://store.steampowered.com/app/1329410/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1329410/ss_daf8934db8dacd51f2efcb1367bb39a93d5abe98.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1329410/ss_b9b9124e05b06f92ccfb36b5543fb91ad98d7e2a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1329410/3c2692e5648201e902fae7286b5120e78230e8c2/ss_3c2692e5648201e902fae7286b5120e78230e8c2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1329410/15c1a02c1b9f374c44c0c461009dcc2319b23db7/ss_15c1a02c1b9f374c44c0c461009dcc2319b23db7.1920x1080.jpg"
+      ]
     },
     "ref-gujian-3": {
       "styles": [
@@ -2130,7 +2596,14 @@
         "剪影光影"
       ],
       "difficulty": "适中",
-      "solo": "龙宫皮影靠关节和负形交代身段。用纸纹背景配四片铰接剪影，让持剑的手臂在出招前离开躯干。"
+      "solo": "龙宫皮影靠关节和负形交代身段。用纸纹背景配四片铰接剪影，让持剑的手臂在出招前离开躯干。",
+      "source": "https://store.steampowered.com/app/994280/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/994280/ss_611937d87d07ffdd3a9ff42f75f1bab8a73f2ac8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/994280/ss_6845afa3d6111e82a812433d18779a3def378d29.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/994280/ss_841a30b8033ec89cf1f54e8b0aadc6213906a844.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/994280/ss_165106596f3f24f5ca2ca9e17748a72c597dd9b6.1920x1080.jpg"
+      ]
     },
     "ref-slay-the-spire": {
       "styles": [
@@ -2138,7 +2611,14 @@
         "卡通造型"
       ],
       "difficulty": "友好",
-      "solo": "敌人头顶的小图标先透露下一招。画一张怪物半身像，替换剑、盾两种轮廓，让玩家隔着手牌也认得意图。"
+      "solo": "敌人头顶的小图标先透露下一招。画一张怪物半身像，替换剑、盾两种轮廓，让玩家隔着手牌也认得意图。",
+      "source": "https://store.steampowered.com/app/646570/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/ss_01aa3e7759e457bfbf2422f31c325d7b3ba8a6eb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/ss_8af73365121b1b1e2d8004fca2cbffb9b9f6d7a5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/ss_5b2b32f09da5a5bed99d5c5168b50fd681a4690c.1920x1080.jpg"
+      ]
     },
     "ref-outer-wilds": {
       "styles": [
@@ -2146,14 +2626,28 @@
         "微缩景观"
       ],
       "difficulty": "适中",
-      "solo": "石壁上的旋涡文字沿分支展开。做一间暗红岩洞，用一条发光曲线逐段显字，让视线顺着笔迹找到岔路。"
+      "solo": "石壁上的旋涡文字沿分支展开。做一间暗红岩洞，用一条发光曲线逐段显字，让视线顺着笔迹找到岔路。",
+      "source": "https://store.steampowered.com/app/753640/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/ss_fe4a6504c49efa6e7cb9ecda7aeddb6f7451a2cc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/ss_09f0fa8d9b8d7da1408cf4e03303d896cbd9be18.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/ss_c624a6b8edca0d451605592edd927dbcc14917a8.1920x1080.jpg"
+      ]
     },
     "ref-disco-elysium": {
       "styles": [
         "手绘插画"
       ],
       "difficulty": "适中",
-      "solo": "人物肖像的边缘像被粗笔刷擦散。人物只画一张半身底稿，每种内心声音各加一块抢眼的色斑和独特剪影。"
+      "solo": "人物肖像的边缘像被粗笔刷擦散。人物只画一张半身底稿，每种内心声音各加一块抢眼的色斑和独特剪影。",
+      "source": "https://store.steampowered.com/app/632470/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/ss_dec29c440fab2f7817d68c1380c019290eb1755e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/ss_4f5fdc3cf42feca8dafb1f7d2910ef96e62708a2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/ss_9125a718ee9ba85386ae5d4eb820f3266073fc97.1920x1080.jpg"
+      ]
     },
     "ref-persona-5-royal": {
       "styles": [
@@ -2162,7 +2656,14 @@
         "漫画风格"
       ],
       "difficulty": "友好",
-      "solo": "红黑白斜切画面把额外行动推到眼前。用两块错位色纸和一行粗字做回合切换，方向跟着接棒者走。"
+      "solo": "红黑白斜切画面把额外行动推到眼前。用两块错位色纸和一行粗字做回合切换，方向跟着接棒者走。",
+      "source": "https://store.steampowered.com/app/1687950/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/ss_ed4f15d50417a60b5d4b712c8eb0ea1d8ba876bc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/ss_56f354736174fdb01b7b295b587ca72ca9254df7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/ss_663171dc3afce8fe987e57e8659f91b69faa39bc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/ss_c665872b4c5cb3a4e4fd3a4abde97ee60fe51e33.1920x1080.jpg"
+      ]
     },
     "ref-one-finger-death-punch-2": {
       "styles": [
@@ -2170,7 +2671,14 @@
         "剪影光影"
       ],
       "difficulty": "友好",
-      "solo": "火柴人挤在一起时，脚下双色范围仍然清楚。只画线段关节和两条短色带，敌人入圈才闪一下对应的一侧。"
+      "solo": "火柴人挤在一起时，脚下双色范围仍然清楚。只画线段关节和两条短色带，敌人入圈才闪一下对应的一侧。",
+      "source": "https://store.steampowered.com/app/980300/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/980300/ss_0beb0fa17b4bb67b8cbc5fd4a1172fae4cdc02ec.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/980300/ss_fa94f59c40013ef09a563db5bbf4eee4f66cac2f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/980300/ss_c846d47e3800d032e9d6f916ba71bb25ccc5a3fc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/980300/ss_ff769ab61e85bc0ddaf3385eb6c6451e39303e5f.1920x1080.jpg"
+      ]
     },
     "ref-hades": {
       "styles": [
@@ -2179,7 +2687,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "深色地面托住金色挥砍弧线。做一间俯视小屋，攻击轨迹只留三帧，收尾迅速退暗，让下一击看得清。"
+      "solo": "深色地面托住金色挥砍弧线。做一间俯视小屋，攻击轨迹只留三帧，收尾迅速退暗，让下一击看得清。",
+      "source": "https://store.steampowered.com/app/1145360/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/ss_68300459a8c3daacb2ec687adcdbf4442fcc4f47.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/ss_34e6660705cfe47d2b2f95189c37f7cb77f75ca6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/ss_664b81074e2a14610c2899ac4caf6c3ee47260af.1920x1080.jpg"
+      ]
     },
     "ref-spiritfarer": {
       "styles": [
@@ -2188,7 +2703,15 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "暖灯从船舱里透出来，房子的外形各不相同。画三种屋顶和同一扇窗，挪动小屋时只变更轮廓颜色。"
+      "solo": "暖灯从船舱里透出来，房子的外形各不相同。画三种屋顶和同一扇窗，挪动小屋时只变更轮廓颜色。",
+      "source": "https://store.steampowered.com/app/972660/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972660/ss_cb5c5af0cdef3ec3a5317c162c32e956ec7aa76b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972660/ss_6ae155cb7c5f65f46a8f0dc43ba57aff8f57616c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972660/ss_8ca8378ece2771a04e5d435a3a92d9f57c0d9f24.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972660/ss_a751970e68bc928538fbc4f52d6090c6ff1d8974.1920x1080.jpg"
+      ],
+      "edition": "告别版画面"
     },
     "ref-it-takes-two": {
       "styles": [
@@ -2197,7 +2720,14 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "普通钉子在玩偶身边成了大机关。把桌面放大成一段跳台，用两块亮黄靶面标出搭档能改变的落脚处。"
+      "solo": "普通钉子在玩偶身边成了大机关。把桌面放大成一段跳台，用两块亮黄靶面标出搭档能改变的落脚处。",
+      "source": "https://store.steampowered.com/app/1426210/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_fdac523e3ea4d2f32a44449bb8c224857563bd7d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6e987a0678b013bfd0073a9ac4703e1f04ca4dea.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_d7a931229cbf1cc25975bb5860cbde5b9bbc826a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/ss_4a62bc8fa398fc5b2094a6225dc5ecff9485f824.1920x1080.jpg"
+      ]
     },
     "ref-inscryption": {
       "styles": [
@@ -2206,7 +2736,14 @@
         "剪影光影"
       ],
       "difficulty": "适中",
-      "solo": "烛光将牌桌和四周黑暗分开。用一张木纹底图、一道柔光和四个牌槽，出牌后才让旁边的天平亮起来。"
+      "solo": "烛光将牌桌和四周黑暗分开。用一张木纹底图、一道柔光和四个牌槽，出牌后才让旁边的天平亮起来。",
+      "source": "https://store.steampowered.com/app/1092790/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/ss_0191a69b0e94a9a7784f5b81e27f06379910645a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/ss_738220c84b63522c4ca8c77fbff1ddb252ea0fe9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/ss_3b714682e9e0a214df1630a234e9f6764528eece.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/ss_79a146c36a3f0b728a8e0085327cec8c7fba82d6.1920x1080.jpg"
+      ]
     },
     "ref-warioware-get-it-together": {
       "styles": [
@@ -2214,7 +2751,13 @@
         "潮流平面"
       ],
       "difficulty": "友好",
-      "solo": "一屏里最醒目的东西就是这几秒要碰的目标。用纯黄底托住一只深色钱袋，成功时把轮廓拆成四颗金币。"
+      "solo": "一屏里最醒目的东西就是这几秒要碰的目标。用纯黄底托住一只深色钱袋，成功时把轮廓拆成四颗金币。",
+      "source": "https://www.nintendo.com/us/store/products/warioware-get-it-together-switch/",
+      "shots": [
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000042929/155034ee11de7d7cd7069d653e73fdae40a4768634434fd5ce697ed89d8e1d07",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000042929/2eeddb84bd303584112c38fe3a13c8ba034072284f0821f3935bb272fbf6838a",
+        "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000042929/2d163623049df2ad3c125875a313f21df8f1c03b08d22bac189c7bdaa8ca316d"
+      ]
     },
     "ref-elden-ring": {
       "styles": [
@@ -2222,7 +2765,14 @@
         "写实风格"
       ],
       "difficulty": "较难",
-      "solo": "骑兵转身时，长兵器会先划出一大片危险区域。只搭坡地和骑手剪影，把抬手、掉头、横扫分成三段练习。"
+      "solo": "骑兵转身时，长兵器会先划出一大片危险区域。只搭坡地和骑手剪影，把抬手、掉头、横扫分成三段练习。",
+      "source": "https://store.steampowered.com/app/1245620/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_510a02cf3045e841e180f2b77fb87545e0c8b59d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_fa6b881ef7c30522012ab2b2b83001e79baee093.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg"
+      ]
     },
     "ref-vampire-survivors": {
       "styles": [
@@ -2231,7 +2781,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "友好",
-      "solo": "暗色怪群退去后，蓝宝石留下一条折返路线。用同一张小怪图密集排队，只给掉落物加一闪一闪的亮点。"
+      "solo": "暗色怪群退去后，蓝宝石留下一条折返路线。用同一张小怪图密集排队，只给掉落物加一闪一闪的亮点。",
+      "source": "https://store.steampowered.com/app/1794680/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/ss_6c55afe36be2a7784bf18cb9b3218321ae2d10e5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/ss_054159adc52856d066d48bda02866da524c43439.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/ss_6105ad3d6af52593c31d915bf39e91512611ea8e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/ss_bf22b444801d96026863fcf284f9f93441354035.1920x1080.jpg"
+      ]
     },
     "ref-baldurs-gate-3": {
       "styles": [
@@ -2239,7 +2796,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "获得优势时，金骰从一颗变成两颗。用两张多面体图和短促的数字滚动表现双骰，停下后只照亮生效那颗。"
+      "solo": "获得优势时，金骰从一颗变成两颗。用两张多面体图和短促的数字滚动表现双骰，停下后只照亮生效那颗。",
+      "source": "https://store.steampowered.com/app/1086940/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_cf936d31061b58e98e0c646aee00e6030c410cda.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_6b8faba0f6831a406ce015648958da9612d14dbb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/ss_8fc5eba770b4a1639b31666908bdd2bbc1aa2ae4.1920x1080.jpg"
+      ]
     },
     "ref-cocoon": {
       "styles": [
@@ -2248,7 +2812,14 @@
         "微缩景观"
       ],
       "difficulty": "适中",
-      "solo": "球面映出下一层世界的颜色。画一颗能搬动的橙球，把沙地缩图裁进圆形，跳入时放大同一张图接回地面。"
+      "solo": "球面映出下一层世界的颜色。画一颗能搬动的橙球，把沙地缩图裁进圆形，跳入时放大同一张图接回地面。",
+      "source": "https://store.steampowered.com/app/1497440/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497440/ss_e1760582c4ed7da2bc737b878126864f83308ca0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497440/ss_33edba0e9cbf89a896e9ec2e9b2731303c4ea83a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497440/ss_515d6e054265fde30ca72373ffaefd50e9276fc2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497440/ss_33294bb3b7addea79361629d24023223dab0aa4c.1920x1080.jpg"
+      ]
     },
     "ref-balatro": {
       "styles": [
@@ -2256,7 +2827,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "结算时牌面依次弹起，红蓝数字分开跳。画五张牌和两块计分栏，让加分、乘倍分别牵动对应的色块。"
+      "solo": "结算时牌面依次弹起，红蓝数字分开跳。画五张牌和两块计分栏，让加分、乘倍分别牵动对应的色块。",
+      "source": "https://store.steampowered.com/app/2379780/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/96208723dbedef49d71bf1b0a74aee1689018c50/ss_96208723dbedef49d71bf1b0a74aee1689018c50.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/ss_3be65a7dd3be072d567e11883d208861a7e959fa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/ss_4862112e5030f74a5818cd4c31347d699ac5adf3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/ss_b8455573ec1fd2c9412f22bd8df05f2d8027a95b.1920x1080.jpg"
+      ]
     },
     "ref-animal-well": {
       "styles": [
@@ -2265,7 +2843,14 @@
         "霓虹光效"
       ],
       "difficulty": "适中",
-      "solo": "暗洞里一圈亮边就能勾出飞盘的位置。用黑底和三档冷色画一间洞穴，飞盘贴近墙时只点亮附近几格。"
+      "solo": "暗洞里一圈亮边就能勾出飞盘的位置。用黑底和三档冷色画一间洞穴，飞盘贴近墙时只点亮附近几格。",
+      "source": "https://store.steampowered.com/app/813230/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813230/ss_87a9f2941e114a2bb834db6350ccbedc1ade794d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813230/ss_f9f088275737d81e0eb998e0c076282c5c1955c3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813230/ss_6c242925256158897426f3e90e7e8a8f8f0bbee9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813230/ss_8773f0939bfd96fe25fbb7395bbae3d725044b12.1920x1080.jpg"
+      ]
     },
     "ref-persona-3-reload": {
       "styles": [
@@ -2273,7 +2858,14 @@
         "二次元渲染"
       ],
       "difficulty": "友好",
-      "solo": "蓝色菜单用大面积留白托住人像。画一个宿舍邀约框，选项切换时只移动一条亮色波纹，让姓名固定不动。"
+      "solo": "蓝色菜单用大面积留白托住人像。画一个宿舍邀约框，选项切换时只移动一条亮色波纹，让姓名固定不动。",
+      "source": "https://store.steampowered.com/app/2161700/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2161700/ss_7017244fb8319ba927a0ef414959b95a6164356f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2161700/ss_6488b6bb530620d125dc90c0b11a69028cd97e00.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2161700/ss_d2719b4a5240d4cdd58883e0cd42f0c4d885c178.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2161700/ss_b5b93089686b45d6abee593d025c91389c7dc20e.1920x1080.jpg"
+      ]
     },
     "ref-blue-prince": {
       "styles": [
@@ -2281,7 +2873,14 @@
         "漫画风格"
       ],
       "difficulty": "适中",
-      "solo": "选房时先见平面图，推门后又能认出相同的出口。用一套描边墙板拼三间屋，让顶视图和门洞严格对应。"
+      "solo": "选房时先见平面图，推门后又能认出相同的出口。用一套描边墙板拼三间屋，让顶视图和门洞严格对应。",
+      "source": "https://store.steampowered.com/app/1569580/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569580/ss_d04f2e766f538d3680b28574ec97f06b3274aafc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7f4511e2454604568f545436f36674451fed6353.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569580/ss_03c1b51c07cb85a30470ae5a652ab9a31eb77479.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569580/ss_2d231fd2f1caf3023631afe24d1dc8d2088f1728.1920x1080.jpg"
+      ]
     },
     "ref-rematch": {
       "styles": [
@@ -2289,21 +2888,42 @@
         "潮流平面"
       ],
       "difficulty": "适中",
-      "solo": "鲜明的球衣色块让无球队友在远处仍好辨认。用同一套跑步动作配两色球衣，先测试传球后能否找回队友。"
+      "solo": "鲜明的球衣色块让无球队友在远处仍好辨认。用同一套跑步动作配两色球衣，先测试传球后能否找回队友。",
+      "source": "https://store.steampowered.com/app/2138720/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138720/f27b62620af398202c73f3f4990a0e3be34bba4b/ss_f27b62620af398202c73f3f4990a0e3be34bba4b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138720/ecb74312d4bcd03a49529d5d287a76e077aedb41/ss_ecb74312d4bcd03a49529d5d287a76e077aedb41.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138720/5922d43109c170197ba1abd6e51973363c5ee705/ss_5922d43109c170197ba1abd6e51973363c5ee705.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138720/e751d318ace64865838880dc103d363f5955258c/ss_e751d318ace64865838880dc103d363f5955258c.1920x1080.jpg"
+      ]
     },
     "ref-metal-gear-solid-delta": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "较难",
-      "solo": "林地迷彩让人物轮廓融进枝叶。只做一块草丛和两种斑纹，固定镜头观察静止和移动时哪一刻最容易被发现。"
+      "solo": "林地迷彩让人物轮廓融进枝叶。只做一块草丛和两种斑纹，固定镜头观察静止和移动时哪一刻最容易被发现。",
+      "source": "https://store.steampowered.com/app/2417610/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/ss_314db4d0d0ed652b5f080fc4cfd441e7bccbfaa4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/ss_d8384cbc19684210c75fefd77bc2481d25db3f21.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/0f9faaccc09eb94693b59abb0926c8663b99039f/ss_0f9faaccc09eb94693b59abb0926c8663b99039f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417610/ss_067293ab0472c8701d8eda13e1a870484aedb7e4.1920x1080.jpg"
+      ]
     },
     "ref-forza-horizon-6": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "较难",
-      "solo": "驶离公路时，田埂、草地和柏油的纹理先变。用三条不同粗细的地面纹样搭一处岔路，试试高速下还能否辨路。"
+      "solo": "驶离公路时，田埂、草地和柏油的纹理先变。用三条不同粗细的地面纹样搭一处岔路，试试高速下还能否辨路。",
+      "source": "https://store.steampowered.com/app/2483190/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/041b9a2854dc647bf54d7d8b36d2f4186ed72c13/ss_041b9a2854dc647bf54d7d8b36d2f4186ed72c13.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/0824558c70b2e5ed67fe239d577434929f157a26/ss_0824558c70b2e5ed67fe239d577434929f157a26.1920x1080.jpg"
+      ]
     },
     "ref-mewgenics": {
       "styles": [
@@ -2312,7 +2932,14 @@
         "漫画风格"
       ],
       "difficulty": "友好",
-      "solo": "粗线画出的猫挤作一团，耳朵和表情最容易辨认。用同一张圆脸替换三组耳眼，测试只看头像能否分清特征。"
+      "solo": "粗线画出的猫挤作一团，耳朵和表情最容易辨认。用同一张圆脸替换三组耳眼，测试只看头像能否分清特征。",
+      "source": "https://store.steampowered.com/app/686060/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/b76bf94de0b466797f9455a6da347507020a9966/ss_b76bf94de0b466797f9455a6da347507020a9966.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/a49301637adf55a2fad26305272829a0f47b478d/ss_a49301637adf55a2fad26305272829a0f47b478d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/99ad52d7d60acd283b9c1dc361324de70ed9f8f1/ss_99ad52d7d60acd283b9c1dc361324de70ed9f8f1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/8b1fd57290c17bb1e326cc9be4da53a2bb4fa252/ss_8b1fd57290c17bb1e326cc9be4da53a2bb4fa252.1920x1080.jpg"
+      ]
     },
     "ref-dead-hand-2026": {
       "styles": [
@@ -2321,14 +2948,28 @@
         "复古艺术"
       ],
       "difficulty": "适中",
-      "solo": "浓墨和高饱和配色让卡面很抢眼。只画三张粗线插画，统一留出浅色费用角，出牌后让资源数字单独跳动。"
+      "solo": "浓墨和高饱和配色让卡面很抢眼。只画三张粗线插画，统一留出浅色费用角，出牌后让资源数字单独跳动。",
+      "source": "https://store.steampowered.com/app/4631120/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4631120/88e422fe32a9ae77caa69a5fa4312c57600ee388/ss_88e422fe32a9ae77caa69a5fa4312c57600ee388.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4631120/0ba4123f0e1dcfe5aad941bc8e642c16068f3774/ss_0ba4123f0e1dcfe5aad941bc8e642c16068f3774.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4631120/97a53db0997a6d0e3000b8931a8b876802933ddf/ss_97a53db0997a6d0e3000b8931a8b876802933ddf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4631120/2e9bdc5229fb6a6692a7aa91f121dd2f2cd4faca/ss_2e9bdc5229fb6a6692a7aa91f121dd2f2cd4faca.1920x1080.jpg"
+      ]
     },
     "ref-dirt-town": {
       "styles": [
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "推土铲前的土脊和后方平路同时可见。用一小片网格升降顶点，坡面朝光的一边调亮，让人能判断还差几铲。"
+      "solo": "推土铲前的土脊和后方平路同时可见。用一小片网格升降顶点，坡面朝光的一边调亮，让人能判断还差几铲。",
+      "source": "https://store.steampowered.com/app/5275590/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/5872a89d9d96c01bf375470d0238cebe22790425/ss_5872a89d9d96c01bf375470d0238cebe22790425.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/b024ae05a0c97c59edcd7ab866552c28237b9cae/ss_b024ae05a0c97c59edcd7ab866552c28237b9cae.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/ea8d90875e071cce7a8cb9aecc3ad343924eba1e/ss_ea8d90875e071cce7a8cb9aecc3ad343924eba1e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/e6ca218a3791cebfe18c5ae9b46f61767b7997cf/ss_e6ca218a3791cebfe18c5ae9b46f61767b7997cf.1920x1080.jpg"
+      ]
     },
     "ref-seam-wick": {
       "styles": [
@@ -2336,7 +2977,12 @@
         "几何抽象"
       ],
       "difficulty": "友好",
-      "solo": "石板中央的裂缝本身就是压力提示。用两片带锯齿的灰色多边形，按住时靠拢，松手时让亮色缝隙重新张开。"
+      "solo": "石板中央的裂缝本身就是压力提示。用两片带锯齿的灰色多边形，按住时靠拢，松手时让亮色缝隙重新张开。",
+      "source": "https://wickseam.itch.io/seam/devlog",
+      "shots": [
+        "https://img.itch.zone/aW1hZ2UvNTM5MDQwMy8zMjQ1MTQ5MC5wbmc=/350x196%23c/OhUGYD.png"
+      ],
+      "edition": "目前核实 1 张 · 作者日志"
     },
     "ref-zenless-zone-zero": {
       "styles": [
@@ -2346,7 +2992,13 @@
       ],
       "difficulty": "适中",
       "solo": "金色十字闪过，下一名角色正好接进画面。用两个剪影做换人练习，把亮光钉在双方武器将要相交的位置。",
-      "cover": "https://gmedia.playstation.com/is/image/SIEPDC/Zenless-zone-zero-hero-desktop-02-en-23nov26?$1600px$"
+      "source": "https://automaton-media.com/articles/columnjp/20241228-323607/",
+      "shots": [
+        "https://automaton-media.com/wp-content/uploads/2024/12/20241228-323607-003.jpg",
+        "https://automaton-media.com/wp-content/uploads/2024/12/20241228-323607-001.jpg",
+        "https://automaton-media.com/wp-content/uploads/2024/12/20241228-323607-005.jpg",
+        "https://automaton-media.com/wp-content/uploads/2024/12/20241228-323607-002.jpg"
+      ]
     },
     "ref-silver-palace": {
       "styles": [
@@ -2354,7 +3006,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "黄、红、蓝三种来招抢在接触前亮起。只做一处灰调庭院，用圆环、斜线和缺口区别信号，颜色之外也能认招。"
+      "solo": "黄、红、蓝三种来招抢在接触前亮起。只做一处灰调庭院，用圆环、斜线和缺口区别信号，颜色之外也能认招。",
+      "source": "https://store.playstation.com/en-us/concept/10015692/",
+      "shots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0306/77151900c5f54e62a6995dcbe7b7cd8293522288760bf705.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0306/25c34622ef334f80d96e8c574606214eccf3587e4f55a55c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3111/229e5f01122ad2587067c7954af483826f47f32d7dcaa0b0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3111/44806bccdf0241fefad6f9eaef521c0b56812ed8d43068a0.jpg"
+      ]
     },
     "ref-path-of-exile-2": {
       "styles": [
@@ -2362,7 +3021,14 @@
         "写实风格"
       ],
       "difficulty": "较难",
-      "solo": "冷蓝冰晶在红土地上格外醒目。做一块暗红地面，让一排半透明三角冰棱依次升起，最后一根单独放大。"
+      "solo": "冷蓝冰晶在红土地上格外醒目。做一块暗红地面，让一排半透明三角冰棱依次升起，最后一根单独放大。",
+      "source": "https://store.steampowered.com/app/2694490/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/e91a68cabd08ce676bb1a554a0205ac8b0ca6221/ss_e91a68cabd08ce676bb1a554a0205ac8b0ca6221.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/29a8f70e50291aa9fab22a51ec8334f3eedeb267/ss_29a8f70e50291aa9fab22a51ec8334f3eedeb267.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/07c21f3e884059d85bc2ed0213d71cd99a5499b5/ss_07c21f3e884059d85bc2ed0213d71cd99a5499b5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/f4676d0b868f78aef63d15833a1d96afc76dc8d2/ss_f4676d0b868f78aef63d15833a1d96afc76dc8d2.1920x1080.jpg"
+      ]
     },
     "ref-guns-of-eschaton": {
       "styles": [
@@ -2370,7 +3036,14 @@
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "火圈和尘土把战场染暖，准星变黄时容易混入背景。做一面火墙和一个移动靶，给弱点准星再加一圈深边。"
+      "solo": "火圈和尘土把战场染暖，准星变黄时容易混入背景。做一面火墙和一个移动靶，给弱点准星再加一圈深边。",
+      "source": "https://store.steampowered.com/app/3734220/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg"
+      ]
     },
     "ref-beatblock": {
       "styles": [
@@ -2379,7 +3052,14 @@
         "极简艺术"
       ],
       "difficulty": "友好",
-      "solo": "白色长弧要接，黑刺要躲，形状已经给出指令。围着圆心画一条短挡板，先用直边和尖角测试快速辨认。"
+      "solo": "白色长弧要接，黑刺要躲，形状已经给出指令。围着圆心画一条短挡板，先用直边和尖角测试快速辨认。",
+      "source": "https://store.steampowered.com/app/3045200/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3045200/344c9039eef281757312d45491316ee6880699e6/ss_344c9039eef281757312d45491316ee6880699e6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3045200/30c583844cd1e64610f9b6b321b738d2b0cc5031/ss_30c583844cd1e64610f9b6b321b738d2b0cc5031.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3045200/f3e2170dd5d6e16bbe588226c747ce22e38d988c/ss_f3e2170dd5d6e16bbe588226c747ce22e38d988c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3045200/75694a89b36461d18b8bae29bdd41965e984a80f/ss_75694a89b36461d18b8bae29bdd41965e984a80f.1920x1080.jpg"
+      ]
     },
     "ref-wuthering-waves": {
       "styles": [
@@ -2387,7 +3067,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "两道金圈交叠就是出刀的时机。画一个灰蓝敌影，让外环按攻击速度缩向内环，接触时只亮一帧看是否够清楚。"
+      "solo": "两道金圈交叠就是出刀的时机。画一个灰蓝敌影，让外环按攻击速度缩向内环，接触时只亮一帧看是否够清楚。",
+      "source": "https://store.steampowered.com/app/3513350/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/4a0ab1fd9bd72d8aa18465d85900f0fc09458309/ss_4a0ab1fd9bd72d8aa18465d85900f0fc09458309.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/148806d1071295037c7ebf7f0ded5d563032405e/ss_148806d1071295037c7ebf7f0ded5d563032405e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/e8821ee51d9435a0e43a63c6c681945991e3bfd4/ss_e8821ee51d9435a0e43a63c6c681945991e3bfd4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/1921c4343fd01b337497859f32e9f4f079213b1b/ss_1921c4343fd01b337497859f32e9f4f079213b1b.1920x1080.jpg"
+      ]
     },
     "ref-punishing-gray-raven": {
       "styles": [
@@ -2395,7 +3082,14 @@
         "科幻工业"
       ],
       "difficulty": "适中",
-      "solo": "超算触发后场地压暗，底部球列跳出来。只画一列三色信号球，闪避成功时降低背景亮度，保留球和刀光。"
+      "solo": "超算触发后场地压暗，底部球列跳出来。只画一列三色信号球，闪避成功时降低背景亮度，保留球和刀光。",
+      "source": "https://store.steampowered.com/app/4125930/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4125930/0f0f729ec40830093e6f0c3ab2fd58369d17db20/ss_0f0f729ec40830093e6f0c3ab2fd58369d17db20.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4125930/7923a0be769f62425e845cf571e340e52161a1ac/ss_7923a0be769f62425e845cf571e340e52161a1ac.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4125930/2b8ca3db625b8cf158438af8706684b59298a27c/ss_2b8ca3db625b8cf158438af8706684b59298a27c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4125930/9febe3d0e9811af6d32f44fb1522e48b54f4eebd/ss_9febe3d0e9811af6d32f44fb1522e48b54f4eebd.1920x1080.jpg"
+      ]
     },
     "ref-sifu": {
       "styles": [
@@ -2403,7 +3097,14 @@
         "东方美学"
       ],
       "difficulty": "较难",
-      "solo": "黑白衣服把两人的重心变化分开。做两副无纹理人偶，只练一记直拳和一次后仰，先看脚跟落点是否可信。"
+      "solo": "黑白衣服把两人的重心变化分开。做两副无纹理人偶，只练一记直拳和一次后仰，先看脚跟落点是否可信。",
+      "source": "https://store.steampowered.com/app/2138710/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/ss_9be1654f96e9fd6517fbe9107d76da245cbfaeb9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/ss_e13cb718cba01b51788627b43226fedd52caa217.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/ss_c400edce5e28150a5d9859aaace1c76fb2b44d78.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/ss_2ad46f69c5cca76d3ef64faa7cdf39e916ec504a.1920x1080.jpg"
+      ]
     },
     "ref-devil-may-cry-5": {
       "styles": [
@@ -2411,7 +3112,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "较难",
-      "solo": "空中追击时，刀光把两人之间的高度差画了出来。先让两个简模完成挑起、追上、下劈，只给最后一刀留长尾。"
+      "solo": "空中追击时，刀光把两人之间的高度差画了出来。先让两个简模完成挑起、追上、下劈，只给最后一刀留长尾。",
+      "source": "https://store.steampowered.com/app/601150/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/ss_4410bada2565843dae693b03ac3a50256ff5dd66.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/ss_4ce180ed8979a51c72de51f985e9e9ba13500508.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/ss_d1e0b403f593f17ad195c5382a7788d71c6f406a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/ss_e2be70565f94a7f6c392cccddce08c67f2f87612.1920x1080.jpg"
+      ]
     },
     "ref-black-myth-wukong": {
       "styles": [
@@ -2420,7 +3128,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "较难",
-      "solo": "长棍和大刀交错时，兵器轮廓比衣纹更要紧。搭一处背光院落，用两根粗细不同的长杆测试横扫前的辨认距离。"
+      "solo": "长棍和大刀交错时，兵器轮廓比衣纹更要紧。搭一处背光院落，用两根粗细不同的长杆测试横扫前的辨认距离。",
+      "source": "https://store.steampowered.com/app/2358720/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/ss_86c4b7462bba219a0d0b89931a35812b9f188976.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/ss_524a39da392ee83dde091033562bc719d46b5838.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/ss_63477e8ce2c0582b81c6ed576377d78e692b5642.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/ss_968bbc9caceb7d798bd0c393e1e9b4c44ed6d835.1920x1080.jpg"
+      ]
     },
     "ref-dead-cells": {
       "styles": [
@@ -2428,7 +3143,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "翻滚穿过敌人时，主角头部的亮色仍看得见。画一高一矮两个像素剪影，只给翻滚留两帧残影，观察换边落点。"
+      "solo": "翻滚穿过敌人时，主角头部的亮色仍看得见。画一高一矮两个像素剪影，只给翻滚留两帧残影，观察换边落点。",
+      "source": "https://store.steampowered.com/app/588650/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/ss_ac28000ade40cc2fe5c128f32ac98ba33c008a7a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/ss_e87e72a247918d8493892e035d5e1b4b84470d2f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/ss_a8b0439ad7750cab1bdec86ecef0daa280e9f93f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/ss_a099416b9f3e09d47c42f87667e6ad6f394ba652.1920x1080.jpg"
+      ]
     },
     "ref-neon-white": {
       "styles": [
@@ -2437,7 +3159,14 @@
         "潮流平面"
       ],
       "difficulty": "友好",
-      "solo": "浅色高台上的红地板抢眼，手牌则用紫色区分能力。搭三块白台和一块红板，用一张色卡提示可砸穿的位置。"
+      "solo": "浅色高台上的红地板抢眼，手牌则用紫色区分能力。搭三块白台和一块红板，用一张色卡提示可砸穿的位置。",
+      "source": "https://store.steampowered.com/app/1533420/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1533420/ss_d8c2c0eb97bc25344f24da92e55b6420ca94c607.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1533420/ss_27ea65326988eeeaa504bb8c0d2c892aae894b57.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1533420/ss_7ebe34f5d96739a0901619b31b8f5a2a1c43bc50.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1533420/ss_ca814762dba95590d9dc0aca6bd1add9de5fe0f6.1920x1080.jpg"
+      ]
     },
     "ref-splatoon-3": {
       "styles": [
@@ -2446,7 +3175,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "青墨覆盖粉墨的形状就是可游动的路线。俯视画一小块双色地面，角色潜入后只留波纹，测试还能否跟住它。"
+      "solo": "青墨覆盖粉墨的形状就是可游动的路线。俯视画一小块双色地面，角色潜入后只留波纹，测试还能否跟住它。",
+      "source": "https://ec.nintendo.com/HK/zh/titles/70010000046398",
+      "shots": [
+        "https://img-eshop.cdn.nintendo.net/i/209b5fe1ef2d3eb422b1b0a268f953254706e116e87022cb234834e704d2c092.jpg?w=1000",
+        "https://img-eshop.cdn.nintendo.net/i/ca1c9fed48b7d2906855956a53f6fe3eba6d868f4d5a22a2376e5740111f01a6.jpg?w=1000",
+        "https://img-eshop.cdn.nintendo.net/i/0acb7055768b4b910439bf79d4b9baf50a0aafe0d97db389fe3b1c5508faab54.jpg?w=1000",
+        "https://img-eshop.cdn.nintendo.net/i/e67088f57a0775b090824fb7fa38b5dc450dfca24fbadf237081c1a5783abe38.jpg?w=1000"
+      ]
     },
     "ref-ball-x-pit": {
       "styles": [
@@ -2455,7 +3191,14 @@
         "霓虹光效"
       ],
       "difficulty": "适中",
-      "solo": "光束交叉时很容易跟丢回弹球。画一排方形敌人，让横竖光线快速淡出，把最亮的实心圆留给回到手边的球。"
+      "solo": "光束交叉时很容易跟丢回弹球。画一排方形敌人，让横竖光线快速淡出，把最亮的实心圆留给回到手边的球。",
+      "source": "https://store.steampowered.com/app/2062430/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062430/a28844182780f12e79a6b8d5db69eb8677642440/ss_a28844182780f12e79a6b8d5db69eb8677642440.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062430/9ec0c5e5675c79ae2ff721f4ba2aa7844107588e/ss_9ec0c5e5675c79ae2ff721f4ba2aa7844107588e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062430/5a16b72e446af3483d64c2a88bc8c484595194ee/ss_5a16b72e446af3483d64c2a88bc8c484595194ee.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062430/dce6cf631cee30e209e4e4ef93eefe065690a3a0/ss_dce6cf631cee30e209e4e4ef93eefe065690a3a0.1920x1080.jpg"
+      ]
     },
     "ref-rhythm-doctor": {
       "styles": [
@@ -2463,7 +3206,14 @@
         "潮流平面"
       ],
       "difficulty": "友好",
-      "solo": "诊室换成星空，心电图仍在原位。画两张反差大的背景和一条固定脉冲线，试试突然换景后还能不能按准第七拍。"
+      "solo": "诊室换成星空，心电图仍在原位。画两张反差大的背景和一条固定脉冲线，试试突然换景后还能不能按准第七拍。",
+      "source": "https://store.steampowered.com/app/774181/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774181/ss_0ad870eb7a1cc4315b17c2aaa2e54c0b5f220684.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774181/ss_cb3a0ab6aaaf1bfb929e32bd8df05a3ffd7140e3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774181/ss_d3b696968701a460174fdd3a47d882d3a8743f15.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774181/ss_303950f5da20e6f81c8aa6b709e7f1f6e75851e2.1920x1080.jpg"
+      ]
     },
     "ref-sandtrix": {
       "styles": [
@@ -2472,7 +3222,15 @@
         "极简艺术"
       ],
       "difficulty": "友好",
-      "solo": "硬边方块触地后立刻散成同色颗粒。用四种颜色画小网格，连通两壁时沿着真正接上的弯曲沙带逐格点亮。"
+      "solo": "硬边方块触地后立刻散成同色颗粒。用四种颜色画小网格，连通两壁时沿着真正接上的弯曲沙带逐格点亮。",
+      "source": "https://coublood.hatenablog.com/entry/2024/11/18/210000",
+      "shots": [
+        "https://cdn-ak.f.st-hatena.com/images/fotolife/c/coublood/20241102/20241102143652.png",
+        "https://cdn-ak.f.st-hatena.com/images/fotolife/c/coublood/20241102/20241102143658.png",
+        "https://cdn-ak.f.st-hatena.com/images/fotolife/c/coublood/20241102/20241102143641.png",
+        "https://cdn-ak.f.st-hatena.com/images/fotolife/c/coublood/20241102/20241102143647.png"
+      ],
+      "edition": "试玩版画面"
     },
     "ref-factorio": {
       "styles": [
@@ -2480,7 +3238,14 @@
         "微缩景观"
       ],
       "difficulty": "适中",
-      "solo": "传送带上露出的空隙比产量表更早暴露缺料。用一段循环纹理和两种零件图，改变间距来表现堵塞和断供。"
+      "solo": "传送带上露出的空隙比产量表更早暴露缺料。用一段循环纹理和两种零件图，改变间距来表现堵塞和断供。",
+      "source": "https://store.steampowered.com/app/427520/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/ss_192864c00fc38b5ef97b97ca7fa655a9aed7c0da.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.1920x1080.jpg"
+      ]
     },
     "ref-dave-the-diver": {
       "styles": [
@@ -2488,7 +3253,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "水下远景偏蓝，近处鱼叉线清楚地连着目标。叠两层移动速度不同的礁石剪影，低氧时只让画面边缘泛红。"
+      "solo": "水下远景偏蓝，近处鱼叉线清楚地连着目标。叠两层移动速度不同的礁石剪影，低氧时只让画面边缘泛红。",
+      "source": "https://store.steampowered.com/app/1868140/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/ss_7c86a17d545b6260ecdcfdd62622e49dcc9011bd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/ss_783e1f6c2d4c358fb494d055c47c0e888922abd5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/ss_bc9150385c6fcd41ac7195be36597469f54a792c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/ss_3a459e9ea8b54c3864379fcad38bff3ae7fe4e8c.1920x1080.jpg"
+      ]
     },
     "ref-genshin-impact": {
       "styles": [
@@ -2496,7 +3268,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "切换角色后，橙色火轮仍在同一条轨迹上。用两个替换的剪影和一枚独立转动的火环，交代哪种效果还在持续。"
+      "solo": "切换角色后，橙色火轮仍在同一条轨迹上。用两个替换的剪影和一枚独立转动的火环，交代哪种效果还在持续。",
+      "source": "https://automaton-media.com/articles/guide/20201018-140297/",
+      "shots": [
+        "https://automaton-media.com/wp-content/uploads/2020/10/20201018-140297-002.jpg",
+        "https://automaton-media.com/wp-content/uploads/2020/10/20201018-140297-003.jpg",
+        "https://automaton-media.com/wp-content/uploads/2020/10/20201018-140297-005.jpg",
+        "https://automaton-media.com/wp-content/uploads/2020/10/20201018-140297-006.jpg"
+      ]
     },
     "ref-expedition-33": {
       "styles": [
@@ -2505,7 +3284,14 @@
         "复古艺术"
       ],
       "difficulty": "较难",
-      "solo": "敌人举剑到落剑之间，姿势本身就提示闪避时机。用一尊逆光人偶练两种挥剑速度，让剑尖始终离开身体轮廓。"
+      "solo": "敌人举剑到落剑之间，姿势本身就提示闪避时机。用一尊逆光人偶练两种挥剑速度，让剑尖始终离开身体轮廓。",
+      "source": "https://store.steampowered.com/app/1903340/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_d3a10809f5cc2a8df7773f41acd1493f4fb900ec.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_ec16f873c7d14fc4a4f17966b25f9712dc486b4a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/ss_9e050e6a61a4d9f4fe54bc62c8c73da38e9a63b0.1920x1080.jpg"
+      ]
     },
     "ref-starfall-samurai": {
       "styles": [
@@ -2513,7 +3299,14 @@
         "霓虹光效"
       ],
       "difficulty": "友好",
-      "solo": "刀路横穿几颗陨石，白光退去才露出胡萝卜。画三颗圆石和一条亮线，延后几帧弹出橙色奖励，避免被光盖住。"
+      "solo": "刀路横穿几颗陨石，白光退去才露出胡萝卜。画三颗圆石和一条亮线，延后几帧弹出橙色奖励，避免被光盖住。",
+      "source": "https://store.steampowered.com/app/4967630/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4967630/e1b41296da8060ac693192e2289cef4057910860/ss_e1b41296da8060ac693192e2289cef4057910860.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4967630/4aeabb05586719efe47fd14c2e0abde6940ece82/ss_4aeabb05586719efe47fd14c2e0abde6940ece82.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4967630/4d7809f8b75c85c1126158cfe4934d4516e809d6/ss_4d7809f8b75c85c1126158cfe4934d4516e809d6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4967630/c6ab28d43fbc8bd4b7e7858b73618e14c8e85281/ss_c6ab28d43fbc8bd4b7e7858b73618e14c8e85281.1920x1080.jpg"
+      ]
     },
     "ref-snowballz": {
       "styles": [
@@ -2521,7 +3314,14 @@
         "卡通造型"
       ],
       "difficulty": "友好",
-      "solo": "蓝色货箱会挡住追逐者，绿帽子先从箱沿露出来。用白地、蓝箱和一顶高饱和帽子，演练绕角再现身的瞬间。"
+      "solo": "蓝色货箱会挡住追逐者，绿帽子先从箱沿露出来。用白地、蓝箱和一顶高饱和帽子，演练绕角再现身的瞬间。",
+      "source": "https://store.steampowered.com/app/5618230/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5618230/92774f2c58cdb51d01fcf90bf74fa6227a2fe9fb/ss_92774f2c58cdb51d01fcf90bf74fa6227a2fe9fb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5618230/e3465c4fcc16c428bfd0a67d888190ecd7fc58ae/ss_e3465c4fcc16c428bfd0a67d888190ecd7fc58ae.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5618230/0d8effcbac3803f3ee2feb42dcc7109860331594/ss_0d8effcbac3803f3ee2feb42dcc7109860331594.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5618230/eb578bad86dd54ca5658d97737e724e74f5aa2d6/ss_eb578bad86dd54ca5658d97737e724e74f5aa2d6.1920x1080.jpg"
+      ]
     },
     "ref-rayman-legends-retold": {
       "styles": [
@@ -2530,7 +3330,14 @@
         "水彩绘本"
       ],
       "difficulty": "适中",
-      "solo": "木桥逐段下沉，红色追兵仍从背景里跳出来。画一块可重复的桥板，依次倾斜，再用一团红影紧贴身后追赶。"
+      "solo": "木桥逐段下沉，红色追兵仍从背景里跳出来。画一块可重复的桥板，依次倾斜，再用一团红影紧贴身后追赶。",
+      "source": "https://store.steampowered.com/app/4084710/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/264e5b92dfa00b6fdc2cbe3b78be7297867d75c9/ss_264e5b92dfa00b6fdc2cbe3b78be7297867d75c9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/fcf18f466173f9ebbe67c7b91e6f6e1cc74b6ca5/ss_fcf18f466173f9ebbe67c7b91e6f6e1cc74b6ca5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/51a3a1dbd65b9dc51fbdfa91fb34477bcf0d60e2/ss_51a3a1dbd65b9dc51fbdfa91fb34477bcf0d60e2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/59207dd46ebaa9a4f2f0781831e4508b30962526/ss_59207dd46ebaa9a4f2f0781831e4508b30962526.1920x1080.jpg"
+      ]
     },
     "ref-standard-procedures": {
       "styles": [
@@ -2538,7 +3345,14 @@
         "复古艺术"
       ],
       "difficulty": "适中",
-      "solo": "银车、巷口和蒙头人构成清楚的交接路线。用三个街角色块搭出视线死角，人物刚出巷时才让远处身影显现。"
+      "solo": "银车、巷口和蒙头人构成清楚的交接路线。用三个街角色块搭出视线死角，人物刚出巷时才让远处身影显现。",
+      "source": "https://store.steampowered.com/app/3585490/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/3da5dd156b0760c424ab9d2965fd0ec5c21884e0/ss_3da5dd156b0760c424ab9d2965fd0ec5c21884e0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/1a45fef06166bfc1b56c58b87dfec75c4f6a84d6/ss_1a45fef06166bfc1b56c58b87dfec75c4f6a84d6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/5a1b0fd1b432c8c51df04e16074f6fe49d00430f/ss_5a1b0fd1b432c8c51df04e16074f6fe49d00430f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/21dc3e64b5fd49757f87aa61535a7b310b5ade34/ss_21dc3e64b5fd49757f87aa61535a7b310b5ade34.1920x1080.jpg"
+      ]
     },
     "ref-mouse-work": {
       "styles": [
@@ -2547,7 +3361,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "黑白转杆的蓝色端头告诉玩家该抓哪里。画两只像素手和一根旋转横杆，抓住时把指尖颜色换成端头的颜色。"
+      "solo": "黑白转杆的蓝色端头告诉玩家该抓哪里。画两只像素手和一根旋转横杆，抓住时把指尖颜色换成端头的颜色。",
+      "source": "https://ec.nintendo.com/HK/zh/titles/70010000115536",
+      "shots": [
+        "https://img-eshop.cdn.nintendo.net/i/c61ab147ecc7b7b940654713045003850a0e37bce5f85259e968bd128012330b.jpg?w=1000",
+        "https://img-eshop.cdn.nintendo.net/i/047589ec4be8ef646efc5c14538392c199461fc6c3d1b297ea00ec53b3b549b3.jpg?w=1000",
+        "https://img-eshop.cdn.nintendo.net/i/e75b22f171cd401c72c0bda3525c550a226d90e8678c2a286add55f6d38cfca2.jpg?w=1000",
+        "https://img-eshop.cdn.nintendo.net/i/cbca22af5353613b8dcba56ac67ba3b36e9733bdee7e7f4461792eb85eaea576.jpg?w=1000"
+      ]
     },
     "ref-dumpster-gang": {
       "styles": [
@@ -2555,7 +3376,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "浣熊抬起的大板会遮掉前方家具。拿矮柜和沙发搭一段窄道，在板的两端贴亮色胶带，让人看出转身会碰到哪。"
+      "solo": "浣熊抬起的大板会遮掉前方家具。拿矮柜和沙发搭一段窄道，在板的两端贴亮色胶带，让人看出转身会碰到哪。",
+      "source": "https://store.steampowered.com/app/2870790/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/78f2469a13d077c3cb200e0d4b4a84faa2d5c2bb/ss_78f2469a13d077c3cb200e0d4b4a84faa2d5c2bb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/027635822dfa792d4bf143a1b629d72dad0495be/ss_027635822dfa792d4bf143a1b629d72dad0495be.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/de523918832d9cf1d42ee0c0162f63c4aac3d6b7/ss_de523918832d9cf1d42ee0c0162f63c4aac3d6b7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/a839a46ea3155b227c51badc9e88a65f346b8aa5/ss_a839a46ea3155b227c51badc9e88a65f346b8aa5.1920x1080.jpg"
+      ]
     },
     "ref-sandcastle": {
       "styles": [
@@ -2563,7 +3391,14 @@
         "风格化 3D"
       ],
       "difficulty": "友好",
-      "solo": "俯看沙堡，海水沿低处绕进城墙。用三层沙色画高度，潮起时让蓝色从海岸一格格漫入，立刻看出沟渠接没接通。"
+      "solo": "俯看沙堡，海水沿低处绕进城墙。用三层沙色画高度，潮起时让蓝色从海岸一格格漫入，立刻看出沟渠接没接通。",
+      "source": "https://store.steampowered.com/app/3216520/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/405c05941c64dc93e574064e2dae1c061f9c51ef/ss_405c05941c64dc93e574064e2dae1c061f9c51ef.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/ebb58738f532601419962284488620eb1cce5b8b/ss_ebb58738f532601419962284488620eb1cce5b8b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/09e2e028b7a1d9a4b5540cf121534dfeead1885b/ss_09e2e028b7a1d9a4b5540cf121534dfeead1885b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/c3e7475233b1980adef0fa4d95c8eb7b98623670/ss_c3e7475233b1980adef0fa4d95c8eb7b98623670.1920x1080.jpg"
+      ]
     },
     "ref-muri-wildwoods": {
       "styles": [
@@ -2571,7 +3406,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "深色污渍退去后，浅色地面和嫩芽露出来。用两张叠图擦除上层，擦净一小片就弹出一簇草，让进度长在地上。"
+      "solo": "深色污渍退去后，浅色地面和嫩芽露出来。用两张叠图擦除上层，擦净一小片就弹出一簇草，让进度长在地上。",
+      "source": "https://store.steampowered.com/app/3284200/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3284200/8a168e295aff9b8aa149fe968a0be09268b5f1a1/ss_8a168e295aff9b8aa149fe968a0be09268b5f1a1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3284200/83f0221085395c9290d067e677bc070fc17f30ec/ss_83f0221085395c9290d067e677bc070fc17f30ec.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3284200/f6963bc8dd99ca03ee17f80bfffdecc822e17799/ss_f6963bc8dd99ca03ee17f80bfffdecc822e17799.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3284200/52ac6bb1aa33f31ff8815e1e4d29579d10ba49c1/ss_52ac6bb1aa33f31ff8815e1e4d29579d10ba49c1.1920x1080.jpg"
+      ]
     },
     "ref-scrapscrap": {
       "styles": [
@@ -2579,7 +3421,14 @@
         "科幻工业"
       ],
       "difficulty": "适中",
-      "solo": "混乱废铁堆和整齐压块反差鲜明。用方块拼三种旧电器，拆散后让碎片排成一座方塔。"
+      "solo": "混乱废铁堆和整齐压块反差鲜明。用方块拼三种旧电器，拆散后让碎片排成一座方塔。",
+      "source": "https://store.steampowered.com/app/5279840/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/1ce0876f1db376812b8c9cfa469ddd85474a77f3/ss_1ce0876f1db376812b8c9cfa469ddd85474a77f3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/64ec5a3e424ecee539b353b65be3254f3eba7a65/ss_64ec5a3e424ecee539b353b65be3254f3eba7a65.1920x1080.jpg"
+      ]
     },
     "ref-abyssal-lapidary": {
       "styles": [
@@ -2587,7 +3436,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "黄色线框预告浅蓝宝石的切面。做一颗多面体，磨到刻线时只替换这一面的高光。"
+      "solo": "黄色线框预告浅蓝宝石的切面。做一颗多面体，磨到刻线时只替换这一面的高光。",
+      "source": "https://store.steampowered.com/app/3797790/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/351a3efb3c035bd7c3076dd6ceeaf67f7f134e0f/ss_351a3efb3c035bd7c3076dd6ceeaf67f7f134e0f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/3204253874b408fb9c0b64759de3354b5e8a4189/ss_3204253874b408fb9c0b64759de3354b5e8a4189.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/bddacf26b9a0630476bce66f4bf96e99d44477b9/ss_bddacf26b9a0630476bce66f4bf96e99d44477b9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/f5c2b8137a44d7fe9fbc546a857e26b1972d0bb1/ss_f5c2b8137a44d7fe9fbc546a857e26b1972d0bb1.1920x1080.jpg"
+      ]
     },
     "ref-drunken-goddess-reflux": {
       "styles": [
@@ -2595,7 +3451,14 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "问号杯把信息藏在桌面上。只画一张人物立绘和三只同形杯子，靠眼神偏移暗示选择。"
+      "solo": "问号杯把信息藏在桌面上。只画一张人物立绘和三只同形杯子，靠眼神偏移暗示选择。",
+      "source": "https://store.steampowered.com/app/4150720/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/bca63fda62cc063925a9a5ec2d5cde94e0c266fc/ss_bca63fda62cc063925a9a5ec2d5cde94e0c266fc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/86e1baf8bff143828b2276de931e1d1caeeaaad7/ss_86e1baf8bff143828b2276de931e1d1caeeaaad7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/698a37b7c970cc945ac92829c8e7a5b0b71127b5/ss_698a37b7c970cc945ac92829c8e7a5b0b71127b5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/41a075ad28ad98358922f03c251ce336aeb5a7dc/ss_41a075ad28ad98358922f03c251ce336aeb5a7dc.1920x1080.jpg"
+      ]
     },
     "ref-no-such-person": {
       "styles": [
@@ -2603,7 +3466,14 @@
         "写实风格"
       ],
       "difficulty": "友好",
-      "solo": "黑白旧照和彩色合影里藏着同一张脸。用三张自摄照片改变裁切和褪色程度，做认人谜题。"
+      "solo": "黑白旧照和彩色合影里藏着同一张脸。用三张自摄照片改变裁切和褪色程度，做认人谜题。",
+      "source": "https://store.steampowered.com/app/4922070/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/9c67760f3fd768b0ad1fa6fa4a90def9b9a4a5b3/ss_9c67760f3fd768b0ad1fa6fa4a90def9b9a4a5b3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/369ab8abd87e76a69fc995b2002b578219de7488/ss_369ab8abd87e76a69fc995b2002b578219de7488.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/66acea3b7f1154c594323e53d9486a309ce6a3d1/ss_66acea3b7f1154c594323e53d9486a309ce6a3d1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/6f4d96a377e72aadefe1e06721dc3291dfffcfe7/ss_6f4d96a377e72aadefe1e06721dc3291dfffcfe7.1920x1080.jpg"
+      ]
     },
     "ref-witch-the-showdown": {
       "styles": [
@@ -2611,7 +3481,13 @@
         "手绘插画"
       ],
       "difficulty": "适中",
-      "solo": "快刀间隙要能瞥见魔力上涨。用一张侧身剪影配三帧刀光，完美接招时把亮点送进牌角。"
+      "solo": "快刀间隙要能瞥见魔力上涨。用一张侧身剪影配三帧刀光，完美接招时把亮点送进牌角。",
+      "source": "https://store.steampowered.com/app/3103620/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3103620/6f8f67e38f9c13d9ac227b427c9b1a389ab3b911/ss_6f8f67e38f9c13d9ac227b427c9b1a389ab3b911.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3103620/5628911d4435ac530afb37952f93514b72a6fc5f/ss_5628911d4435ac530afb37952f93514b72a6fc5f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3103620/e60ecf82490f40ef27d53d63dde053b231c06a01/ss_e60ecf82490f40ef27d53d63dde053b231c06a01.1920x1080.jpg"
+      ]
     },
     "ref-the-hidden-ones": {
       "styles": [
@@ -2620,7 +3496,13 @@
         "漫画风格"
       ],
       "difficulty": "较难",
-      "solo": "橙衣在街景里很扎眼。拿灰盒搭一条巷子，专画一招从蓄势到被截断时的衣摆甩动。"
+      "solo": "橙衣在街景里很扎眼。拿灰盒搭一条巷子，专画一招从蓄势到被截断时的衣摆甩动。",
+      "source": "https://news.17173.com/content/12172026/110345492.shtml",
+      "shots": [
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/qoIuLDbukaFjjBy.jpg",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/odViyHbukaFjjBg.jpg",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/GileRAbukaFjjBp.jpg"
+      ]
     },
     "ref-crymelight": {
       "styles": [
@@ -2629,7 +3511,14 @@
         "霓虹光效"
       ],
       "difficulty": "适中",
-      "solo": "青紫色地面印记会在挥击后留下。用一块扇形贴图逐渐淡出，给下一次走位留条边界。"
+      "solo": "青紫色地面印记会在挥击后留下。用一块扇形贴图逐渐淡出，给下一次走位留条边界。",
+      "source": "https://store.steampowered.com/app/3891160/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3891160/312ab1c084effccdcc289b55bf76cc8d7d91b412/ss_312ab1c084effccdcc289b55bf76cc8d7d91b412.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3891160/3ca2d82c1664475fc45cad6abf94a09a8e335ff5/ss_3ca2d82c1664475fc45cad6abf94a09a8e335ff5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3891160/393a8cf00fcab3387c84305e3aab4afbf3c98961/ss_393a8cf00fcab3387c84305e3aab4afbf3c98961.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3891160/cf0371dc9a340639053403779bf76ea09d30a83e/ss_cf0371dc9a340639053403779bf76ea09d30a83e.1920x1080.jpg"
+      ]
     },
     "ref-step-theater": {
       "styles": [
@@ -2638,7 +3527,14 @@
         "漫画风格"
       ],
       "difficulty": "友好",
-      "solo": "红蓝碗让出餐顺序一眼可认。画一只猫和两口锅，备好抬爪、下锅、捞起三张姿势卡。"
+      "solo": "红蓝碗让出餐顺序一眼可认。画一只猫和两口锅，备好抬爪、下锅、捞起三张姿势卡。",
+      "source": "https://store.steampowered.com/app/4264410/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4264410/10435013ac31209f54844fea8af30f3e1447892f/ss_10435013ac31209f54844fea8af30f3e1447892f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4264410/288b92feb7ec970d6ec0a2aa8374bbfcb7b6db27/ss_288b92feb7ec970d6ec0a2aa8374bbfcb7b6db27.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4264410/7ab653fea6b50cd8f9d2fc5877869ac60bd20720/ss_7ab653fea6b50cd8f9d2fc5877869ac60bd20720.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4264410/462455412b9128710075e4b0a211df10aa7c8335/ss_462455412b9128710075e4b0a211df10aa7c8335.1920x1080.jpg"
+      ]
     },
     "ref-psycho-sleuth": {
       "styles": [
@@ -2647,7 +3543,14 @@
         "手绘插画"
       ],
       "difficulty": "适中",
-      "solo": "案发过程要靠补全画格来读懂。固定一张房间底稿，只换手势和桌上小物，画出三个嫌疑版本。"
+      "solo": "案发过程要靠补全画格来读懂。固定一张房间底稿，只换手势和桌上小物，画出三个嫌疑版本。",
+      "source": "https://store.steampowered.com/app/3432860/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3432860/ef028fe1720f59147dce664655e254ab407403fd/ss_ef028fe1720f59147dce664655e254ab407403fd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3432860/f8524d6453022864474fd72d92f3981d9a7644a9/ss_f8524d6453022864474fd72d92f3981d9a7644a9.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3432860/6c4130e4261a0ee22bd0dd3b38adb6de18ce95fa/ss_6c4130e4261a0ee22bd0dd3b38adb6de18ce95fa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3432860/67d0332556f90262d69af3c07d89ff660b99d8bb/ss_67d0332556f90262d69af3c07d89ff660b99d8bb.1920x1080.jpg"
+      ]
     },
     "ref-petit-planet": {
       "styles": [
@@ -2656,7 +3559,14 @@
         "微缩景观"
       ],
       "difficulty": "适中",
-      "solo": "蓝色边界在粉色铺面之前出现。做一块小草坪，拖动时只铺轮廓，松手才让石板逐块落下。"
+      "solo": "蓝色边界在粉色铺面之前出现。做一块小草坪，拖动时只铺轮廓，松手才让石板逐块落下。",
+      "source": "https://news.17173.com/content/09292025/185120307.shtml",
+      "shots": [
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/eieFhWbtgkrsmnb.png",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/nYsRaobtgkrsmmz.png",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/FvMsKubtgkrsmna.png"
+      ],
+      "portrait": true
     },
     "ref-azur-promilia": {
       "styles": [
@@ -2664,7 +3574,13 @@
         "风格化 3D"
       ],
       "difficulty": "较难",
-      "solo": "崖顶紫色植物能帮人估计高度。先搭两段素色山壁，用一簇亮花标落点，集中画好悬挂转滑翔。"
+      "solo": "崖顶紫色植物能帮人估计高度。先搭两段素色山壁，用一簇亮花标落点，集中画好悬挂转滑翔。",
+      "source": "https://news.17173.com/content/03182026/140202753.shtml",
+      "shots": [
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/KrTIePbttFysvFd.webp",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/hWBWlpbttFysvDF.webp",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/mvidBYbttFysvFu.webp"
+      ]
     },
     "ref-burn-nor-blaze": {
       "styles": [
@@ -2672,7 +3588,14 @@
         "科幻工业"
       ],
       "difficulty": "较难",
-      "solo": "暗色战场里治疗水柱最容易追。只做三个人形靶，用一道弧线和地面波纹区分单体与范围救援。"
+      "solo": "暗色战场里治疗水柱最容易追。只做三个人形靶，用一道弧线和地面波纹区分单体与范围救援。",
+      "source": "https://tooltip.gg/burn-nor-blaze/gameplay/",
+      "shots": [
+        "https://tooltip.gg/img/bnb/bnb-shot-pr-fight.webp?v=0888a6e1",
+        "https://tooltip.gg/img/bnb/bnb-shot-pr-two.webp?v=10b32a30",
+        "https://tooltip.gg/img/bnb/bnb-shot-pr-fight-snow.webp?v=0d0e65b3",
+        "https://tooltip.gg/img/bnb/bnb-shot-pr-battlefield.webp?v=2c5918be"
+      ]
     },
     "ref-rewinding-cadence": {
       "styles": [
@@ -2680,7 +3603,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "紫色界面把视线收向中央骰子。用一枚多面体和三张数字牌，停转时点亮朝上的那一面。"
+      "solo": "紫色界面把视线收向中央骰子。用一枚多面体和三张数字牌，停转时点亮朝上的那一面。",
+      "source": "https://news.17173.com/content/03302026/132435992.shtml",
+      "shots": [
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/ywVtggbtuEorgsn.png",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/bjJofCbtuEorgul.png",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/pSlnIrbtuEorgsA.png",
+        "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/fdIMeKbtuEorgud.png"
+      ]
     },
     "ref-virtual-circle": {
       "styles": [
@@ -2688,7 +3618,13 @@
         "潮流平面"
       ],
       "difficulty": "适中",
-      "solo": "芯盒的大头像与小方块形成层次。画两枚高反差头像，拼块移走后露出浅色虚线槽，提示还能放哪。"
+      "solo": "芯盒的大头像与小方块形成层次。画两枚高反差头像，拼块移走后露出浅色虚线槽，提示还能放哪。",
+      "source": "https://www.233leyuan.com/post-detail/1952261084999823360",
+      "shots": [
+        "https://community-hs.233leyuan.com/community/post/a5fd89beb1f84f6faa99eb6e10b2a6e5_594931493.webp",
+        "https://community-hs.233leyuan.com/community/post/7c3f1ec3ff08443286098a2dd4c695e5_594931462.webp",
+        "https://community-hs.233leyuan.com/community/post/5c7c9feaeb64473dbbec2a5c26abed8a_594931495.webp"
+      ]
     },
     "ref-paw-pop-breakout": {
       "styles": [
@@ -2696,7 +3632,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "粉色圆垫在背包和砖墙里都认得出。复用一张圆垫图标，弹球命中时先压扁再弹回原形。"
+      "solo": "粉色圆垫在背包和砖墙里都认得出。复用一张圆垫图标，弹球命中时先压扁再弹回原形。",
+      "source": "https://store.steampowered.com/app/4085280/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4085280/17e576ca308e2d112b1dca318f5b602c1b9895fb/ss_17e576ca308e2d112b1dca318f5b602c1b9895fb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4085280/34dd5c891ee6844abaa591fa2cb90e6568c2e6cc/ss_34dd5c891ee6844abaa591fa2cb90e6568c2e6cc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4085280/0ae2617452ef96c8919356d4c3cb3553f966c97e/ss_0ae2617452ef96c8919356d4c3cb3553f966c97e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4085280/28a817c80659119ac8a23a909819da60b575f85e/ss_28a817c80659119ac8a23a909819da60b575f85e.1920x1080.jpg"
+      ]
     },
     "ref-cinder-vigil": {
       "styles": [
@@ -2704,7 +3647,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "较难",
-      "solo": "虫怪贴身时，白色格挡字很醒目。画一对深色像素轮廓，只在接触点闪白，分开受击与格挡动作。"
+      "solo": "虫怪贴身时，白色格挡字很醒目。画一对深色像素轮廓，只在接触点闪白，分开受击与格挡动作。",
+      "source": "https://store.steampowered.com/app/5659500/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5659500/ede8d8f8982142ad1cb113f915412e696e381d68/ss_ede8d8f8982142ad1cb113f915412e696e381d68.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5659500/9da2a8e6cd16021cba0aac90e5db10e1a61cf780/ss_9da2a8e6cd16021cba0aac90e5db10e1a61cf780.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5659500/323483d8102d0315108292ec1c0ad59561740f6f/ss_323483d8102d0315108292ec1c0ad59561740f6f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5659500/c939c77528a1755b3a7bc5f7688fd866f0d597cf/ss_c939c77528a1755b3a7bc5f7688fd866f0d597cf.1920x1080.jpg"
+      ]
     },
     "ref-drain-the-pool": {
       "styles": [
@@ -2712,7 +3662,14 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "水面下露出一小点宝物反光。做一只方池，叠一层蓝雾，让发光亮片随水位降低慢慢显形。"
+      "solo": "水面下露出一小点宝物反光。做一只方池，叠一层蓝雾，让发光亮片随水位降低慢慢显形。",
+      "source": "https://store.steampowered.com/app/5770790/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5770790/82679da47974f3e1ae835b9f85539505a5c4849c/ss_82679da47974f3e1ae835b9f85539505a5c4849c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5770790/8bc0163102a24784057b0c90e81d30137a78f90a/ss_8bc0163102a24784057b0c90e81d30137a78f90a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5770790/d03bd50bfdae79df86bd1f9ff2a20f48144ab03e/ss_d03bd50bfdae79df86bd1f9ff2a20f48144ab03e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5770790/f7b1e08b27983c651e4ab4a77a6f398b80b775de/ss_f7b1e08b27983c651e4ab4a77a6f398b80b775de.1920x1080.jpg"
+      ]
     },
     "ref-dungeon-artifact": {
       "styles": [
@@ -2720,7 +3677,14 @@
         "二次元渲染"
       ],
       "difficulty": "友好",
-      "solo": "红格和橙格把威胁与出手范围分开。画一副小棋盘，给两种格子再加斜纹和实边，重叠时也好读。"
+      "solo": "红格和橙格把威胁与出手范围分开。画一副小棋盘，给两种格子再加斜纹和实边，重叠时也好读。",
+      "source": "https://store.steampowered.com/app/2144220/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144220/ss_79589ac6caf56641de6d2b2b380f64f9218f6238.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144220/ss_fadfa074531745ca6ea9e71bd06992e6da8f8326.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144220/ss_05383d9c8a710007fab89487b6626b9647d83268.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144220/ss_d99a52fffe22c14f7d001eccee7558e937710cf2.1920x1080.jpg"
+      ]
     },
     "ref-card-warrior": {
       "styles": [
@@ -2729,7 +3693,14 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "竹林压暗后，跃起的身形格外清楚。画两层淡墨竹影和一张人物剪影，让出牌瞬间带出横向笔锋。"
+      "solo": "竹林压暗后，跃起的身形格外清楚。画两层淡墨竹影和一张人物剪影，让出牌瞬间带出横向笔锋。",
+      "source": "https://store.steampowered.com/app/5056930/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5056930/103c0e97c8b00fc6c7f7d0b7200800c6b92687f7/ss_103c0e97c8b00fc6c7f7d0b7200800c6b92687f7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5056930/be79e0ed76dc47088026ac3fa2e6d6c234297ec1/ss_be79e0ed76dc47088026ac3fa2e6d6c234297ec1.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5056930/11da99a621da29132da3a7c0afa7766db29958f7/ss_11da99a621da29132da3a7c0afa7766db29958f7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5056930/ba9bb5ce85ec7c8682a083c8c334b4ecffef6745/ss_ba9bb5ce85ec7c8682a083c8c334b4ecffef6745.1920x1080.jpg"
+      ]
     },
     "ref-what-the-boom-am-i": {
       "styles": [
@@ -2737,7 +3708,14 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "全桌熄灯时，聚光灯把注意力拉到一人身上。用纸片人绕桌坐，只切换三色按钮和头顶的光圈。"
+      "solo": "全桌熄灯时，聚光灯把注意力拉到一人身上。用纸片人绕桌坐，只切换三色按钮和头顶的光圈。",
+      "source": "https://store.steampowered.com/app/5283140/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5283140/3585953d26d342458b8c8654e5065cd5c895a40f/ss_3585953d26d342458b8c8654e5065cd5c895a40f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5283140/b21dd245dd907861bb3ae134e45c8e0aee894b0f/ss_b21dd245dd907861bb3ae134e45c8e0aee894b0f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5283140/263d1a3f759688afd4d75c893efdbe153b7b60dc/ss_263d1a3f759688afd4d75c893efdbe153b7b60dc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5283140/b9de7a58e0424458b6034d532e3c491e5a79e7b8/ss_b9de7a58e0424458b6034d532e3c491e5a79e7b8.1920x1080.jpg"
+      ]
     },
     "ref-pawn-shift": {
       "styles": [
@@ -2745,7 +3723,14 @@
         "复古艺术"
       ],
       "difficulty": "适中",
-      "solo": "红裙玩偶在黑底上格外显眼。自摄几件旧物，给柜台叠一层旧灯色，鉴定时只留物品和侧光。"
+      "solo": "红裙玩偶在黑底上格外显眼。自摄几件旧物，给柜台叠一层旧灯色，鉴定时只留物品和侧光。",
+      "source": "https://store.steampowered.com/app/5030960/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/6c0df8047f09fa2984bfac9c2a429490cb4db088/ss_6c0df8047f09fa2984bfac9c2a429490cb4db088.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/d9829562c2bc01176d52ecb195be6c466ab6cf57/ss_d9829562c2bc01176d52ecb195be6c466ab6cf57.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/902c88947ece68303b415aa54f7ab47140bcb624/ss_902c88947ece68303b415aa54f7ab47140bcb624.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/b73d54d95ad19ef418ee1a1d8db8a28075699a89/ss_b73d54d95ad19ef418ee1a1d8db8a28075699a89.1920x1080.jpg"
+      ]
     },
     "ref-oneshot-the-pancake-episode": {
       "styles": [
@@ -2753,7 +3738,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "松饼翻面的颜色能读出生熟。画三档焦黄和两帧锅铲动作，配一对表情头像，试做早餐小场景。"
+      "solo": "松饼翻面的颜色能读出生熟。画三档焦黄和两帧锅铲动作，配一对表情头像，试做早餐小场景。",
+      "source": "https://store.steampowered.com/app/5628110/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5628110/7f663925ced77f204b7b02d0adef3265c62c2c7b/ss_7f663925ced77f204b7b02d0adef3265c62c2c7b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5628110/5689f2483f2be51e329713fc4aecf42b366b1cad/ss_5689f2483f2be51e329713fc4aecf42b366b1cad.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5628110/e097e1006ff844cd3549644bd1cf8981adff43ed/ss_e097e1006ff844cd3549644bd1cf8981adff43ed.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5628110/869a700ff514b623230e7f31ede028b5a90468ed/ss_869a700ff514b623230e7f31ede028b5a90468ed.1920x1080.jpg"
+      ]
     },
     "ref-soul-knight": {
       "styles": [
@@ -2761,7 +3753,14 @@
         "科幻工业"
       ],
       "difficulty": "适中",
-      "solo": "灰色机柜衬出绿色数字雨。复用一块机柜像素砖，击碎时让对应的一列数字断流，标出刚打开的路。"
+      "solo": "灰色机柜衬出绿色数字雨。复用一块机柜像素砖，击碎时让对应的一列数字断流，标出刚打开的路。",
+      "source": "https://www.233leyuan.com/post-detail/2130500472549097472",
+      "shots": [
+        "https://community-hs.233leyuan.com/community/post/cfe17b45381d4717bd12ffebe5098082_1000622112.webp",
+        "https://community-hs.233leyuan.com/community/post/19bac3ee18cf4b28a930951290de1035_1000622114.webp",
+        "https://community-hs.233leyuan.com/community/post/b3403b1ac8024d6d948762b895b86222_1000622113.webp",
+        "https://community-hs.233leyuan.com/community/post/1c0fc431044447a4844070fc3a1f1bb8_1000622128.webp"
+      ]
     },
     "ref-zhao-yun-yu-a-dou": {
       "styles": [
@@ -2769,14 +3768,28 @@
         "东方美学"
       ],
       "difficulty": "友好",
-      "solo": "黑色兵字和金色武将字共用一张方格纸。只用两套字色，凑齐姓名时把两格金边连成一圈。"
+      "solo": "黑色兵字和金色武将字共用一张方格纸。只用两套字色，凑齐姓名时把两格金边连成一圈。",
+      "source": "https://www.taptap.cn/app/865519",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/b7b77333c277870093e5fb508ba20304.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/1f86cc8a99851aa6eb09ea7e3feebfc1.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/0321dcfda4b996a2a734d1905bb9fe17.png/_tap_screenshot.jpg"
+      ],
+      "portrait": true
     },
     "ref-tun-cheng": {
       "styles": [
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "风眼沿街穿过，桥面断成几截。用盒子拼一座立交桥，拆掉桥墩时按距离依次倾斜桥面。"
+      "solo": "风眼沿街穿过，桥面断成几截。用盒子拼一座立交桥，拆掉桥墩时按距离依次倾斜桥面。",
+      "source": "https://www.taptap.cn/app/1173226",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/22c1c64da8698acc71766f8f64867345.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/cbf7777ff1e3852fb741f7c3949f4383.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/3d3f28e9a52ae8dd3fd8428437dbb45d.jpg/_tap_screenshot.jpg"
+      ],
+      "portrait": true
     },
     "ref-dan-zhu-ling-di": {
       "styles": [
@@ -2784,7 +3797,13 @@
         "极简艺术"
       ],
       "difficulty": "友好",
-      "solo": "蓝橙边界比占地数字更好追。画两色棋盘，球撞过的格子先亮出细白边，再翻成己方颜色。"
+      "solo": "蓝橙边界比占地数字更好追。画两色棋盘，球撞过的格子先亮出细白边，再翻成己方颜色。",
+      "source": "https://www.taptap.cn/app/1172156",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/57e7f94002d797f5bbf0418fa3e7843e.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/6d80bce5bed42d67cea7076d75bc40f0.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/ccfb2dc62c162a1358ab1cb5a9bccc8a.png/_tap_screenshot.jpg"
+      ]
     },
     "ref-lie-bian-jie-dian": {
       "styles": [
@@ -2793,14 +3812,28 @@
         "极简艺术"
       ],
       "difficulty": "友好",
-      "solo": "暗底上光圈碰到矿点的一刻最清楚。用两圈细线和几条抖动折线，按邻近顺序逐点放电。"
+      "solo": "暗底上光圈碰到矿点的一刻最清楚。用两圈细线和几条抖动折线，按邻近顺序逐点放电。",
+      "source": "https://www.taptap.cn/app/1159789",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/820f217a7cf12126f7e0e0d5ee8bbbcc.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/86c946626cdc088486fb47b91bc0d9cb.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/ae7daa569cf3ea7bcf7a3b46c6856d86.png/_tap_screenshot.jpg"
+      ],
+      "portrait": true
     },
     "ref-ma-yi-qiang-fan-tian": {
       "styles": [
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "成群的红蚂蚁把食物包住了。画一枚小蚁图反复摆放，搬运时给食物外缘留条亮缝，方便追踪。"
+      "solo": "成群的红蚂蚁把食物包住了。画一枚小蚁图反复摆放，搬运时给食物外缘留条亮缝，方便追踪。",
+      "source": "https://www.taptap.cn/moment/881466974264099304",
+      "shots": [
+        "https://img2-tc.tapimg.com/moment/etag/tc_1797210890297_0c00dcbc87e17a8a.jpg/_tap_ugc.jpg",
+        "https://img2-tc.tapimg.com/moment/etag/tc_1797210890297_c370fb511d1c16fa.jpg/_tap_ugc.jpg",
+        "https://img2-tc.tapimg.com/moment/etag/tc_1797210890297_4e67dd015f34e8f1.jpg/_tap_ugc.jpg"
+      ],
+      "portrait": true
     },
     "ref-lao-wan-jiu-pao": {
       "styles": [
@@ -2808,7 +3841,14 @@
         "卡通造型"
       ],
       "difficulty": "友好",
-      "solo": "灰白地砖上只有绿色虚框指向出口。做一屏走廊，入圈后让虚线逐段变实，兼作撤离倒计时。"
+      "solo": "灰白地砖上只有绿色虚框指向出口。做一屏走廊，入圈后让虚线逐段变实，兼作撤离倒计时。",
+      "source": "https://www.taptap.cn/app/1157356",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/2cf2a0da5de7c185702fb23970473213.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/81ea0d44d269cb6697927c145dca782b.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/08fd6084e09c042d0598bf8e5465ad9f.png/_tap_screenshot.jpg"
+      ],
+      "portrait": true
     },
     "ref-yi-qiu-qing-ping": {
       "styles": [
@@ -2816,14 +3856,28 @@
         "几何抽象"
       ],
       "difficulty": "友好",
-      "solo": "霓虹方块的数字和瞄准虚线同时可见。深底描边画出耐久砖，命中只闪外框，保留中央数字。"
+      "solo": "霓虹方块的数字和瞄准虚线同时可见。深底描边画出耐久砖，命中只闪外框，保留中央数字。",
+      "source": "https://www.taptap.cn/app/1152049",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/02fbdf8849c86e0cc2ecb8b342623883.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/d88568fede19b6d5c7561799448096fe.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/9cf4b60347f0927c71cfaecd7e118be2.png/_tap_screenshot.jpg"
+      ],
+      "portrait": true
     },
     "ref-zhi-mo-3-fen-zhong-yu": {
       "styles": [
         "手绘插画"
       ],
       "difficulty": "适中",
-      "solo": "荷叶遮着浅水边缘，红白锦鲤上浮时才特别显眼。画两层半透明水色，拖动手掌时擦开一小片。"
+      "solo": "荷叶遮着浅水边缘，红白锦鲤上浮时才特别显眼。画两层半透明水色，拖动手掌时擦开一小片。",
+      "source": "https://www.taptap.cn/app/1094726",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/eea66623bf8c2e3f0f52ae34a023ac67.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/e844a6153d1f4d6fa5f47a2b851c130d.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/1fd6a58c9dfe6dc053eede12352930af.jpg/_tap_screenshot.jpg"
+      ],
+      "portrait": true
     },
     "ref-xing-gang-luan-dou": {
       "styles": [
@@ -2831,7 +3885,13 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "橙褐色树冠之间，亮色晶体比地面碎屑更醒目。复用几簇圆形树冠，给可捡物加上下浮动的小光点。"
+      "solo": "橙褐色树冠之间，亮色晶体比地面碎屑更醒目。复用几簇圆形树冠，给可捡物加上下浮动的小光点。",
+      "source": "https://www.taptap.cn/app/1141365",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/96ea9f22a68a87f6789fec49d381663c.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/c3462ab717f2eb05307a3f52bccb95bf.jpg/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/53c4a28c2c90e7888824a89823eddb27.jpg/_tap_screenshot.jpg"
+      ]
     },
     "ref-hotshot-rider-delivery-battle": {
       "styles": [
@@ -2839,7 +3899,13 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "深色路面上能沿车头读出射线。用几块长方形搭街道，在车身前加一道短光，转弯时跟着偏转。"
+      "solo": "深色路面上能沿车头读出射线。用几块长方形搭街道，在车身前加一道短光，转弯时跟着偏转。",
+      "source": "https://playcode365.com/delivery-survival/",
+      "shots": [
+        "https://playcode365.com/media/delivery-survival/ko-1.jpg",
+        "https://playcode365.com/media/delivery-survival/ko-2.jpg",
+        "https://playcode365.com/media/delivery-survival/ko-3.jpg"
+      ]
     },
     "ref-dastardly-night-rally": {
       "styles": [
@@ -2847,7 +3913,14 @@
         "剪影光影"
       ],
       "difficulty": "友好",
-      "solo": "夜路几乎全黑，两排反光桩就能说清弯向。沿曲线成对排白点，越靠近镜头越大，做一段盲弯。"
+      "solo": "夜路几乎全黑，两排反光桩就能说清弯向。沿曲线成对排白点，越靠近镜头越大，做一段盲弯。",
+      "source": "https://apps.apple.com/us/app/dastardly-night-rally/id6846541135",
+      "shots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/e7/02/e4e7029c-98b0-dc1d-01aa-346dd471f19d/1_mountain.png/640x960bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/ea/97/24ea977e-a6d7-5a7d-7dc1-50adffdcac9f/2_forest.png/640x960bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/71/f7/4a71f7d6-214c-5457-fd91-3b1ae0cb8489/3_monte_carlo.png/640x960bb.jpg"
+      ],
+      "portrait": true
     },
     "ref-lastick": {
       "styles": [
@@ -2856,7 +3929,14 @@
         "极简艺术"
       ],
       "difficulty": "友好",
-      "solo": "绿弧中间的金色细段把完美区标出来。画同心圆和两段弧，准确命中时让金色波纹向外扩散。"
+      "solo": "绿弧中间的金色细段把完美区标出来。画同心圆和两段弧，准确命中时让金色波纹向外扩散。",
+      "source": "https://www.taptap.cn/app/1119295?os=ios",
+      "shots": [
+        "https://img-tc.tapimg.com/market/images/a113b31c65d86ab4003f992a53b2740b.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/5628ea219e46a93d7f929eecc440a6ee.png/_tap_screenshot.jpg",
+        "https://img-tc.tapimg.com/market/images/85f7d5ac790cc61e754d1f69d23e664b.png/_tap_screenshot.jpg"
+      ],
+      "portrait": true
     },
     "ref-baba-is-you": {
       "styles": [
@@ -2864,7 +3944,14 @@
         "极简艺术"
       ],
       "difficulty": "友好",
-      "solo": "规则词块和角色待在同一张方格图上。用粗像素字排一句短规则，推散句子时让整行颜色暗下去。"
+      "solo": "规则词块和角色待在同一张方格图上。用粗像素字排一句短规则，推散句子时让整行颜色暗下去。",
+      "source": "https://store.steampowered.com/app/736260/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/736260/ss_908c8a4fd0ffec9f29341eb50eb7f074c105342f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/736260/ss_c535fc337bdb15bfe35a164cc13db7ec92fd1f44.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/736260/ss_e421ba3fb93e902eb4af05564ebf3afcabaae951.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/736260/ss_4e489dcc482e3f094cd8caf0a10317fdc71345af.1920x1080.jpg"
+      ]
     },
     "ref-return-of-the-obra-dinn": {
       "styles": [
@@ -2872,7 +3959,14 @@
         "剪影光影"
       ],
       "difficulty": "适中",
-      "solo": "明暗只剩两色，脸仍能和名册对上。拍一张多人合照，转黑白后加疏密网点，试着只靠帽檐认人。"
+      "solo": "明暗只剩两色，脸仍能和名册对上。拍一张多人合照，转黑白后加疏密网点，试着只靠帽檐认人。",
+      "source": "https://store.steampowered.com/app/653530/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/653530/ss_4f555f01fa82723c28fcce8f0909570caaee8e8f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/653530/ss_7a8824f581b399abc52f598966b339fada982349.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/653530/ss_f3e24e7a7f86ad925076f63b4e6cd86258f63d2c.1920x1080.jpg"
+      ]
     },
     "ref-her-story": {
       "styles": [
@@ -2880,7 +3974,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "老电脑窗口把注意力锁在一张真人脸上。用固定机位自拍三段口供，套窄屏边框，靠字幕关键词串联。"
+      "solo": "老电脑窗口把注意力锁在一张真人脸上。用固定机位自拍三段口供，套窄屏边框，靠字幕关键词串联。",
+      "source": "https://store.steampowered.com/app/368370/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_0d88d85f2797f769c51a56d236ed4449d103401e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_9a5538329a233de7c86e14e331c3894a942b1693.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_eb901afe41d8680530960809e7a7196288f29793.1920x1080.jpg"
+      ]
     },
     "ref-nidhogg": {
       "styles": [
@@ -2889,7 +3990,14 @@
         "剪影光影"
       ],
       "difficulty": "友好",
-      "solo": "两色剑手错身后，箭头才交代谁该往前跑。用细长像素人和一柄水平短剑，只给进攻方亮出箭头。"
+      "solo": "两色剑手错身后，箭头才交代谁该往前跑。用细长像素人和一柄水平短剑，只给进攻方亮出箭头。",
+      "source": "https://store.steampowered.com/app/94400/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/94400/ss_79813555407a2c56918973929eb8c4124361a477.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/94400/ss_bc948804c395603d73579b69193d9bb2dfc4bde6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/94400/ss_1520bc90d80393648b22b33aa8950344f5f7e14d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/94400/ss_764bdc489bc9ed7f23512dc3525a23b780766af7.1920x1080.jpg"
+      ]
     },
     "ref-crypt-of-the-necrodancer": {
       "styles": [
@@ -2897,7 +4005,14 @@
         "复古艺术"
       ],
       "difficulty": "适中",
-      "solo": "下方拍线向红心合拢，地砖也跟着变色。画两种明度的格子交替亮起，让脚下节奏和界面同拍。"
+      "solo": "下方拍线向红心合拢，地砖也跟着变色。画两种明度的格子交替亮起，让脚下节奏和界面同拍。",
+      "source": "https://store.steampowered.com/app/247080/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/ss_c71ce52b831f97de9767901cb4c12be9cc578a48.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/ss_ae41b117bb79b845cce9798d92be97cf39f3bbe6.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/ss_2461de2afa2d09e3f68c2781507d285662756a7c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/ss_59c9bf35abaff6156c781479d13ae70423e2e3e9.1920x1080.jpg"
+      ]
     },
     "ref-crayon-physics-deluxe": {
       "styles": [
@@ -2905,7 +4020,14 @@
         "水彩绘本"
       ],
       "difficulty": "友好",
-      "solo": "蜡笔线和关卡里的桥看起来出自同一只手。给笔迹边缘加少量抖动，再把这根线直接当作斜坡。"
+      "solo": "蜡笔线和关卡里的桥看起来出自同一只手。给笔迹边缘加少量抖动，再把这根线直接当作斜坡。",
+      "source": "https://store.steampowered.com/app/26900/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26900/0000007431.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26900/0000007424.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26900/0000007426.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26900/0000007427.1920x1080.jpg"
+      ]
     },
     "ref-unpacking": {
       "styles": [
@@ -2913,7 +4035,14 @@
         "微缩景观"
       ],
       "difficulty": "适中",
-      "solo": "物品摆上窗边书桌后，房间才显出主人的习惯。只画一角斜视书桌，用五件小物和贴地阴影讲故事。"
+      "solo": "物品摆上窗边书桌后，房间才显出主人的习惯。只画一角斜视书桌，用五件小物和贴地阴影讲故事。",
+      "source": "https://store.steampowered.com/app/1135690/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135690/ss_b32bfdd3f68e1f9e264bd37e10a464629ca034f8.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135690/ss_9b358510285a4b70e446237de5996bc434415c01.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135690/ss_8ad1858b98d2a04212a44b65ce2ae199e02a87cd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135690/ss_e0be82259f402c277973c5d0c4f2a22d01d9b1c2.1920x1080.jpg"
+      ]
     },
     "ref-before-your-eyes": {
       "styles": [
@@ -2921,7 +4050,14 @@
         "手绘插画"
       ],
       "difficulty": "适中",
-      "solo": "海岸在眨眼间换了光线。固定一组简化的人物和海平面，用上下两片黑色遮罩藏住昼夜切换。"
+      "solo": "海岸在眨眼间换了光线。固定一组简化的人物和海平面，用上下两片黑色遮罩藏住昼夜切换。",
+      "source": "https://store.steampowered.com/app/1082430/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082430/ss_dc3b2599ae808c75b47b895fef59ddd6aab50807.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082430/ss_f010815c1de9ca282600b04a46283afac56d9f6f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082430/ss_69a0f2af67f14a0d3dc66ad87c343a99226e0a5a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082430/ss_d3abca3a6e7c8f68773b7430aaa454fa313cf103.1920x1080.jpg"
+      ]
     },
     "ref-viewfinder": {
       "styles": [
@@ -2929,7 +4065,14 @@
         "几何抽象"
       ],
       "difficulty": "较难",
-      "solo": "一张黑白照片接进彩色房间后还能走进去。固定机位摆两套灰盒，只在相框覆盖处换成黑白台阶。"
+      "solo": "一张黑白照片接进彩色房间后还能走进去。固定机位摆两套灰盒，只在相框覆盖处换成黑白台阶。",
+      "source": "https://store.steampowered.com/app/1382070/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1382070/ss_1392613d4ff0f7c3f989cc899cb40ce93b3ff8fb.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1382070/ss_080379206cfd1972567fce770bb79ee4b6b35d6c.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1382070/ss_d1a7f46de9bee3cf60f938f82ca80046802f17ca.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1382070/ss_6ab66f69441e3168c97bbe8020603faa75fffa48.1920x1080.jpg"
+      ]
     },
     "ref-hi-fi-rush": {
       "styles": [
@@ -2938,7 +4081,14 @@
         "风格化 3D"
       ],
       "difficulty": "较难",
-      "solo": "挥击与漫画大字在同一拍炸开。画一组起手和收招姿势，用放射线、粗描边字和短暂停格突出命中。"
+      "solo": "挥击与漫画大字在同一拍炸开。画一组起手和收招姿势，用放射线、粗描边字和短暂停格突出命中。",
+      "source": "https://store.steampowered.com/app/1817230/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/ss_382e9d5abb00498eee6a86b0366a2db7826268b7.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/ss_8a13650ffe930da77593dae80f0118588c46a5ca.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/ss_7dfaee4616fbed65b2b0fcb82d55dc0a957fd8a5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/ss_3e17ba9ca8dd57d0911881995e5a3e2ab7dd31f1.1920x1080.jpg"
+      ]
     },
     "ref-tchia": {
       "styles": [
@@ -2946,7 +4096,14 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "营火的暖光把手和琴弦框在一起。只做一把小琴的特写，拨弦时让选中的弦跳动，指尖染上火色。"
+      "solo": "营火的暖光把手和琴弦框在一起。只做一把小琴的特写，拨弦时让选中的弦跳动，指尖染上火色。",
+      "source": "https://store.steampowered.com/app/1496590/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1496590/ss_cdc483c1ff927c8fed02c311f9c8e5815669d787.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1496590/ss_d89710da79b4c694bfece0b0b00a835829cdbd22.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1496590/ss_c0bb191d23fd5b7032eaecb737395c5d1eae02f0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1496590/ss_16bfef81e9c038463ccb00b14ce2cfdb87ff9cc5.1920x1080.jpg"
+      ]
     },
     "ref-despelote": {
       "styles": [
@@ -2955,7 +4112,14 @@
         "风格化 3D"
       ],
       "difficulty": "适中",
-      "solo": "旧照片般的街景衬出线描小孩。把自摄街道压成棕色网点，叠两张传球姿势，用球影交代距离。"
+      "solo": "旧照片般的街景衬出线描小孩。把自摄街道压成棕色网点，叠两张传球姿势，用球影交代距离。",
+      "source": "https://store.steampowered.com/app/2367820/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2367820/69eeaae8e18b61c549a4daeacf473024c29c50bf/ss_69eeaae8e18b61c549a4daeacf473024c29c50bf.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2367820/7c7e2737558d299b0d4c31c5917af65049fca57f/ss_7c7e2737558d299b0d4c31c5917af65049fca57f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2367820/5daa8e80ffbfd65a85c0ce77e2190589e2be34f5/ss_5daa8e80ffbfd65a85c0ce77e2190589e2be34f5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2367820/1eabd4aaf88c9649a5e7753dfaaeb85a1b91f3ae/ss_1eabd4aaf88c9649a5e7753dfaaeb85a1b91f3ae.1920x1080.jpg"
+      ]
     },
     "ref-titanium-court": {
       "styles": [
@@ -2963,7 +4127,14 @@
         "复古艺术"
       ],
       "difficulty": "友好",
-      "solo": "粉色调里，水格靠波纹就能分辨。只用四色画几块纹样地砖，让被消掉的一列从底部依次闪亮。"
+      "solo": "粉色调里，水格靠波纹就能分辨。只用四色画几块纹样地砖，让被消掉的一列从底部依次闪亮。",
+      "source": "https://store.steampowered.com/app/2364580/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2364580/f1a0f5053ce6f0d40712b42416ba32d3cfabb614/ss_f1a0f5053ce6f0d40712b42416ba32d3cfabb614.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2364580/fa77a8dca7ed867975f47ca01bd4379c182f0e1e/ss_fa77a8dca7ed867975f47ca01bd4379c182f0e1e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2364580/ad3558c4f85c4194872e4599f3b6d6a4bd91e44e/ss_ad3558c4f85c4194872e4599f3b6d6a4bd91e44e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2364580/6908b9a58582c580cfb97b56f84011869fd3323d/ss_6908b9a58582c580cfb97b56f84011869fd3323d.1920x1080.jpg"
+      ]
     },
     "ref-mina-the-hollower": {
       "styles": [
@@ -2971,7 +4142,14 @@
         "复古艺术"
       ],
       "difficulty": "适中",
-      "solo": "钻入地下后，土屑代替角色指示位置。画三帧碎土循环，接近坑边时把最后一撮留作起跳参照。"
+      "solo": "钻入地下后，土屑代替角色指示位置。画三帧碎土循环，接近坑边时把最后一撮留作起跳参照。",
+      "source": "https://store.steampowered.com/app/1875580/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/636e604435af8a62f88589f15c8ef24f38000e51/ss_636e604435af8a62f88589f15c8ef24f38000e51.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/b6545db6c83bf061a4b5bcb11ebb5188b1378321/ss_b6545db6c83bf061a4b5bcb11ebb5188b1378321.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/2eb987d2d3d02f525c51d03493664ca77d90fd45/ss_2eb987d2d3d02f525c51d03493664ca77d90fd45.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/cb4abb5e4a73ce4902a00cb7392ab49e8dc24f0a/ss_cb4abb5e4a73ce4902a00cb7392ab49e8dc24f0a.1920x1080.jpg"
+      ]
     },
     "ref-phantom-blade-zero": {
       "styles": [
@@ -2980,7 +4158,14 @@
         "写实风格"
       ],
       "difficulty": "较难",
-      "solo": "暗色车厢里，暖火星和冷蓝刀光交替出现。只画一次双人交锋，让两种颜色分别标出碰撞和反击。"
+      "solo": "暗色车厢里，暖火星和冷蓝刀光交替出现。只画一次双人交锋，让两种颜色分别标出碰撞和反击。",
+      "source": "https://store.steampowered.com/app/4115450/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/0b53fc10d4118e932df3916b1c93fa04ad9f5806/ss_0b53fc10d4118e932df3916b1c93fa04ad9f5806.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/c6399f479abbecfd9d691705adc7c262f8b5bb86/ss_c6399f479abbecfd9d691705adc7c262f8b5bb86.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/90f17b4095bdd04874edb954e9cfa9b97f8aa0f0/ss_90f17b4095bdd04874edb954e9cfa9b97f8aa0f0.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/f478e4ba5f5ba2e6c733be3a351c0b3e48af159d/ss_f478e4ba5f5ba2e6c733be3a351c0b3e48af159d.1920x1080.jpg"
+      ]
     },
     "ref-denshattack": {
       "styles": [
@@ -2989,7 +4174,14 @@
         "风格化 3D"
       ],
       "difficulty": "较难",
-      "solo": "鲜黄轨道从廊桥里跳出来，能预告落点。用几节方车厢沿曲线腾空，接轨瞬间甩出斜排的大字。"
+      "solo": "鲜黄轨道从廊桥里跳出来，能预告落点。用几节方车厢沿曲线腾空，接轨瞬间甩出斜排的大字。",
+      "source": "https://store.steampowered.com/app/2524850/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2524850/6b1b99a0b8d64dcb24c61bc4ccea9233935ae1fc/ss_6b1b99a0b8d64dcb24c61bc4ccea9233935ae1fc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2524850/ada4c0d5ce7810374676359cf2aa8ad11fffa325/ss_ada4c0d5ce7810374676359cf2aa8ad11fffa325.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2524850/e80438803d92f5f36311f2dd3b8b12c716913bbc/ss_e80438803d92f5f36311f2dd3b8b12c716913bbc.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2524850/44bdd3b310abcc043cdb68defb10cea7493f11fb/ss_44bdd3b310abcc043cdb68defb10cea7493f11fb.1920x1080.jpg"
+      ]
     },
     "ref-big-walk": {
       "styles": [
@@ -2997,7 +4189,14 @@
         "卡通造型"
       ],
       "difficulty": "适中",
-      "solo": "鲜色小人和姿势牌共用夸张的肢体轮廓。用胶囊体拼人，先做蹲、伸、举三种动作，关掉声音猜姿势。"
+      "solo": "鲜色小人和姿势牌共用夸张的肢体轮廓。用胶囊体拼人，先做蹲、伸、举三种动作，关掉声音猜姿势。",
+      "source": "https://store.steampowered.com/app/1478500/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/fb03f4d478bfa9f90e655854c0b0b60fb81d7c7b/ss_fb03f4d478bfa9f90e655854c0b0b60fb81d7c7b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/d593dcfbd88003db7081fab145543d9de18e7bc3/ss_d593dcfbd88003db7081fab145543d9de18e7bc3.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/69e83f754bbdb7bba0587b61d45cdcdf18ab956a/ss_69e83f754bbdb7bba0587b61d45cdcdf18ab956a.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/f9e2493ed572d923cd877eed70cd66a4a45f2cbb/ss_f9e2493ed572d923cd877eed70cd66a4a45f2cbb.1920x1080.jpg"
+      ]
     },
     "ref-sekiro": {
       "styles": [
@@ -3006,7 +4205,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "较难",
-      "solo": "普通格挡的小火星和弹反的橙色亮环差别很大。只画两把刀，按触碰时机改变火花半径和散开速度。"
+      "solo": "普通格挡的小火星和弹反的橙色亮环差别很大。只画两把刀，按触碰时机改变火花半径和散开速度。",
+      "source": "https://store.steampowered.com/app/814380/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/ss_3d6b38c382c0eafb02dc90d22f33fd292e4e5cf3.1920x1080.jpg"
+      ]
     },
     "ref-hollow-knight": {
       "styles": [
@@ -3015,7 +4221,14 @@
         "黑暗奇幻"
       ],
       "difficulty": "适中",
-      "solo": "白色刀弧与敌人闪白先后出现。用暗蓝洞壁衬出两个剪影，挥空只画弧线，打中才让盔甲亮一下。"
+      "solo": "白色刀弧与敌人闪白先后出现。用暗蓝洞壁衬出两个剪影，挥空只画弧线，打中才让盔甲亮一下。",
+      "source": "https://store.steampowered.com/app/367520/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_a81e4231cc8d55f58b51a4a938898af46503cae5.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_d5b6edd94e77ba6db31c44d8a3c09d807ab27751.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_bd76bd88bc5334ee56ae3d5f0d8dec4455e8e3b8.1920x1080.jpg"
+      ]
     },
     "ref-shovel-knight-shovel-of-hope": {
       "styles": [
@@ -3023,7 +4236,14 @@
         "复古艺术"
       ],
       "difficulty": "适中",
-      "solo": "铲尖触到橙龙时，龙身变色和骑士上弹几乎同时发生。用两帧下刺和一张换色图试做连续弹跳。"
+      "solo": "铲尖触到橙龙时，龙身变色和骑士上弹几乎同时发生。用两帧下刺和一张换色图试做连续弹跳。",
+      "source": "https://store.steampowered.com/app/589500/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/589500/ss_6575479ab0c13bad9efd9d79b2aa55d6ef4b519d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/589500/ss_db6d2d92da8ceedb9381bc3afb425c79e5033b21.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/589500/ss_db260a20e344cc85d242ed2996f574bb6e84685f.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/589500/ss_4aad180a422b3d8f180d1eb5ac8267c28ad75e57.1920x1080.jpg"
+      ]
     },
     "ref-dark-souls-3": {
       "styles": [
@@ -3031,7 +4251,14 @@
         "写实风格"
       ],
       "difficulty": "较难",
-      "solo": "举过头顶的长枪会停住，落地才炸出雷光。简化成斗篷和长杆剪影，着重画清慢抬、悬停、急落三段。"
+      "solo": "举过头顶的长枪会停住，落地才炸出雷光。简化成斗篷和长杆剪影，着重画清慢抬、悬停、急落三段。",
+      "source": "https://store.steampowered.com/app/374320/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_12c4d9a3c04d6d340ffea9335441eb2ad84e0028.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_61524dee9ebf72d462638f21adbbbea4c93d791d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/ss_da36c88ae35d4f20c9d221a79592b31c080521d2.1920x1080.jpg"
+      ]
     },
     "ref-street-fighter-6": {
       "styles": [
@@ -3040,7 +4267,14 @@
         "风格化 3D"
       ],
       "difficulty": "较难",
-      "solo": "橙色笔刷先铺开，反击字样随后才压上来。画两张错开的喷漆纹理，沿拳路拉长，接触时短暂定格。"
+      "solo": "橙色笔刷先铺开，反击字样随后才压上来。画两张错开的喷漆纹理，沿拳路拉长，接触时短暂定格。",
+      "source": "https://store.steampowered.com/app/1364780/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/ss_201488fc9f1aa5e29e2fc6d96ef2b66e41ddf32e.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/ss_ed46aaa9ed94dd6f35a703070f8df16cee5aef61.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/ss_f62ce93269a6d8e0027853358af4d6368e2c4b93.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/ss_449d488d2edbe785c4e6010fede1c3b8dae8e388.1920x1080.jpg"
+      ]
     },
     "ref-valorant": {
       "styles": [
@@ -3048,7 +4282,14 @@
         "潮流平面"
       ],
       "difficulty": "适中",
-      "solo": "黄色靶子在素色房间尽头很好认。用大色块分出墙面和门洞，拿一次短促枪火测试远处目标是否被挡。"
+      "solo": "黄色靶子在素色房间尽头很好认。用大色块分出墙面和门洞，拿一次短促枪火测试远处目标是否被挡。",
+      "source": "https://store.epicgames.com/p/valorant",
+      "shots": [
+        "https://cdn2.unrealengine.com/egs-valorant-riotgames-g1a-10-1920x1080-c198f4de38d5.jpg?h=720&quality=medium&resize=1&w=1280",
+        "https://cdn2.unrealengine.com/egs-valorant-riotgames-g1a-11-1920x1080-d2943fade99a.jpg?h=720&quality=medium&resize=1&w=1280",
+        "https://cdn2.unrealengine.com/egs-valorant-riotgames-g1a-12-1920x1080-242f6ea5151b.jpg?h=720&quality=medium&resize=1&w=1280",
+        "https://cdn2.unrealengine.com/egs-valorant-riotgames-g1a-13-1920x1080-8ca1fcb0a0d4.jpg?h=720&quality=medium&resize=1&w=1280"
+      ]
     },
     "ref-counter-strike-16": {
       "styles": [
@@ -3057,21 +4298,42 @@
         "低多边形"
       ],
       "difficulty": "适中",
-      "solo": "枪口亮光已经灭了，枪身还在往回落。用低面数拱门作远景，把单帧火光和枪身回弹分开播放。"
+      "solo": "枪口亮光已经灭了，枪身还在往回落。用低面数拱门作远景，把单帧火光和枪身回弹分开播放。",
+      "source": "https://store.steampowered.com/app/10/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10/0000000132.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10/0000000136.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10/0000002540.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10/0000000133.1920x1080.jpg"
+      ]
     },
     "ref-counter-strike-global-offensive": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "连射时小船和栏杆会一起下移。用静态港口照片做背景，在前面叠一层枪模，分别调镜头与枪口回弹。"
+      "solo": "连射时小船和栏杆会一起下移。用静态港口照片做背景，在前面叠一层枪模，分别调镜头与枪口回弹。",
+      "source": "https://blog.asgaard.co.uk/2012/11/03/counter-strike-global-offensive-impressons-review",
+      "shots": [
+        "https://blog.asgaard.co.uk/assets/media/03-11/csgo-dust2.jpg",
+        "https://blog.asgaard.co.uk/assets/media/03-11/csgo-aztec.jpg",
+        "https://blog.asgaard.co.uk/assets/media/03-11/csgo-italy.jpg",
+        "https://blog.asgaard.co.uk/assets/media/03-11/csgo-sas.jpg"
+      ]
     },
     "ref-counter-strike-2": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "看蓝天与亮墙的交界，就知道连射时镜头抬了多高。搭一面有砖缝的浅墙，用固定准星看停火后回稳多快。"
+      "solo": "看蓝天与亮墙的交界，就知道连射时镜头抬了多高。搭一面有砖缝的浅墙，用固定准星看停火后回稳多快。",
+      "source": "https://store.steampowered.com/app/730/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_ef82850f036dac5772cb07dbc2d1116ea13eb163.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_ef98db5d5a4d877531a5567df082b0fb62d75c80.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_13bb35638c0267759276f511ee97064773b37a51.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_1b3b5fd437939a7ed00a2155269e78994cb998d3.1920x1080.jpg"
+      ]
     },
     "ref-apex-legends": {
       "styles": [
@@ -3079,14 +4341,27 @@
         "科幻工业"
       ],
       "difficulty": "适中",
-      "solo": "红靶上方的紫色数字在换弹时仍可读。只做一座靶台，让伤害数字从靶顶向上飘，避开抬起的枪身。"
+      "solo": "红靶上方的紫色数字在换弹时仍可读。只做一座靶台，让伤害数字从靶顶向上飘，避开抬起的枪身。",
+      "source": "https://store.steampowered.com/app/1172470/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/61bab081f3fdc1373da42fa962497ed2ea760890/ss_61bab081f3fdc1373da42fa962497ed2ea760890.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d/ss_756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/f591a8185a61079f0d43ef2a59002f00ef496ffd/ss_f591a8185a61079f0d43ef2a59002f00ef496ffd.1920x1080.jpg"
+      ]
     },
     "ref-pubg": {
       "styles": [
         "写实风格"
       ],
       "difficulty": "适中",
-      "solo": "枪身颠动时，底部余弹数字仍稳稳停着。用一张写实枪侧图做后坐动画，最后一发只把余弹染红。"
+      "solo": "枪身颠动时，底部余弹数字仍稳稳停着。用一张写实枪侧图做后坐动画，最后一发只把余弹染红。",
+      "source": "https://store.steampowered.com/app/578080/",
+      "shots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/1ab55ce84484630645bdb49b383ebaee5412391b/ss_1ab55ce84484630645bdb49b383ebaee5412391b.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/eb19c1ce924ff4689105242257b6d377ffe2e264/ss_eb19c1ce924ff4689105242257b6d377ffe2e264.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/c16e2f2d122cae77a1cbaca19263df0f2d2214fa/ss_c16e2f2d122cae77a1cbaca19263df0f2d2214fa.1920x1080.jpg",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/dfbecb503265d4ba705f7ffb60eff2460c936d70/ss_dfbecb503265d4ba705f7ffb60eff2460c936d70.1920x1080.jpg"
+      ]
     }
   }
 }

@@ -264,6 +264,21 @@ def steam_references():
     return references
 
 
+def store_gallery(shots):
+    """Keep up to four public screenshots from the existing Steam response."""
+    images = []
+    for shot in shots:
+        path = shot.get("filename", "").split("?", 1)[0]
+        if not path.startswith("steam/apps/") or not path.endswith(".jpg"):
+            continue
+        url = "https://shared.fastly.steamstatic.com/store_item_assets/" + path[:-4] + ".1920x1080.jpg"
+        if url not in images:
+            images.append(url)
+        if len(images) == 4:
+            break
+    return images
+
+
 def steam_games(seen):
     data = json.loads(fetch(STEAM_CHART))["response"]
     ranks = data["ranks"]
@@ -346,6 +361,9 @@ def steam_games(seen):
             "action": "查看 Steam 商店", "tags": tags, "genres": library_genres(all_tags, description), "video": video,
             **release_fields(item, url, reference),
         }
+        gallery = store_gallery(shots)
+        if gallery:
+            game["storeShots"] = gallery
         if reference:
             reuse_challenge(game, reference)
             ideas = valid_ideas(reference.get("prototypeIdeas"))
