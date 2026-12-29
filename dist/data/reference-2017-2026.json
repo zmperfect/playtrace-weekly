@@ -8014,5 +8014,1275 @@
       }
     },
     "awards": []
+  },
+  {
+    "id": "ref-paw-pop-breakout",
+    "title": "噼啪碎碎砖",
+    "titleEn": "Paw Pop Breakout",
+    "year": 2026,
+    "releaseDate": "2026-12-28",
+    "yearNote": "Steam 标注的正式发售日为 2026 年 12 月 28 日，另有免费试玩版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/4085280/Paw_Pop_Breakout/?l=schinese",
+    "genres": [
+      "动作",
+      "休闲",
+      "牌组构筑",
+      "Roguelike",
+      "短平快",
+      "年末新游"
+    ],
+    "tags": [
+      "打砖块",
+      "弹球",
+      "砖块构筑",
+      "连锁清屏",
+      "背包",
+      "限时收集",
+      "卡组构筑",
+      "Jet Lag Studio",
+      "试玩版",
+      "年末新游",
+      "正式上线",
+      "已发售",
+      "B站实机"
+    ],
+    "mechanics": [
+      "买砖改掉落",
+      "挡板接碎片",
+      "道具连锁"
+    ],
+    "core": "左右移动挡板，把球弹回砖堆，用子弹和激光补刀。砖块碎了，赶紧接住掉下来的碎片，倒计时结束前要攒够要求的碎片。过关后可以买砖塞进背包，改变接下来会刷出的砖块和道具。",
+    "lesson": "假设场上铺了一屏蛀牙砖，终于打出「拔牙」道具。接还是不接？接住能一次打碎所有蛀牙砖，可它落在左边，球却快从右边掉下去了。刚才在商店里盘算的那笔买卖，突然变成了手上这一滑。",
+    "sourceLabel": "Jet Lag Studio · 背包、碎片与关卡挑战",
+    "sourceUrl": "https://store.steampowered.com/app/4085280/Paw_Pop_Breakout/?l=schinese",
+    "url": "https://store.steampowered.com/app/4085280/Paw_Pop_Breakout/?l=schinese",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4085280/9677ca0c6eb1d7f6fb04ffac8daec817657c7992/header_schinese.jpg?t=1798464513",
+    "criticNote": {
+      "label": "Steam 社区 · Sosich 首发体验（获赠游戏）",
+      "url": "https://steamcommunity.com/app/4085280?l=schinese",
+      "text": "Sosich 觉得前几关偏慢，常常勉强凑够碎片。买过几轮砖，接到穿透球或复制球，才会出现碎片从四面落下、收成翻倍的场面。首发评测还少，可以先玩免费 Demo。"
+    },
+    "designNote": {
+      "title": "买回来的砖，什么时候才能让人尝到甜头？",
+      "sections": [
+        {
+          "heading": "让玩家挑下一关的靶子",
+          "text": "把一种砖多买几块，之后更容易碰上它。试着连买同一类砖，再看第一排落下来时，自己能不能一眼认出刚才买的东西。能认出来，才会知道这次连锁是谁促成的。",
+          "sources": [
+            {
+              "label": "Steam 社区 · 商店与砖块出现频率",
+              "url": "https://steamcommunity.com/app/4085280?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "打碎和拿到，隔着一次移动",
+          "text": "砖块会补进场地，限时收够碎片就能过关。剩下几秒时想想，应该再开一炮，还是赶去接那一堆已经在落的碎片？这一小段路让挡板同时承担了进攻和收获两件事。",
+          "sources": [
+            {
+              "label": "Jet Lag Studio · 限时收集规则",
+              "url": "https://store.steampowered.com/app/4085280/Paw_Pop_Breakout/?l=schinese"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "碎片、道具和弹球一起落下时，玩家能找到必须接的那一个吗？",
+      "impact": "如果所有掉落物都闪得一样亮，玩家会只顾追球，漏了好不容易才凑出的组合。",
+      "test": "录一段固定掉落，里面藏三次关键道具。第一版只靠颜色区分，第二版给道具加独特轮廓和落点标记。数一数接住几次，丢球几次。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "自选烟花摊",
+        "days": 1,
+        "keep": "提前选好会出现的目标，等点火那一下连成一片。",
+        "change": "每轮往箱子里添两种烟花。点燃一枚，火星按它印着的方向飞，沿途还能引燃其他烟花。每轮只有三根火柴。",
+        "build": "用六行六列的方格做十字、斜线和爆圈三种烟花，按箱子里的比例随机铺满。鼠标点火，每隔一拍结算一层连锁。",
+        "playtest": "把下一轮的采购选择交给试玩者，听他会不会根据刚才断火的位置，决定多买哪种烟花。"
+      },
+      {
+        "title": "晚班分拣员",
+        "days": 2,
+        "keep": "为了接住能引发连锁的道具，有时得放弃眼前的分数。",
+        "change": "包裹沿三条滑道落下。普通包裹只算一件，接到磁铁就能把屏幕上同色的包裹全收走。玩家可以在两班之间增加一种颜色的订单。",
+        "build": "左右键移动推车，做三种颜色、三条滑道和一枚磁铁。每班二十秒，结算时选下一班增加的订单。",
+        "playtest": "固定磁铁到来的时刻。看第二班玩家会不会先把某种颜色堆多，再早一步把车移到磁铁下方。"
+      }
+    ],
+    "releaseStatus": "已发售",
+    "pick": {
+      "order": 1,
+      "group": "打砖块与构筑"
+    },
+    "awards": [],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1FX2PzjEqA",
+      "url": "https://www.bilibili.com/video/BV1FX2PzjEqA/",
+      "creator": "torreach",
+      "format": "玩家实况 · 第六关",
+      "title": "背包里买过的砖，上场后还认得出来吗？",
+      "segment": {
+        "start": 663,
+        "end": 692,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先在背包里找那个粉色的圆垫。约 11:12，新一关开始，看看砖堆里有没有它。再看右边的碎片数和倒计时。球和碎片往不同方向跑时，你会先接哪个？",
+        "moments": [
+          {
+            "start": 663,
+            "end": 670,
+            "label": "先看背包"
+          },
+          {
+            "start": 670,
+            "end": 679,
+            "label": "开局发球"
+          },
+          {
+            "start": 679,
+            "end": 692,
+            "label": "追着碎片跑"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-cinder-vigil",
+    "title": "灰烬远征",
+    "titleEn": "Cinder Vigil",
+    "year": 2026,
+    "releaseDate": "2026-12-22",
+    "yearNote": "Steam 标注的正式发售日为 2026 年 12 月 22 日。试玩版可体验普通难度第一幕。",
+    "yearSourceUrl": "https://store.steampowered.com/app/5659500/Cinder_Vigil/",
+    "genres": [
+      "动作",
+      "角色扮演",
+      "动作角色扮演",
+      "社交协作",
+      "年末新游"
+    ],
+    "tags": [
+      "ARPG",
+      "暗黑",
+      "横版动作",
+      "像素",
+      "刷装备",
+      "刷宝",
+      "套装",
+      "符文之语",
+      "召唤",
+      "技能树",
+      "联机",
+      "试玩版",
+      "年末新游",
+      "正式上线",
+      "已发售",
+      "YouTube实机"
+    ],
+    "mechanics": [
+      "高低台避招",
+      "技能分支",
+      "套装搭配"
+    ],
+    "core": "从七个职业里选一个，横向推进，在地面和高台之间换位，躲过重击，再趁首领收招打出一轮伤害。一路捡装备、搭技能、镶符文。可以单人离线闯关，也能在大厅或局域网里组队，最多四人。",
+    "lesson": "选死灵法师时，眼前这群骷髅是该各守一边，还是合成一只大个子？前一间屋子涌来一整排怪，下一间却只站着一位首领。两种遭遇挨得够近，刚换的技能到底顺不顺手，一过门就知道。",
+    "sourceLabel": "开发者 · 职业、技能、装备与首领战",
+    "sourceUrl": "https://store.steampowered.com/app/5659500/Cinder_Vigil/",
+    "url": "https://store.steampowered.com/app/5659500/Cinder_Vigil/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5659500/0e80db1a9a02669648bd62d5d899b7e87ede4881/header.jpg?t=1798454686",
+    "criticNote": {
+      "label": "Steam 社区 · Zenzen 第一幕体验",
+      "url": "https://steamcommunity.com/app/5659500",
+      "text": "Zenzen 喜欢死灵法师的多个分支，可以保留一群骷髅、把它们并成一个巨人，或让它们自爆后重生。他也提到开头很快就捡到一堆稀有装备，词缀还没认全，就得忙着比较。"
+    },
+    "designNote": {
+      "title": "同一招，对一群怪和一个首领有何不同？",
+      "sections": [
+        {
+          "heading": "横版里，吃不吃这一击也取决于高度",
+          "text": "留意首领砸地前，最近的平台在哪儿。早跳一步能躲掉地面攻击，却可能要多走一段路才能打回来。回看一次起跳和落地，把躲招耗掉的时间也算进反击机会里。",
+          "sources": [
+            {
+              "label": "开发者 · 地面重击与高台",
+              "url": "https://store.steampowered.com/app/5659500/Cinder_Vigil/"
+            }
+          ]
+        },
+        {
+          "heading": "先看招式变没变，再比较数值",
+          "text": "职业有各自的技能树，套装凑到两件、四件和六件会依次生效。换一件装备前先猜下一场要怎么打。会改变站位、出手顺序或聚怪方法的奖励，往往比单纯涨一截伤害更容易记住。",
+          "sources": [
+            {
+              "label": "开发者 · 技能与套装效果",
+              "url": "https://store.steampowered.com/app/5659500/Cinder_Vigil/"
+            },
+            {
+              "label": "游民星空 · 灰烬远征资料页",
+              "url": "https://ku.gamersky.com/2026/cinder-vigil/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "召唤物、伤害数字和技能特效铺满屏幕后，首领起手还能不能看清？",
+      "impact": "如果只在没有队友和召唤物时才看得见抬手，玩家会把本来能躲开的攻击当成必须硬扛的伤害。",
+      "test": "让同一首领按固定节奏打六次地面冲击。场上都放六只召唤物，一版正常显示，另一版让挡在首领前的召唤物变淡。比较第一次起跳时机和被砸次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "纸鹤合阵",
+        "days": 2,
+        "keep": "同一批召唤物换个队形，就能改变最适合应付的敌人。",
+        "change": "六只纸鹤分开时各找一只飞蛾，合起来时化成纸枪，只有纸枪能刺穿甲虫。变形时纸鹤要先飞回主人身边。",
+        "build": "一条横街，角色左右跑，按空格切换阵形。只做一波飞蛾、两只甲虫和一波混编，敌人碰到街灯就扣血。",
+        "playtest": "比较瞬间变形与飞回后变形。看玩家第二轮会不会在甲虫出现之前先往前跑，让纸鹤更快集合。"
+      },
+      {
+        "title": "避浪钟楼",
+        "days": 1,
+        "keep": "躲开地面攻击时，就得想好从哪里反击。",
+        "change": "浪头扫过地板，玩家可以跳上平台，也可以原地起跳越浪。浪过后，落在钟绳旁才能敲钟得分。",
+        "build": "画两块高台、一根钟绳和一排横移的浪。左右移动，空格跳，落地自动判定能否敲钟。每局六道浪。",
+        "playtest": "把高台向钟绳挪近半步，比较敲钟次数。观察玩家是否仍会冒险留在地面，还是每次都走同一条路。"
+      }
+    ],
+    "releaseStatus": "已发售",
+    "pick": {
+      "order": 2,
+      "group": "横版动作与刷宝"
+    },
+    "awards": [],
+    "video": {
+      "provider": "youtube",
+      "id": "TIvZE7vQp9I",
+      "url": "https://www.youtube.com/watch?v=TIvZE7vQp9I",
+      "creator": "FrameBreaker",
+      "format": "横版近战实况",
+      "title": "贴身交锋时，哪一下让你知道攻击被挡住了？",
+      "segment": {
+        "start": 711,
+        "end": 741,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "看角色落到下层，转身和虫形敌人贴在一起。约 12:01，留意白色的 Block，接着再看蓄力提示、受击闪光和地上出现的物品。两人轮廓叠在一起时，你靠什么判断刚才那一击有没有生效？",
+        "moments": [
+          {
+            "start": 711,
+            "end": 719,
+            "label": "下到敌人身边"
+          },
+          {
+            "start": 719,
+            "end": 728,
+            "label": "辨认格挡"
+          },
+          {
+            "start": 728,
+            "end": 741,
+            "label": "击倒与掉落"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-drain-the-pool",
+    "title": "Drain The Pool!",
+    "titleEn": "Drain The Pool!",
+    "year": 2026,
+    "releaseDate": "2026-12-24",
+    "yearNote": "Steam 标注的正式发售日为 2026 年 12 月 24 日。单人游玩，支持简体中文界面。",
+    "yearSourceUrl": "https://store.steampowered.com/app/5770790/Drain_The_Pool/",
+    "genres": [
+      "休闲",
+      "模拟经营",
+      "年末新游"
+    ],
+    "tags": [
+      "抽干泳池",
+      "抽干游泳池",
+      "排干泳池",
+      "勺子",
+      "水泵",
+      "抽水",
+      "增量游戏",
+      "放置",
+      "潜水",
+      "寻宝",
+      "解压",
+      "Zayed Gaming",
+      "年末新游",
+      "正式上线",
+      "已发售",
+      "YouTube实机"
+    ],
+    "mechanics": [
+      "舀水换钱",
+      "自动抽水",
+      "潜水寻宝"
+    ],
+    "core": "站在木筏上，用勺子从大泳池里舀水。卖水换来杯子、水桶、水泵，一次能排掉的水越来越多。水位落下，池壁上的新区域渐渐露出来。等不及的话，可以让水泵继续干活，自己带着有限的空气先潜下去找宝物。",
+    "lesson": "远处水面刚露出门框的一角，你就知道下一桶水值得往哪儿看。卖水本来只为了买更大的工具，等那扇门露出来，倒想先把桶放下，进去看看里面藏着什么。",
+    "sourceLabel": "Zayed Gaming · 工具升级与水下探索",
+    "sourceUrl": "https://store.steampowered.com/app/5770790/Drain_The_Pool/",
+    "url": "https://store.steampowered.com/app/5770790/Drain_The_Pool/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5770790/6e44bc314e201e25f98efbc96c86002af23f61f7/header.jpg?t=1798113666",
+    "criticNote": {
+      "label": "Steam 社区 · 首周玩家反馈",
+      "url": "https://steamcommunity.com/app/5770790/?curator_clanid=4777282&l=english",
+      "text": "有玩家喜欢随手玩一会儿就能看见进展，也有人觉得商店和界面太挤，升级时很难找到重点。El Caballero 给出推荐，同时提醒流程偏短，后面容易重复。"
+    },
+    "designNote": {
+      "title": "能不能只看池壁，就知道这一桶有多值？",
+      "sections": [
+        {
+          "heading": "把进度画在场景里",
+          "text": "水面退下时，池壁会留下一段湿痕。升级前后各盯住同一块墙面，比较每次舀水能露出多少。再看新露出的区域里，有没有一件东西让人愿意停下手去调查。",
+          "sources": [
+            {
+              "label": "Zayed Gaming · 池壁水痕和区域变化",
+              "url": "https://store.steampowered.com/app/5770790/Drain_The_Pool/"
+            }
+          ]
+        },
+        {
+          "heading": "水位降下来以后，路也变了",
+          "text": "有水时能游过去的地方，水退了却可能够不着。开发者在 1.0.5 版给水泵等几处位置补了梯子。做这类关卡，可以先把水位拉到底，从每个宝物旁边试一次能不能走回来。",
+          "sources": [
+            {
+              "label": "开发者 1.0.5 更新 · 补梯子和拓宽走道",
+              "url": "https://steamcommunity.com/app/5770790/?curator_clanid=4777282&l=english"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "工具越来越快，玩家还有时间注意到刚刚露出来的东西吗？",
+      "impact": "勺子太慢，墙面看似纹丝不动。水泵太快，又可能还没看清新地点，下一层就已经露出来了。",
+      "test": "做一面有三处窗口的池壁。两版排空总时长相同，一版匀速降水，另一版在窗沿附近放慢，在空墙处加速。结束后让玩家画出记住的窗口位置。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "刮开旧招牌",
+        "days": 1,
+        "keep": "一点点移走表层，靠底下露出的线索吸引玩家继续。",
+        "change": "玩家给老街的墙面除漆。刮出越多旧字，越容易猜出店名。随时可以作答，剩下的漆越多，猜对的奖励越高。",
+        "build": "画三块招牌，盖一层可擦掉的色块。拖动鼠标刮漆，清够一小片就能换宽刮刀，按数字键从三个店名中选一个。",
+        "playtest": "看玩家第一次猜店名时还剩多少漆。把一个关键笔画移到墙角，观察下一位会先刮哪里。"
+      },
+      {
+        "title": "落潮拾贝",
+        "days": 2,
+        "keep": "让工具自动推进，腾出手决定要不要提前去探险。",
+        "change": "潮水每隔十秒退一格。水下的珍珠能卖双倍，等沙地露出来再捡更安全。升级脚蹼和加快退潮要花同一笔钱。",
+        "build": "做四排沙滩和六颗珍珠，方向键移动，入水开始扣气。回岸自动卖掉背包里的珍珠，缺氧则丢掉这一趟的收获。",
+        "playtest": "记录第一次潜水和第一次升级的顺序。如果所有人都等退潮，先让一颗高价珍珠随潮水漂走，再看选择会不会变化。"
+      }
+    ],
+    "releaseStatus": "已发售",
+    "pick": {
+      "order": 3,
+      "group": "增量与探索"
+    },
+    "awards": [],
+    "video": {
+      "provider": "youtube",
+      "id": "HCSHu8tRRH4",
+      "url": "https://www.youtube.com/watch?v=HCSHu8tRRH4",
+      "creator": "Surtr Plays",
+      "format": "开局实况",
+      "title": "勺子还在赚钱，什么让你愿意跳下水？",
+      "segment": {
+        "start": 98,
+        "end": 128,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先盯着勺子附近冒出的绿色金额。镜头从木筏边沉下去，池底有件发亮的东西。约 1:57，红色缺氧提示冒出来，接着又能看见水面和小摊。想想看，如果从水面就能看清宝物，自己会多早跳下去？",
+        "moments": [
+          {
+            "start": 98,
+            "end": 108,
+            "label": "舀水换钱"
+          },
+          {
+            "start": 108,
+            "end": 116,
+            "label": "潜到池底"
+          },
+          {
+            "start": 116,
+            "end": 128,
+            "label": "缺氧上浮"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-dungeon-artifact",
+    "title": "DUNGEON ARTIFACT",
+    "titleEn": "DUNGEON ARTIFACT",
+    "year": 2026,
+    "releaseDate": "2026-12-23",
+    "yearNote": "Steam 商店标注的正式版发行日是 2026 年 12 月 23 日，抢先体验始于 2024 年 4 月 3 日。界面提供英语和日语。",
+    "yearSourceUrl": "https://store.steampowered.com/app/2144220/",
+    "genres": [
+      "卡牌",
+      "牌组构筑",
+      "策略",
+      "Roguelike",
+      "年末新游"
+    ],
+    "tags": [
+      "地牢遗物",
+      "ダンジョンアーティファクト",
+      "回合制",
+      "战棋",
+      "格子",
+      "身位",
+      "射程",
+      "移动牌",
+      "反制",
+      "爬塔",
+      "构筑",
+      "连锁",
+      "英日文",
+      "Steam",
+      "年末新游",
+      "已转正式版",
+      "正式上线",
+      "YouTube实机"
+    ],
+    "mechanics": [
+      "格子走位",
+      "攻击范围",
+      "反制与连击"
+    ],
+    "core": "战斗在格子上进行。看敌人要打哪里，再看手里的牌能打到哪几格。你可以移动避开攻击，也可以用牌打断对方的行动，给接下来的连击腾出机会。",
+    "lesson": "同样是躲开一击，侧移一格，怪可能还在射程里，往后撤却可能让下一张牌够不着。遇到两处都能避开攻击的格子，试着猜一次玩家会选哪边，再看下一张牌打向哪儿。",
+    "sourceLabel": "いとこん · 攻击范围与移动",
+    "sourceUrl": "https://store.steampowered.com/app/2144220/",
+    "url": "https://store.steampowered.com/app/2144220/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144220/header.jpg?t=1798043491",
+    "criticNote": {
+      "label": "Steam 日语玩家评测 · 抢先体验期间",
+      "url": "https://store.steampowered.com/app/2144220/DUNGEON_ARTIFACT/?curator_clanid=42180156&l=japanese",
+      "text": "两条评测对移动牌的看法刚好相反。一位玩家喜欢边躲边积攒实力，另一位觉得大范围攻击让走位很难派上用场，宁愿把移动牌当成弃牌的代价。玩的时候不妨数数，有几次真的能靠换一格扭转局势？"
+    },
+    "designNote": {
+      "title": "这一步是为了躲开，还是为了下一张牌？",
+      "sections": [
+        {
+          "heading": "先看两块区域",
+          "text": "先在心里圈出敌人下一击碰不到的格子，再圈出自己下一张牌能够打中目标的位置。两片区域重合的地方有多大，决定了这回合是轻松脱身，还是得牺牲一次出手机会。",
+          "sources": [
+            {
+              "label": "Steam · 站位与攻击范围",
+              "url": "https://store.steampowered.com/app/2144220/"
+            }
+          ]
+        },
+        {
+          "heading": "留一张反制牌",
+          "text": "遇到找不到安全落脚点的局面，就看手牌有没有办法让敌人的动作失效。比较移动和反制两种解法，看哪一种能保住已经排好的出牌顺序。",
+          "sources": [
+            {
+              "label": "Game*Spark · 正式版的方格战斗和打断机制",
+              "url": "https://www.gamespark.jp/article/2026/12/24/176502.html"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让移动牌在攻防两端都有用？",
+      "impact": "敌人一出手就覆盖大半张地图，走一步往往还在攻击区里。反过来，安全格太多，玩家又能只盯着手牌算伤害。",
+      "test": "固定手牌和两只敌人的位置，分别画一条窄直线和一片方形攻击区。每版试三回合，记下玩家几次为了保住下一击而换位，几次有移动牌却无处可去。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "风筝穿环",
+        "days": 1,
+        "keep": "先挪位置，让下一招刚好够到目标。",
+        "change": "把战斗改成放风筝。侧移能避开风口，也会改变手里那张「放线」牌能穿过哪些圆环。",
+        "build": "画五行五列，每回合亮起两格逆风区。给左右各移一步、向前放线两格三种牌，每回合选两张，六回合内穿三个环。",
+        "playtest": "把最后一个环放在风口旁。观察玩家会不会先看放线的落点，再决定往哪边躲。"
+      },
+      {
+        "title": "末班摆渡船",
+        "days": 2,
+        "keep": "用打断对方行动的机会保住原有位置。",
+        "change": "三条水道上的渡船要接客。浪头快到时可以换道，也可以鸣笛让拖船停一拍，保住正对码头的位置。",
+        "build": "做三条直线、四座码头和一个按固定节奏发浪的拖船。每回合在换道、前进、鸣笛里选一项，整局只能鸣笛两次。",
+        "playtest": "同一张图玩两遍。第二遍，玩家是否会把最后一次鸣笛留给距离码头还差一步的时刻？"
+      }
+    ],
+    "releaseStatus": "已转正式版",
+    "pick": {
+      "order": 4,
+      "group": "走位与出牌"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "Cug0gMxhd2E",
+      "url": "https://www.youtube.com/watch?v=Cug0gMxhd2E",
+      "creator": "なぎせいな / 凪世薙",
+      "format": "正式版玩家实况 · 日语",
+      "title": "换一张牌，脚下哪些格子跟着变了？",
+      "segment": {
+        "start": 834,
+        "end": 864,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先认敌我两人的站位，留意红色格子。约 14:05，换牌后亮起橙色范围。出手时敌人的数字从 33 降到 26，再看左下角还剩几点行动资源。下一张牌还能打到对手吗？",
+        "moments": [
+          {
+            "start": 834,
+            "end": 842,
+            "label": "先看红格"
+          },
+          {
+            "start": 842,
+            "end": 849,
+            "label": "切换攻击范围"
+          },
+          {
+            "start": 849,
+            "end": 864,
+            "label": "看伤害和余费"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-card-warrior",
+    "title": "牌武者",
+    "titleEn": "Card Warrior",
+    "year": 2026,
+    "releaseDate": "2026-12-27",
+    "yearNote": "JZ3003 开发的武侠卡牌游戏于 2026 年 12 月 27 日在 Steam 开启抢先体验，支持简体中文，商店另有免费试玩版。",
+    "yearSourceUrl": "https://store.steampowered.com/app/5056930/Card_Warrior/?l=schinese",
+    "genres": [
+      "卡牌",
+      "牌组构筑",
+      "策略",
+      "Roguelike",
+      "年末新游"
+    ],
+    "tags": [
+      "武侠",
+      "卡牌战斗",
+      "武学",
+      "JZ3003",
+      "回合制",
+      "牌组构筑",
+      "招架",
+      "反击",
+      "破绽",
+      "连招",
+      "卡牌肉鸽",
+      "Steam",
+      "PC",
+      "简体中文",
+      "试玩版",
+      "Demo",
+      "抢先体验",
+      "年末新游",
+      "B站实机"
+    ],
+    "mechanics": [
+      "派生强化",
+      "招架反击",
+      "打出破绽",
+      "连锁追击"
+    ],
+    "core": "用牌拆招。基础招式能打掉气血，也能打出破绽，派生招式则用来加强基础招式。先招架反击，还是一口气攻出破绽、接上连招？选完这一手，别忘了看自己离露出破绽还有多远。",
+    "lesson": "平时看起来只值几点伤害的一招，如果恰好能让对手露出破绽，就成了整套连招的起手。试着把出牌顺序倒过来想一遍，这一手还能不能打得这么痛？",
+    "sourceLabel": "JZ3003 · 武学与闯关规则",
+    "sourceUrl": "https://store.epicgames.com/p/card_warrior-ea0854",
+    "url": "https://store.steampowered.com/app/5056930/Card_Warrior/?l=schinese",
+    "action": "Steam 商店与试玩版",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5056930/d9d4beac636c485a2d9503427b105d3957e8f818/header_schinese.jpg",
+    "criticNote": {
+      "heading": "抢先体验",
+      "label": "开发者说明与商店评测",
+      "url": "https://store.steampowered.com/app/5056930/Card_Warrior/?l=schinese",
+      "text": "截至 12 月 29 日，Steam 中文商店页还没有用户评测。开发者已开放基础战役和局内成长，进阶功能仍在开发。先用试玩版试试能不能主动安排一次破绽连击。"
+    },
+    "designNote": {
+      "title": "怎么让一张牌打出「现在该反击了」的感觉？",
+      "sections": [
+        {
+          "heading": "让最轻的一招开路",
+          "text": "看手牌时，先把伤害数字遮住，找出哪一招能让对手露出破绽。再看派生招能把哪张基础牌加强。想打出连锁，得先想好开局用哪一张，后面还剩哪一张能追击。",
+          "sources": [
+            {
+              "label": "Steam · 基础招、派生招和连锁伤害",
+              "url": "https://store.steampowered.com/app/5056930/Card_Warrior/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "升级也能改变出手顺序",
+          "text": "战后可以加强伤害和制造破绽的能力，也能增加自身的生命或破绽上限。下次碰到强敌，试着对照两件事。加强破绽输出能不能少出一张牌打出破绽？加自身上限能不能多扛一招，留出反击的机会？",
+          "sources": [
+            {
+              "label": "Epic · 闯关顺序与局内属性",
+              "url": "https://store.epicgames.com/p/card_warrior-ea0854"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "玩家能在出牌前认出，哪一招会让对方露出破绽吗？",
+      "impact": "如果气血和破绽都只跳出一串数字，玩家很难判断连击为什么触发，下次只能继续挑伤害最高的牌。",
+      "test": "固定一手三张牌，给同一个对手设两种破绽值。第一版只在结算时变色，第二版悬停就预览出牌后的破绽值和可追击的牌。请试玩者先指认起手牌，再换一次数值，看他会不会换顺序。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "敲冰取鱼",
+        "days": 1,
+        "keep": "用一次不起眼的轻击，打开连续得分的机会。",
+        "change": "冰面裂纹刚好达到五格，鱼就会接连跃起。敲过头会把鱼群吓跑。",
+        "build": "做一块初始有一至四格裂纹的冰。轻敲加一格，重敲加三格，达到五格就撒网，剩下的锤子每把能多换一条鱼。每轮固定发两把轻锤和一把重锤，连玩五轮。",
+        "playtest": "先允许超过五格也能捕鱼，再改成刚好五格。开局换成三格裂纹，看玩家会不会放下重锤，改用两次轻敲。"
+      },
+      {
+        "title": "鼓点借力",
+        "days": 2,
+        "keep": "防住一轮，再挑时机把积攒的优势一次用完。",
+        "change": "对面的鼓手每轮敲三拍。接住重拍会存下回声，轮到你领奏时可以把回声夹进两声鼓之间。",
+        "build": "画三格节拍条，提前亮出强弱顺序。每轮给两张接拍牌和一张领奏牌。接强拍得两枚回声，接弱拍得一枚，凑齐三枚可在领奏时消耗它们追加一串鼓点。四轮里安排一次双倍得分的领奏。",
+        "playtest": "一版凑齐就自动领奏，一版允许留到下一轮双倍拍。观察试玩者是否愿意忍住一次连奏，等下一轮再敲。"
+      }
+    ],
+    "releaseStatus": "抢先体验",
+    "pick": {
+      "order": 5,
+      "group": "武侠卡牌"
+    },
+    "awards": [],
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1mu1fzgEw9",
+      "url": "https://www.bilibili.com/video/BV1mu1fzgEw9/",
+      "creator": "张鱼胖丸子-",
+      "format": "PC 版玩家实况",
+      "title": "手里的五张牌，怎样分成前后两招？",
+      "segment": {
+        "start": 574,
+        "end": 604,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "看竹林下方的五张牌。约 9:40，三张和两张上下分开，人物冲上前。第一组结算后只剩两张，随后角色跃起，画面变暗，下一击才落下。遮住上半屏试试，光凭牌的位置，能猜到什么时候出招吗？",
+        "moments": [
+          {
+            "start": 574,
+            "end": 579,
+            "label": "看五张起手牌"
+          },
+          {
+            "start": 579,
+            "end": 591,
+            "label": "排成两行"
+          },
+          {
+            "start": 591,
+            "end": 604,
+            "label": "看最后两张牌"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ref-what-the-boom-am-i",
+    "title": "WHAT THE BOOM AM I?",
+    "titleEn": "WHAT THE BOOM AM I?",
+    "year": 2026,
+    "releaseDate": "2026-12-28",
+    "yearNote": "Steam 按商店日期记为 2026 年 12 月 28 日开启抢先体验。折合北京时间为 12 月 29 日凌晨 2 点。支持简体中文，2 至 8 人在线游玩。",
+    "yearSourceUrl": "https://steamcommunity.com/app/5283140/?curator_clanid=4777282&l=english",
+    "genres": [
+      "社交协作",
+      "休闲",
+      "年末新游"
+    ],
+    "tags": [
+      "猜词",
+      "聚会",
+      "多人派对",
+      "社交推理",
+      "语音",
+      "联机",
+      "炸弹",
+      "剪线",
+      "混乱模式",
+      "语言游戏",
+      "Steam",
+      "PC",
+      "简体中文",
+      "Good Mood Games",
+      "抢先体验",
+      "年末新游",
+      "YouTube实机"
+    ],
+    "mechanics": [
+      "轮流提问",
+      "同桌投票",
+      "剪线淘汰",
+      "出局后投票"
+    ],
+    "core": "每个人额头上都有一个自己看不见的词。轮流提问，请同桌的人投票回答。前三圈收到「否」只会换人，从第四圈起还要剪一根线。直接报答案却猜错了，哪一圈都得剪。剪到会引爆的那根就出局，仍能留下来投票。",
+    "lesson": "「我是动物吗？」开局问一句，答错还能排除一大类。等桌上只剩几根线，同一句话就要掂量一下了。想问最能排除选项的问题，还是先问一句十有八九会得到「是」的？",
+    "sourceLabel": "Good Mood Games · 轮次和猜词规则",
+    "sourceUrl": "https://store.steampowered.com/app/5283140/WHAT_THE_BOOM_AM_I/?l=schinese",
+    "url": "https://store.steampowered.com/app/5283140/WHAT_THE_BOOM_AM_I/?l=schinese",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5283140/55cdc4d7291a0873c4bb71fe4b6bc1871bb7be02/header.jpg",
+    "criticNote": {
+      "heading": "抢先体验",
+      "label": "Good Mood Games · 上线公告",
+      "url": "https://steamcommunity.com/app/5283140/?curator_clanid=4777282&l=english",
+      "text": "12 月 29 日查阅时，Steam 商店只有两篇评测。开发组说明，抢先体验开放了混乱模式，先猜中的玩家可以用卡牌捣乱。看发售前的实况时，先看基础问答和剪线，别把两种模式的规则混在一起。"
+    },
+    "designNote": {
+      "title": "为什么到第四圈，同一个问题就难问了？",
+      "sections": [
+        {
+          "heading": "「否」也是一条好线索",
+          "text": "假设只剩四个可能的词。问一个能排除一半选项的问题，即使得到「否」也有用。到了第四圈，玩家要先活过剪线才用得上这条信息。比较前后两次发问，留意提问的人有没有开始找别人点头确认。",
+          "sources": [
+            {
+              "label": "Steam · 前三圈热身与猜错的代价",
+              "url": "https://store.steampowered.com/app/5283140/WHAT_THE_BOOM_AM_I/?l=schinese"
+            }
+          ]
+        },
+        {
+          "heading": "答完的人还有事做",
+          "text": "剪错线的人失去提问资格，仍能替别人判断对错。混乱模式里，先猜中的人还能出卡干扰其他人。一个靠投票继续参与，一个靠主动出手改变局面。留意另外几个人会不会继续朝他们说话。",
+          "sources": [
+            {
+              "label": "Steam · 淘汰后的投票与混乱卡",
+              "url": "https://store.steampowered.com/app/5283140/WHAT_THE_BOOM_AM_I/?l=schinese"
+            },
+            {
+              "label": "开发组 · 混乱模式上线说明",
+              "url": "https://steamcommunity.com/app/5283140/?curator_clanid=4777282&l=english"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让人分清「这道题被否定了」和「我直接猜错了」的后果？",
+      "impact": "前三圈两种失败的代价不同。倘若提问和报答案挤在同一处，玩家可能还没决定冒险，就因一句试探的话被罚剪线。",
+      "test": "找三人同桌试一轮。第一版并排放提问和猜测按钮，第二版把猜测放到要掀开的盖子下，并在换圈时亮出本轮规则。分别在第一圈和第四圈暂停，请玩家说出两种出错的后果，记录误按次数。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "谁偷了月饼",
+        "days": 1,
+        "keep": "同一个能排除半数选项的问题，越到后面越难开口。",
+        "change": "九只小动物里有一只偷吃了月饼。前两问免费，第三问起每个「否」都会熄灭一盏灯。灯全灭前得找出它。",
+        "build": "用九张有耳朵、花纹、尾巴差异的头像。随机抽一张当答案，玩家点特征提问或点头像指认。场上两盏灯，指认错误随时熄一盏并排除该动物。",
+        "playtest": "让同一人玩两次，一次全程免费，一次第三问开始熄灯。只剩一盏灯时，他会继续对半排除，还是先问多数动物都有的特征？"
+      },
+      {
+        "title": "落选评委",
+        "days": 2,
+        "keep": "先出局的玩家仍然能改变最后一轮。",
+        "change": "三人共用一台设备猜物品。失去猜题资格的人变成评委，可以决定剩下的人下一圈只能问颜色、形状还是用途。",
+        "build": "准备十二件带三类标签的道具。系统判定答案，每人一次提问后可以猜一次，连续猜错两次就转为评委。评委选的类别下一圈不能重复。",
+        "playtest": "比较评委自动随机限题和出局玩家亲手选题两版。观察出局者是否还在听对手的提问，能不能说出自己这次想堵住哪条线索。"
+      }
+    ],
+    "releaseStatus": "抢先体验",
+    "pick": {
+      "order": 6,
+      "group": "联机猜词"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "rDkdbfw-Z5U",
+      "url": "https://www.youtube.com/watch?v=rDkdbfw-Z5U",
+      "creator": "Coffi Channel",
+      "format": "抢先体验开放前多人实况 · 俄语",
+      "title": "问题被否决后，谁会被聚光灯照到？",
+      "segment": {
+        "start": 1140,
+        "end": 1170,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先认右边玩家额头上的词牌，再看桌面的绿、黄、红三个按钮。约 19:12，红灯亮成一排。全场暗下去，聚光灯留给一位玩家，随后画面弹出爆炸提示。这段从同桌视角看投票和剪线结果，听不懂俄语也可以跟着灯光找人。",
+        "moments": [
+          {
+            "start": 1140,
+            "end": 1149,
+            "label": "看额头词牌"
+          },
+          {
+            "start": 1149,
+            "end": 1156,
+            "label": "看红灯表决"
+          },
+          {
+            "start": 1156,
+            "end": 1170,
+            "label": "看谁被淘汰"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-pawn-shift",
+    "title": "PAWN SHIFT",
+    "titleEn": "PAWN SHIFT",
+    "year": 2026,
+    "releaseDate": "2026-12-26",
+    "yearNote": "Two-Man Shift 的第一人称当铺恐怖游戏于 2026 年 12 月 26 日在 Steam 发售。商店提供免费试玩版，暂不支持中文。含失踪题材和突然的响声。",
+    "yearSourceUrl": "https://store.steampowered.com/app/5030960/",
+    "genres": [
+      "模拟经营",
+      "叙事冒险",
+      "年末新游"
+    ],
+    "tags": [
+      "当铺",
+      "夜班",
+      "鉴宝",
+      "鉴定",
+      "讨价还价",
+      "砍价",
+      "典当",
+      "失踪案",
+      "心理恐怖",
+      "悬疑",
+      "监控",
+      "第一人称",
+      "Two-Man Shift",
+      "Steam",
+      "PC",
+      "试玩版",
+      "Demo",
+      "已发售",
+      "年末新游",
+      "正式上线",
+      "YouTube实机"
+    ],
+    "mechanics": [
+      "验货估价",
+      "讨价还价",
+      "修复转卖",
+      "对照寻人启事"
+    ],
+    "core": "深夜守着一间当铺。客人从窗口递来旧物，你得检查接缝、刻字和分量，和对方讨价还价。收下的东西能修好再卖。等报纸送来，你可能会发现，寻人启事里的失踪者，和货架上的某件东西有关。",
+    "lesson": "让玩家亲自给物件估过一次价，线索就容易留下来。第一次看到刻字，你惦记的是能不能把价压低。读完报纸再回头看，突然想知道那几个字母是谁的名字。",
+    "sourceLabel": "Two-Man Shift · 夜班工作与店铺布局",
+    "sourceUrl": "https://pawnshift.com/press",
+    "url": "https://store.steampowered.com/app/5030960/",
+    "action": "Steam 商店与试玩版",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030960/fa89ebf3973d13eabad0169ba6216b7a1974a2c1/header.jpg",
+    "criticNote": {
+      "heading": "试玩观察",
+      "label": "The Nerdy Type · 十月新品节试玩",
+      "url": "https://www.thenerdytype.com/post/10-creepy-horror-demos-to-check-out-during-steam-next-fest-october-2026",
+      "text": "The Nerdy Type 的作者回忆，第一晚还有心情在店里电脑上玩小游戏，第三晚却已经习惯贴墙站，频频回头检查身后。这个观察来自试玩版。正式版截至 12 月 29 日仅有十几篇 Steam 评测。"
+    },
+    "designNote": {
+      "title": "怎么让玩家主动回头看身后的货架？",
+      "sections": [
+        {
+          "heading": "同一件货，隔一会儿再看一次",
+          "text": "第一次验货时，刻痕和磨损都影响你愿意付的钱。隔几个客人再递来寻人消息，玩家才有机会把符号、物主和卖家重新连起来。留意自己记住的是报价、物件外形，还是那个来路可疑的记号。",
+          "sources": [
+            {
+              "label": "Steam · 验货细节与失踪线索",
+              "url": "https://store.steampowered.com/app/5030960/"
+            }
+          ]
+        },
+        {
+          "heading": "柜台只给你一双眼睛",
+          "text": "窗口在面前，收下的货物放在身后，监控又得去电脑上看。转身确认货物，就得暂时放弃盯着客人。熟悉这间小店之后，哪怕只少一件东西，也足以让你重新看一遍每个角落。",
+          "sources": [
+            {
+              "label": "Two-Man Shift · 柜台、货架和监控",
+              "url": "https://pawnshift.com/press"
+            },
+            {
+              "label": "Steam · 物品摆放与环境变化",
+              "url": "https://store.steampowered.com/app/5030960/"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家在忙着还价时记住一处刻痕，又不提前猜透它的用途？",
+      "impact": "单独给关键物品打光，会让人立刻认出任务道具。细节太小，几笔交易后再揭开线索，玩家只能把货架翻个遍。",
+      "test": "做六件货，让其中两件带有相似刻痕。第一版只在一件货上高亮，第二版让每件货都必须翻面估价。隔两笔交易再送报纸，记录玩家先回看哪件货，询问他依据的是刻痕还是高亮。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "失物招领末班车",
+        "days": 1,
+        "keep": "先为日常工作检查细节，再用同一处细节推断真相。",
+        "change": "末班车司机把东西交到失物台。两名乘客都来领同一把伞，你刚看过的修补痕迹能帮你辨认谁说了真话。",
+        "build": "画六把伞，每把有颜色、伞柄和一处补丁。先让玩家按损伤登记修补费，随后出现两份认领描述。玩家可重新翻看一把伞，选认领人或暂扣。",
+        "playtest": "一版登记时只按颜色分类，一版按损伤计费。看哪一版让人记得补丁的位置，能说清谁的描述对不上。"
+      },
+      {
+        "title": "灯塔值班簿",
+        "days": 2,
+        "keep": "转身核对身后的异常，就要错过眼前的变化。",
+        "change": "看海时记录船灯，回头时检查四盏信号灯。有人偷偷改了信号，只有对照刚记下的船号才能找出被动过的灯。",
+        "build": "做海面和控制台两屏，空格切换。海面每四秒闪一次船号和颜色，控制台显示四盏对应灯。每轮只改错一盏，下一艘船到达前允许纠正一次。",
+        "playtest": "一版保留完整记录，一版只保留最近两个船号。观察玩家何时主动回头，漏看后还能否靠下一轮信息补救。"
+      }
+    ],
+    "releaseStatus": "已发售",
+    "pick": {
+      "order": 7,
+      "group": "夜班悬疑"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "3uaW-hsR8rc",
+      "url": "https://www.youtube.com/watch?v=3uaW-hsR8rc",
+      "creator": "ZergSword",
+      "format": "无解说实况 · 夜班当铺",
+      "title": "一笔 40 美元的生意，最后能赚多少？",
+      "segment": {
+        "start": 471,
+        "end": 501,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看窗口右下方的价格，留意 30 美元何时变成 40 美元。约 8:12，红裙玩偶和物品资料出现在黑底上，紧接着收银机旁出现绿色的利润数字。回想一下，这件东西有什么特征能让你下次认出它？",
+        "moments": [
+          {
+            "start": 471,
+            "end": 481,
+            "label": "顾客出价"
+          },
+          {
+            "start": 481,
+            "end": 490,
+            "label": "看还价变化"
+          },
+          {
+            "start": 490,
+            "end": 501,
+            "label": "看玩偶与利润"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-oneshot-the-pancake-episode",
+    "title": "OneShot：松饼篇",
+    "titleEn": "OneShot: The Pancake Episode",
+    "year": 2026,
+    "releaseDate": "2026-12-22",
+    "yearNote": "松饼篇在 2024 年已于 itch.io 发布。这里记的是它在 2026 年 12 月 22 日免费登陆 Steam 的日期，支持简体中文。",
+    "yearSourceUrl": "https://store.steampowered.com/app/5628110/OneShot_The_Pancake_Episode/",
+    "genres": [
+      "休闲",
+      "叙事冒险",
+      "年末新游"
+    ],
+    "tags": [
+      "一次机会",
+      "煎饼篇",
+      "薄煎饼",
+      "松饼",
+      "Niko",
+      "尼科",
+      "像素",
+      "平行世界",
+      "料理",
+      "烹饪",
+      "食谱",
+      "咖啡馆",
+      "番外",
+      "十周年",
+      "免费",
+      "Steam",
+      "年末新游",
+      "Steam 免费上线",
+      "正式上线",
+      "YouTube实机"
+    ],
+    "mechanics": [
+      "互动食谱",
+      "分步烹饪",
+      "厨房对话"
+    ],
+    "core": "和 Niko 走进咖啡馆的厨房，按妈妈的食谱备榛子、熬糖浆、调面糊，再把松饼煎好装盘。做菜的空当能听到角色聊天，端上桌的一份早餐把沿途做过的事都串了起来。",
+    "lesson": "一开始只知道 Niko 最爱吃松饼。等你自己跟完这套步骤，就知道这家人会在松饼上加什么，也知道那些配料要花多少工夫。游戏让玩家亲手学会了角色想念的一道菜。",
+    "sourceLabel": "Future Cat Games · 十周年互动食谱",
+    "sourceUrl": "https://store.steampowered.com/app/5628110/OneShot_The_Pancake_Episode/",
+    "url": "https://store.steampowered.com/app/5628110/OneShot_The_Pancake_Episode/",
+    "action": "Steam 商店",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5628110/9f3c60a73b4036f3bf7cb53bfbe8cd8a8cc05f38/header.jpg?t=1797964274",
+    "criticNote": {
+      "label": "AUTOMATON · 十周年番外的食谱",
+      "url": "https://automaton-media.com/articles/newsjp/20261223-486548/",
+      "text": "AUTOMATON 介绍了这部番外的两次发布，还提到只要跟着游戏里的食谱做，玩家也能在自家厨房做出松饼。游戏结束后，故事还可以在现实的餐桌上继续。"
+    },
+    "designNote": {
+      "title": "怎样把角色的口味做成一关？",
+      "sections": [
+        {
+          "heading": "把聊天放在工序之间",
+          "text": "调面糊、煎饼、装盘，三件事的结果都看得见。观察一段对话结束后，台面上有没有一件变化过的东西，能让玩家立刻想起刚才做到哪一步。",
+          "sources": [
+            {
+              "label": "Future Cat Games · 免费 Steam 版",
+              "url": "https://store.steampowered.com/app/5628110/OneShot_The_Pancake_Episode/"
+            }
+          ]
+        },
+        {
+          "heading": "把食谱带出屏幕",
+          "text": "开发者的留言区里，有人做完松饼又回来分享换用其他面粉的心得。留意最后端出来的成品，哪一处让你想自己试做，哪一处让你想起是和谁一起做的？",
+          "sources": [
+            {
+              "label": "AUTOMATON · 作品沿革与可制作的配方",
+              "url": "https://automaton-media.com/articles/newsjp/20261223-486548/"
+            },
+            {
+              "label": "itch.io · 原作和试做留言",
+              "url": "https://futurecatgames.itch.io/oneshot-pancake-episode"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "怎样让玩家在聊完一段天后，仍然知道手上还有哪一步没做？",
+      "impact": "角色说得越投入，玩家越可能忘记眼前这碗东西加工到了哪儿。每次都要读一遍说明，厨房就会像一道重复的阅读题。",
+      "test": "做空碗、干粉、面糊、成品四种状态。在第二步插入两句闲聊，一版始终显示同一口碗，一版让碗里的内容跟着变化。看试玩者能否直接拿起正确工具接着做。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "旧车站的便当",
+        "days": 1,
+        "keep": "让角色的喜好变成玩家亲手完成的一个动作。",
+        "change": "乘客聊起小时候赶车的习惯。玩家要从闲聊里听出该把饭团捏成什么形状、配菜放哪一边。",
+        "build": "画一个两格饭盒、两种饭团和两份配菜。写三段各两句的对话。装好后让乘客打开盒盖，先用动作表达反应。",
+        "playtest": "把直白的订单换成旅途回忆。看看玩家交付后能不能说出，是哪一句话让自己这么摆的。"
+      },
+      {
+        "title": "风铃修理铺",
+        "days": 2,
+        "keep": "让完成的手工作品带走一段人物记忆。",
+        "change": "邻居各自带来两声短响。修好一只风铃后，玩家能把它挂到窗前，最后几只风铃会按送来的顺序响起来。",
+        "build": "用三种自己录的敲击声、三个挂钩和六块木片。点选两块拼成一串，交还给客人后点窗户可以重听。",
+        "playtest": "最后关掉人名提示，看玩家能否只听两声就想起是哪位邻居来过。"
+      }
+    ],
+    "releaseStatus": "Steam 免费上线",
+    "pick": {
+      "order": 8,
+      "group": "料理短篇"
+    },
+    "video": {
+      "provider": "youtube",
+      "id": "cWUS-ACyMD8",
+      "url": "https://www.youtube.com/watch?v=cWUS-ACyMD8",
+      "creator": "ChickenSoup",
+      "format": "无解说流程 · 煎第一张松饼",
+      "title": "松饼什么时候能翻面？先看锅铲。",
+      "segment": {
+        "start": 2073,
+        "end": 2103,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看面糊摊开的大小，再看锅铲什么时候滑进去。约 34:50，第一张松饼翻过来，颜色比预想的浅。接着看对话框旁的头像。这是角色示范和对话，游戏没有要求你在那一秒按键翻面。",
+        "moments": [
+          {
+            "start": 2073,
+            "end": 2080,
+            "label": "倒入面糊"
+          },
+          {
+            "start": 2080,
+            "end": 2089,
+            "label": "滑入锅铲"
+          },
+          {
+            "start": 2089,
+            "end": 2103,
+            "label": "翻面看成色"
+          }
+        ]
+      }
+    },
+    "awards": []
+  },
+  {
+    "id": "ref-soul-knight",
+    "title": "元气骑士",
+    "titleEn": "Soul Knight",
+    "year": 2017,
+    "releaseDate": "2017-02-17",
+    "yearNote": "2017 年 2 月 17 日是《元气骑士》原作发行日。本次选的是 2026 年 12 月 23 日随 8.9.0 版本上线的第三大关「数据中心」。",
+    "yearSourceUrl": "https://www.gcores.com/games/115600",
+    "genres": [
+      "动作",
+      "射击",
+      "Roguelike",
+      "短平快",
+      "年末新游"
+    ],
+    "tags": [
+      "元气骑士",
+      "凉屋游戏",
+      "弹幕射击",
+      "双摇杆",
+      "地牢",
+      "手游",
+      "数据中心",
+      "8.9.0",
+      "三村",
+      "双位面",
+      "算力崩坏",
+      "算力重建",
+      "算力机柜",
+      "首领护盾",
+      "根节点",
+      "新关卡",
+      "老游更新",
+      "版本更新",
+      "年末新游",
+      "新关卡已上线",
+      "B站实机"
+    ],
+    "mechanics": [
+      "清怪触发换场",
+      "限时拆机柜",
+      "提前削弱首领"
+    ],
+    "core": "打完 2-5 后有机会进入「数据中心」。在虚拟空间里打怪，把算力打到零，就能切到现实里拆机柜。算力回满会把你送回虚拟空间。每多拆一台，就能在现实里多留一会儿，关底首领「根节点」的初始护盾也会更薄。",
+    "lesson": "眼看算力快满了，前面却有台机柜只差一枪。冒险冲过去，或许还能多拿一点时间，顺手把旁边那台也拆了。每次换场都让人忍不住多想一步。这一轮还能多贪几台？",
+    "sourceLabel": "凉屋游戏 · 8.9.0 数据中心关卡机制",
+    "sourceUrl": "https://www.taptap.cn/moment/879435302945424584?group_id=3022",
+    "url": "https://www.taptap.cn/app/34751",
+    "action": "TapTap 游戏页",
+    "image": "https://community-hs.233leyuan.com/community/post/47e15cabe67b4af9aa7c1ecee032c925_1000622110.webp",
+    "criticNote": {
+      "label": "TapTap · 衫选文学的更新前瞻",
+      "url": "https://www.taptap.cn/moment/879668690113529220",
+      "text": "衫选文学注意到，切换场景后算力会自行恢复，既要躲弹幕，又得想好怎么尽快拆掉机柜。前面几间房的走位好不好，最后能从首领还剩多少护盾上看出来。"
+    },
+    "designNote": {
+      "title": "怎么让眼前这台机柜影响几间房之后的战斗？",
+      "sections": [
+        {
+          "heading": "换场，立刻换目标",
+          "text": "在虚拟空间里，敌人就是通往下一段的钥匙。转到现实后，视线要从怪群移向一排排机柜。试着在换场前猜一下，玩家的第一枪会继续扫怪，还是转向机器？",
+          "sources": [
+            {
+              "label": "Google Play · 双位面机制",
+              "url": "https://play.google.com/store/apps/eventdetails/4831073659629211245"
+            },
+            {
+              "label": "好游快爆 · 12 月 23 日版本记录",
+              "url": "https://m.3839.com/gamehistorylog/110127.htm"
+            }
+          ]
+        },
+        {
+          "heading": "内圈管时间，外圈管首领",
+          "text": "盯住上方的两圈进度。内圈在虚拟空间随清怪减少，到了现实又逐渐回升。外圈记录首领剩余护盾。打碎一台机柜后，先看这一趟还能停留多久，再看下一场首领战省了多少功夫。",
+          "sources": [
+            {
+              "label": "凉屋游戏 · 算力和「根节点」护盾",
+              "url": "https://www.taptap.cn/moment/879435302945424584?group_id=3022"
+            }
+          ]
+        }
+      ]
+    },
+    "designChallenge": {
+      "focus": "场景一换，怎样让人立刻明白现在该打什么？",
+      "impact": "换场前后都有敌人和子弹，玩家很容易沿用刚才的打法。等发现该先拆机柜，留在现实的时间可能已经用完。",
+      "test": "做两间各五秒的房间。一版只换背景颜色，一版让怪物身上的发光标记在换场时飞向机柜。记录换场后第一枪打中谁，以及玩家能否说出为什么机柜要优先。"
+    },
+    "prototypeIdeas": [
+      {
+        "title": "潮退拾贝",
+        "days": 1,
+        "keep": "一次成功既延长这轮机会，也会减轻最后一关的压力。",
+        "change": "退潮时捡贝壳，每捡一颗就让海水晚一点回来。捡到的贝壳还能堵住最后一道堤坝上的漏水口。",
+        "build": "画一屏沙滩和一条往回推的水线。给六颗贝壳，每捡一颗延长半秒。三轮后只让没堵上的缺口喷水，撑过五秒就算成功。",
+        "playtest": "同一局把最远的两颗贝壳摆在一起。看玩家快被水追上时，会不会决定绕路去连捡两颗。"
+      },
+      {
+        "title": "停电夜市",
+        "days": 2,
+        "keep": "同一张地图切换状态后，玩家必须马上更换目标。",
+        "change": "灯亮时送完三单触发停电，灯灭时抢修摊位。修好的摊位下轮自动送单，没修的摊位会继续积压订单。",
+        "build": "摆四个摊位，按方向键移动，空格送单或维修。每次停电五秒，共三轮。让已修摊位每轮自动交付一单。",
+        "playtest": "比较只换背景和让下一目标亮起两版。第一次熄灯后，玩家多久才离开刚送完餐的地方？"
+      }
+    ],
+    "releaseStatus": "新关卡",
+    "pick": {
+      "order": 9,
+      "group": "数据中心 · 8.9.0",
+      "updateDate": "2026 年 12 月 23 日"
+    },
+    "video": {
+      "provider": "bilibili",
+      "id": "BV1sySVzWEqS",
+      "url": "https://www.bilibili.com/video/BV1sySVzWEqS/",
+      "creator": "鯨未落",
+      "format": "8.9.0 数据中心 · 玩家讲解",
+      "title": "清怪之后，为什么要立刻换目标打机柜？",
+      "segment": {
+        "start": 7,
+        "end": 37,
+        "method": "editor",
+        "basis": "visual",
+        "cue": "先看绿色数字背景里逐渐变短的算力条。约 0:18，画面切到一排排灰色机柜。盯住角色移动的方向，看看他怎样穿过机柜间的通道，再看角色回到绿色空间时算力还剩多少。拆机柜能拖慢算力恢复，还能削弱关底首领的盾。",
+        "moments": [
+          {
+            "start": 7,
+            "end": 16,
+            "label": "打空绿色算力条"
+          },
+          {
+            "start": 16,
+            "end": 24,
+            "label": "切到现实机房"
+          },
+          {
+            "start": 24,
+            "end": 37,
+            "label": "拆机柜再切回"
+          }
+        ]
+      }
+    },
+    "awards": []
   }
 ]

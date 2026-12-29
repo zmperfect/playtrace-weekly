@@ -47,6 +47,10 @@
 
 ## 十二月选读
 
+[12 月 29 日加选 · 年末新游](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游) 可以分开看 [6 款正式上线的游戏](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=正式上线)、[2 款抢先体验作品](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=抢先体验)和[《元气骑士》新关卡「数据中心」](https://zmperfect.github.io/playtrace-weekly/#library?genre=年末新游&q=新关卡)。每段实机 29–30 秒，附三个回看时间点、制作难点和两个原型点子。
+
+发行状态截至 2026 年 12 月 29 日。《牌武者》和《WHAT THE BOOM AM I?》处于抢先体验，后者用的是开放前的多人实况。《DUNGEON ARTIFACT》已转正式版。《OneShot：松饼篇》本月免费登陆 Steam。《元气骑士》按原作发行年份筛选，卡片上标出 8.9.0 新关卡更新日期。
+
 [12 月 26 日加选 · 二次元新游](https://zmperfect.github.io/playtrace-weekly/#library?genre=二次元新游) 收录 10 款游戏，分为[可直接游玩](https://zmperfect.github.io/playtrace-weekly/#library?genre=二次元新游&q=可直接游玩)的 7 款和[测试前瞻](https://zmperfect.github.io/playtrace-weekly/#library?genre=二次元新游&q=测试前瞻)的 3 款。《纸牌巫：魔女决战》为抢先体验。每款配一段 28–30 秒的 B 站实机、三个回看时间点、玩法拆解、制作难点和两个原型点子。测试状态截至 2026 年 12 月 26 日。《不完全燃烧》采用公开线下试玩画面，《归环》采用一测录像。《异病侦探》片段含第一章剧透。
 
 [12 月 24 日加选 · 十二月新游精选](https://zmperfect.github.io/playtrace-weekly/#library?q=十二月新游精选) 收录 12 月 1 日至 15 日发售的 12 款游戏，含《雷曼：传奇再叙》重制版。按「马上动手」「和朋友玩」「放松解压」「意外发现」分成四组。每款配一段 26 至 30 秒的实机、三个回看时间点、玩法拆解、一项制作难点和两个原型点子。7 段来自 B 站，5 段来自 YouTube。
