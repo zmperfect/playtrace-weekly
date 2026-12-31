@@ -167,6 +167,7 @@ function genreGuide() {
   studies.append(element("h2", "", "想研究手感时"), studyLinks);
   const designs = element("section", "guide-studies");
   const list = element("ul", "guide-entries");
+  list.append(row([hotTag, "从 Steam 在线榜和全球热销榜找玩法", "从《永劫无间》的蓄力变招看到《怪物猎人：荒野》的方向修正。试着暂停在出手前，猜猜哪一帧还能改变主意。"]));
   list.append(row([picksTag, "按口碑找没玩过的类型", "试试从两款美术风格相近、操作却完全不同的游戏中，各找一条能在一天内做出来的规则。"]));
   for (const [name, topic] of designTopics) list.append(row([name, topic.cue, topic.intro]));
   designs.append(element("h2", "", "选两款，拆开一个玩法"), list);

@@ -105,14 +105,14 @@ const studyTopics = new Map([
     order: ["fps-camera", "cs-classic", "csgo", "cs2", "apex", "pubg"]
   }]
 ]);
-const libraryGenres = [picksTag, artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", tbsTag, rtsTag, defenseTag, slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", cardTag, deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
+const libraryGenres = [hotTag, picksTag, artTag, mobilePicks, yearEndPicks, "动作", feelTag, animeActionTag, animePicks, "潜行", stealthTag, "格斗", "射击", fpsTag, "平台跳跃", "解谜", "策略", tbsTag, rtsTag, defenseTag, slgGenre, mobaGenre, autoTag, "棋牌", tabletopTag, "角色扮演", "动作角色扮演", "卡牌", cardTag, deckbuildingGenre, "Roguelike", "模拟经营", "生存建造", "叙事冒险", "节奏", "竞速", ...vehicleTopics, "体育", "休闲", quickGenre, "社交协作", "其他"];
 const genreByCode = new Map([["RPG", "角色扮演"], ["ARPG", "动作角色扮演"], ["SLG", slgGenre], ["MOBA", mobaGenre], ["TD", defenseTag], ["RTS", rtsTag], ["TBS", tbsTag]]);
 const genreLabels = new Map(Array.from(genreByCode, ([code, name]) => [name, [rtsTag, tbsTag].includes(name) ? name : name + "（" + code + "）"]));
 const genreAliases = new Map([...genreByCode, ["回合制策略", tbsTag], ["回合策略", tbsTag], ["TURN-BASED STRATEGY", tbsTag], ["TURN BASED STRATEGY", tbsTag], ["即时战略", rtsTag], ["即时策略", rtsTag], ["REAL-TIME STRATEGY", rtsTag], ["REAL TIME STRATEGY", rtsTag], ["塔防", defenseTag], ["TOWER DEFENSE", defenseTag], ["快节奏", quickGenre], ...["卡组构筑", "牌组构建", "卡组构建", "牌組構築", "DBG", "DECKBUILDING", "DECKBUILDER"].map(alias => [alias, deckbuildingGenre])]);
 const genreIntros = new Map([
   [quickGenre, "《One Finger Death Punch 2》让你用左右两键打出一串动作，《瓦力欧制造》让你几秒换一个任务，《超级食肉男孩》让你失误后立刻再跳。挑一段实机，看看从按键到下一次决定，中间等了多久。"],
   [slgGenre, "《文明 V》里，看前排换防时有没有给伤兵留出退路。《陷阵之志》里，试着预判敌人被推开一格后会打中哪里。《超越光速》里，留意护盾掉线时，玩家从哪个系统调电、派谁去修。"],
-  [mobaGenre, "这三款的经典模式都是五人一队，每人操控一名英雄，摧毁对方的基地核心就赢。看《Dota 2》时盯住小兵在哪里拐弯，看《英雄联盟》时留意谁能进入龙坑，看《王者荣耀》时找找钟馗出钩前队友站在哪里。"],
+  [mobaGenre, "先看三款经典的五人对战。看《Dota 2》时盯住小兵在哪里拐弯，看《英雄联盟》时留意谁能进入龙坑，看《王者荣耀》时找找钟馗出钩前队友站在哪里。"],
   [deckbuildingGenre, "一局之中，你会反复改变自己接下来能抽到的牌。《杀戮尖塔》战后可以跳过奖励。《小丑牌》能用塔罗牌改花色，让同花更容易凑到。玩《邪恶冥刻》时，拿一张需要献祭的大牌前，先数数牌组里有几只小生物能帮它上场。"]
 ]);
 const releasePeriods = ["2007-2016", "2017-2026"];
@@ -121,6 +121,7 @@ const referenceFiles = [
   { name: "award-selections", label: "奖项选游" },
   { name: "action-studies", label: "动作手感选游" },
   { name: "art-studies", label: "美术与画风" },
+  { name: "steam-hot", label: hotTag },
   { name: "picks", label: picksTag },
   { name: "tbs-studies", label: tbsTag },
   { name: "rts-studies", label: rtsTag },
@@ -225,6 +226,7 @@ function genresOf(game) {
   const genres = Array.isArray(game.genres) && game.genres.length
     ? game.genres.filter(genre => typeof genre === "string" && genre.trim()).map(genre => genre.trim())
     : tagsOf(game).filter(tag => libraryGenres.includes(tag));
+  if (game.hotStudy) genres.push(hotTag, ...hotTopicsOf(game).filter(topic => hotLibraryTopics.has(topic)));
   if (genres.includes(racingTag) || genres.includes(simulationTag)) genres.push(vehicleTag);
   if (game.pickStudy) genres.push(picksTag);
   if (game.tbsStudy) genres.push(tbsTag);
@@ -322,6 +324,15 @@ function rebuildLibrary() {
       row.reference = game;
       row.referenceLabel = source.name === "award-selections" ? "奖项选游" : "历年参考";
     }
+    if (game.hotStudy) {
+      row.hotStudy = game.hotStudy;
+      row.referenceLabel = hotTag;
+      // A later automatic weekly entry must not replace an invitation test
+      // with a guessed launch year, or hide this selection's reviewed clip.
+      for (const field of ["year", "releaseDate", "yearNote", "yearSourceUrl", "releaseStatus", "releaseStatusSourceUrl", "artBrief", "video"]) {
+        if (game[field] !== undefined) row[field] = game[field];
+      }
+    }
     if (game.pickStudy) {
       row.pickStudy = game.pickStudy;
       row.reception = game.reception;
@@ -411,6 +422,7 @@ function libraryFilters() {
   const focus = genre === artTag ? "1" : params.get("focus");
   return {
     ...pickFilters(params, genre),
+    ...hotFilters(params, genre),
     genre: genre === artTag ? "" : genreAliases.get(genre.toUpperCase()) || genre,
     view: gallery ? "art" : "",
     focus: gallery && ["1", "real"].includes(focus) ? focus : "",
@@ -429,6 +441,9 @@ function libraryUrl(filters = {}) {
   for (const key of ["genre", "view", "focus", "style", "level", "year", "period", "q", "award", "awardStatus"]) if (filters[key]) params.set(key, filters[key]);
   if (filters.genre === picksTag) {
     for (const key of ["group", "sort", "likes", "play"]) if (filters[key]) params.set(key, filters[key]);
+  }
+  if (filters.genre === hotTag) {
+    for (const key of ["group", "play", "topic", "chart", "status"]) if (filters[key]) params.set(key, filters[key]);
   }
   if (studyTopics.get(filters.genre)?.paired && filters.pair) params.set("pair", filters.pair);
   const query = params.toString();
@@ -664,7 +679,7 @@ function referenceDigest(game, expanded = false) {
   const criticUrl = safeUrl(critic?.url);
   if (criticUrl && typeof critic.text === "string" && critic.text.trim() && typeof critic.label === "string" && critic.label.trim()) {
     const line = element("p", "review-line critic-note");
-    const pick = game.pickStudy || reference.pickStudy;
+    const pick = game.pickStudy || reference.pickStudy || game.hotStudy || reference.hotStudy;
     line.append(element("strong", "review-label", critic.heading || (pick ? "媒体观察" : "测评观察")), document.createTextNode(critic.text),
       watchLink(criticUrl, pick ? critic.label + " · 阅读原文" : critic.label,
         pick ? `阅读《${game.title}》原文 · ${critic.label}` : `阅读《${game.title}》的测评原文 · ${critic.label}`));
@@ -877,11 +892,11 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
   const compact = selection || topic?.paired;
   const head = element("div", "library-card-head");
   const names = element("div");
-  const meta = element("p", "library-card-meta", yearText(game));
   const status = game.reference?.releaseStatus || game.releaseStatus;
-  if (status && !releaseYear(game)) {
+  const meta = element("p", "library-card-meta", game.hotStudy && status && !releaseYear(game) ? "" : yearText(game));
+  if (status && !game.hotStudy && !releaseYear(game)) {
     meta.replaceChildren(element("strong", "release-badge preview", status));
-  } else if (status) {
+  } else if (status && !game.hotStudy) {
     const badge = element("strong", "release-badge", status);
     if (status === "抢先体验" || status.includes("测试")) badge.classList.add("preview");
     if (game.reference?.pick?.updateDate) {
@@ -917,6 +932,7 @@ function libraryCard(game, inNotes = false, topic = null, selection = false) {
   head.append(names, bookmark(game));
   article.append(head);
   if (game.reception) article.append(pickReception(game));
+  if (game.hotStudy) article.append(steamSnapshot(game));
   if (game.artBrief) article.append(artLabels(game));
   if (compact) {
     const footage = element("section", "study-footage paired-footage");
@@ -974,15 +990,18 @@ function librarySearchText(game, genres) {
   const art = game.artBrief;
   const note = game.designNote || reference.designNote;
   const critic = game.criticNote || reference.criticNote;
+  const shooting = game.hotStudy?.fpsVideo;
   const ideas = game.prototypeIdeas || reference.prototypeIdeas;
   const text = [game.title, game.titleEn, game.mechanic, game.review?.core, game.review?.appeal, reference.title, reference.titleEn,
     reference.core, reference.lesson, game.issueUpdate?.text, game.expansion?.title, game.expansion?.text,
     ...(art?.styles || []), ...(art?.captions || []), art?.composition, art?.motion, art?.realismNote, art?.solo,
     game.video?.title, game.video?.format, game.video?.segment?.cue,
+    shooting?.title, shooting?.format, shooting?.segment?.cue, ...(shooting?.segment?.moments || []).map(item => item.label),
     ...(game.video?.segment?.moments || []).map(item => item.label),
     critic?.heading, critic?.label, critic?.text, note?.title, ...(note?.paragraphs || []),
     ...(note?.sections || []).flatMap(section => [section.heading, section.text, section.image?.caption]),
     pickFamily(game.pickStudy?.group), game.pickStudy?.group, game.pickStudy?.edition, game.pickStudy?.rule, game.reception?.label,
+    game.releaseStatus, reference.releaseStatus, game.hotStudy?.group, game.hotStudy?.edition, game.hotStudy?.rule, ...hotTopicsOf(game),
     game.tbsStudy?.group, game.tbsStudy?.edition, game.tbsStudy?.rule,
     game.rtsStudy?.group, game.rtsStudy?.edition, game.rtsStudy?.rule,
     game.defenseStudy?.group, game.defenseStudy?.rule, game.defenseStudy?.edition,
@@ -1001,22 +1020,30 @@ function librarySearchText(game, genres) {
   return text;
 }
 
-function filteredLibrary(filters) {
+function filteredLibrary(filters, { ignoreGenre = false } = {}) {
   const query = filters.q.normalize("NFKC").toLocaleLowerCase().trim();
   const terms = genreAliases.has(query.toUpperCase()) ? [query] : query.split(/\s+/).filter(Boolean);
-  const exactGroup = [tbsTag, rtsTag, defenseTag].map(tag => studyCollections.get(tag)).find(study => study.questions.has(query))?.field;
+  // An exact release-state query should not match references to prototype
+  // testing inside a game's build notes.
+  const statusQuery = ["测试", "测试中", "邀请测试"].includes(query) ? "test" : query === "抢先体验" ? "ea" : "";
+  const collection = studyCollections.get(filters.genre);
+  const vehicleGroup = vehicleTopics.includes(filters.genre) && libraryRows.some(g => g.raceStudy?.group === query);
+  const exactGroup = vehicleGroup ? "raceStudy" :
+    collection && ![picksTag, hotTag].includes(filters.genre) && collection.questions.has(query) ? collection.field :
+    !filters.genre && [tbsTag, rtsTag, defenseTag].map(tag => studyCollections.get(tag)).find(study => study.questions.has(query))?.field;
   return libraryRows.filter(game => {
     const year = releaseYear(game);
     const genres = genresOf(game);
     const art = game.artBrief;
-    if (filters.group && !matchesPickGroup(filters.group, game)) return false;
+    if (filters.genre === hotTag && !matchesHot(game, filters)) return false;
+    if (filters.genre === picksTag && filters.group && !matchesPickGroup(filters.group, game)) return false;
     if (filters.play && !genres.includes(filters.play)) return false;
     if (filters.likes && !(game.reception?.positive >= Number(filters.likes))) return false;
     if (filters.style && !art?.styles.includes(filters.style)) return false;
     if (filters.level && filters.level !== art?.difficulty) return false;
     if (filters.focus && !art?.order) return false;
     if (filters.focus === "real" && art?.collection !== "real") return false;
-    if (filters.genre && !genres.includes(filters.genre)) return false;
+    if (!ignoreGenre && filters.genre && !genres.includes(filters.genre)) return false;
     if (filters.award && !game.awards.some(record =>
       (filters.award === "all" || record.event === filters.award) &&
       (!filters.awardStatus || record.status === filters.awardStatus))) return false;
@@ -1025,6 +1052,7 @@ function filteredLibrary(filters) {
       const [start, end] = filters.period.split("-").map(Number);
       if (!year || !Number.isInteger(start) || !Number.isInteger(end) || year < start || year > end) return false;
     }
+    if (statusQuery && game.hotStudy) return hotStatusOf(game) === statusQuery;
     if (exactGroup) return game[exactGroup]?.group === query;
     if (!terms.length) return true;
     const text = librarySearchText(game, genres);
@@ -1084,6 +1112,7 @@ const tabletopQuestions = new Map([
 ]);
 
 const studyCollections = new Map([
+  [hotTag, { field: "hotStudy", questions: hotQuestions, back: "返回 Steam 热门" }],
   [picksTag, { field: "pickStudy", questions: pickQuestions, back: "返回口碑精选" }],
   [tbsTag, { field: "tbsStudy", questions: tbsQuestions, back: "返回回合制策略专题" }],
   [rtsTag, { field: "rtsStudy", questions: rtsQuestions, back: "返回即时战略专题" }],
@@ -1095,11 +1124,13 @@ const studyCollections = new Map([
 ]);
 
 function collectionNavigation(nav, filters, { field, questions, back }) {
+  if (filters.genre === hotTag) return hotNavigation(nav, filters);
   if (filters.genre === picksTag) return pickNavigation(nav, filters);
   const groups = element("div", "race-groups");
   const pool = filteredLibrary({ ...filters, q:"" });
   for (const group of ["", ...questions.keys()]) {
     const count = pool.filter(g => !group || g[field]?.group === group).length;
+    if (group && !count && group !== filters.q) continue;
     const a = element("a", "", (group || "全部") + " · " + count);
     a.href = libraryUrl({ ...filters, q:group });
     if (filters.q === group) a.setAttribute("aria-current","page");
@@ -1200,11 +1231,15 @@ function refreshLibraryResults() {
   if (collection) {
     document.getElementById("library-genres").hidden = true;
     results.classList.add("art-grid");
-    intro.textContent = gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
+    if (filters.genre === hotTag) options.querySelector("summary").textContent = "按游戏名、年份或奖项筛选";
+    intro.textContent = filters.genre === hotTag
+      ? (gallery ? "点大图看原图，左右翻看。可以叠加画风、玩法和难度筛选。" :
+        "从 Steam 在线人数和全球热销前 100 名里，挑出周刊还没收过的游戏。选一组，对照看半分钟实机。")
+      : gallery ? "点缩略图换图，点大图放大。可以叠加画风、年份和小样难度。" :
       filters.genre === picksTag ? "点分类挑玩法，或随机看一组。每款有半分钟实机和两个原型点子。好评数和好评率取自 Steam 全语言购买者评测。" :
-      filters.genre === tbsTag ? "12 款游戏，四组对照。点开半分钟实机，看看玩家把这一手留给了谁。也可以在《十回合征服》里，试试每回合只花 3 点行动攻下城堡。" :
-      filters.genre === rtsTag ? "12 款游戏，四组对照。看半分钟实机，找出哪道命令改变了局势。再到《两分钟坦克大战》里，试试先抢矿还是直冲基地。" :
-      filters.genre === defenseTag ? "16 款游戏，四组对照。先猜哪一路会漏怪，再看半分钟实机。试试《边拆边守》，亲手决定炮塔何时从障碍物转向敌人。" :
+      filters.genre === tbsTag ? "从四组对照里挑一场，看看玩家把这一手留给了谁。也可以在《十回合征服》里，试试每回合只花 3 点行动攻下城堡。" :
+      filters.genre === rtsTag ? "从四组对照里挑一场，找出哪道命令改变了局势。再到《两分钟坦克大战》里，试试先抢矿还是直冲基地。" :
+      filters.genre === defenseTag ? "在四组对照里，先猜哪一路会漏怪，再看半分钟实机。试试《边拆边守》，亲手决定炮塔何时从障碍物转向敌人。" :
       filters.genre === cardTag ? "10 款游戏，三组对照。出牌前先猜对手下一步，再看半分钟实机。点游戏名读玩法、测评和原型点子。" :
       filters.genre === autoTag ? "9 款游戏，三组对照。先猜谁会吃到第一击，再用半分钟看答案。点游戏名可读玩法、测评和原型点子。" :
       filters.genre === tabletopTag && filters.q === diceGroup ? "掷骰与地图经营 · 6 款游戏。沿街买地、抢星星、赶火车，看看同一个点数落到不同的棋盘上，下一步会怎么选。" :
@@ -1225,13 +1260,13 @@ function refreshLibraryResults() {
   }
   if (options.dataset.view !== view) {
     options.dataset.view = view;
-    const showSearch = filters.q && (filters.genre === picksTag || (!vehicles && !collection && !selection));
+    const showSearch = filters.q && (filters.genre === picksTag || filters.genre === hotTag || (!vehicles && !collection && !selection));
     options.open = view === "library" || Boolean(showSearch || filters.year || filters.period || filters.award);
   }
   results.classList.toggle("study-results", studyView && !topic.paired);
   results.classList.toggle("paired-results", selection || Boolean(topic?.paired));
   document.title = heading + " · 游感周刊";
-  const matches = filteredLibrary({ ...filters, genre: "" });
+  const matches = filteredLibrary(filters, { ignoreGenre: true });
   showGenreOptions(document.getElementById("library-genres"), filters, matches);
   libraryYearOptions(document.getElementById("library-year"), filters);
   const award = document.getElementById("library-award");
@@ -1241,14 +1276,15 @@ function refreshLibraryResults() {
   for (const event of Array.from(events).sort()) award.append(new Option(awardEvents.get(event) || event, event));
   award.value = filters.award;
   document.getElementById("library-award-status").value = filters.awardStatus;
-  const games = filters.genre ? matches.filter(game => genresOf(game).includes(filters.genre)) : matches;
+  const visible = filters.genre ? matches.filter(game => genresOf(game).includes(filters.genre)) : matches;
+  const { primary: games, extra } = splitHotTopic(filters, visible);
   if (topic?.paired && (filters.q || filters.period || filters.year || filters.award || filters.style || filters.level)) {
     if (games.length < 2) intro.textContent = games.length ? "先看实机，点时间重看关键动作。" : "当前筛选下没有匹配的游戏。";
     const reset = element("a", "guide-back", "回到完整专题对照");
     reset.href = libraryUrl({ genre: filters.genre });
     intro.append(" ", reset);
   }
-  document.getElementById("library-count").textContent = `${games.length} 款游戏`;
+  document.getElementById("library-count").textContent = `${visible.length} 款游戏`;
   const clearLink = document.getElementById("library-clear");
   clearLink.href = vehicles || collection ? libraryUrl({ genre: filters.genre, view: filters.view }) : gallery ? libraryUrl({ view: "art", focus: filters.focus }) : "#library";
   clearLink.hidden = !Object.entries(filters).some(([key,value]) => !["view","focus"].includes(key) && !((vehicles || collection) && key === "genre") && value);
@@ -1267,22 +1303,17 @@ function refreshLibraryResults() {
   notice.hidden = !notice.childNodes.length;
   if (collection && games.length) {
     const { field } = collection;
-    if (filters.genre === picksTag) games.sort((a,b) => pickOrder(filters.sort, a, b));
+    if (filters.genre === hotTag) games.sort((a,b) => hotOrder(filters.chart, a, b));
+    else if (filters.genre === picksTag) games.sort((a,b) => pickOrder(filters.sort, a, b));
     else games.sort((a,b) => (a[field]?.order ?? Infinity) - (b[field]?.order ?? Infinity));
-    results.replaceChildren(...games.map(game => artCard(game, field)));
-    return;
-  }
-  if (vehicles && games.length) {
+    results.replaceChildren(...games.map(game => artCard(game, field, filters.topic === fpsTag)));
+  } else if (vehicles && games.length) {
     const rank = game => (genresOf(game).includes(simulationTag) ? 0 : 100) + (game.raceStudy?.order ?? Infinity);
     games.sort((a, b) => rank(a) - rank(b));
     results.replaceChildren(...games.map(game => artCard(game)));
-    return;
-  }
-  if (gallery && games.length) {
+  } else if (gallery && games.length) {
     renderArtGallery(results, games);
-    return;
-  }
-  if (games.length) {
+  } else if (games.length) {
     if (newGames || series) {
       const rank = game => game.reference?.pick?.order ?? Infinity;
       games.sort((a, b) => rank(a) - rank(b));
@@ -1300,7 +1331,7 @@ function refreshLibraryResults() {
     }
     results.replaceChildren(...games.map(game => libraryCard(game, false, topic, selection)));
     if (topic?.paired && games.length >= 2) results.before(topicComparison(games, results, topic));
-  } else if (referenceFiles.some(file => file.state === "loading") && !failed.length) {
+  } else if (extra || (referenceFiles.some(file => file.state === "loading") && !failed.length)) {
     results.replaceChildren();
   } else {
     const empty = element("div", "empty");
@@ -1310,6 +1341,7 @@ function refreshLibraryResults() {
     empty.append(reset);
     results.replaceChildren(empty);
   }
+  if (extra) results.append(extra);
 }
 
 function libraryView() {
@@ -1325,7 +1357,11 @@ function libraryView() {
   const popcorn = popcornLink();
   popcorn.id = "library-popcorn";
   popcorn.hidden = true;
-  head.append(heading, intro, compare, popcorn);
+  const hotJump = element("button", "hot-jump");
+  hotJump.id = "hot-jump";
+  hotJump.type = "button";
+  hotJump.hidden = true;
+  head.append(heading, intro, compare, popcorn, hotJump);
   const raceNav = element("nav", "racing-nav");
   raceNav.id = "racing-nav";
   raceNav.setAttribute("aria-label", "载具手感分组与试玩");

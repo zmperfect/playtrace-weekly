@@ -24,7 +24,7 @@ function artFilters() {
     field.append(element("span", "", label), select);
     select.addEventListener("change", () => {
       const filters = libraryFilters();
-      const fieldKey = key === "genre" && filters.genre === picksTag ? "play" : key;
+      const fieldKey = key === "genre" && [picksTag, hotTag].includes(filters.genre) ? "play" : key;
       const hash = libraryUrl({ ...filters, [fieldKey]: select.value });
       if (hash !== location.hash) history.pushState(null, "", hash);
       refreshLibraryResults();
@@ -39,6 +39,7 @@ function artFilters() {
 
 function refreshArtFilters(filters, results, intro, options) {
   const gallery = filters.view === "art";
+  const hot = filters.genre === hotTag;
   const root = document.getElementById("art-tools");
   const [featured, real, all, list] = root.querySelectorAll(".art-scopes a");
   const count = libraryRows.filter(g => g.artBrief?.order).length;
@@ -47,7 +48,9 @@ function refreshArtFilters(filters, results, intro, options) {
   document.getElementById("library-genres").hidden = gallery;
   options.querySelector("summary").textContent = gallery ? "按游戏名、年份或奖项筛选" : "筛选这组游戏";
   if (gallery) {
-    if (filters.focus === "real") {
+    if (hot) {
+      intro.textContent = "点缩略图切换画面，点大图放大。可叠加画风和玩法筛选，返回专题时保留当前条件。";
+    } else if (filters.focus === "real") {
       intro.textContent = "每款三张图，点大图可左右翻看。播放半分钟实机，点时间重看关键动作。下方写实标签可跳到全库对照。";
     } else if (filters.focus) {
       intro.textContent = "先看构图，再播放 30 秒实机。点大图可放大，点色块可看近似色值。";
@@ -63,9 +66,9 @@ function refreshArtFilters(filters, results, intro, options) {
   all.textContent = "全库画廊 · " + libraryRows.length;
   list.textContent = "回到游戏库";
   featured.href = libraryUrl({ genre: artTag });
-  all.href = libraryUrl(gallery && !filters.focus ? { view:"art" } : { ...filters, view:"art", focus:"" });
-  list.href = filters.genre === picksTag ? "#library" : libraryUrl({ ...filters, view:"", focus:"" });
-  list.hidden = !gallery || filters.genre === picksTag;
+  all.href = libraryUrl(hot || (gallery && !filters.focus) ? { view:"art" } : { ...filters, view:"art", focus:"" });
+  list.href = filters.genre === picksTag || hot ? "#library" : libraryUrl({ ...filters, view:"", focus:"" });
+  list.hidden = !gallery || filters.genre === picksTag || hot;
   const scope = filters.focus === "real" ? real : filters.focus ? featured : all;
   for (const link of [featured, real, all]) {
     if (gallery && link === scope && !(link === all && (filters.genre || filters.q || filters.style || filters.level))) link.setAttribute("aria-current", "page");
@@ -99,14 +102,15 @@ function refreshArtFilters(filters, results, intro, options) {
   realism.hidden = !gallery;
   if (gallery) {
     const genres = [...new Set([...libraryGenres, ...libraryRows.flatMap(genresOf)])].filter(g => g !== artTag);
-    if (filters.genre === picksTag) {
-      fill(play, "play", "全部玩法", genres.filter(g => g !== picksTag), genresOf);
+    if (filters.genre === picksTag || hot) {
+      fill(play, "play", "全部玩法", genres.filter(g => g !== picksTag && g !== hotTag && !(hot && hotLibraryTopics.has(g))), genresOf);
     } else {
       fill(play, "genre", "全部玩法", genres, genresOf);
     }
     const base = { ...filters, focus: "", style: "" };
     const pool = filteredLibrary(base);
-    realism.replaceChildren(element("strong", "", "全库写实"));
+    realism.replaceChildren(element("strong", "", hot ? "专题写实" : "全库写实"));
+    realism.setAttribute("aria-label", hot ? "在 Steam 热门中按写实风格筛选" : "在全库中按写实风格筛选");
     for (const [name, hint] of realismStyles) {
       const count = pool.filter(g => g.artBrief?.styles.includes(name)).length;
       const active = !filters.focus && filters.style === name;
@@ -307,28 +311,53 @@ function artPictures(game, media) {
   return box;
 }
 
-function artCard(game, collection) {
+// Rank 0 means the game was outside that chart's top 100 at collection time.
+function steamSnapshot(game) {
+  const { rank, rev, players, peak } = game.hotStudy;
+  const row = element("aside", "pick-reception steam-snapshot");
+  row.setAttribute("aria-label", game.title + " · Steam 榜单快照与发行状态");
+  const status = game.releaseStatus || game.reference?.releaseStatus;
+  if (status) {
+    const url = safeUrl(game.releaseStatusSourceUrl || game.yearSourceUrl || game.sourceUrl);
+    const badge = url ? watchLink(url, status, "查看《" + game.title + "》" + status + "的依据") : element("strong", "", status);
+    badge.classList.add("steam-status");
+    row.append(badge);
+  }
+  if (rank > 0) row.append(element("strong", "", "同时在线 #" + rank));
+  if (rev > 0) row.append(element("strong", "", "全球热销 #" + rev));
+  if (Number.isFinite(players)) row.append(element("span", "", "在线 " + players.toLocaleString("zh-CN") + " 人"));
+  if (Number.isFinite(peak)) row.append(element("span", "", "24 小时峰值 " + peak.toLocaleString("zh-CN") + " 人"));
+  row.append(element("small", "", "2026.12.31 · Steam 榜单快照"));
+  return row;
+}
+
+function artCard(game, collection, preferShooting = false) {
   const article = element("article", "library-card art-card");
   const brief = game.artBrief;
   const race = game.raceStudy;
-  const study = game[collection] || game.autoStudy || game.tabletopStudy || game.cardStudy || game.stealthStudy || game.defenseStudy || game.rtsStudy || game.tbsStudy || game.pickStudy;
-  const video = study?.video || race?.video || game.video;
+  const study = game[collection] || game.hotStudy || game.autoStudy || game.tabletopStudy || game.cardStudy || game.stealthStudy || game.defenseStudy || game.rtsStudy || game.tbsStudy || game.pickStudy;
+  const coreVideo = study?.video || race?.video || game.video;
+  const shooting = game.hotStudy?.fpsVideo;
+  const video = preferShooting && shooting ? shooting : coreVideo;
   const header = element("div", "library-card-head");
   const names = element("div");
   const title = element("h3");
   title.append(openButton(game, "", game.title));
   names.append(title);
   const year = releaseYear(game);
-  const genres = genresOf(game).filter(g => ![artTag, tabletopTag, autoTag, cardTag, defenseTag, rtsTag, tbsTag, picksTag].includes(g)).slice(0,3);
-  const groupedStudy = game.autoStudy || game.tabletopStudy || game.cardStudy || game.defenseStudy || game.rtsStudy || game.tbsStudy || game.pickStudy;
-  names.append(element("p", "art-year", [year, race?.group || study?.group, race?.edition || study?.edition, groupedStudy && game.releaseStatus, ...genres].filter(Boolean).join(" · ")));
+  const genres = genresOf(game).filter(g => ![artTag, tabletopTag, autoTag, cardTag, defenseTag, rtsTag, tbsTag, picksTag, hotTag].includes(g));
+  const groupedStudy = game.hotStudy || game.autoStudy || game.tabletopStudy || game.cardStudy || game.defenseStudy || game.rtsStudy || game.tbsStudy || game.pickStudy;
+  const meta = game.hotStudy
+    ? [year, study.group, study.edition, ...genres]
+    : [year, race?.group || study?.group, race?.edition || study?.edition, groupedStudy && game.releaseStatus, ...genres.slice(0,3)];
+  names.append(element("p", "art-year", meta.filter(Boolean).join(" · ")));
   header.append(names, bookmark(game));
   const media = element("div", "art-media");
   article.append(artPictures(game, media));
   // Some mobile entries use a screenshot strip as their video link in the list.
   // The gallery already shows these frames above, so only keep the link and cue.
   const galleryOnly = game.gallery && !study?.video;
-  const watch = galleryOnly ? element("section", "watch") : videoSection({ ...game, video }, article, media);
+  let watch = galleryOnly ? element("section", "watch") : videoSection({ ...game, video }, article, media);
   if (galleryOnly) {
     const part = selectedSegment(game.video);
     const url = safeUrl(game.video?.url);
@@ -340,6 +369,7 @@ function artCard(game, collection) {
     if (cue) watch.append(element("p", "watch-cue", cue));
   }
   article.append(header);
+  if (game.hotStudy) article.append(steamSnapshot(game));
   if (game.reception) article.append(pickReception(game));
   if (brief) article.append(artLabels(game));
   if (brief?.palette) {
@@ -361,9 +391,33 @@ function artCard(game, collection) {
     article.append(source);
   }
   if (study) {
-    article.append(element("h4", "study-title", video?.title || "观察提示"), watch,
-      element("p", groupedStudy ? "stealth-rule tabletop-rule" : "stealth-rule", study.rule));
-    if (game.feelStudy) {
+    const question = element("h4", "study-title", video?.title || "观察提示");
+    const rule = element("p", groupedStudy ? "stealth-rule tabletop-rule" : "stealth-rule", video?.question || study.rule);
+    if (shooting) {
+      const clips = element("div", "hot-clips");
+      clips.setAttribute("role", "group");
+      clips.setAttribute("aria-label", game.title + " · 选段切换");
+      for (const [label, clip] of [["核心玩法", coreVideo], ["射击手感", shooting]]) {
+        const pick = button("", label, () => {
+          if (pick.getAttribute("aria-pressed") === "true") return;
+          const playing = article.classList.contains("video-open");
+          if (playing) stopVideo();
+          media.querySelector(".player-stage")?.remove();
+          const next = videoSection({ ...game, video: clip }, article, media);
+          watch.replaceWith(next);
+          watch = next;
+          question.textContent = clip.title;
+          rule.textContent = clip.question || study.rule;
+          for (const control of clips.children) control.setAttribute("aria-pressed", String(control === pick));
+          if (playing) watch.querySelector(".watch-toggle").click();
+        });
+        pick.setAttribute("aria-pressed", String(video === clip));
+        clips.append(pick);
+      }
+      article.append(clips);
+    }
+    article.append(question, watch, rule);
+    if (game.feelStudy && !game.hotStudy) {
       const trial = element("a","guide-back","进入动作手感 · 试玩弹反 A/B");
       trial.href = libraryUrl({genre:feelTag,q:game.title});
       article.append(trial);
@@ -376,7 +430,7 @@ function artCard(game, collection) {
       article.append(watchLink(url.href, label, game.title + " · " + label));
     }
     const more = element("details", "combat-more");
-    more.append(element("summary","",game.pickStudy ? "玩法拆解、媒体观察、制作难点与原型点子" : "玩法拆解、测评、制作难点与原型点子"),
+    more.append(element("summary","",game.pickStudy || game.hotStudy ? "玩法拆解、媒体观察、制作难点与原型点子" : "玩法拆解、测评、制作难点与原型点子"),
       referenceDigest(game,true),designChallenge(game,"h4"),prototypeIdeas(game,"h4"));
     article.append(more);
     if (brief) article.append(artNotes(game));
