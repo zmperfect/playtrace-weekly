@@ -1,0 +1,65 @@
+.weekly-hot .tabletop-links .race-launch{justify-content:center;text-align:center;margin:0;padding:10px 4px}
+.weekly-hot .tabletop-links a+a{background:transparent;color:#edf4df;border:1px solid #8caa89}
+.weekly-hot .tabletop-links a+a:hover{background:#355b48}
+.hot-browser{display:grid;grid-template-columns:minmax(0,1fr);gap:15px;width:100%;color:#303c2b}
+.hot-source,.hot-routes,.hot-extra-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+.hot-source{font-weight:650;font-size:13px;line-height:1.5;color:#636d5b}
+.hot-source time{font:700 13px/1.4 var(--mono);letter-spacing:.02em;color:#476033}
+.hot-source .watch-original{margin:0;color:#43583c;font-size:13px}
+.hot-routes{margin-left:auto}
+.hot-routes .race-album{padding:7px 0}
+.hot-groups{margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.hot-groups a{min-width:0;min-height:43px;justify-content:space-between;padding:8px 12px;color:#36462b}
+.hot-groups a[aria-current]{box-shadow:inset 0 0 0 1px #7c923f;color:#283516}
+.hot-groups span{font:600 13px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:#56694a}
+.hot-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));align-items:end;gap:10px 16px}
+.hot-fields label{display:grid;gap:5px;min-width:0;font-size:12px;font-weight:700;color:#536249}
+.hot-fields select{width:100%;min-width:0;min-height:42px;padding:7px 9px;border:1px solid #b8c4a9;border-radius:6px;background:#fffefa;color:var(--ink);font-size:14px;font-weight:600;line-height:1.5;cursor:pointer}
+.hot-question{display:flex;align-items:baseline;gap:12px;border-left:3px solid #789942;background:#eaf0de;padding:13px 16px;color:#33472b;font-size:14px;line-height:1.7}
+.hot-question strong,.hot-question a{flex-shrink:0}
+.hot-question a{margin-left:auto}
+.hot-jump{display:inline-flex;align-items:center;justify-content:center;min-height:40px;margin:12px 10px 0 0;padding:7px 14px;border-radius:6px;background:#e7efd6;color:#34491e;border:1px solid #acbd92;font-weight:700;font-size:14px}
+.hot-jump:hover{background:var(--lime);border-color:#799544}
+.hot-extra{grid-column:1/-1;min-width:0;scroll-margin-top:22px;margin-top:18px;padding-top:20px;border-top:1px solid #b8c4a9}
+.hot-extra:only-child{margin-top:0}
+.hot-extra:focus{outline:none}
+.hot-extra-head{justify-content:space-between}
+.hot-extra-head h2{font-size:clamp(20px,2vw,27px);letter-spacing:-.035em}
+.hot-extra>p{max-width:78ch;margin-top:6px;color:#515e49;font-size:14px;line-height:1.7}
+.hot-extra .art-grid{margin-top:18px}
+.steam-snapshot{gap:6px 10px;align-items:baseline}
+.steam-snapshot .steam-status{display:inline-flex;align-items:center;gap:4px;margin:0;border-radius:4px;padding:4px 7px;color:#704503;background:#ffebbd;font-size:13px;font-weight:700}
+.steam-snapshot .steam-status:hover{color:#583700}
+.steam-snapshot span{font-variant-numeric:tabular-nums}
+.hot-clips{display:flex;gap:4px;margin:14px 0 0;padding:4px;background:#ebeee4;border-radius:8px}
+.hot-clips button{flex:1;padding:8px 4px;min-height:38px;font-size:14px;font-weight:650;color:#43513a;border-radius:5px}
+.hot-clips button:hover{background:#fafcf6}
+.hot-clips button[aria-pressed=true]{background:var(--ink);color:var(--lime)}
+@media(max-width:900px){
+  .hot-groups a{padding:8px;font-size:13px}
+  .hot-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hot-fields label:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(max-width:760px){
+  .hot-browser{gap:12px}
+  .hot-source{gap:5px 10px}
+  .hot-routes{width:100%;margin:3px 0 0}
+  .hot-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .hot-groups a{min-height:40px;padding:6px 10px}
+  .hot-fields{gap:9px 10px}
+  .hot-fields select{font-size:13px;padding:6px;text-overflow:ellipsis}
+  .hot-question{display:block;font-size:13px;padding:11px 13px}
+  .hot-question strong{margin-right:8px}
+  .hot-question a{display:block;width:fit-content;margin:5px 0 0;padding:4px 0}
+  .hot-jump{font-size:13px}
+  .steam-snapshot{gap:5px 7px}
+}
+@media(max-width:420px){
+  .hot-source .watch-original{font-size:12px}
+  .hot-source span{flex:1 0 calc(100% - 110px)}
+  .hot-fields label:nth-child(n+3){grid-column:1/-1}
+}
+@media(max-width:340px){
+  .hot-groups a{font-size:12px;padding:5px}
+  .hot-fields{grid-template-columns:minmax(0,1fr)}
+}

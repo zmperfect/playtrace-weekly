@@ -277,7 +277,7 @@ function videoSection(game, article, mediaBox, { scrollOnPlay = true } = {}) {
     const platform = previewUrl ? watchLink(previewUrl, source.label, `查看《${game.title}》预览片来源`) : document.createTextNode(source.label);
     const sound = clip.silent === true ? " · 无声" : clip.silent === false ? " · 有声" : "";
     const continuation = part && clip.provider === "bilibili" ? " · 到点后继续播放" : "";
-    const basis = part?.basis === "visual" ? " · 画面已核对"
+    const basis = part?.basis === "visual" ? (game.hotStudy ? " · 关键画面已核对" : " · 画面已核对")
       : part?.method === "chapter" || part?.basis === "chapter" ? " · 按作者章节选取" : "";
     const format = clip.format ? " · " + clip.format : "";
     credit.replaceChildren(platform, document.createTextNode(` · ${clip.creator || "未署名"}${format}${basis}${sound}${continuation}`));
@@ -678,8 +678,10 @@ function openDetail(game, opener, target = "") {
   top.append(kicker, close);
   const title = element("h2", "", game.title);
   title.id = "detail-title";
-  const source = [game.titleEn && game.titleEn !== game.title ? game.titleEn : "", yearText(game), game.source, ...tagsOf(game)].filter(Boolean).join("  /  ");
+  const date = game.hotStudy && game.releaseStatus && !releaseYear(game) ? "" : yearText(game);
+  const source = [game.titleEn && game.titleEn !== game.title ? game.titleEn : "", date, game.source, ...tagsOf(game)].filter(Boolean).join("  /  ");
   wrap.append(top, title, element("p", "detail-source", source));
+  if (game.hotStudy) wrap.append(steamSnapshot(game));
   const yearNote = yearEvidence(game);
   if (yearNote) wrap.append(yearNote);
   wrap.append(genreLinks(game));
@@ -687,6 +689,16 @@ function openDetail(game, opener, target = "") {
   const actions = element("div", "dialog-actions");
   actions.append(gameLink(game, "primary"), bookmark(game, true));
   wrap.append(actions);
+  if (game.hotStudy) {
+    const prompt = element("section", "observation");
+    prompt.append(element("h3", "", game.hotStudy.edition), element("p", "", game.hotStudy.rule));
+    const album = element("a", "guide-back", "查看实机与画廊");
+    const current = inLibrary() ? libraryFilters() : {};
+    album.href = libraryUrl({ ...(current.genre === hotTag ? current : {}), genre: hotTag, view: "art", q: game.title });
+    album.addEventListener("click", () => detail.close());
+    prompt.append(album);
+    wrap.append(prompt);
+  }
   if (game.artBrief) wrap.append(artNotes(game, true));
   if (game.gallery) wrap.append(gallerySection(game));
   wrap.append(issueUpdate(game), awardEvidence(game));
@@ -786,6 +798,7 @@ function weekly() {
   const nodes = [mast];
   const readings = element("div", "weekly-readings");
   const artSelection = issue.artSelection || (issue === issues[0] && issues.find(entry => entry.artSelection)?.artSelection);
+  const hot = issue.hotStudy || (issue === issues[0] && issues.find(entry => entry.hotStudy)?.hotStudy);
   const picks = issue.pickStudy || (issue === issues[0] && issues.find(entry => entry.pickStudy)?.pickStudy);
   const tbs = issue.tbsStudy || (issue === issues[0] && issues.find(entry => entry.tbsStudy)?.tbsStudy);
   const rts = issue.rtsStudy || (issue === issues[0] && issues.find(entry => entry.rtsStudy)?.rtsStudy);
@@ -797,6 +810,7 @@ function weekly() {
   const simulation = issue.simulation || (issue === issues[0] && issues.find(entry => entry.simulation)?.simulation);
   const racingSelection = issue.racingSelection || (issue === issues[0] && issues.find(entry => entry.racingSelection)?.racingSelection);
   for (const [note, label, className, gameName, gameRoute] of [
+    [hot, "Steam 热门", "weekly-picks weekly-hot"],
     [picks, "口碑精选", "weekly-picks"],
     [tbs, "回合制策略专题", "weekly-tabletop", "十回合征服", "#ten-turns"],
     [rts, "即时战略专题", "weekly-tabletop", "两分钟坦克大战", "#tank-rush"],
@@ -821,6 +835,15 @@ function weekly() {
     link.append(icon("arrow"));
     title.append(link);
     section.append(title, element("p", "", note.intro));
+    if (note === hot) {
+      const links = element("div", "tabletop-links");
+      const browse = element("a", "race-launch", "按玩法看实机");
+      browse.href = libraryUrl({ genre: note.genre });
+      const album = element("a", "race-launch", "查看专题画廊");
+      album.href = libraryUrl({ genre: note.genre, view: "art" });
+      links.append(browse, album);
+      section.append(links);
+    }
     if (gameRoute) {
       const links = element("div", "tabletop-links");
       const gallery = element("a","race-launch","查看专题画廊");

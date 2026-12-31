@@ -122,10 +122,11 @@ def library_genres(tags, description=""):
 
 
 def release_fields(item, url, reference=None):
-    # Curated picks document the edition's first release, sometimes before Steam.
-    if reference and reference.get("pickStudy") and reference.get("releaseDate"):
-        return {key: reference[key] for key in ("year", "releaseDate", "yearNote", "yearSourceUrl", "releaseStatus")
-                if key in reference}
+    # Curated editions can predate Steam. An invite test can also have a store
+    # timestamp but deliberately no release date (Deadlock).
+    if reference and (reference.get("hotStudy") or (reference.get("pickStudy") and reference.get("releaseDate"))):
+        fields = ("year", "releaseDate", "yearNote", "yearSourceUrl", "releaseStatus", "releaseStatusSourceUrl")
+        return {key: reference[key] for key in fields if key in reference}
     release = item.get("release") or {}
     for field, label in (("original_release_date", "Steam 标注的原版发行年份"),
                          ("steam_release_date", "Steam 平台发行年份")):
@@ -232,7 +233,11 @@ def add_chapter(video):
 def steam_references():
     references = {}
     for path in sorted(ARCHIVE.parent.glob("*.json")):
-        if not (path.stem.startswith("reference-") or path.stem in ("award-selections", "action-studies", "fps-studies", "art-studies", "racing-studies", "simulation-studies", "stealth-studies", "tabletop-studies", "auto-studies", "card-studies", "defense-studies", "rts-studies", "tbs-studies", "picks")):
+        if not (path.stem.startswith("reference-") or path.stem in (
+            "award-selections", "action-studies", "fps-studies", "art-studies", "racing-studies",
+            "simulation-studies", "stealth-studies", "tabletop-studies", "auto-studies",
+            "card-studies", "defense-studies", "rts-studies", "tbs-studies", "picks", "steam-hot",
+        )):
             continue
         try:
             games = json.loads(path.read_text(encoding="utf-8-sig"))
@@ -322,9 +327,10 @@ def steam_games(seen):
             "short_description": item.get("basic_info", {}).get("short_description"),
             "about_the_game": re.sub(r"\[/?[a-z][^\]]*\]", "", paragraphs, flags=re.I),
         })
-        if not description:
-            continue
         reference = curated.get(game_key(url))
+        hot = reference if reference and reference.get("hotStudy") else {}
+        if not description and not hot.get("core"):
+            continue
         video = (reference or {}).get("video")
         preview = (video or {}).get("preview") or steam_preview(item)
         if video is None:
@@ -359,13 +365,13 @@ def steam_games(seen):
         game = {
             "id": game_key(url), "title": item["name"], "source": "Steam",
             "signal": signal + "。", "signalUrl": STEAM_CHART,
-            "mechanic": "「" + description + "」（摘自商店介绍）",
-            "prompt": prompt_for(tags), "url": url,
-            "image": trusted_url(artwork, "steamstatic.com"),
+            "mechanic": hot.get("core") or "「" + description + "」（摘自商店介绍）",
+            "prompt": hot.get("hotStudy", {}).get("rule") or prompt_for(tags), "url": url,
+            "image": trusted_url(hot.get("image") or artwork, "steamstatic.com"),
             "action": "查看 Steam 商店", "tags": tags, "genres": library_genres(all_tags, description), "video": video,
             **release_fields(item, url, reference),
         }
-        gallery = store_gallery(shots)
+        gallery = hot.get("artBrief", {}).get("shots") or store_gallery(shots)
         if gallery:
             game["storeShots"] = gallery
         if reference:

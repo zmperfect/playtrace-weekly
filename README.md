@@ -47,6 +47,14 @@
 
 ## 十二月选读
 
+[Steam 热门](https://zmperfect.github.io/playtrace-weekly/#library?genre=Steam+热门) · [304 张画廊图片](https://zmperfect.github.io/playtrace-weekly/#library?genre=Steam+热门&view=art) · [周末原型九选](https://zmperfect.github.io/playtrace-weekly/#library?genre=Steam+热门&topic=周末原型)
+
+2026 年 12 月 31 日，从 Steam [同时在线百强](https://store.steampowered.com/charts/mostplayed)和[全球热销百强](https://store.steampowered.com/charts/topselling/global)的英文界面快照选入 76 款，游戏库增至 495 款。两榜分别有 48 和 53 款入选，重合 25 款。热销按收入排名。榜位、人数和开放状态都按收录当日记录，可以单独找出 [10 款抢先体验](https://zmperfect.github.io/playtrace-weekly/#library?genre=Steam+热门&status=ea)和 [1 款邀请测试](https://zmperfect.github.io/playtrace-weekly/#library?genre=Steam+热门&status=test)。
+
+从九组玩法或 19 个对照专题进入，叠加画风、年份、奖项等条件。每款配四张官方图片、一个半分钟实机选段、三个回看点、制作难点和两个原型点子。《eFootball》和《NBA 2K27》的图为球员造型展示，比赛过程看实机。[FPS 手感](https://zmperfect.github.io/playtrace-weekly/#library?genre=Steam+热门&topic=FPS+手感)中有十款可切换「核心玩法」和「射击手感」。实机在 B 站播放器中分时点核对画面，按建议起点播放，经过 30 秒会继续原片。
+
+专题数据在 `dist/data/steam-hot.json`。运行 `python tools/check_hot.py` 检查分组、来源、状态、回看时间、图片、原型和后续周刊的选段复用。
+
 [口碑精选](https://zmperfect.github.io/playtrace-weekly/#library?genre=口碑精选) · [按设计问题查找 45 组游戏](PICKS.md)
 
 本次新收录 135 款，游戏库从 284 款增至 419 款。按 7 个大类、45 组玩法整理，也可按好评数、好评率、发行日排序。[专题画廊](https://zmperfect.github.io/playtrace-weekly/#library?genre=口碑精选&view=art) 可以继续叠加画风、年份和个人美术小样难度。每款有四张画廊图片、半分钟实机、三个回看点、媒体观察、制作难点和两个原型点子。《隐形守护者》的剧照和《求生之路 2》的官方场景图已注明。B 站原片从选定时间起播，30 秒后继续播放。
